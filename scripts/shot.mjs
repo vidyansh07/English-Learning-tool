@@ -4,7 +4,7 @@ import { chromium } from "@playwright/test";
 import { sampleState, freshState } from "../tests/fixtures/seed.mjs";
 const [path, out, ...f] = process.argv.slice(2), has = (x) => f.includes(x), val = (x, d) => (has(x) ? f[f.indexOf(x) + 1] : d);
 const b = await chromium.launch({ args: ["--use-fake-ui-for-media-stream", "--use-fake-device-for-media-stream"] });
-const page = await b.newPage({ viewport: has("--desktop") ? { width: 1280, height: 860 } : { width: 390, height: 844 }, deviceScaleFactor: 1, colorScheme: has("--dark") ? "dark" : "light" });
+const page = await b.newPage({ viewport: has("--desktop") ? { width: 1280, height: 860 } : { width: 390, height: 844 }, deviceScaleFactor: Number(process.env.DPR ?? 1), colorScheme: has("--dark") ? "dark" : "light" });
 const errors = [];
 page.on("console", (m) => { if (m.type() === "error") errors.push(m.text()); });
 page.on("pageerror", (e) => errors.push(String(e)));
