@@ -1,0 +1,274 @@
+[
+  {
+    "id": "j-ndis-plan",
+    "term": "NDIS plan",
+    "category": "care",
+    "level": 2,
+    "hindi": "व्यक्ति के लक्ष्य और NDIS की मंज़ूर मदद का दस्तावेज़",
+    "plain": "A document that sets out a participant's goals and the supports the NDIS has agreed to pay for.",
+    "analogy": "Like a map with some fuel in the tank. It shows where you want to go and what has been set aside to get you there.",
+    "clientLine": "It lists a participant's goals and the supports the NDIS has agreed to pay for. We show the key parts on one screen, so nobody opens a long PDF on shift.",
+    "confusing": "It's a statement of participant supports, comprising stated and flexible components across the funded support categories, under the NDIS Act.",
+    "taboo": ["funding", "budget", "government", "money"],
+    "wrongMeanings": [
+      "A weekly timetable that shows which support worker will visit a participant, and at what time each day.",
+      "An insurance policy that a provider buys to cover its staff and its cars.",
+      "A letter from a doctor that lists a person's medicines, their health conditions and the date of their next visit."
+    ]
+  },
+  {
+    "id": "j-plan-manager",
+    "term": "Plan manager",
+    "category": "care",
+    "level": 3,
+    "hindi": "प्लान के बिल और हिसाब सँभालने वाला व्यक्ति या कंपनी",
+    "plain": "A person or company that handles the bills in a participant's plan and keeps track of what has been used.",
+    "analogy": "Like a good bookkeeper for a family. They don't choose what you buy, but they make sure the bills are handled correctly.",
+    "clientLine": "They look after the bills in a participant's plan. So we can send yours straight to them, with the right details already filled in.",
+    "confusing": "It's a registered intermediary that administers plan-managed budgets, lodges payment requests with the agency and reconciles them against each support category.",
+    "taboo": ["invoices", "pay", "funding", "money"],
+    "wrongMeanings": [
+      "The person at the NDIS who decides which supports go into a participant's plan and how much each one is worth.",
+      "A person who goes to a participant's home a few times a week and helps with meals, showers and shopping.",
+      "The person at a provider who writes the roster each week."
+    ]
+  },
+  {
+    "id": "j-support-coordinator",
+    "term": "Support coordinator",
+    "category": "care",
+    "level": 3,
+    "hindi": "जो प्लान समझाए और सही प्रोवाइडर ढूँढने में साथ दे",
+    "plain": "Someone who guides a participant to understand their plan, find the right providers and get their supports started.",
+    "analogy": "Like a good travel agent. They don't fly the plane, but they know the options and explain them to you.",
+    "clientLine": "They guide participants to the right providers, and they're busy. So we keep your message short: who you support, where, and when you can start.",
+    "confusing": "A capacity-building support that optimises plan implementation across mainstream, community and funded services.",
+    "taboo": ["help", "connect", "services", "organise"],
+    "wrongMeanings": [
+      "Someone who handles a participant's bills, claims payments from the NDIS and sends a statement every month.",
+      "A manager who approves the holidays and sick days of everyone at a provider and finds other people for those shifts.",
+      "A nurse who visits a participant every morning to check their blood pressure."
+    ]
+  },
+  {
+    "id": "j-support-worker",
+    "term": "Support worker",
+    "category": "care",
+    "level": 1,
+    "hindi": "रोज़ के कामों में साथ देने वाला कर्मचारी",
+    "plain": "A person who is paid to assist a participant with everyday life, such as meals, transport or getting to a class.",
+    "analogy": "Like a good spotter at the gym. They're there when you want a hand, but it's still your workout.",
+    "clientLine": "They spend the day with participants, at home, at the shops or in a class. So your app has to be easy to use with one thumb.",
+    "confusing": "A frontline resource delivering assistance with core activities under the relevant award classification.",
+    "taboo": ["help", "care", "disability", "carer"],
+    "wrongMeanings": [
+      "A person in a call centre who is paid to answer questions about a computer, a phone plan or an internet connection.",
+      "A volunteer who raises money for a charity at weekends.",
+      "A family member or a close friend who signs forms and makes decisions for a participant about their money and their home."
+    ]
+  },
+  {
+    "id": "j-roster",
+    "term": "Roster",
+    "category": "care",
+    "level": 1,
+    "hindi": "कौन, कब और कहाँ काम करेगा, इसकी सूची",
+    "plain": "The plan that shows who is working, when and where.",
+    "analogy": "Like a seating plan for a wedding. One wrong name, and somebody is left standing.",
+    "clientLine": "It shows who is working, when and where. If someone calls in sick at 6 am, you can see who's free and ask them straight away.",
+    "confusing": "It's a workforce-allocation matrix aligned to demand, award conditions and fatigue rules, with penalty-rate exposure modelled for each unfilled line.",
+    "taboo": ["shifts", "schedule", "staff", "timetable"],
+    "wrongMeanings": [
+      "A record of how much each worker was paid last month.",
+      "An ad that tells people about a new job at the company.",
+      "A form that a worker fills in to ask for a holiday."
+    ]
+  },
+  {
+    "id": "j-incident-report",
+    "term": "Incident report",
+    "category": "care",
+    "level": 2,
+    "hindi": "कुछ गलत होने पर उसका साफ़ लिखित ब्योरा",
+    "plain": "A clear written account of something that went wrong, or nearly did, and what was done about it.",
+    "analogy": "Like a referee's notes after a match. What took place, when and who was there, without guesses or blame.",
+    "clientLine": "If something goes wrong, staff can open the app and write down what they saw straight away. The right manager gets an alert.",
+    "confusing": "Contemporaneous documentation supporting reportable-incident obligations to the regulator.",
+    "taboo": ["accident", "happened", "record", "problem"],
+    "wrongMeanings": [
+      "A summary, written once a year, that shows how happy participants and families are with the provider.",
+      "A letter that tells a worker that they no longer have a job.",
+      "A list of the equipment that needs to be cleaned, fixed or put away at the end of each working day."
+    ]
+  },
+  {
+    "id": "j-progress-note",
+    "term": "Progress note",
+    "category": "care",
+    "level": 2,
+    "hindi": "मुलाकात में क्या हुआ, इसका छोटा नोट",
+    "plain": "A short summary of what a participant and a worker did on a visit, and anything the next worker should know.",
+    "analogy": "Like the message you leave for a flatmate: 'Dinner's in the fridge, and the plumber is coming at nine.'",
+    "clientLine": "The worker speaks for a minute, the app drafts the note, and the worker checks it before it's saved.",
+    "confusing": "It's objective, contemporaneous documentation that evidences service delivery against plan goals, so it must satisfy the practice standards at audit.",
+    "taboo": ["document", "shift", "daily", "record"],
+    "wrongMeanings": [
+      "A polite message to a participant's family that says a worker is running late, with the new time of the visit.",
+      "A certificate that a worker gets after they finish a training course.",
+      "A bill that shows how many hours of support a participant used last week and what each of those hours cost."
+    ]
+  },
+  {
+    "id": "j-sil",
+    "term": "SIL (supported independent living)",
+    "category": "care",
+    "level": 4,
+    "hindi": "घर पर दिन-रात रोज़ के कामों में मिलने वाली NDIS सहायता",
+    "plain": "NDIS support for people who need a worker with them at home day and night, to help with daily tasks and be there if needed.",
+    "analogy": "Rent pays for the walls. This pays for the people who are there to lend a hand, day or night.",
+    "clientLine": "In your SIL homes, someone is there day and night. Each new worker needs last night's notes before they start, so let's design for that moment.",
+    "confusing": "Assistance with daily life in shared or individual settings, costed through a roster of care at set ratios.",
+    "taboo": ["house", "accommodation", "carer", "shared"],
+    "wrongMeanings": [
+      "NDIS money that covers the rent, the furniture and the power bill in a participant's home, but not any support workers.",
+      "A short course that teaches participants how to cook, clean and shop.",
+      "A holiday that a provider plans for participants and their families once a year."
+    ]
+  },
+  {
+    "id": "j-dashboard",
+    "term": "Dashboard",
+    "category": "data",
+    "level": 1,
+    "hindi": "एक पेज, जिस पर बिज़नेस के सबसे ज़रूरी आँकड़े दिखें",
+    "plain": "One page that shows the most important figures for your business, so you can check them at a glance.",
+    "analogy": "Like the panel behind a steering wheel. You see your speed, your fuel and any warning lights, and you keep driving.",
+    "clientLine": "Open this with your morning coffee, and in ten seconds you'll know what needs your attention today.",
+    "confusing": "A real-time visualisation layer that aggregates KPIs from disparate sources into a single pane of glass for stakeholders.",
+    "taboo": ["chart", "screen", "data", "numbers"],
+    "wrongMeanings": [
+      "A long email that you get at the end of each month about everything your team has done for you so far.",
+      "A folder on your computer where you keep all of your old reports and invoices, sorted by month and year.",
+      "A program that finds spelling mistakes in your customer list."
+    ]
+  },
+  {
+    "id": "j-kpi",
+    "term": "KPI (key performance indicator)",
+    "category": "data",
+    "level": 2,
+    "hindi": "वह खास आँकड़ा जिससे पता चले कि काम ठीक चल रहा है",
+    "plain": "One of the few numbers you watch to know whether things are going well.",
+    "analogy": "Like a doctor who takes your temperature first. It's one number, but it says a lot about how you are.",
+    "clientLine": "Let's pick three numbers and ignore the rest: enquiries, booked calls and cost per booking.",
+    "confusing": "A cascading outcome metric aligned to your strategic objectives and OKRs.",
+    "taboo": ["measure", "goal", "target", "success"],
+    "wrongMeanings": [
+      "One of the people in a team who checks that everybody else is working hard.",
+      "Extra pay that staff get at the end of a very good year.",
+      "A list of every task that your team has finished this week, with the name of each person."
+    ]
+  },
+  {
+    "id": "j-data-pipeline",
+    "term": "Data pipeline",
+    "category": "data",
+    "level": 4,
+    "hindi": "जानकारी को अपने आप जमा और साफ़ करके सही जगह पहुँचाना",
+    "plain": "A set of automatic steps that collects information, tidies it and delivers it where you need it.",
+    "analogy": "Like the trip from the farm to your plate. It's picked, washed, packed and delivered, so you can just cook.",
+    "clientLine": "Every night, it collects the sales from your three shops, fixes the dates and has your report ready by 7 am.",
+    "confusing": "A scheduled ETL workflow with ingestion, transformation and load stages feeding the warehouse.",
+    "taboo": ["move", "flow", "source", "transfer"],
+    "wrongMeanings": [
+      "A list of the deals that your sales team is working on and hopes to win before the end of the month.",
+      "A thick cable under the street that brings fast internet to a large office and all of the shops near it.",
+      "A shared folder where you and a client can both put your files."
+    ]
+  },
+  {
+    "id": "j-data-cleaning",
+    "term": "Data cleaning",
+    "category": "data",
+    "level": 2,
+    "hindi": "सूची की गलतियाँ, दोहराव और खाली जगह ठीक करना",
+    "plain": "Finding and fixing things like duplicates, blanks and old details before you use a list.",
+    "analogy": "Like washing and chopping the vegetables. It's not the fun part, but nobody wants sand in the soup.",
+    "clientLine": "You have 4,000 contacts, but about 900 of them are repeats. Let's sort that out before we send anything.",
+    "confusing": "Deduplication, normalisation and null imputation across the raw ingestion layer.",
+    "taboo": ["errors", "remove", "mistakes", "wrong"],
+    "wrongMeanings": [
+      "Deleting everything on a laptop so that you can sell it or give it to someone else safely.",
+      "Hiding people's private details so that new staff can't open them.",
+      "Throwing out all of the paper files in your office, one box at a time, at the end of the year."
+    ]
+  },
+  {
+    "id": "j-real-time",
+    "term": "Real-time",
+    "category": "data",
+    "level": 2,
+    "hindi": "जो कुछ होते ही तुरंत दिख जाए",
+    "plain": "Updated within moments of something happening, not at the end of the day.",
+    "analogy": "Like watching the match yourself instead of reading about it in tomorrow's paper.",
+    "clientLine": "When a customer cancels, the gap shows in the calendar within seconds, so you can offer it to someone else.",
+    "confusing": "Sub-second event streaming with continuous aggregation over unbounded datasets.",
+    "taboo": ["live", "current", "instant", "immediately"],
+    "wrongMeanings": [
+      "Updated once a week, when the manager has a free hour on Friday afternoon.",
+      "Checked by a real person before anybody else is allowed to see it.",
+      "Set to the correct hour for the city where each customer lives."
+    ]
+  },
+  {
+    "id": "j-report",
+    "term": "Report",
+    "category": "data",
+    "level": 1,
+    "hindi": "क्या हुआ, उसका मतलब क्या है और आगे क्या करें",
+    "plain": "A regular summary that says what happened, what it means and what to do next.",
+    "analogy": "Like a coach after the match. Not every kick, only what won it, what hurt us and what to change.",
+    "clientLine": "You'll get one page each month: what we did, what it brought in, and what we'd change.",
+    "confusing": "You'll receive a periodic multi-dimensional readout of channel-level metrics, with narrative overlays and variance commentary.",
+    "taboo": ["results", "document", "information", "numbers"],
+    "wrongMeanings": [
+      "A list of prices that you give a client before they decide whether to work with you.",
+      "A contract that both sides have to read and sign before any of the work can start.",
+      "A set of rules that everyone on your team has to follow."
+    ]
+  },
+  {
+    "id": "j-benchmark",
+    "term": "Benchmark",
+    "category": "data",
+    "level": 3,
+    "hindi": "वह आँकड़ा जिसके सामने रखकर अपना नतीजा परखें",
+    "plain": "A number you hold your own result against, so you know whether it's strong or weak.",
+    "analogy": "Like the pencil marks on the kitchen door. You can see how much the child has grown because last year's line is there.",
+    "clientLine": "A two per cent booking rate means nothing on its own. Last year, you had one per cent, so that's real progress.",
+    "confusing": "It's a normative reference distribution for peer-indexed assessment, so you're looking at your percentile against the cohort.",
+    "taboo": ["compare", "standard", "average", "competitors"],
+    "wrongMeanings": [
+      "A promise you make to a client, in writing, about how many sales they'll get next month.",
+      "The very first version of a product, which you show to a client to find out what they think of it.",
+      "The highest price that anyone has ever paid for your work."
+    ]
+  },
+  {
+    "id": "j-sample-size",
+    "term": "Sample size",
+    "category": "data",
+    "level": 3,
+    "hindi": "फ़ैसला करने से पहले कितने मामलों को देखा गया",
+    "plain": "How many cases you looked at before you made up your mind.",
+    "analogy": "If you meet one Australian who hates coffee, you've learned about one person, not the whole country.",
+    "clientLine": "Only 12 visitors have opened the new page, so let's wait for a few hundred before we choose a winner.",
+    "confusing": "We need the n required to detect your minimum effect at 80 per cent power and five per cent significance, or the test is underpowered.",
+    "taboo": ["people", "number", "survey", "enough"],
+    "wrongMeanings": [
+      "How big a file can be before it is too large to email.",
+      "The small packet of a new product that you give to shoppers to try.",
+      "The part of your customer list that turned out to be wrong."
+    ]
+  }
+]

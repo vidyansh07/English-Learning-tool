@@ -1,0 +1,256 @@
+[
+  {
+    "id": "b-explain-ai-agent",
+    "title": "Explain an AI agent by the job it finishes",
+    "stage": "explain",
+    "channel": "call",
+    "domain": "ai",
+    "level": 3,
+    "seconds": 50,
+    "goal": "Show the difference between answering a question and finishing a job.",
+    "when": "When a client asks, 'Isn't an agent just a chatbot with a new name?'",
+    "steps": [
+      { "label": "Draw the line", "purpose": "One sentence for a chatbot, one for an agent.", "starter": "A chatbot answers a question. An agent …" },
+      { "label": "Follow one job", "purpose": "Walk through the steps with simple verbs.", "starter": "When a tenant reports a broken tap, the agent …" },
+      { "label": "Show the stop point", "purpose": "Say where it waits for a human.", "starter": "Then it waits. A person looks at it and …" },
+      { "label": "Say its limits", "purpose": "Name two things it isn't allowed to do.", "starter": "It can't spend money, and it can't …" },
+      { "label": "Sum up", "purpose": "Split the work between the agent and the team.", "starter": "So the agent does …, and your team …" }
+    ],
+    "script": "It's a fair question, because the names are confusing. A chatbot answers a question. An agent finishes a small job. Here's one we made for a real estate office. When a tenant reports a broken tap, the agent reads the message, asks for a photo and checks which plumber is free. Then it prepares the booking and waits. A person looks at it and presses 'Approve'. The agent can't spend money, and it can't change a lease. So the agent does the running around, and your team makes the decisions. What small job in your office has too many steps?",
+    "powerWords": ["finishes a small job", "checks which plumber is free", "Then it prepares the booking and waits", "can't spend money", "the running around", "makes the decisions"],
+    "swaps": [
+      { "weak": "It is an autonomous system that executes multi-step workflows.", "strong": "An agent finishes a small job.", "why": "A few simple words do the same work. Add the details in your example." },
+      { "weak": "It will do everything by itself from start to end. You will not even notice that it is working.", "strong": "Then it prepares the booking and waits. A person presses 'Approve'.", "why": "'Everything by itself' scares careful clients. Show them where a person decides." },
+      { "weak": "AI agent is the future.", "strong": "When a tenant reports a broken tap, the agent asks for a photo.", "why": "The future is far away. A broken tap is today. Also, one agent needs 'an': 'an AI agent'." }
+    ],
+    "keyPoints": [
+      { "label": "Compare it with a chatbot", "cues": ["chatbot answers", "a chatbot", "the difference", "answers a question", "not just a chat"] },
+      { "label": "Say it finishes a job", "cues": ["finishes", "completes", "does a job", "small job", "gets things done", "takes action"] },
+      { "label": "Walk through one example", "cues": ["broken tap", "asks for a photo", "for example", "when a", "plumber", "then it"] },
+      { "label": "Say where a person approves", "cues": ["approve", "a person", "waits for", "a human", "you check", "makes the decisions"] },
+      { "label": "Name a limit", "cues": ["it can't", "can't spend", "isn't allowed", "cannot", "not allowed", "it won't"] }
+    ],
+    "mistakes": [
+      "Saying 'an agent knows everything'. It can only use the tools and information you give it, and it can still make mistakes.",
+      "Explaining the model before the job. The client has a broken tap, not a model."
+    ],
+    "prompt": "A real estate manager asks, 'Isn't an agent just a chatbot with a new name?' Explain the difference through one real job."
+  },
+  {
+    "id": "b-explain-chatbot",
+    "title": "Explain a chatbot from the customer's side",
+    "stage": "explain",
+    "channel": "call",
+    "domain": "ai",
+    "level": 2,
+    "seconds": 45,
+    "goal": "Let the client feel what their customer will see at nine at night.",
+    "when": "When a client asks how a website chatbot would work for their business.",
+    "steps": [
+      { "label": "Become the customer", "purpose": "Give the customer a name, a time and one question.", "starter": "It's nine at night, and Tom wants to know if …" },
+      { "label": "The answer", "purpose": "Say where the answer comes from.", "starter": "The chatbot looks through the pages you've …" },
+      { "label": "The unknown question", "purpose": "Show what happens when it doesn't know. Clients always wonder.", "starter": "If the answer isn't there, it's set up to say, …" },
+      { "label": "The morning after", "purpose": "Show what the owner sees the next day.", "starter": "In the morning, you see …" }
+    ],
+    "script": "Let me explain it from your customer's side. It's nine at night, and Tom wants to know if your gym has childcare. He types the question on your website. The chatbot looks through the pages you've approved, finds the answer and replies in a few seconds. Then it offers him a free trial on Saturday. If the answer isn't on those pages, the chatbot is set up not to guess. It says, 'I'm not sure, so I'll ask the team,' and takes his number. In the morning, you see every chat in one place, and you know who to call first.",
+    "powerWords": ["from your customer's side", "It's nine at night", "the pages you've approved", "set up not to guess", "takes his number", "who to call first"],
+    "swaps": [
+      { "weak": "It gives 24/7 support using NLP.", "strong": "It's nine at night, and Tom wants to know if your gym has childcare.", "why": "Letters like NLP mean nothing to a gym owner. Tom's question does." },
+      { "weak": "It can answer any question on any topic, because it has learned from the whole internet.", "strong": "It answers from the pages you've approved.", "why": "It can't answer everything, and clients know that. Say where the answers come from." },
+      { "weak": "Sometimes it will give error.", "strong": "It says, 'I'm not sure, so I'll ask the team,' and takes his number.", "why": "Show the safe path. Also, one error needs 'an': 'give an error'." }
+    ],
+    "keyPoints": [
+      { "label": "Tell it as the customer", "cues": ["customer's side", "your customer", "nine at night", "at night", "wants to know", "types"] },
+      { "label": "Say where answers come from", "cues": ["pages you've approved", "your website", "your own information", "looks through", "finds the answer"] },
+      { "label": "Say what happens when it doesn't know", "cues": ["not to guess", "doesn't guess", "i'm not sure", "ask the team", "doesn't know", "passes it to", "takes his number"] },
+      { "label": "Show what the owner gets", "cues": ["in the morning", "every chat", "in one place", "you see", "who to call", "a list of"] }
+    ],
+    "mistakes": [
+      "Pretending the chatbot is a person. Tell customers clearly that they are talking to a bot.",
+      "Saying 'he will type to the chatbot his question'. Say 'he'll type his question'.",
+      "Promising it will never be wrong. AI can still make mistakes, so test it and read the chats every week."
+    ],
+    "prompt": "A gym owner asks, 'How would a chatbot work for us?' Explain it through one customer at nine at night. Include what happens when it doesn't know."
+  },
+  {
+    "id": "b-explain-automation",
+    "title": "Explain automation: when this, then that",
+    "stage": "explain",
+    "channel": "call",
+    "domain": "ai",
+    "level": 2,
+    "seconds": 45,
+    "goal": "Explain automation with one 'when this happens, do that' sentence and one small sum.",
+    "when": "When a client thinks automation is only for big companies or is the same as AI.",
+    "steps": [
+      { "label": "The one-line rule", "purpose": "Give a sentence they can repeat.", "starter": "It's a simple rule: when this happens, do that." },
+      { "label": "A real chain", "purpose": "Name the trigger and three small actions.", "starter": "When a client signs the quote, the system …" },
+      { "label": "The small sum", "purpose": "Multiply the minutes, so they see the hours.", "starter": "That took fifteen minutes each time. With twenty …" },
+      { "label": "Take away the fear", "purpose": "Explain that nothing is 'thinking' here.", "starter": "The computer isn't thinking. It's just …" },
+      { "label": "Find theirs", "purpose": "Ask for a job that always starts the same way.", "starter": "Is there a job in your week that always …" }
+    ],
+    "script": "Automation is a simple rule: when this happens, do that. Here's one from an accounting firm. When a new client signs the quote, the system makes a folder, sends the welcome email and adds a task for Dev. Dev used to do those three things by hand, and it took him fifteen minutes each time. With twenty new clients a month, that's five hours. The computer isn't thinking. It's just following the same steps every time, even on a crazy Monday. Is there a job in your week that always starts the same way?",
+    "powerWords": ["when this happens, do that", "by hand", "it took him fifteen minutes", "that's five hours", "The computer isn't thinking", "always starts the same way"],
+    "swaps": [
+      { "weak": "We will automate your whole business process end to end.", "strong": "When a new client signs the quote, the system sends the welcome email.", "why": "'End to end' is too big to picture. One rule is easy." },
+      { "weak": "It will save your lots of time and effort, and your team will become much more productive.", "strong": "With twenty new clients a month, that's five hours.", "why": "Say 'save you a lot of time', or better, do the sum." },
+      { "weak": "After this, you will not need so many staffs in your office.", "strong": "Dev used to do those three things by hand.", "why": "Talk about boring tasks, not about losing jobs. And 'staff' has no 's' here." }
+    ],
+    "keyPoints": [
+      { "label": "Give the simple rule", "cues": ["when this happens", "simple rule", "if this", "then that", "do that", "every time"] },
+      { "label": "Give one example", "cues": ["when a", "signs the quote", "welcome email", "for example", "here's one", "a folder"] },
+      { "label": "Do the time sum", "cues": ["minutes each", "five hours", "hours a month", "minutes a day", "that's about", "with twenty"] },
+      { "label": "Say it isn't thinking", "cues": ["isn't thinking", "not thinking", "same steps", "just follows", "following the same", "not magic"] },
+      { "label": "Ask about their week", "cues": ["is there a job", "in your week", "what do you do every", "always starts", "which task"] }
+    ],
+    "mistakes": [
+      "Calling every automation 'AI'. If it only follows fixed steps, say so. Clients respect it.",
+      "Choosing a huge example. Fifteen boring minutes are easier to believe than 'your whole business'."
+    ],
+    "prompt": "A small accounting firm thinks automation is only for big companies. Explain it with one simple rule and do the time sum for them."
+  },
+  {
+    "id": "b-explain-marketing-funnel",
+    "title": "Explain a funnel by following 1,000 people",
+    "stage": "explain",
+    "channel": "video",
+    "domain": "marketing",
+    "level": 3,
+    "seconds": 50,
+    "goal": "Use one group of people to show exactly where customers are lost.",
+    "when": "When a client says, 'The ads don't work, so let's spend more.'",
+    "steps": [
+      { "label": "Start with a crowd", "purpose": "Replace 'funnel' with real people.", "starter": "Let's follow a thousand people." },
+      { "label": "Count at each step", "purpose": "Give the number left after each step.", "starter": "Thirty of them tap on it. Of those thirty, …" },
+      { "label": "Find the leak", "purpose": "Point to the biggest useful loss.", "starter": "So twenty-seven people reached your page and …" },
+      { "label": "Fix that first", "purpose": "Explain why this step comes before more ads.", "starter": "I'd fix the page first, because …" }
+    ],
+    "script": "Let's forget the word 'funnel' and follow a thousand people. These are example numbers, just to show the idea. A thousand people see your ad for teeth whitening. Thirty of them tap on it. Of those thirty, three fill in the form, and one becomes a patient. So where are we losing them? Twenty-seven people were interested enough to visit your page, and then they left. That's the leak. If we spend more on ads now, we're just pouring more water into a leaky bucket. I'd fix the page first, because a better page helps every ad you run after it.",
+    "powerWords": ["follow a thousand people", "just to show the idea", "Of those thirty", "where are we losing them", "That's the leak", "helps every ad you run"],
+    "swaps": [
+      { "weak": "Your funnel is having low conversion at the bottom.", "strong": "Twenty-seven people visited your page, and then they left.", "why": "People are easier to picture than 'conversion'." },
+      { "weak": "Let us just increase the budget and see.", "strong": "I'd fix the page first, because a better page helps every ad.", "why": "More money through a leak is lost money. Say which step you would fix and why." },
+      { "weak": "As you can see, the numbers are very bad.", "strong": "So where are we losing them?", "why": "A question makes the client look for the answer with you." }
+    ],
+    "keyPoints": [
+      { "label": "Start with a group of people", "cues": ["a thousand people", "a hundred people", "imagine", "let's follow", "people see your ad"] },
+      { "label": "Count them at each step", "cues": ["of those", "thirty", "tap on", "click", "fill in the form", "three fill"] },
+      { "label": "Point to the leak", "cues": ["the leak", "losing them", "they left", "we lose", "drop off", "disappear"] },
+      { "label": "Say what to fix first and why", "cues": ["fix the page", "page first", "before we spend", "i'd fix", "a better page", "start with the page"] }
+    ],
+    "mistakes": [
+      "Mixing up 'thirty' and 'thirteen'. Say THIR-ty and thir-TEEN, and show the number on the screen.",
+      "Using example numbers as if they were real. Always say 'for example'."
+    ],
+    "prompt": "A dentist wants to spend more on ads, but the web page is the real problem. Explain it by following a thousand people, step by step."
+  },
+  {
+    "id": "b-explain-website-rebuild",
+    "title": "Keep, change, remove: a website rebuild",
+    "stage": "explain",
+    "channel": "email",
+    "domain": "web",
+    "level": 3,
+    "seconds": 50,
+    "goal": "Explain a rebuild without insulting the old website.",
+    "when": "After you have looked at a client's website and they ask, 'Do I really need a new one?'",
+    "steps": [
+      { "label": "Straight answer", "purpose": "Answer yes, no or partly in the first lines.", "starter": "You asked whether you need a new one. My honest answer is …" },
+      { "label": "Keep", "purpose": "Start with what works. The client will read on.", "starter": "Keep: your photos and …" },
+      { "label": "Change", "purpose": "Choose one page and describe what a visitor feels.", "starter": "Change: the front page. At the moment, …" },
+      { "label": "Remove", "purpose": "Name something that hurts more than it helps.", "starter": "Remove: the old …" },
+      { "label": "Time and risk", "purpose": "Say how long it takes and what stays live.", "starter": "The work would take about …, and your current site …" }
+    ],
+    "script": "Subject: What I'd keep, change and remove\n\nHi {client},\n\nI've been through your website page by page. You asked whether you need a new one. My honest answer is 'partly'.\n\nKeep: your photos and your reviews. They feel real, and they show your work well.\n\nChange: the front page. On a phone, it takes three taps to find your number. I'd put it at the top of every page.\n\nRemove: the eleven old blog posts. Most of them still show 2019 prices.\n\nThe work would take about three weeks, and your current site would stay live the whole time. Shall we talk it through on Wednesday?\n\nThanks,\n{name}",
+    "powerWords": ["page by page", "My honest answer is", "They feel real", "at the top of every page", "stay live the whole time", "Shall we talk it through"],
+    "swaps": [
+      { "weak": "Your website is outdated and looks unprofessional, especially if we compare it with your competitors.", "strong": "On a phone, it takes three taps to find your number.", "why": "An opinion hurts. A fact they can test on their own phone helps." },
+      { "weak": "We need to redesign everything from scratch.", "strong": "Keep: your photos and your reviews.", "why": "Start with what is good. Then your changes sound fair, not greedy." },
+      { "weak": "It will be done in due course, our team is on it.", "strong": "The work would take about three weeks.", "why": "'In due course' means 'I won't say'. Give a real length of time." }
+    ],
+    "keyPoints": [
+      { "label": "Give a straight answer", "cues": ["honest answer", "partly", "yes and no", "you don't need", "my answer"] },
+      { "label": "Say what to keep", "cues": ["keep", "your photos", "your reviews", "works well", "don't touch"] },
+      { "label": "Say what to change", "cues": ["change", "front page", "home page", "at the top", "on a phone", "three taps"] },
+      { "label": "Say what to remove", "cues": ["remove", "take out", "delete", "old blog", "get rid of"] },
+      { "label": "Say how long and what stays live", "cues": ["three weeks", "stay live", "stays live", "the whole time", "no downtime", "how long"] }
+    ],
+    "mistakes": [
+      "Saying the last designer did a bad job. The owner's cousin may have built it.",
+      "Writing 'I have went through'. It's 'I've been through' or 'I went through'."
+    ],
+    "prompt": "{client} asks, 'Do I really need a new website?' Write an email with one thing to keep, one to change and one to remove."
+  },
+  {
+    "id": "b-explain-saas-dashboard",
+    "title": "Three questions, one dashboard",
+    "stage": "explain",
+    "channel": "video",
+    "domain": "web",
+    "level": 3,
+    "seconds": 50,
+    "goal": "Turn a busy screen into three questions and one Monday habit.",
+    "when": "When you show a new user a dashboard and they look worried.",
+    "steps": [
+      { "label": "Lower the fear", "purpose": "Tell them they don't need to learn everything.", "starter": "You don't have to learn a dashboard. You just …" },
+      { "label": "Place plus question", "purpose": "For each box, say where it is and what it answers.", "starter": "Top left: are we busier than last week?" },
+      { "label": "Clear up one confusion", "purpose": "Explain the number that people often read wrongly.", "starter": "That's the money we expect, not …" },
+      { "label": "A Monday habit", "purpose": "Give one small action that starts from the screen.", "starter": "So on Monday morning, open this page and …" }
+    ],
+    "script": "You don't have to learn a dashboard. You just need to answer three questions in about a minute. Top left: are we busier than last week? Green means yes. In the middle: who's still waiting for us? This list shows every customer who hasn't had a reply since yesterday. On the right: what's coming in? That's the money we expect this month, not the money in the bank. Everything else is one click away, and you can ignore it for now. So on Monday morning, open this page, read the middle box first and call the person at the top.",
+    "powerWords": ["Top left", "who's still waiting for us", "the money we expect", "one click away", "you can ignore it for now", "call the person at the top"],
+    "swaps": [
+      { "weak": "This dashboard shows all your analytics and metrics, like sessions, bounce rate, CTR and other KPIs.", "strong": "You just need to answer three questions in about a minute.", "why": "'Metrics' sounds like homework. A question tells people why the number is there." },
+      { "weak": "This is the revenue graph.", "strong": "That's the money we expect this month, not the money in the bank.", "why": "Say what the number means, so nobody spends money that hasn't arrived." },
+      { "weak": "You can explore it at your own time.", "strong": "On Monday morning, open this page and read the middle box first.", "why": "Most people never 'explore'. Give one small habit. (Also: 'in your own time'.)" }
+    ],
+    "keyPoints": [
+      { "label": "Make it feel small", "cues": ["don't have to learn", "three questions", "about a minute", "only need", "don't worry about"] },
+      { "label": "Say where to look", "cues": ["top left", "in the middle", "on the right", "at the top", "this box", "over here"] },
+      { "label": "Explain what a number means", "cues": ["it means", "not the money", "this shows", "this list shows", "money we expect"] },
+      { "label": "Give one action to start with", "cues": ["on monday", "open this page", "read the", "call the person", "every morning", "first thing"] }
+    ],
+    "mistakes": [
+      "Explaining every box from left to right. Choose three and leave the rest.",
+      "Pointing with 'this one, that one'. Say 'top left' or 'in the middle', so people can follow a recording."
+    ],
+    "prompt": "A shop owner opens the dashboard for the first time and says, 'Oh wow, that's a lot.' Explain it through three questions and one Monday habit."
+  },
+  {
+    "id": "b-explain-roster-tool",
+    "title": "Explain a roster tool through one shift",
+    "stage": "explain",
+    "channel": "call",
+    "domain": "care",
+    "level": 3,
+    "seconds": 50,
+    "goal": "Show what the tool does and what people still decide, through one sick call.",
+    "when": "When you explain rostering software to a care manager or a coordinator.",
+    "steps": [
+      { "label": "One shift, one name", "purpose": "Start with a normal, stressful moment in care.", "starter": "It's six in the morning, and Sione, a support worker, …" },
+      { "label": "What the tool shows", "purpose": "List the facts it puts in front of the coordinator.", "starter": "The tool shows who is free, who has …" },
+      { "label": "Who chooses", "purpose": "Make it clear that a person decides.", "starter": "Grace chooses. The tool doesn't …" },
+      { "label": "Who gets told", "purpose": "Remember the participant, not only the office.", "starter": "Then it tells the participant who is coming and …" },
+      { "label": "What disappears", "purpose": "Finish with the boring work that is gone.", "starter": "The tool just takes away the …" }
+    ],
+    "script": "Let me walk you through one shift. It's six in the morning, and Sione, a support worker, calls in sick. Grace, the coordinator, opens the roster and taps his shift. The tool shows her who is free, who has the right training and who already knows the participant. Grace chooses. The tool doesn't choose for her. Then it messages that worker. Once the worker says yes, it tells the participant who is coming and when. The change is saved too, so nobody has to remember it for the timesheet. People still cover the shift, and people still decide. The tool just takes away the twelve phone calls.",
+    "powerWords": ["walk you through one shift", "calls in sick", "who has the right training", "already knows the participant", "who is coming and when", "takes away the twelve phone calls"],
+    "swaps": [
+      { "weak": "The system automatically allocates resources based on availability.", "strong": "The tool shows her who is free, and Grace chooses.", "why": "Support workers are people, not 'resources'. And a person makes the choice." },
+      { "weak": "It handles the client when staff is absent.", "strong": "It tells the participant who is coming and when.", "why": "You don't 'handle' a person. Say what they will hear, and when." },
+      { "weak": "It is reducing the manual work.", "strong": "It takes away the twelve phone calls.", "why": "'Manual work' is a grey phrase. Every coordinator remembers the phone calls." }
+    ],
+    "keyPoints": [
+      { "label": "Start with one shift", "cues": ["one shift", "calls in sick", "called in sick", "six in the morning", "support worker"] },
+      { "label": "Say what the tool shows", "cues": ["who is free", "who's free", "right training", "knows the participant", "shows her", "shows you"] },
+      { "label": "Say that a person chooses", "cues": ["chooses", "doesn't choose", "people still decide", "you decide", "the coordinator decides"] },
+      { "label": "Include the participant", "cues": ["the participant", "who is coming", "tells the family", "lets them know"] },
+      { "label": "Say what work goes away", "cues": ["phone calls", "takes away", "no more", "timesheet", "less time", "nobody has to"] }
+    ],
+    "mistakes": [
+      "Saying 'disabled client'. Say 'the participant' or use the person's name if they are happy with that.",
+      "Promising that every shift will be filled. The tool helps people find cover. It can't create workers."
+    ],
+    "prompt": "A care manager asks what your roster tool really does. Explain it through one morning when a support worker calls in sick."
+  }
+]

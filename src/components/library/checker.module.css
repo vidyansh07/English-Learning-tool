@@ -1,0 +1,12 @@
+.box { padding: 20px 20px 14px; border-radius: var(--r-l); background: var(--wattle-tint); color: var(--wattle-deep); min-width: 0; }
+.box h2, .box h3 { font-size: 1.5rem; }
+.label { display: block; margin: 2px 0 10px; }
+.input { width: 100%; min-height: 54px; padding: 10px 16px 9px; border: 2px solid color-mix(in srgb, var(--wattle-deep) 45%, transparent); border-radius: 15px; background: var(--card); color: var(--ink); font-size: 1.2rem; font-weight: 600; }
+.input:focus { outline: 3px solid color-mix(in srgb, var(--wattle-deep) 40%, transparent); }
+.answer { min-height: 86px; margin-top: 14px; color: var(--ink); }
+.big { display: flex; align-items: baseline; flex-wrap: wrap; column-gap: 10px; font-family: var(--display); font-weight: 600; font-size: 1.7rem; line-height: 1.15; }
+.big > span { align-self: center; margin: -6px 0; }
+.article { padding: 0 12px; border-radius: 12px; background: var(--wattle); color: var(--wattle-on); font-weight: 800; animation: pop 0.25s; }
+.try { display: flex; flex-wrap: wrap; align-items: center; gap: 0 2px; margin: 6px 0 0 -4px; }
+.bulb { margin: 0 4px 0 4px; }
+.try button { min-height: 44px; padding: 4px 8px; border: 0; background: none; color: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: color-mix(in srgb, var(--wattle-deep) 40%, transparent); }

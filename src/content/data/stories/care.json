@@ -1,0 +1,176 @@
+[
+  {
+    "id": "s-thirty-seconds-in-the-car",
+    "title": "Thirty Seconds in the Car",
+    "domain": "care",
+    "stage": "features",
+    "level": 2,
+    "takeaway": "The best feature may be something people already do. Watch first, then build.",
+    "paragraphs": [
+      "Every night at eight, while his wife put the kids to bed, Ravi wrote his progress notes. He was a support worker in Cairns, and he visited four people a day. By eight, the visits had mixed together in his head. Was it Joan who walked to the shop, or Peter?",
+      "His provider was planning a new app with a long form and thirty-two boxes. Before anyone built it, a designer called Amy spent a day with Ravi. She noticed something. After each visit, he sat in his car for a moment and told himself what had happened. 'Do you always do that?' she asked. 'Do what?' said Ravi.",
+      "So that's what they built. Now he parks, presses one button and talks for thirty seconds. The app turns his words into a draft. He reads it, fixes anything that's wrong, and saves it.",
+      "The notes are better, too. They have small, true things in them, like 'Joan picked the red apples herself and told the man they were too dear.' And at eight o'clock, Ravi puts the kids to bed."
+    ],
+    "vocab": [
+      { "word": "progress notes", "meaning": "short notes about what happened on a visit" },
+      { "word": "mixed together", "meaning": "became hard to separate" },
+      { "word": "provider", "meaning": "a company that gives care or support services" },
+      { "word": "draft", "meaning": "a first version that you check before it's final" },
+      { "word": "dear", "meaning": "expensive (often used by older Australians)" }
+    ],
+    "questions": [
+      { "q": "Why were Ravi's notes hard to write at night?", "options": ["He didn't have a computer.", "He couldn't remember which visit was which.", "The form was in another language.", "His manager wanted a new note for every hour."], "answer": 1, "why": "By eight, the four visits had mixed together in his head." },
+      { "q": "What did Amy notice when she spent a day with him?", "options": ["He was usually late for the first visit.", "He wrote notes on paper bags.", "He talked to himself in the car.", "He often forgot people's names."], "answer": 2, "why": "After each visit, he sat in the car and told himself what had happened." },
+      { "q": "What does Ravi do before he saves a note?", "options": ["He calls his manager.", "He sends it to Amy.", "He fills in a form with thirty-two boxes.", "He reads it and fixes mistakes."], "answer": 3, "why": "The app only makes a draft. Ravi still checks it." },
+      { "q": "How did Ravi's evenings change?", "options": ["He has time for his children.", "He visits more people after dinner.", "He works in a shop.", "He writes longer notes."], "answer": 0, "why": "The notes are finished in the car, so at eight he puts the kids to bed." }
+    ],
+    "keyPoints": [
+      { "label": "Ravi wrote notes late at night", "cues": ["every night", "at night", "at eight", "progress notes", "wrote his notes", "write his notes"] },
+      { "label": "The visits mixed together", "cues": ["mixed together", "mixed up", "four people", "joan or peter", "couldn't remember", "forgot"] },
+      { "label": "A designer watched him for a day", "cues": ["amy", "designer", "spent a day", "noticed something", "watched him"] },
+      { "label": "He already talked in the car", "cues": ["in his car", "told himself", "talked to himself", "in the car", "after each visit"] },
+      { "label": "The new app uses his voice", "cues": ["thirty seconds", "30 seconds", "one button", "draft", "his words", "his voice"] },
+      { "label": "Now he's free in the evening", "cues": ["puts the kids to bed", "his kids", "his children", "free in the evening", "time with"] }
+    ]
+  },
+  {
+    "id": "s-you-asked-my-mum",
+    "title": "You Asked My Mum",
+    "domain": "care",
+    "stage": "discovery",
+    "level": 3,
+    "takeaway": "Speak to the person who will use it, not only to the people around them.",
+    "paragraphs": [
+      "Hannah's team was designing a website for a disability provider in Wollongong. They wanted to do it properly. They interviewed managers, support workers and eleven parents, and they had sixty pages of notes.",
+      "On the last day, a young man called Daniel came into the meeting room to look for his phone charger. 'Is this the website thing?' he asked. 'Mum said you rang her. What did she tell you?' 'That it has to be simple and safe,' said Hannah.",
+      "'Right,' said Daniel. 'So you asked my mum. It's my plan. Did you ask me?' Nobody answered, because everybody knew the answer.",
+      "Daniel stayed for an hour. He didn't talk about simple and safe. He wanted to see the support workers' photos and find out what they were into, so he could choose someone who liked heavy metal. He wanted to change a visit late at night without ringing an office.",
+      "The next week, Hannah started again with nine participants. The page people use most today was Daniel's idea: each worker, one photo, three things they love."
+    ],
+    "vocab": [
+      { "word": "properly", "meaning": "in the right way" },
+      { "word": "interviewed", "meaning": "asked people questions to learn from them" },
+      { "word": "what they were into", "meaning": "what they liked and enjoyed (informal)" },
+      { "word": "heavy metal", "meaning": "a type of very loud rock music" },
+      { "word": "participants", "meaning": "people who have an NDIS plan" }
+    ],
+    "questions": [
+      { "q": "Who had Hannah's team forgotten to ask?", "options": ["The managers", "The support workers", "The parents", "The participants"], "answer": 3, "why": "They had spoken to everyone around the participants, but not to the participants." },
+      { "q": "Why did Daniel come into the room?", "options": ["He worked for the provider.", "Hannah had invited him.", "He wanted to meet his mum.", "He was looking for a charger."], "answer": 3, "why": "He came in by chance, to look for his phone charger." },
+      { "q": "What did Daniel want from the website?", "options": ["A page about safety rules", "A phone number that is open day and night", "A way to choose workers he'd get on with", "A place to read sixty pages of notes"], "answer": 2, "why": "He wanted photos and interests, so he could find someone who liked heavy metal." },
+      { "q": "What did Hannah do the next week?", "options": ["She rang Daniel's mum again.", "She talked to nine participants.", "She finished the design and sent the bill.", "She asked for more money."], "answer": 1, "why": "She started again, and this time she asked the people who would use it." }
+    ],
+    "keyPoints": [
+      { "label": "A team was designing a website for a provider", "cues": ["website", "provider", "disability", "designing", "hannah"] },
+      { "label": "They asked managers, workers and parents", "cues": ["parents", "managers", "sixty pages", "interviewed", "interviews", "asked everyone else"] },
+      { "label": "Daniel asked why nobody had asked him", "cues": ["did you ask me", "asked my mum", "asked his mum", "it's my plan", "didn't ask him", "nobody asked him"] },
+      { "label": "He wanted different things", "cues": ["heavy metal", "photos", "choose someone", "change a visit", "late at night", "what they were into"] },
+      { "label": "They started again with participants", "cues": ["started again", "nine participants", "daniel's idea", "three things they love", "his idea"] }
+    ]
+  },
+  {
+    "id": "s-six-am-text",
+    "title": "The 6 am Text",
+    "domain": "care",
+    "stage": "money",
+    "level": 4,
+    "takeaway": "A price sounds high on its own. Put it beside the cost of the problem, and use the client's own numbers.",
+    "paragraphs": [
+      "Farah's quote was $7,200 a year, and Denise, who managed a care provider in Toowoomba, was shaking her head. 'It's a nice system,' she said. 'But that's a lot of money for a roster.'",
+      "Farah wanted to talk about features. She stopped herself. 'What happens when someone texts you at six in the morning to say they're sick?' she asked. Denise laughed, but not because it was funny. She rang her workers from bed, one by one. If nobody could come, she called an agency.",
+      "'How often do you need the agency?' 'About twice a week.' 'And what does it cost, on top of a normal shift?' Denise looked it up. About $90.",
+      "They did the sum on the back of the quote. Two shifts a week, fifty weeks, $90 each. That was $9,000 a year, and it didn't include Denise's mornings. 'The system won't stop people getting sick,' said Farah. 'But it asks everyone who's free, all at once. If it fills eight of every ten gaps, it pays for itself.'",
+      "Denise turned the page over and looked at $7,200 again. It was the same number, but somehow it looked smaller."
+    ],
+    "vocab": [
+      { "word": "agency", "meaning": "here, a company that sends extra workers at short notice" },
+      { "word": "on top of", "meaning": "in addition to" },
+      { "word": "did the sum", "meaning": "worked out the numbers" },
+      { "word": "gaps", "meaning": "empty places, here shifts with no worker" },
+      { "word": "pays for itself", "meaning": "saves as much money as it costs" }
+    ],
+    "questions": [
+      { "q": "Why did Denise shake her head at first?", "options": ["She didn't like the features.", "She already had a system.", "She thought the price was too high.", "She was tired after working an early shift."], "answer": 2, "why": "She said, 'That's a lot of money for a roster.'" },
+      { "q": "What did Farah do instead of talking about features?", "options": ["She asked about a real morning.", "She offered a discount.", "She called an agency.", "She showed a longer quote."], "answer": 0, "why": "She asked what happens when someone texts at six to say they're sick." },
+      { "q": "Where did the number $9,000 come from?", "options": ["From Farah's price list", "From another provider's report", "From the cost of a new worker", "From Denise's own answers"], "answer": 3, "why": "Two shifts a week, fifty weeks and $90 each: Denise gave them the numbers." },
+      { "q": "What did Farah say the system can't do?", "options": ["Ask many workers at once", "Fill any of the gaps", "Stop people getting sick", "Work at six in the morning"], "answer": 2, "why": "She was honest about the limit before she talked about the savings." }
+    ],
+    "keyPoints": [
+      { "label": "Denise thought the price was high", "cues": ["7,200", "7200", "a lot of money", "too expensive", "shaking her head", "for a roster"] },
+      { "label": "Farah asked about sick calls", "cues": ["six in the morning", "6 am", "sick", "texts you", "early morning", "what happens when"] },
+      { "label": "The agency cost extra each time", "cues": ["agency", "$90", "ninety dollars", "twice a week", "on top of"] },
+      { "label": "They worked out the yearly cost", "cues": ["9,000", "9000", "nine thousand", "did the sum", "back of the quote"] },
+      { "label": "Then the price looked smaller", "cues": ["pays for itself", "looked smaller", "same number", "eight of every ten", "eight out of ten"] }
+    ]
+  },
+  {
+    "id": "s-promise-she-wouldnt-make",
+    "title": "The Promise She Wouldn't Make",
+    "domain": "care",
+    "stage": "objection",
+    "level": 3,
+    "takeaway": "If you can't promise something, say so. Then say exactly what you can do.",
+    "paragraphs": [
+      "'I need you to promise me one thing,' said Mr Okafor. His daughter Ada was choosing a new provider. Her last one had sent nineteen different support workers in one year. 'The same person. Every time.'",
+      "It would have been so easy to say yes. Nisha, who ran a small provider in Ipswich, could see how tired he was. She could also see the empty line at the bottom of the form.",
+      "'I can't promise that,' she said. 'People get sick, and people take holidays. Here's what I can do. Ada meets our workers before we start, and she chooses three. One of those three will come. If all three are away, I'll call Ada myself before anyone new comes to the door.'",
+      "Mr Okafor put down his pen, and Nisha thought she had lost them. 'I asked five other providers the same thing,' he said slowly. 'They all said yes.' He turned to his daughter. 'What do you think?'",
+      "Ada had been listening the whole time. 'Nineteen people,' she said. 'And every company said yes.' She picked up the pen."
+    ],
+    "vocab": [
+      { "word": "promise", "meaning": "say that you will certainly do something" },
+      { "word": "provider", "meaning": "a company that gives care or support services" },
+      { "word": "are away", "meaning": "are not at work, for example on holiday" },
+      { "word": "lost them", "meaning": "here, missed the chance to work with them" },
+      { "word": "the whole time", "meaning": "from the beginning to the end" }
+    ],
+    "questions": [
+      { "q": "What did Mr Okafor want?", "options": ["The same worker on every visit", "A cheaper price for a year", "Nineteen different workers", "A visit from Nisha each day"], "answer": 0, "why": "He said, 'The same person. Every time.'" },
+      { "q": "What did Nisha offer?", "options": ["A new worker each week", "A promise that nobody would get sick", "Her own phone number for his friends", "Three workers chosen by Ada"], "answer": 3, "why": "Ada would meet the workers, choose three, and get a call before anyone new came." },
+      { "q": "What had the other five providers said?", "options": ["That it was impossible", "Yes", "That they needed more time", "Nothing at all"], "answer": 1, "why": "They all said yes, although nobody could really be sure of that." },
+      { "q": "What did Ada do at the end?", "options": ["She left the room.", "She asked for another meeting.", "She was ready to sign.", "She called her last provider."], "answer": 2, "why": "She picked up the pen, because she trusted Nisha's honest answer." }
+    ],
+    "keyPoints": [
+      { "label": "The father wanted one promise", "cues": ["promise me", "wanted a promise", "asked for a promise", "one promise", "same person", "same worker", "same support worker", "every time", "her father wanted"] },
+      { "label": "The last provider sent too many workers", "cues": ["nineteen", "19", "different support workers", "different workers", "in one year"] },
+      { "label": "Nisha said she couldn't promise it", "cues": ["can't promise", "couldn't promise", "could not promise", "get sick", "holidays", "said no"] },
+      { "label": "She said what she could do", "cues": ["chooses three", "choose three", "three workers", "one of those three", "call ada", "what i can do"] },
+      { "label": "Ada trusted her and signed", "cues": ["picked up the pen", "the pen", "trusted", "signed", "honest", "every company said yes"] }
+    ]
+  },
+  {
+    "id": "s-shortest-pitch-in-the-room",
+    "title": "The Shortest Pitch in the Room",
+    "domain": "care",
+    "stage": "hook",
+    "level": 2,
+    "takeaway": "Open with a question your customers already ask. People stop when they hear their own words.",
+    "paragraphs": [
+      "There were forty stalls at the disability expo in Penrith, and each one had a banner. 'Innovative care solutions.' 'Excellence in support.' By lunchtime, visitors were walking past without looking up.",
+      "Jun's stall was the smallest. He had built an app that lets families see the roster. But his banner was stuck in a courier van somewhere near Goulburn. All he had was a sheet of cardboard and a thick black pen.",
+      "He thought about the question he heard from families every week, and he wrote it down: 'Who's coming to see Mum tomorrow?'",
+      "The first woman who read it stopped so suddenly that her friend walked into her. 'I ask that every single night,' she said. Soon there was a small crowd. Jun didn't need a speech. People told him their own stories, and then he showed them one screen with a name, a photo and a time.",
+      "His banner arrived at five o'clock, when everyone was packing up. It said, 'Smart rostering for modern care.' He never opened it again."
+    ],
+    "vocab": [
+      { "word": "stalls", "meaning": "small tables or stands where companies show what they do" },
+      { "word": "banner", "meaning": "a large sign made of cloth or plastic" },
+      { "word": "cardboard", "meaning": "thick, stiff paper used to make boxes" },
+      { "word": "courier", "meaning": "a company or person who delivers parcels" },
+      { "word": "packing up", "meaning": "putting things away before leaving" }
+    ],
+    "questions": [
+      { "q": "Why did Jun write on cardboard?", "options": ["He wanted to save money.", "The expo didn't allow banners.", "His banner hadn't arrived.", "He had spelled a word wrong."], "answer": 2, "why": "His banner was still in a courier van near Goulburn." },
+      { "q": "Why did the first woman stop?", "options": ["She knew Jun from work.", "She asked the same question every night.", "She wanted to buy a banner.", "She was looking for the exit with her friend."], "answer": 1, "why": "The sign used her own words: 'Who's coming to see Mum tomorrow?'" },
+      { "q": "Why did Jun never use the banner?", "options": ["The question worked better.", "It was too small.", "The van had damaged it.", "It had the wrong date on it."], "answer": 0, "why": "'Smart rostering for modern care' sounded like everyone else's banner." }
+    ],
+    "keyPoints": [
+      { "label": "All the banners sounded the same", "cues": ["forty stalls", "forty banners", "all the banners", "every banner", "innovative", "excellence", "sounded the same", "all the same", "walking past", "walked past"] },
+      { "label": "Jun's banner didn't arrive", "cues": ["stuck in", "courier", "van", "didn't arrive", "did not arrive", "goulburn"] },
+      { "label": "He wrote a question on cardboard", "cues": ["cardboard", "black pen", "who's coming", "who is coming", "see mum", "a question"] },
+      { "label": "People stopped and talked", "cues": ["stopped", "every single night", "crowd", "their own stories", "walked into her"] },
+      { "label": "He never used the banner", "cues": ["never opened it", "five o'clock", "smart rostering", "never used", "too late"] }
+    ]
+  }
+]

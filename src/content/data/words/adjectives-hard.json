@@ -1,0 +1,130 @@
+[
+  {
+    "id": "w-challenging", "word": "challenging", "pos": "adjective", "level": 2,
+    "hindi": "चुनौती भरा",
+    "meaning": "difficult, in a way that tests your skill",
+    "replaces": ["hard", "difficult"],
+    "synonyms": [
+      { "word": "tough", "nuance": "simple and spoken: a tough week" },
+      { "word": "testing", "nuance": "pushes your patience: a testing time" },
+      { "word": "taxing", "nuance": "uses a lot of your energy" }
+    ],
+    "antonyms": ["easy", "simple"],
+    "ladder": ["easy", "challenging", "gruelling"],
+    "collocations": ["a challenging project", "a challenging year", "a challenging role", "technically challenging"],
+    "examples": [
+      { "context": "client", "text": "Moving 12 years of records is **challenging**, so we do it in small groups of files." },
+      { "context": "social", "text": "The most **challenging** part of my first shop wasn't money. It was saying no." },
+      { "context": "writing", "text": "It has been a **challenging** month with three staff away. Thank you for your patience." },
+      { "context": "pitch", "text": "Winter is **challenging** for outdoor gyms, so we sell indoor classes from May." }
+    ],
+    "distractors": ["bilingual", "furnished", "recyclable", "grateful"]
+  },
+  {
+    "id": "w-complicated", "word": "complicated", "pos": "adjective", "level": 2,
+    "hindi": "उलझा हुआ",
+    "meaning": "having many parts, so it is hard to understand or do",
+    "replaces": ["hard", "difficult", "confusing"],
+    "synonyms": [
+      { "word": "complex", "nuance": "many connected parts; neutral, not a complaint" },
+      { "word": "intricate", "nuance": "full of small, careful details; often beautiful" },
+      { "word": "convoluted", "nuance": "twisted and hard to follow; negative" }
+    ],
+    "antonyms": ["simple", "straightforward"],
+    "ladder": ["simple", "complicated", "baffling"],
+    "collocations": ["a complicated process", "a complicated form", "too complicated", "a complicated answer"],
+    "examples": [
+      { "context": "client", "text": "It sounds **complicated**, but think of it as a receptionist who never sleeps." },
+      { "context": "social", "text": "If your offer is **complicated**, people say 'I'll think about it' and disappear." },
+      { "context": "writing", "text": "The refund steps are too **complicated**. Could we cut them to two?" },
+      { "context": "pitch", "text": "The technology behind it is **complicated**. Using it is not: you press one button." }
+    ],
+    "watchOut": "Complex is neutral: 'a complex system'. Complicated often sounds like a complaint.",
+    "distractors": ["allergic", "frozen", "vacant", "musical"]
+  },
+  {
+    "id": "w-demanding", "word": "demanding", "pos": "adjective", "level": 3,
+    "hindi": "ज़्यादा मेहनत माँगने वाला",
+    "meaning": "needing a lot of time, energy or attention",
+    "replaces": ["hard", "difficult", "busy"],
+    "synonyms": [
+      { "word": "exacting", "nuance": "expects very high standards" },
+      { "word": "strenuous", "nuance": "hard on your body" },
+      { "word": "intense", "nuance": "a lot happens in a short time" }
+    ],
+    "antonyms": ["undemanding", "easy"],
+    "ladder": ["relaxed", "demanding", "exhausting"],
+    "collocations": ["a demanding job", "a demanding schedule", "demanding customers", "physically demanding"],
+    "examples": [
+      { "context": "client", "text": "December is your most **demanding** month, so let's finish the setup by October." },
+      { "context": "social", "text": "My most **demanding** client taught me to write everything down." },
+      { "context": "writing", "text": "This is a **demanding** role: early starts, weekend shifts and a lot of driving." },
+      { "context": "pitch", "text": "Restaurant kitchens are **demanding** places, so we tested the tablet near steam and heat." }
+    ],
+    "distractors": ["overdue", "waterproof", "printable", "clickable"]
+  },
+  {
+    "id": "w-tricky", "word": "tricky", "pos": "adjective", "level": 2,
+    "hindi": "पेचीदा",
+    "meaning": "difficult in a way that needs care or clever thinking",
+    "replaces": ["hard", "difficult"],
+    "synonyms": [
+      { "word": "awkward", "nuance": "hard to handle and a little embarrassing" },
+      { "word": "delicate", "nuance": "needs careful, kind handling" },
+      { "word": "fiddly", "nuance": "small parts that need patience; common in Australia" },
+      { "word": "thorny", "nuance": "people argue about it: a thorny issue" }
+    ],
+    "antonyms": ["simple", "easy"],
+    "ladder": ["simple", "tricky", "unsolvable"],
+    "collocations": ["a tricky question", "a tricky situation", "the tricky part", "a tricky conversation"],
+    "examples": [
+      { "context": "client", "text": "That's a **tricky** question. Let me check the numbers and call you by 3 pm." },
+      { "context": "social", "text": "A **tricky** customer question: 'Why are you so expensive?' Here's how I answer." },
+      { "context": "writing", "text": "The **tricky** part is the old payment system, so I have added two extra days." },
+      { "context": "pitch", "text": "Names are **tricky** for voice tools, so our agent asks callers to spell them." }
+    ],
+    "distractors": ["waterproof", "furnished", "vacant", "delighted"]
+  },
+  {
+    "id": "w-daunting", "word": "daunting", "pos": "adjective", "level": 4,
+    "hindi": "डराने वाला",
+    "meaning": "making you feel a little afraid, because it looks big or difficult",
+    "replaces": ["hard", "scary"],
+    "synonyms": [
+      { "word": "intimidating", "nuance": "makes you feel small or less confident" },
+      { "word": "overwhelming", "nuance": "too much, all at once" },
+      { "word": "off-putting", "nuance": "makes you not want to start" }
+    ],
+    "antonyms": ["inviting", "reassuring"],
+    "ladder": ["unfamiliar", "daunting", "terrifying"],
+    "collocations": ["a daunting task", "a daunting list", "look daunting", "find it daunting"],
+    "examples": [
+      { "context": "client", "text": "A 40-question form looks **daunting**, so we show people one question at a time." },
+      { "context": "social", "text": "Posting your first video is **daunting**. Posting your tenth is normal." },
+      { "context": "writing", "text": "I know the tax section is **daunting**. Call me and we will fill it in together." },
+      { "context": "pitch", "text": "For a family new to the NDIS, the paperwork can be **daunting**. We explain it in plain English." }
+    ],
+    "distractors": ["talkative", "wireless", "soundproof", "edible"]
+  },
+  {
+    "id": "w-rigid", "word": "rigid", "pos": "adjective", "level": 4,
+    "hindi": "सख़्त, न बदलने वाला",
+    "meaning": "fixed, and not able to change or bend",
+    "replaces": ["hard", "strict"],
+    "synonyms": [
+      { "word": "inflexible", "nuance": "will not change for anyone" },
+      { "word": "stiff", "nuance": "hard to bend; also a cold, formal manner" },
+      { "word": "unbending", "nuance": "formal; for people and rules" }
+    ],
+    "antonyms": ["flexible", "adaptable"],
+    "ladder": ["loose", "firm", "rigid"],
+    "collocations": ["rigid rules", "a rigid schedule", "a rigid process", "rigid thinking"],
+    "examples": [
+      { "context": "client", "text": "The old script was **rigid**. If a caller asked something new, the bot repeated itself." },
+      { "context": "social", "text": "A **rigid** content plan breaks the first week you get busy. Leave two empty days." },
+      { "context": "writing", "text": "We try not to be **rigid** about deadlines when someone in the family is sick." },
+      { "context": "pitch", "text": "People's needs change from day to day, so a **rigid** roster does not work in home care." }
+    ],
+    "distractors": ["refundable", "musical", "grateful", "wholesale"]
+  }
+]

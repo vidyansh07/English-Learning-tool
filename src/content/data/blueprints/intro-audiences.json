@@ -1,0 +1,330 @@
+[
+  {
+    "id": "b-intro-speaker",
+    "title": "Your first minute on stage",
+    "stage": "intro",
+    "channel": "pitch",
+    "domain": "general",
+    "level": 3,
+    "seconds": 45,
+    "goal": "Win the room's attention before you say your name.",
+    "when": "At the start of a talk or workshop, after the host has called you to the front.",
+    "steps": [
+      { "label": "Hands up", "purpose": "Ask the room about something real, so they move and think.", "starter": "Hands up if you've ever …" },
+      { "label": "React", "purpose": "Say what you see. It proves you are talking with them, not at them.", "starter": "That's most of us." },
+      { "label": "Name and work", "purpose": "One line is enough now that they care.", "starter": "I'm {name} from {business}, and we build …" },
+      { "label": "The promise", "purpose": "Tell them what they will take home and how long it takes.", "starter": "In the next fifteen minutes, I'll show you …" },
+      { "label": "Go", "purpose": "Start the first point straight away.", "starter": "Let's start with …" }
+    ],
+    "script": "Hands up if you've ever answered a customer message at ten o'clock at night. Now keep your hand up if you did it this week. That's most of us. I'm {name} from {business}, and we build {service} for {audience}. I'm not here to sell you anything today. In the next fifteen minutes, I'll show you three small changes that can give you an evening back. One is free, one costs less than lunch, and one took us a year to get right. Let's start with the free one.",
+    "powerWords": ["Hands up if", "That's most of us", "I'm not here to sell", "In the next fifteen minutes", "give you an evening back", "took us a year to get right"],
+    "swaps": [
+      { "weak": "First of all, I would like to thank the organisers for this golden opportunity.", "strong": "Hands up if you've ever answered a customer message at ten o'clock at night.", "why": "A long thank-you is the moment people pick up their phones. Thank the host after the talk." },
+      { "weak": "Today I am going to throw some light on automation, its importance and its various applications.", "strong": "I'll show you three small changes that can give you an evening back.", "why": "'Throw some light' is old-fashioned. A number and a benefit are clear." },
+      { "weak": "I hope I will not bore you.", "strong": "In the next fifteen minutes, I'll show you three small changes.", "why": "Don't put the word 'bore' in their heads. Tell them what they will get." }
+    ],
+    "keyPoints": [
+      { "label": "Open with a question or a scene", "cues": ["hands up", "raise your hand", "have you ever", "who here", "imagine", "picture this"] },
+      { "label": "Say who you are in one line", "cues": ["i'm", "i am", "my name is", "we build", "we help", "i work with"] },
+      { "label": "Promise what they will learn", "cues": ["i'll show you", "you'll learn", "take home", "you'll leave with", "three small", "three things"] },
+      { "label": "Say how long it will take", "cues": ["fifteen minutes", "15 minutes", "ten minutes", "twenty minutes", "won't take long"] },
+      { "label": "Move into the first point", "cues": ["let's start", "first one", "let's begin", "number one", "start with"] }
+    ],
+    "mistakes": [
+      "Asking for hands and not waiting. Count two full seconds and look at the room.",
+      "Reading your award list. If the host has introduced you, don't repeat it."
+    ],
+    "prompt": "The host has just called you to the front. Forty people are looking at you. Win their attention, say who you are and promise what they will learn."
+  },
+  {
+    "id": "b-intro-joining-late",
+    "title": "Joining a meeting late without making it worse",
+    "stage": "intro",
+    "channel": "call",
+    "domain": "general",
+    "level": 2,
+    "seconds": 22,
+    "goal": "Say sorry once, catch up quickly and give the floor back.",
+    "when": "When you join a group call after it has started. Someone answers you between the two parts.",
+    "steps": [
+      { "label": "One short sorry", "purpose": "Say it once, without the story of the traffic.", "starter": "Hi everyone, sorry I'm late." },
+      { "label": "Who you are", "purpose": "Some people may not know you, so add your job on this project.", "starter": "I'm {name} from {business}." },
+      { "label": "Catch up fast", "purpose": "Ask for one line, not for the whole meeting again.", "starter": "Could someone give me the one-line version of …" },
+      { "label": "Give it back", "purpose": "Name the person who was speaking and let them continue.", "starter": "Nikos, you were talking about …" }
+    ],
+    "script": "Hi everyone, sorry I'm late. I'm {name} from {business}, and I'm looking after this project on our side. Please don't start again for me. Could someone give me the one-line version of where we're up to?\n\nGot it, thank you. Nikos, you were talking about the launch date. Please go on.",
+    "powerWords": ["sorry I'm late", "looking after this project", "Please don't start again", "the one-line version", "where we're up to", "Please go on"],
+    "swaps": [
+      { "weak": "Sorry for the late.", "strong": "Sorry I'm late.", "why": "'Late' describes you here. It isn't a thing, so it can't follow 'for the'. Say 'I'm late'." },
+      { "weak": "I just joined, so can you please repeat everything from the beginning?", "strong": "Could someone give me the one-line version?", "why": "Ten people shouldn't pay for your ten minutes. Ask for one line." },
+      { "weak": "Kindly continue.", "strong": "Please go on.", "why": "'Kindly' sounds like an official letter. 'Please go on' is warm and normal." }
+    ],
+    "keyPoints": [
+      { "label": "Apologise once", "cues": ["sorry i'm late", "sorry i am late", "apologies", "thanks for waiting", "sorry about that"] },
+      { "label": "Say who you are", "cues": ["from", "my name is", "my name's", "this is", "looking after", "i work"] },
+      { "label": "Ask where the meeting is up to", "cues": ["up to", "one-line", "quick update", "catch me up", "what have i missed", "where are we", "quick summary"] },
+      { "label": "Let the last speaker continue", "cues": ["go on", "you were talking", "you were saying", "carry on", "go ahead", "keep going"] }
+    ],
+    "mistakes": [
+      "Explaining the traffic, the battery and the lift. One 'sorry' is polite, and three are a delay.",
+      "Staying silent and hoping nobody noticed. The little sound when you join has already told them."
+    ],
+    "prompt": "The group call started six minutes ago. You join now. Say sorry, say who you are, find out where they are up to and let Nikos continue."
+  },
+  {
+    "id": "b-intro-whatsapp-first",
+    "title": "First WhatsApp message to a new contact",
+    "stage": "intro",
+    "channel": "whatsapp",
+    "domain": "general",
+    "level": 2,
+    "seconds": 20,
+    "goal": "Help them remember you and give them one easy question to answer.",
+    "when": "One or two days after you met someone and they gave you their number.",
+    "steps": [
+      { "label": "Name", "purpose": "They haven't saved your number, so your name comes first.", "starter": "Hi {client}, it's {name} from {business}." },
+      { "label": "Memory", "purpose": "Say where you met and what they told you. 'On the tools' is how tradies say 'busy on a job'.", "starter": "We met at the …, and you mentioned …" },
+      { "label": "One useful thing", "purpose": "Offer something small that helps, without a price or a brochure.", "starter": "I know a simple fix for that." },
+      { "label": "Easy question", "purpose": "Ask something they can answer in two words.", "starter": "Would you like me to send it here, or …" }
+    ],
+    "script": "Hi {client}, it's {name} from {business}. We met at the small business breakfast on Tuesday.\n\nYou mentioned that messages pile up while you're on the tools. I know a simple fix for that, and I can explain it in a one-minute video.\n\nWould you like me to send it here, or is email better for you?",
+    "powerWords": ["We met at", "You mentioned", "pile up", "a simple fix", "is email better for you"],
+    "swaps": [
+      { "weak": "Hi. Are you there?", "strong": "Hi {client}, it's {name} from {business}.", "why": "Busy people don't answer a mystery. Say who you are in the first message." },
+      { "weak": "Please find below the complete details of our services, along with the brochure, price list and portfolio.", "strong": "I know a simple fix for that, and I can explain it in a one-minute video.", "why": "A brochure is about you. One fix for their problem is about them." },
+      { "weak": "Kindly revert at the earliest.", "strong": "Would you like me to send it here, or is email better for you?", "why": "In Australia, 'revert' doesn't mean 'reply'. A choice of two is easy to answer." }
+    ],
+    "keyPoints": [
+      { "label": "Say who you are", "cues": ["it's", "this is", "i'm", "my name is"] },
+      { "label": "Remind them how you met", "cues": ["we met", "met you", "nice to meet you", "great to meet you", "spoke at", "last week", "on tuesday"] },
+      { "label": "Mention their problem", "cues": ["you mentioned", "you said", "you told me", "you were saying", "pile up"] },
+      { "label": "Ask one easy question", "cues": ["would you like", "is email better", "shall i send", "can i send", "want me to", "should i send"] }
+    ],
+    "mistakes": [
+      "Sending five short messages. Their phone buzzes five times. Put it in one message.",
+      "Sending a voice note to someone new without asking. They may be in a meeting or on a roof."
+    ],
+    "prompt": "You met {client}, a plumber, at a breakfast on Tuesday. Write your first WhatsApp message. Make it easy to answer from a work site."
+  },
+  {
+    "id": "b-intro-cold-email",
+    "title": "The first lines of a cold email",
+    "stage": "intro",
+    "channel": "email",
+    "domain": "web",
+    "level": 3,
+    "seconds": 40,
+    "goal": "Prove in the first line that you looked at their business.",
+    "when": "When you write to a business that has never heard of you.",
+    "steps": [
+      { "label": "Subject", "purpose": "Name one small, true thing about their business.", "starter": "Your enquiry form" },
+      { "label": "What you noticed", "purpose": "Start with them. Describe what you saw, without blame.", "starter": "I was on your website last night, and I noticed …" },
+      { "label": "Why it matters", "purpose": "Say what it could mean for their customers.", "starter": "People may not know whether …" },
+      { "label": "Who you are", "purpose": "One line, and only now.", "starter": "I'm {name} from {business}. We build …" },
+      { "label": "A small next step", "purpose": "Offer something useful, ask one question and make it easy to say no.", "starter": "Would you like me to send it over?" }
+    ],
+    "script": "Subject: Your enquiry form\n\nHi {client},\n\nI was on your website last night, and I noticed that the enquiry form doesn't show a thank-you message. People may not know whether it worked, so some of them might call a competitor instead.\n\nI'm {name} from {business}. We build {service} for {audience}, so I tend to notice these things.\n\nI've written down three quick fixes. Two of them don't need a developer. Would you like me to send the list over? If you'd rather not get emails from me, just reply 'stop' and I won't write again.\n\nThanks,\n{name}",
+    "powerWords": ["I noticed that", "People may not know whether", "I tend to notice", "three quick fixes", "Would you like me to send"],
+    "swaps": [
+      { "weak": "I hope this email finds you in the best of health.", "strong": "I was on your website last night, and I noticed one small thing.", "why": "People skip the first line because it could be for anyone. The second is only for them." },
+      { "weak": "Your website is having many issues in design, speed and SEO, which are hurting your business badly.", "strong": "The enquiry form doesn't show a thank-you message.", "why": "One exact problem is useful. 'Many issues' sounds rude, and 'is having' should be 'has'." },
+      { "weak": "Please let me know your convenient time to discuss about our services.", "strong": "Would you like me to send the list over?", "why": "Ask for one small 'yes' first. Also, we 'discuss' something, never 'discuss about' it." }
+    ],
+    "keyPoints": [
+      { "label": "Start with something you noticed", "cues": ["i noticed", "i saw", "i was on your website", "i was looking at", "i came across"] },
+      { "label": "Say why it matters", "cues": ["may not know", "might call", "could be losing", "it means", "this could", "customers may"] },
+      { "label": "Introduce yourself in one line", "cues": ["i'm", "i am", "we build", "i work with", "we help"] },
+      { "label": "Offer one small next step", "cues": ["would you like", "send the list", "send it over", "shall i send", "happy to share", "want me to"] }
+    ],
+    "mistakes": [
+      "Pretending you were a customer. If you were only looking, say so.",
+      "Writing eight paragraphs. If they need to scroll on a phone, it's too long.",
+      "Using 'Dear Sir/Madam'. Find the person's name. It takes one minute.",
+      "Forgetting the rules. In Australia, marketing emails need consent (a published work address can count) and a way to unsubscribe."
+    ],
+    "prompt": "You found a small problem on {client}'s website. Write a short cold email. Start with what you noticed, not with who you are."
+  },
+  {
+    "id": "b-intro-reintroduce",
+    "title": "When they've forgotten who you are",
+    "stage": "intro",
+    "channel": "call",
+    "domain": "general",
+    "level": 3,
+    "seconds": 30,
+    "goal": "Remind someone who you are without making them feel bad.",
+    "when": "When you call an old contact you haven't spoken to for months. They answer after your last question.",
+    "steps": [
+      { "label": "Name and an easy out", "purpose": "Take the pressure off, so they don't have to pretend.", "starter": "We met a while ago, so no stress if …" },
+      { "label": "One clear memory", "purpose": "Give a place, a time and something they told you.", "starter": "We talked at the …, and you told me about …" },
+      { "label": "Your news in one line", "purpose": "Tell them what has changed since then.", "starter": "Things have changed for us too. We now …" },
+      { "label": "Back to their story", "purpose": "Ask how their plan went. It shows you were listening.", "starter": "How did … go in the end?" }
+    ],
+    "script": "Hi {client}, it's {name} from {business}. We met a while ago, so no stress if you don't remember me. We talked at the retail expo last March, and you told me about your plans for a second shop. I've thought about that conversation a few times since. Things have changed for us too. We now build {service}, mostly for {audience}. How did the second shop go in the end?",
+    "powerWords": ["no stress if you don't remember", "you told me about", "a few times since", "Things have changed", "in the end"],
+    "swaps": [
+      { "weak": "Do you remember me?", "strong": "We met a while ago, so no stress if you don't remember me.", "why": "The question is a small test, and nobody likes to fail it." },
+      { "weak": "I am calling you after so many months, maybe one year. How time flies!", "strong": "We talked at the retail expo last March.", "why": "Give a place and a month. That helps their memory more than 'so many months'." },
+      { "weak": "I am calling to touch base regarding our previous interaction.", "strong": "How did the second shop go in the end?", "why": "The first line is stiff and gives no real reason for the call. A question about their plan does." }
+    ],
+    "keyPoints": [
+      { "label": "Take the pressure off", "cues": ["no stress", "don't worry if", "you may not remember", "might not remember", "it's been a while", "a while ago"] },
+      { "label": "Give one clear memory", "cues": ["we talked at", "we met at", "you told me", "you were planning", "last march", "last year"] },
+      { "label": "Share what is new with you", "cues": ["things have changed", "we now", "since then", "these days", "now we"] },
+      { "label": "Ask about their plan", "cues": ["how did", "did you open", "how is the", "how's the", "what happened with", "in the end"] }
+    ],
+    "mistakes": [
+      "Saying 'We met before two years'. Use 'ago' after the time: 'two years ago'.",
+      "Making them feel guilty with 'You never called me back'. Start fresh."
+    ],
+    "prompt": "You met {client} at a retail expo last March. They were planning a second shop. Call them now, help them remember you and ask how it went."
+  },
+  {
+    "id": "b-intro-grandparent",
+    "title": "Explain your job to your grandma",
+    "stage": "intro",
+    "channel": "call",
+    "domain": "ai",
+    "level": 2,
+    "seconds": 40,
+    "goal": "Explain your work with no technical words at all.",
+    "when": "At a family dinner, or any time a listener has never used the kind of thing you make.",
+    "steps": [
+      { "label": "A person they know", "purpose": "Start with somebody from their real life, not with a product.", "starter": "You know the lady at the clinic who …" },
+      { "label": "A small problem", "purpose": "Show the moment when things go wrong.", "starter": "She goes home at five. After that, …" },
+      { "label": "Your helper", "purpose": "Describe what your thing does with everyday verbs.", "starter": "I made a helper that …" },
+      { "label": "One simple sentence", "purpose": "Close with a sentence they can repeat to a neighbour.", "starter": "So that's my job. I help …" }
+    ],
+    "script": "Grandma, you know the lady at the doctor's who answers the phone? She's lovely, but she goes home at five. After that, the phone rings and nobody picks it up. So I made a helper on the computer. When she's not there, it says hello, finds a free time and writes your name down. It can't tell you which medicine to take. That's still the doctor's job. In the morning, the lady opens her book, and everyone is already in it. So that's my job. I help small businesses look after people when the lights are off.",
+    "powerWords": ["nobody picks it up", "says hello", "writes your name down", "That's still the doctor's job", "look after people", "when the lights are off"],
+    "swaps": [
+      { "weak": "I develop conversational AI solutions for healthcare.", "strong": "I made a helper that answers the phone when the lady at the doctor's has gone home.", "why": "If your grandma can picture it, a client can picture it too." },
+      { "weak": "It schedules appointments automatically by integrating with the practice management system.", "strong": "It finds a free time and writes your name down.", "why": "Small everyday verbs, like 'find' and 'write', are easy to see in your mind." },
+      { "weak": "It is very technical. You will not understand.", "strong": "You know the lady at the doctor's who answers the phone?", "why": "Never blame the listener. Find something they know and start there." }
+    ],
+    "keyPoints": [
+      { "label": "Start with a person or place they know", "cues": ["you know the", "you know how", "the lady", "the doctor", "remember when", "at the shop"] },
+      { "label": "Show the problem", "cues": ["nobody", "goes home", "after that", "too busy", "phone rings", "no one"] },
+      { "label": "Say what your helper does", "cues": ["helper", "writes", "answers", "says hello", "it finds", "i made"] },
+      { "label": "Say what it can't do", "cues": ["it can't", "it doesn't", "it won't", "still the", "cannot"] },
+      { "label": "End with one simple sentence", "cues": ["that's my job", "i help", "my job is", "that's what i do", "so i help"] }
+    ],
+    "mistakes": [
+      "Using 'AI', 'app', 'system' or 'platform' without a picture beside it.",
+      "Talking slowly and loudly, as if she were a child. Use simple words with a normal voice."
+    ],
+    "prompt": "Your grandma asks, 'So what do you do all day on that computer?' Explain your job in 40 seconds, without one technical word."
+  },
+  {
+    "id": "b-intro-ceo",
+    "title": "Thirty seconds with a CEO",
+    "stage": "intro",
+    "channel": "pitch",
+    "domain": "general",
+    "level": 4,
+    "seconds": 30,
+    "goal": "Lead with the result, be open about the limits and ask for a short meeting.",
+    "when": "When you suddenly get half a minute with the person who runs the company.",
+    "steps": [
+      { "label": "Respect the clock", "purpose": "Show at once that you will be quick.", "starter": "{client}, I'll keep this short." },
+      { "label": "Who and what", "purpose": "One line about the problem you solve.", "starter": "We work with {audience}, and …" },
+      { "label": "The number", "purpose": "Give the result straight after the project. Skip how it works.", "starter": "Our best example is {project}. The result was …" },
+      { "label": "Yes, yes and no", "purpose": "Name one place where it isn't worth it. This is what a leader remembers.", "starter": "There are two places where …, and one where …" },
+      { "label": "A small ask", "purpose": "Ask for a length and a day, not for 'some time'.", "starter": "Could I have fifteen minutes on …" }
+    ],
+    "script": "{client}, I'll keep this short. We work with {audience}, and most of them come to us because of {problem}. Our best example is {project}. The result was {result}. I think there are two places here where you could see something similar, and one place where it isn't worth your money. Could I have fifteen minutes on Thursday to show you all three?",
+    "powerWords": ["I'll keep this short", "Our best example is", "you could see something similar", "it isn't worth your money", "Could I have fifteen minutes"],
+    "swaps": [
+      { "weak": "Let me explain our technology in detail.", "strong": "Our best example is {project}. The result was {result}.", "why": "A CEO wants to know what changed. Somebody else will ask how it works." },
+      { "weak": "Our solution is perfect for your whole company. Every single department will benefit from it.", "strong": "I think there's one place here where it isn't worth your money.", "why": "One honest 'no' makes your two 'yes' answers easy to believe." },
+      { "weak": "Whenever you are free, please give me some time.", "strong": "Could I have fifteen minutes on Thursday?", "why": "A busy person can answer a clear question in one word." }
+    ],
+    "keyPoints": [
+      { "label": "Show you will be quick", "cues": ["keep this short", "keep it short", "i'll be quick", "thirty seconds", "i'll be brief", "one minute"] },
+      { "label": "Give a result early", "cues": ["the result", "best example", "we saved", "we grew", "for one client", "last year"] },
+      { "label": "Say where it won't work", "cues": ["isn't worth", "not worth", "wouldn't do it", "doesn't make sense", "one place where", "i wouldn't"] },
+      { "label": "Ask for a short, exact meeting", "cues": ["fifteen minutes", "15 minutes", "on thursday", "ten minutes", "next week", "could i have"] }
+    ],
+    "mistakes": [
+      "Walking through every step of how you built it. Keep that for the technical team.",
+      "Saying 'I will not take much of your time' and then talking for four minutes.",
+      "Promising the same number to everyone. Say 'you could see', not 'you will get'."
+    ],
+    "prompt": "The CEO, {client}, is waiting for a taxi beside you. You have 30 seconds. Lead with a result, be honest about the limits and ask for a meeting."
+  },
+  {
+    "id": "b-intro-care-provider",
+    "title": "Introducing yourself to a care provider",
+    "stage": "intro",
+    "channel": "call",
+    "domain": "care",
+    "level": 3,
+    "seconds": 45,
+    "goal": "Show respect for care work and be clear about what you don't touch.",
+    "when": "On a first call with an NDIS or aged care provider who is careful about technology.",
+    "steps": [
+      { "label": "Respect their morning", "purpose": "Show that you know a little about their day.", "starter": "Thanks for making time, {client}. I know mornings are …" },
+      { "label": "Your corner", "purpose": "Name the part of the work you help with: paperwork, not people.", "starter": "We work on the paperwork side: …" },
+      { "label": "The clear line", "purpose": "Say what you will never decide. This is what builds trust.", "starter": "We don't make decisions about …" },
+      { "label": "What gets better", "purpose": "Describe a benefit you can honestly promise to work on.", "starter": "What we can do is cut the time …" },
+      { "label": "Ask about real life", "purpose": "Invite them to describe one normal, messy moment.", "starter": "Could you walk me through what happens when …" }
+    ],
+    "script": "Thanks for making time, {client}. I know mornings are busy with shift changes. I'm {name} from {business}. We work on the paperwork side of care: rosters, shift notes and messages to families. I want to be clear about one thing from the start. We don't make decisions about anyone's support or their plan. That stays with the participant, their family and your team. What we can do is cut the time your coordinators spend chasing information, so they have more time for people. Could you walk me through what happens when a support worker calls in sick?",
+    "powerWords": ["the paperwork side", "I want to be clear", "That stays with the participant", "chasing information", "more time for people", "walk me through"],
+    "swaps": [
+      { "weak": "We automate care for disabled people.", "strong": "We work on the paperwork side of care.", "why": "You can't automate care, and people come first. Say 'participants' or 'people with disability'." },
+      { "weak": "Our software will improve your clients' health.", "strong": "We can cut the time your coordinators spend chasing information.", "why": "Never promise a health result. Promise only the part you control." },
+      { "weak": "Tell me your problems.", "strong": "Could you walk me through what happens when a support worker calls in sick?", "why": "One real moment gives you a better answer than a big, open request." }
+    ],
+    "keyPoints": [
+      { "label": "Respect their busy day", "cues": ["making time", "i know mornings", "busy", "shift change", "thanks for your time", "appreciate"] },
+      { "label": "Say which part you help with", "cues": ["paperwork", "rosters", "roster", "shift notes", "messages to families", "admin"] },
+      { "label": "Say what you don't decide", "cues": ["don't make decisions", "stays with", "we don't decide", "your team decides", "not our job", "never decide"] },
+      { "label": "Say what gets better", "cues": ["cut the time", "save time", "more time for people", "less time", "fewer phone calls", "chasing"] },
+      { "label": "Ask about a real moment", "cues": ["walk me through", "what happens when", "calls in sick", "can you show me", "tell me about the last time"] }
+    ],
+    "mistakes": [
+      "Saying 'patients'. In the NDIS, people are participants.",
+      "Promising more funding or bigger plans. That's not your decision, so never suggest it.",
+      "Saying 'the NDIS people'. Say 'NDIS participants' or 'the people you support'."
+    ],
+    "prompt": "You are on a first call with {client}, who manages a small NDIS provider and is careful about technology. Introduce yourself with respect."
+  },
+  {
+    "id": "b-intro-technical-buyer",
+    "title": "Introducing yourself to a technical buyer",
+    "stage": "intro",
+    "channel": "video",
+    "domain": "ai",
+    "level": 4,
+    "seconds": 45,
+    "goal": "Skip the sales talk and earn trust with exact facts and limits.",
+    "when": "On a call with an IT manager or a developer who will check everything you say.",
+    "steps": [
+      { "label": "No sales talk", "purpose": "Tell them you will go straight to how it works.", "starter": "I'll skip the sales talk and go straight to …" },
+      { "label": "One project and its parts", "purpose": "Name what you built, what it does and what you used.", "starter": "For one client, we built {project}. We used …" },
+      { "label": "How you stay safe", "purpose": "Give facts about logs, tests and undoing a change.", "starter": "We log every request, and we test …" },
+      { "label": "Limits first", "purpose": "Admit there are limits before they find them.", "starter": "There are limits too, and I'm happy to …" },
+      { "label": "Their checklist", "purpose": "Let the expert choose the first topic.", "starter": "What would you want to check first: …" }
+    ],
+    "script": "I'm {name} from {business}. I'll skip the sales talk and go straight to how it works. For one client, we built {project}. It {solution}. To build it, we used {stack}. We picked tools their own team could look after. We log every request, we test each change on a copy first, and we can undo a change in minutes. There are limits too, and I'm happy to go through them. What would you want to check first: security, data or support?",
+    "powerWords": ["skip the sales talk", "go straight to how it works", "We log every request", "on a copy first", "undo a change", "There are limits too"],
+    "swaps": [
+      { "weak": "It is a world-class, cutting-edge platform.", "strong": "To build it, we used {stack}.", "why": "Technical people don't trust big adjectives. They trust the names of the parts." },
+      { "weak": "Security is fully guaranteed.", "strong": "We log every request, and we test each change on a copy first.", "why": "Nobody can guarantee security. Describe what you do every day instead." },
+      { "weak": "I will ask my developer and tell you.", "strong": "I don't know that one yet. I'll send you the answer by tomorrow.", "why": "Not knowing is fine. Say when the answer will come." }
+    ],
+    "keyPoints": [
+      { "label": "Go straight to how it works", "cues": ["skip the sales", "how it works", "straight to", "get to the point", "technical side"] },
+      { "label": "Name the project and the parts", "cues": ["we used", "we built", "built it with", "made with", "runs on", "to build it"] },
+      { "label": "Explain how you stay safe", "cues": ["we log", "we test", "on a copy", "undo", "backup", "back up", "roll back"] },
+      { "label": "Admit the limits", "cues": ["limits", "it can't", "it doesn't", "not perfect", "won't handle", "weak point"] },
+      { "label": "Ask what they want to check", "cues": ["check first", "want to see", "your main concern", "what would you want", "security, data", "where should we start"] }
+    ],
+    "mistakes": [
+      "Guessing an answer. One wrong fact and the technical buyer stops believing the rest.",
+      "Saying 'softwares' or 'informations'. Both words have no plural: 'software', 'information'."
+    ],
+    "prompt": "The client has brought their IT manager to the call. Introduce yourself and one project in 45 seconds. Use facts, not adjectives."
+  }
+]

@@ -1,0 +1,20 @@
+.round, .done { overflow-anchor: none; }
+.round { display: flex; flex-direction: column; gap: var(--s4); min-width: 0; }
+.dots { display: flex; gap: 6px; }
+.dots li { flex: 1; height: 8px; border-radius: 9px; background: var(--line); transition: background 0.2s; }
+.dots li[data-state="done"] { background: var(--lagoon); }
+.dots li[data-state="now"] { background: color-mix(in srgb, var(--lagoon) 45%, var(--line)); }
+.good, .miss { display: flex; flex-direction: column; gap: 4px; padding: 14px 18px; border-radius: var(--r); animation: rise 0.25s; }
+.good { background: var(--gum-tint); color: var(--gum-deep); }
+.miss { background: var(--bottlebrush-tint); color: var(--bottlebrush-deep); }
+.good p, .miss p { color: var(--ink); }
+.good .verdict { color: var(--gum-deep); }
+.miss .verdict { color: var(--bottlebrush-deep); }
+.verdict { display: flex; align-items: center; gap: 8px; font-family: var(--display); font-weight: 700; font-size: 1.2rem; }
+.done { display: flex; flex-direction: column; gap: var(--s3); }
+.score { font-family: var(--display); font-weight: 600; font-size: 1.4rem; }
+.score strong { font-size: 2.8rem; line-height: 1; color: var(--gum-deep); }
+.answer { display: flex; align-items: center; gap: 4px; font-weight: 700; font-size: 1.08rem; }
+.answer span { margin: -8px 0; }
+.score strong[data-low] { color: var(--ink); }
+.after { display: flex; flex-wrap: wrap; gap: 14px 10px; margin-top: 6px; }

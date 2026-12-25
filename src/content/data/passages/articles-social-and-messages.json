@@ -1,0 +1,132 @@
+[
+  {
+    "id": "ap-caption-cafe-opening",
+    "title": "New café, first post",
+    "domain": "marketing",
+    "level": 1,
+    "text": "We did it! Our café opens this Saturday at 7 am. We're opposite [[the]] main entrance of the station, so you can grab [[a]] flat white on your way to [[–]] work. Come and say hello. [[The]] first 20 people through the door get [[a]] free muffin. Can't make it? Follow us on [[–]] Instagram to see what we bake.",
+    "reasons": [
+      "A station has one main entrance, so everybody can find it.",
+      "It means one cup, any one. A flat white is a milky coffee.",
+      "To work, at work, from work: no article.",
+      "'First' takes 'the': the first 20 people.",
+      "Each person gets one muffin, not a special known one.",
+      "Brand names of apps take no article."
+    ]
+  },
+  {
+    "id": "ap-caption-ad-that-flopped",
+    "title": "Almost no clicks",
+    "domain": "marketing",
+    "level": 3,
+    "text": "Last year I made [[an]] ad that almost nobody clicked. I loved [[the]] music in it, and I was proud of my joke at [[the]] end. But [[the]] ad never said what we sold! So I tried again. This time, I started with [[a]] question instead of a joke. It asked, 'Still answering [[–]] emails at 10 pm?' In this test, the new version got five times as many clicks. My lesson: [[–]] people don't buy what they don't understand.",
+    "reasons": [
+      "First mention of this ad. Ad starts with a vowel sound.",
+      "'In it' says which music: the music in that ad.",
+      "An ad has only one end.",
+      "Second mention: your reader already knows this ad.",
+      "The question is new here, just like 'a joke' next to it.",
+      "You mean emails in general. Plural = no article.",
+      "This is true for people in general, so no article."
+    ]
+  },
+  {
+    "id": "ap-whatsapp-running-late",
+    "title": "Running late",
+    "domain": "general",
+    "level": 1,
+    "text": "Hi Dev! My train was cancelled, so I'm in [[a]] taxi. [[The]] driver says we need 20 more minutes. Can you start [[the]] meeting without me? [[The]] slides are in your inbox. I also have [[a]] small surprise for [[the]] team: we won the gym project! See you soon, Mei",
+    "reasons": [
+      "It is just one taxi. Dev doesn't know which one.",
+      "One taxi has one driver, so it is clear who you mean.",
+      "Dev knows which meeting: the one you both have today.",
+      "Dev knows these slides: they are for today's meeting.",
+      "Dev hears about the surprise for the first time.",
+      "You and Dev work in the same team, so he knows which one."
+    ]
+  },
+  {
+    "id": "ap-whatsapp-price-for-a-shop",
+    "title": "A price on WhatsApp",
+    "domain": "web",
+    "level": 2,
+    "text": "Hi Sione, good to hear from you! Yes, we can build [[an]] online shop for your surfboards. [[The]] price depends on how many products you have. For up to 50 products, it's $3,000 once, and then $60 [[a]] month for support. You can pay by [[–]] card. It takes about six weeks from [[the]] day you say yes. Do you already have [[–]] good photos, or do you need [[a]] photographer?",
+    "reasons": [
+      "The shop doesn't exist yet. Online starts with a vowel sound.",
+      "You both know what this price is for: the shop.",
+      "It means $60 for each month.",
+      "By + a way to pay has no article.",
+      "'You say yes' tells him which day you count from.",
+      "Any good photos are fine. Plural and not known = no article.",
+      "It is a job. Any photographer will do."
+    ]
+  },
+  {
+    "id": "ap-caption-three-ai-myths",
+    "title": "Three AI myths",
+    "domain": "ai",
+    "level": 3,
+    "text": "Myth 1: 'AI will take every job.' In our projects, AI does [[the]] boring parts, and people keep [[the]] interesting ones. Myth 2: 'You need [[a]] big budget.' We started small, with [[an]] assistant that does just one thing: it books [[–]] appointments. Myth 3: 'It never makes [[–]] mistakes.' Of course it does! That's why [[a]] real person checks every quote before it goes out. Which myth did you believe? Tell me in [[the]] comments.",
+    "reasons": [
+      "You mean the boring parts of those jobs, not boring parts in general.",
+      "It pairs with 'the boring parts': the interesting parts of the same jobs.",
+      "One budget, no special one. You can count budgets.",
+      "First mention. Assistant starts with a vowel sound.",
+      "You mean appointments in general. Plural = no article.",
+      "You mean any mistakes. Plural and general = no article.",
+      "You are not saying which person, just that a human does it.",
+      "Your reader knows which comments: the ones under this post."
+    ]
+  },
+  {
+    "id": "ap-caption-support-worker-thanks",
+    "title": "A thank-you post",
+    "domain": "care",
+    "level": 2,
+    "text": "Meet Grace. She is [[a]] support worker in our Geelong team. Last month, one participant wanted to go to [[–]] work by [[–]] bus on his own for [[the]] first time. Grace didn't take over. She practised [[the]] route with him every day for [[a]] week, and then she waited at [[the]] last stop. He got off with [[a]] huge smile. That is what [[–]] good support looks like. (Story shared with permission.)",
+    "reasons": [
+      "It is her job, and many people do this job.",
+      "'Go to work' has no article.",
+      "By + a way to travel has no article: by bus, by train.",
+      "'For the first time' is a fixed phrase.",
+      "It is the way from his home to his work, so we know which route.",
+      "'For a week' means 'during one week'.",
+      "'Last' points to one exact stop.",
+      "The smile is a new detail in the story.",
+      "Support in general can't be counted, so no article."
+    ]
+  },
+  {
+    "id": "ap-caption-check-your-website",
+    "title": "Is your website helping you?",
+    "domain": "web",
+    "level": 2,
+    "text": "Open your website on your phone. Does [[the]] home page load in three seconds? Is there [[a]] clear button at [[the]] top? Can [[a]] new visitor find your phone number in ten seconds? If you said no, you may be losing [[–]] customers every day. You don't need [[an]] expensive redesign. Fix one thing [[a]] week, and start with [[the]] easiest one.",
+    "reasons": [
+      "A website has one home page, so your reader knows which one.",
+      "You are asking if one exists, so it can't be 'the button' yet.",
+      "A page has only one top.",
+      "Any person who comes for the first time, not one you know.",
+      "You don't know which customers. Plural = no article.",
+      "Not a known redesign. Expensive starts with a vowel sound.",
+      "It means 'in each week'.",
+      "'Easiest' takes 'the', like 'best' and 'biggest'."
+    ]
+  },
+  {
+    "id": "ap-whatsapp-friday-team-update",
+    "title": "Friday update to the team",
+    "domain": "ai",
+    "level": 3,
+    "text": "Hi team, quick update before [[the]] weekend. Our booking bot for Harbour Physio is now live, and it handled 31 chats on [[the]] first day. One patient found [[a]] bug: the bot offered times on public holidays. Aisha fixed it in less than [[an]] hour, and [[the]] patient wrote back to thank us. Nobody has written [[a]] help page yet, so who can make one on Monday? Great work, everyone. You made [[–]] real progress this week.",
+    "reasons": [
+      "Everybody knows which weekend: the one that starts now.",
+      "'First' takes 'the': there is only one first day.",
+      "The team hears about this bug for the first time.",
+      "The h in hour is silent, so use 'an'.",
+      "Second mention: the patient who found the bug.",
+      "The page doesn't exist yet. The word 'one' after it is a clue.",
+      "You can't count progress, so no 'a'."
+    ]
+  }
+]

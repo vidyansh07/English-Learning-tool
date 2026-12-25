@@ -1,0 +1,120 @@
+[
+  {
+    "id": "g-articles-first-then-second",
+    "group": "articles",
+    "title": "First time a, second time the",
+    "level": 2,
+    "rule": "Use 'a' or 'an' when you bring up a thing for the first time. When you talk about the same thing again, use 'the', because now your listener knows which one.",
+    "hindiSpeakers": "Hindi can use the same noun both times and let the situation show what is new. In English the article carries that news. If you say 'the chatbot' too early, your client thinks: which chatbot?",
+    "memoryTrick": "'A' introduces, 'the' points back. 'Meet a chatbot. The chatbot works nights.'",
+    "right": [
+      "We built a chatbot for a dentist. The chatbot answers missed calls.",
+      "I have a question about your invoice. The question is about GST.",
+      "A client sent us a photo, but the photo was too dark to use.",
+      "We tried an ad with no music, and the ad did better than all the others."
+    ],
+    "wrongRight": [
+      { "wrong": "I have the new idea. Can I share it with you?", "right": "I have a new idea. Can I share it with you?" },
+      { "wrong": "We made a video last week. A video got 40 comments.", "right": "We made a video last week. The video got 40 comments." },
+      { "wrong": "She opened a café in Hobart. A café is full every morning.", "right": "She opened a café in Hobart. The café is full every morning." },
+      { "wrong": "We sent a quote, and a quote was accepted.", "right": "We sent a quote, and the quote was accepted." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "Last month we built a website for a gym in Cairns. ___ website now brings in trial bookings every week.", "options": ["A", "An", "The", "–"], "answer": "The", "why": "You already introduced the website in the first sentence. The second time, use 'the'.", "level": 2 },
+      { "kind": "gap", "text": "I've got ___ quick question. Do you have two minutes?", "options": ["a", "an", "the", "–"], "answer": "a", "why": "Your listener hears about this question for the first time, so use 'a'.", "level": 1 },
+      { "kind": "gap", "text": "We ran an ad and a reel for the same café. ___ reel cost less, but the ad brought in more sales.", "options": ["A", "An", "The", "–"], "answer": "The", "why": "It is the reel from the first sentence, so use 'the'.", "level": 2 },
+      { "kind": "gap", "text": "You haven't heard this news yet: we have ___ new client in Darwin!", "options": ["a", "an", "the", "–"], "answer": "a", "why": "This is brand-new information for your listener, so introduce it with 'a'.", "level": 2 },
+      { "kind": "gap", "text": "A customer left a review last night. I've already thanked ___ customer, so you don't need to reply.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "It is the same customer you just talked about, so use 'the'.", "level": 2 },
+      { "kind": "gap", "text": "We tested two headlines: a question and a number. ___ question got twice as many clicks.", "options": ["A", "An", "The", "–"], "answer": "The", "why": "You already named both headlines. Now you point back to one of them, so use 'the'.", "level": 3 },
+      { "kind": "gap", "text": "Do you know Tom? He runs ___ small bakery in Ballarat. The bakery sells out by ten every morning.", "options": ["a", "an", "the", "–"], "answer": "a", "why": "The bakery appears here for the first time, so use 'a'. In the next sentence it becomes 'the bakery'.", "level": 2 },
+      { "kind": "gap", "text": "Let me tell you about someone you've never met. ___ client called us on a Monday with no website and no logo.", "options": ["A", "An", "The", "–"], "answer": "A", "why": "Your listener doesn't know this client yet. Start the story with 'a'.", "level": 3 },
+      { "kind": "gap", "text": "I've attached a quote and a timeline. If ___ quote looks right to you, just reply 'yes'.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "It is the quote you mentioned in the sentence before, so use 'the'.", "level": 2 },
+      { "kind": "gap", "text": "The new service still needs ___ name. Shall we think of one together?", "options": ["a", "an", "the", "–"], "answer": "a", "why": "No name exists yet, so nobody can point to it. Use 'a'. The word 'one' in the next sentence is a clue.", "level": 3 },
+      { "kind": "fix", "wrong": "Chloe wrote a script for the reel, but the ending of a script was too long.", "right": "Chloe wrote a script for the reel, but the ending of the script was too long.", "badPart": "of a script", "goodPart": "of the script", "why": "It is the same script that Chloe wrote, so the second time it is 'the script'.", "level": 2 },
+      { "kind": "fix", "wrong": "Hello, my name is Nikos. I have the small question about your offer.", "right": "Hello, my name is Nikos. I have a small question about your offer.", "badPart": "the small", "goodPart": "a small", "why": "The other person hears about your question for the first time, so use 'a'.", "level": 2 },
+      { "kind": "fix", "wrong": "A patient filled in a form online, but a form never reached the clinic.", "right": "A patient filled in a form online, but the form never reached the clinic.", "badPart": "but a form", "goodPart": "but the form", "why": "It is the same form, mentioned for the second time, so use 'the'.", "level": 3 },
+      { "kind": "fix", "wrong": "I saw a great reel today, and a reel was only seven seconds long.", "right": "I saw a great reel today, and the reel was only seven seconds long.", "badPart": "and a reel", "goodPart": "and the reel", "why": "You mean the reel you just talked about. Point back to it with 'the'.", "level": 3 },
+      { "kind": "order", "sentence": "I have a question about the invoice.", "why": "The question is new, so it takes 'a'. You both know which invoice, so it takes 'the'.", "level": 2 },
+      { "kind": "order", "sentence": "We found an error in the report.", "why": "The error is news, so use 'an'. The report is already known, so use 'the'.", "level": 2 }
+    ]
+  },
+  {
+    "id": "g-articles-we-both-know",
+    "group": "articles",
+    "title": "The = we both know which one",
+    "level": 2,
+    "rule": "Use 'the' when your listener already knows which one you mean. Maybe there is only one here, maybe you talked about it before, or maybe your words make it clear.",
+    "hindiSpeakers": "In Hindi, 'मीटिंग कब है?' is a complete, polite question. In English, 'When is meeting?' sounds broken. If there is one meeting you both have in mind, say 'the meeting'.",
+    "memoryTrick": "Ask yourself: 'Which one?' If your client can point to it, say 'the'.",
+    "right": [
+      "Did you get the invoice I sent on Tuesday?",
+      "Could you close the window? It's noisy outside.",
+      "Your website is down. We're checking the server now.",
+      "Is the kitchen upstairs or downstairs?"
+    ],
+    "wrongRight": [
+      { "wrong": "When is meeting?", "right": "When is the meeting?" },
+      { "wrong": "Is a proposal ready? Our client is waiting for it.", "right": "Is the proposal ready? Our client is waiting for it." },
+      { "wrong": "Internet is slow today.", "right": "The internet is slow today." },
+      { "wrong": "Is this an address of your new office?", "right": "Is this the address of your new office?" }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "Thanks for joining, everyone. Can you all see ___ screen I'm sharing?", "options": ["a", "an", "the", "–"], "answer": "the", "why": "You are sharing one screen, and 'I'm sharing' tells everyone which one. Use 'the'.", "level": 2 },
+      { "kind": "gap", "text": "I sent you one email this morning. Did you get ___ email?", "options": ["a", "an", "the", "–"], "answer": "the", "why": "There was only one email, and you both know which one. Use 'the'.", "level": 1 },
+      { "kind": "gap", "text": "We only have one meeting room, so I've booked ___ room for 2 pm.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "There is only one room, so your listener knows which one. Use 'the'.", "level": 2 },
+      { "kind": "gap", "text": "Your website is much faster now. ___ home page loads in two seconds.", "options": ["A", "An", "The", "–"], "answer": "The", "why": "A website has one home page, so everybody knows which one you mean. Use 'the'.", "level": 2 },
+      { "kind": "gap", "text": "Liam, could you open ___ door, please? Our visitor is waiting outside.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "It is the door where the visitor is waiting. Liam knows which one, so use 'the'.", "level": 1 },
+      { "kind": "gap", "text": "Do you know ___ good accountant? I'm still looking for one.", "options": ["a", "an", "the", "–"], "answer": "a", "why": "You don't have a special person in mind yet. Any good one is fine, so use 'a'.", "level": 2 },
+      { "kind": "gap", "text": "I love your new logo. Should we put ___ logo at the top or the bottom of the page?", "options": ["a", "an", "the", "–"], "answer": "the", "why": "You both know which logo: the new one you just talked about. Use 'the'.", "level": 2 },
+      { "kind": "gap", "text": "My laptop is nearly flat. Does anyone have ___ charger? Any type will do.", "options": ["a", "an", "the", "–"], "answer": "a", "why": "'Any type will do' shows you don't mean one special charger, so use 'a'.", "level": 2 },
+      { "kind": "gap", "text": "The quote is two pages long. Please check ___ total at the bottom of page two.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "There is one total, and you say exactly where it is. Use 'the'.", "level": 3 },
+      { "kind": "gap", "text": "People can say anything they like on ___ internet, so check your facts first.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "There is only one internet, so say 'the internet'.", "level": 2 },
+      { "kind": "fix", "wrong": "Hi Priya, I'm running five minutes late for meeting.", "right": "Hi Priya, I'm running five minutes late for the meeting.", "badPart": "meeting", "goodPart": "the meeting", "why": "You and Priya both know which meeting, so say 'the meeting'.", "level": 1 },
+      { "kind": "fix", "wrong": "I'm outside your building. Can you tell me an entry code, please?", "right": "I'm outside your building. Can you tell me the entry code, please?", "badPart": "an entry", "goodPart": "the entry", "why": "One building, one code to get in. You mean that exact code, so use 'the'.", "level": 3 },
+      { "kind": "fix", "wrong": "Your site was down for ten minutes, but server is working again.", "right": "Your site was down for ten minutes, but the server is working again.", "badPart": "server", "goodPart": "the server", "why": "It is the server that runs this site, so your client knows which one. Use 'the'.", "level": 3 },
+      { "kind": "fix", "wrong": "Thanks for an invoice you sent on 3 March. We paid it today.", "right": "Thanks for the invoice you sent on 3 March. We paid it today.", "badPart": "an invoice", "goodPart": "the invoice", "why": "'You sent on 3 March' says exactly which invoice, and you both know it. Use 'the'.", "level": 3 },
+      { "kind": "order", "sentence": "Please close the door after the meeting.", "why": "One door and one meeting that you both know, so both take 'the'.", "level": 2 },
+      { "kind": "order", "sentence": "When does the workshop start?", "why": "You both know which workshop you are asking about, so use 'the'.", "level": 1 }
+    ]
+  },
+  {
+    "id": "g-articles-the-best-first-same",
+    "group": "articles",
+    "title": "The best, the first, the same, the only",
+    "level": 2,
+    "rule": "Use 'the' before words like best, biggest and most useful, and before first, last, same, only and next. These words point to just one thing. But say 'next week' and 'last month' with no article.",
+    "hindiSpeakers": "In Hindi, सबसे अच्छा and पहला need no extra word in front, so the small word 'the' is easy to forget in English.",
+    "memoryTrick": "Only one winner? Add 'the': the best, the first, the only, the same.",
+    "right": [
+      "This is the fastest way to get a quote.",
+      "You're the first client to try the new version.",
+      "We can send both reports on the same day.",
+      "She's the only person who knows the password.",
+      "I'll see you next week."
+    ],
+    "wrongRight": [
+      { "wrong": "This is best option for a small shop.", "right": "This is the best option for a small shop." },
+      { "wrong": "We both have same problem.", "right": "We both have the same problem." },
+      { "wrong": "You are first client to ask me that.", "right": "You are the first client to ask me that." },
+      { "wrong": "See you on Zoom the next week.", "right": "See you on Zoom next week." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "Of our three packages, this is ___ best one for a small café.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "Only one of the three can be best, so use 'the'.", "level": 1 },
+      { "kind": "gap", "text": "You and I have ___ same goal: more bookings for your clinic.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "'Same' takes 'the': the same goal, the same day.", "level": 2 },
+      { "kind": "gap", "text": "Dev is ___ only person who can approve the budget, so let's ask him.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "When there is just one person, say 'the only person'.", "level": 2 },
+      { "kind": "gap", "text": "I need a few days to check the numbers. Let's speak again ___ next week.", "options": ["a", "an", "the", "–"], "answer": "–", "why": "Counting from today, next week, next month and next Monday take no article.", "level": 2 },
+      { "kind": "gap", "text": "What's ___ first thing a new customer sees on your site?", "options": ["a", "an", "the", "–"], "answer": "the", "why": "There can be only one first thing, so use 'the'.", "level": 2 },
+      { "kind": "gap", "text": "Business is growing. We opened our second shop ___ last month.", "options": ["a", "an", "the", "–"], "answer": "–", "why": "Last week, last month and last year take no article when you count back from today.", "level": 2 },
+      { "kind": "gap", "text": "Thank you. This is ___ most useful report we've ever had.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "'Most useful' means number one out of all your reports, so use 'the'.", "level": 2 },
+      { "kind": "gap", "text": "Reels work well for gyms, but they're not ___ only way to get noticed.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "'Only' needs 'the', even after 'not': they're not the only way.", "level": 3 },
+      { "kind": "gap", "text": "May was slow. We fixed the booking page, and we had ___ better month in June.", "options": ["a", "an", "the", "–"], "answer": "a", "why": "'Better' is not 'best'. It compares, but it does not name one winner, so use 'a' here.", "level": 4 },
+      { "kind": "gap", "text": "If you miss the 9 am webinar, ___ next one starts at noon.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "'The next one' means the one right after this one. Without a word like week or month, 'next' takes 'the'.", "level": 3 },
+      { "kind": "fix", "wrong": "This is cheapest plan that includes phone support.", "right": "This is the cheapest plan that includes phone support.", "badPart": "cheapest", "goodPart": "the cheapest", "why": "Only one plan is cheapest, so use 'the'.", "level": 2 },
+      { "kind": "fix", "wrong": "Both of our shops open at same time on Sundays.", "right": "Both of our shops open at the same time on Sundays.", "badPart": "same", "goodPart": "the same", "why": "'Same' needs 'the': at the same time.", "level": 2 },
+      { "kind": "fix", "wrong": "Aisha was a first person to reply to our survey.", "right": "Aisha was the first person to reply to our survey.", "badPart": "a first", "goodPart": "the first", "why": "Only one person can be first, so use 'the'.", "level": 2 },
+      { "kind": "fix", "wrong": "The new roster is ready, and I'll send it to you the next Monday.", "right": "The new roster is ready, and I'll send it to you next Monday.", "badPart": "the next", "goodPart": "next", "why": "When you count from today, next Monday takes no article.", "level": 3 },
+      { "kind": "order", "sentence": "What is the next step?", "why": "There is one next step, so it takes 'the'.", "level": 1 },
+      { "kind": "order", "sentence": "Let's start with the biggest problem.", "why": "Only one problem can be the biggest, so it takes 'the'.", "level": 2 }
+    ]
+  }
+]

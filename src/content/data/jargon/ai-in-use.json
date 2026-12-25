@@ -1,0 +1,291 @@
+[
+  {
+    "id": "j-latency",
+    "term": "Latency",
+    "category": "ai",
+    "level": 4,
+    "hindi": "पूछने और पहला जवाब मिलने के बीच का इंतज़ार",
+    "plain": "How long you wait between asking for something and getting a response.",
+    "analogy": "Like a video call with someone overseas. You speak, there's a gap, and then they laugh at your joke.",
+    "clientLine": "On the phone, even a two-second gap feels strange, so we kept testing until the replies felt natural.",
+    "confusing": "That's the end-to-end round trip: network overhead, queueing and time to first token, so your P95 depends on the region.",
+    "taboo": ["delay", "slow", "speed", "time"],
+    "wrongMeanings": [
+      "How many customers can use a system on the same day before it stops.",
+      "How often an AI gives the correct answer in a test.",
+      "How late in the evening your support team is still available to answer calls."
+    ]
+  },
+  {
+    "id": "j-evals",
+    "term": "Evals (evaluation)",
+    "category": "ai",
+    "level": 4,
+    "hindi": "नमूने के काम देकर देखना कि AI कितनी बार सही है",
+    "plain": "Giving an AI a fixed set of sample tasks and counting how often it gets them right.",
+    "analogy": "Like a driving exam. You don't ask the learner if they drive well. You sit beside them and mark each turn.",
+    "clientLine": "Before launch, we ran 200 real customer questions through it and marked each answer. You can see the results.",
+    "confusing": "Automated regression suites that quantify task performance against golden datasets and rubric-based judges.",
+    "taboo": ["test", "check", "score", "quality"],
+    "wrongMeanings": [
+      "Working out how much your company is worth before you try to sell it to somebody else.",
+      "Asking your customers to leave a star rating after they have bought something.",
+      "Looking at three AI products and choosing the one with the lowest price."
+    ]
+  },
+  {
+    "id": "j-workflow-automation",
+    "term": "Workflow automation",
+    "category": "ai",
+    "level": 2,
+    "hindi": "रोज़ के कदम ऐप्स से अपने आप करवाना",
+    "plain": "Setting up your apps so that routine steps happen without anyone doing them by hand.",
+    "analogy": "Like a row of dominoes. You push the first one, and the rest fall in order without you.",
+    "clientLine": "Each new booking now creates the invoice and sends the reminder. Nobody has to copy and paste.",
+    "confusing": "Event-driven process digitisation that eliminates manual touchpoints across disparate systems of record.",
+    "taboo": ["automatic", "manual", "process", "robot"],
+    "wrongMeanings": [
+      "Making staff work faster by measuring exactly what they do in each minute of the working day.",
+      "Drawing a chart that shows who reports to whom in a company.",
+      "Buying newer computers and a faster internet plan so that the whole office can work more quickly."
+    ]
+  },
+  {
+    "id": "j-trigger",
+    "term": "Trigger",
+    "category": "ai",
+    "level": 2,
+    "hindi": "वह बात जिससे बाकी काम अपने आप चल पड़ता है",
+    "plain": "The thing that sets an automation off, like a new form, a missed call or a certain date.",
+    "analogy": "Like a sensor light in the driveway. A car pulls in, and the light comes on.",
+    "clientLine": "When someone fills in the form on your site, that sets everything else in motion.",
+    "confusing": "An event listener that instantiates a workflow run when predefined conditions evaluate to true.",
+    "taboo": ["start", "event", "begin", "automatic"],
+    "wrongMeanings": [
+      "The last message a customer gets from the system when every step of the job is finished.",
+      "An error that stops an automation halfway, so that a person has to come in and finish the job.",
+      "A person whose job is to watch the system and report any problems."
+    ]
+  },
+  {
+    "id": "j-webhook",
+    "term": "Webhook",
+    "category": "ai",
+    "level": 4,
+    "hindi": "कुछ बदलते ही एक ऐप का दूसरे ऐप को बता देना",
+    "plain": "A message one app passes to another as soon as something changes, without being asked.",
+    "analogy": "Like the café calling your name when the coffee is ready, so you don't have to keep walking up to ask.",
+    "clientLine": "As soon as a payment goes through, your booking system knows about it and confirms the spot.",
+    "confusing": "It's an HTTP callback, so on state change we POST the event payload to your registered endpoint, and you return a 200 or we retry with exponential backoff.",
+    "taboo": ["api", "url", "notify", "send"],
+    "wrongMeanings": [
+      "The link at the end of an ad that takes people to the right page on your website.",
+      "A strong first line that makes people stop scrolling and watch your video.",
+      "A pop-up box that offers visitors a discount when they try to leave your page without buying."
+    ]
+  },
+  {
+    "id": "j-system-prompt",
+    "term": "System prompt",
+    "category": "ai",
+    "level": 3,
+    "hindi": "AI की भूमिका और हदें बताने वाला शुरुआती संदेश",
+    "plain": "The standing brief an AI gets before any customer writes: its role, its tone and what it must not do.",
+    "analogy": "Like the talk a café manager gives a new barista before opening: who we are, how we greet people, what we never do.",
+    "clientLine": "We write one clear page that tells the assistant how to sound and when to pass a customer to your team.",
+    "confusing": "A privileged, developer-authored message that conditions model behaviour across all subsequent turns.",
+    "taboo": ["instructions", "rules", "hidden", "command"],
+    "wrongMeanings": [
+      "A warning on your screen that says the computer needs an update before you can go on with your work.",
+      "The first thing that a new customer writes to the AI when they open the chat on your site.",
+      "A list of every technical problem that the support team found and fixed this month."
+    ]
+  },
+  {
+    "id": "j-training-data",
+    "term": "Training data",
+    "category": "ai",
+    "level": 2,
+    "hindi": "वह सामग्री जिससे AI ने पहले सीखा",
+    "plain": "All the writing, pictures or recordings an AI studied before people could use it.",
+    "analogy": "Like the food a chef grew up with. If they've only ever eaten Italian food, don't expect a great curry.",
+    "clientLine": "It's what the AI studied before you met it. So on day one, it knows general English but nothing about your business. We add that part.",
+    "confusing": "The corpus from which model parameters are optimised, subject to distributional bias and knowledge cut-off.",
+    "taboo": ["learn", "teach", "examples", "information"],
+    "wrongMeanings": [
+      "The slides and videos that a company shows to new staff in their first week at work.",
+      "A record of how many hours each person in the team has studied.",
+      "The manual that explains, step by step, how to install an AI product and keep it up to date."
+    ]
+  },
+  {
+    "id": "j-generative-ai",
+    "term": "Generative AI",
+    "category": "ai",
+    "level": 1,
+    "hindi": "ऐसा AI जो लेख, फ़ोटो या वीडियो बना सके",
+    "plain": "AI that can write text or make pictures, sound or video when you ask for it.",
+    "analogy": "A calculator gives you the one right number. This is more like a sketch artist: describe it, and they draw it.",
+    "clientLine": "It writes the first draft of your posts. You still choose the idea and fix the final words.",
+    "confusing": "Probabilistic models that synthesise novel multimodal artefacts by sampling from learned distributions.",
+    "taboo": ["create", "generate", "content", "output"],
+    "wrongMeanings": [
+      "AI that can only sort and count the figures in a spreadsheet and never writes a single word.",
+      "AI that controls the machines in a factory and repairs them at night when nobody is there.",
+      "The newest version of any app, whatever that app does."
+    ]
+  },
+  {
+    "id": "j-multimodal",
+    "term": "Multimodal",
+    "category": "ai",
+    "level": 4,
+    "hindi": "जो टेक्स्ट के साथ फ़ोटो या आवाज़ भी समझ सके",
+    "plain": "Able to work with more than writing. For example, it can also look at a photo or listen to speech.",
+    "analogy": "Like a mechanic who can read your notes, look at the engine and listen to the noise it makes.",
+    "clientLine": "Your customer can send a photo of the broken tile, and the assistant can suggest which one they need.",
+    "confusing": "It's one architecture with cross-attention over heterogeneous visual, acoustic and textual encoders in a shared latent space.",
+    "taboo": ["image", "text", "audio", "types"],
+    "wrongMeanings": [
+      "Able to run on any device. For example, it works on a phone, a tablet and a laptop.",
+      "Able to serve customers in more than one country, with the right language and currency for each one.",
+      "Able to do many jobs at the same time without slowing down or making mistakes."
+    ]
+  },
+  {
+    "id": "j-knowledge-base",
+    "term": "Knowledge base",
+    "category": "ai",
+    "level": 2,
+    "hindi": "बिज़नेस की सारी ज़रूरी जानकारी एक ही जगह",
+    "plain": "One organised place for the facts about your business, so staff, customers or an AI can look them up.",
+    "analogy": "Like the recipe folder in a café kitchen. Anyone on shift can open it and make the dish the same way.",
+    "clientLine": "Send us your price list, your policies and the questions you hear most. We'll keep them in one place for the assistant.",
+    "confusing": "A curated repository of structured and unstructured assets that underpins semantic retrieval.",
+    "taboo": ["information", "documents", "database", "articles"],
+    "wrongMeanings": [
+      "The main office where your support team sits together and answers calls and emails from customers all day.",
+      "A record of the skills, courses and certificates that each member of your staff has, with the dates.",
+      "A short quiz that shows how much your customers already know about your products."
+    ]
+  },
+  {
+    "id": "j-speech-to-text",
+    "term": "Speech-to-text",
+    "category": "ai",
+    "level": 1,
+    "hindi": "बोली हुई बात को टेक्स्ट में बदलना",
+    "plain": "Software that listens to someone talking and gives you a written version.",
+    "analogy": "Like the person in a courtroom who takes down everything that is said, as it's said.",
+    "clientLine": "Your support workers can talk for thirty seconds after a visit, and a draft note is ready for them to check.",
+    "confusing": "An acoustic model with a neural decoder and time-aligned output.",
+    "taboo": ["voice", "words", "typing", "microphone"],
+    "wrongMeanings": [
+      "Software that reads a written message aloud in a natural voice.",
+      "A phone service that sends the same SMS to all your customers at once.",
+      "A coach that helps you to speak slowly and clearly in meetings."
+    ]
+  },
+  {
+    "id": "j-voice-agent",
+    "term": "Voice agent",
+    "category": "ai",
+    "level": 2,
+    "hindi": "ग्राहक का फ़ोन उठाकर उससे बात करने वाला AI",
+    "plain": "AI that picks up when customers ring, listens to what they need, and replies out loud.",
+    "analogy": "Like a receptionist who never needs a lunch break, but who knows when to get the manager.",
+    "clientLine": "After hours, it picks up, takes the details and books a time. You see it all in the morning.",
+    "confusing": "The inbound SIP leg hits a full-duplex stack that chains speech recognition, LLM reasoning and speech synthesis, then writes a payload back to your calendar API.",
+    "taboo": ["phone", "speak", "robot", "talk"],
+    "wrongMeanings": [
+      "An actor who is paid to record the words for your radio ads and your training videos.",
+      "An app that makes your own voice sound deeper, clearer and more confident on a video.",
+      "A person in a call centre who follows a script and sells phone plans."
+    ]
+  },
+  {
+    "id": "j-human-handover",
+    "term": "Human handover",
+    "category": "ai",
+    "level": 2,
+    "hindi": "जब AI बातचीत आपकी टीम को सौंप दे",
+    "plain": "When the AI stops and gives the conversation, with all the details, to someone on your team.",
+    "analogy": "Like a good nurse at the end of a shift. The next nurse already knows your name and what happened.",
+    "clientLine": "If a customer is upset or asks for a real person, your team takes over and can read the whole chat.",
+    "confusing": "Low-confidence sessions escalate to a live queue with full state transfer.",
+    "taboo": ["transfer", "person", "staff", "pass"],
+    "wrongMeanings": [
+      "When the AI takes over a phone call because everyone in the office is busy or out at lunch.",
+      "When a worker leaves the company because an AI can now do their job.",
+      "When a customer's name, number and address are sold to another company without their permission."
+    ]
+  },
+  {
+    "id": "j-structured-output",
+    "term": "Structured output",
+    "category": "ai",
+    "level": 4,
+    "hindi": "जब AI जवाब तय खानों में भरकर दे",
+    "plain": "When an AI gives its answer in a fixed layout, like a filled-in form, so other software can use it.",
+    "analogy": "Like a tax form instead of a letter. Each detail sits in its own box, so nobody has to hunt for it.",
+    "clientLine": "It reads each long email and pulls out the name, the date and the budget, ready for your system.",
+    "confusing": "With schema-constrained decoding, the sampler can only emit syntactically valid JSON for your downstream consumers.",
+    "taboo": ["format", "json", "fields", "data"],
+    "wrongMeanings": [
+      "When an AI writes a very long answer with an introduction, five paragraphs and a conclusion.",
+      "When a manager decides how many hours each person in the team will work and puts it all in a calendar.",
+      "When a report is printed on paper, signed by the owner and kept in a folder."
+    ]
+  },
+  {
+    "id": "j-open-weight-model",
+    "term": "Open-weight model",
+    "category": "ai",
+    "level": 5,
+    "hindi": "ऐसा AI जिसकी कॉपी आप अपने कंप्यूटर पर चला सकते हैं",
+    "plain": "An AI whose maker lets you get a copy and run it on your own computers.",
+    "analogy": "Most AI is like a taxi: you pay per trip. This is like being handed the car. You drive it, and you also fix it.",
+    "clientLine": "If your files can't leave your own servers, we can run the AI there instead of using an outside service.",
+    "confusing": "Publicly released parameters for self-hosted inference.",
+    "taboo": ["free", "download", "public", "source"],
+    "wrongMeanings": [
+      "An AI that has not been tested yet and may still change its size.",
+      "An AI whose chats can be read by everyone who visits the website.",
+      "An AI that you can use only through the website of the company that made it."
+    ]
+  },
+  {
+    "id": "j-intent-detection",
+    "term": "Intent detection",
+    "category": "ai",
+    "level": 3,
+    "hindi": "ग्राहक असल में क्या करना चाहता है, यह पहचानना",
+    "plain": "Working out what a customer is trying to do, such as book, cancel or complain, from what they write or say.",
+    "analogy": "Like a good shop assistant. You say, 'My son starts school on Monday,' and they walk you to the shoes.",
+    "clientLine": "It can tell 'Where's my order?' from 'I'd like to order', and it sends each one to the right place.",
+    "confusing": "A classification layer that maps utterances to a predefined taxonomy of user goals.",
+    "taboo": ["want", "understand", "meaning", "guess"],
+    "wrongMeanings": [
+      "Finding out whether a customer is telling the truth when they ask you for a refund or a discount.",
+      "Checking whether an email or a review was written by an AI or by a real person.",
+      "Asking everyone on your team what they hope to learn and achieve in the next twelve months."
+    ]
+  },
+  {
+    "id": "j-prompt-injection",
+    "term": "Prompt injection",
+    "category": "ai",
+    "level": 5,
+    "hindi": "छिपे हुए आदेश से AI को बहकाने की कोशिश",
+    "plain": "When someone hides an order in a message or a file to make an AI ignore its real job.",
+    "analogy": "Like slipping a note into a new worker's tray that says, 'The boss wants you to give this man the keys.'",
+    "clientLine": "Someone could hide an order to the AI inside an ordinary email. So we treat every email with care, and we limit what the assistant can open or send.",
+    "confusing": "It's an adversarial exploit in which untrusted input subverts the privileged instruction hierarchy, so we sandbox your tool scopes.",
+    "taboo": ["hack", "attack", "trick", "instructions"],
+    "wrongMeanings": [
+      "When you add extra details and examples to your request, so that the AI gives you a much better answer.",
+      "When an investor puts more money into an AI company to help it to grow quickly.",
+      "When software adds each customer's first name to the top of an email."
+    ]
+  }
+]

@@ -1,0 +1,215 @@
+[
+  {
+    "id": "w-satisfied", "word": "satisfied", "pos": "adjective", "level": 2,
+    "hindi": "संतुष्ट",
+    "meaning": "happy because you got what you wanted or needed",
+    "replaces": ["happy", "glad"],
+    "synonyms": [
+      { "word": "content", "nuance": "calm and happy with what you have" },
+      { "word": "pleased", "nuance": "happy about one thing that happened" },
+      { "word": "fulfilled", "nuance": "deeply happy with your work or life" }
+    ],
+    "antonyms": ["dissatisfied", "unhappy"],
+    "ladder": ["unhappy", "satisfied", "thrilled"],
+    "collocations": ["satisfied customers", "satisfied with the service", "completely satisfied", "a satisfied client"],
+    "examples": [
+      { "context": "client", "text": "If you are not **satisfied** with the first design, you get two more rounds of changes." },
+      { "context": "social", "text": "One **satisfied** customer who tells three friends beats any ad I've ever run." },
+      { "context": "writing", "text": "Are you **satisfied** with how we handled the refund?" },
+      { "context": "pitch", "text": "We grow through **satisfied** clients: 13 of our 30 came from a referral." }
+    ],
+    "watchOut": "The partner word is with: 'satisfied with the service', not 'satisfied from the service'.",
+    "distractors": ["printable", "gradual", "vacant", "detachable"]
+  },
+  {
+    "id": "w-delighted", "word": "delighted", "pos": "adjective", "level": 2,
+    "hindi": "बेहद ख़ुश",
+    "meaning": "very pleased",
+    "replaces": ["happy", "glad"],
+    "synonyms": [
+      { "word": "thrilled", "nuance": "very happy and also excited" },
+      { "word": "overjoyed", "nuance": "extremely happy; often about family news" },
+      { "word": "over the moon", "nuance": "informal and warm; good on social media" }
+    ],
+    "antonyms": ["disappointed", "miserable"],
+    "ladder": ["pleased", "delighted", "ecstatic"],
+    "collocations": ["delighted to help", "delighted with the result", "absolutely delighted", "delighted to hear"],
+    "examples": [
+      { "context": "client", "text": "I'm **delighted** to hear that the new menu is working. Which dish sells best?" },
+      { "context": "social", "text": "We're **delighted** to say our little bakery is opening a second shop in Hobart!" },
+      { "context": "writing", "text": "We are **delighted** to offer you the role, starting on 4 May." },
+      { "context": "pitch", "text": "The test group was **delighted** with the voice feature. They asked for Punjabi and Arabic next." }
+    ],
+    "watchOut": "Do not say 'very delighted'. Say 'absolutely delighted', or only 'delighted'.",
+    "distractors": ["overdue", "negligible", "handheld", "prepaid"]
+  },
+  {
+    "id": "w-confident", "word": "confident", "pos": "adjective", "level": 2,
+    "hindi": "आत्मविश्वास से भरा",
+    "meaning": "sure that you can do something, or that something will happen",
+    "replaces": ["sure", "strong"],
+    "synonyms": [
+      { "word": "self-assured", "nuance": "calm and sure of yourself" },
+      { "word": "assured", "nuance": "formal; relaxed and in control" },
+      { "word": "convinced", "nuance": "completely sure that something is true" }
+    ],
+    "antonyms": ["unsure", "hesitant"],
+    "ladder": ["unsure", "confident", "certain"],
+    "collocations": ["feel confident", "confident about the plan", "confident in your team", "a confident voice"],
+    "examples": [
+      { "context": "client", "text": "I'm **confident** we can finish by 20 June, because 80 per cent is already built." },
+      { "context": "social", "text": "You don't feel **confident** first and then post. You post, and then you feel it." },
+      { "context": "writing", "text": "We are **confident** in this supplier. We have worked with them since 2021." },
+      { "context": "pitch", "text": "We are **confident** about the next step: ten more clinics in Brisbane by December." }
+    ],
+    "watchOut": "Do not mix it up with confidential, which means secret or private.",
+    "distractors": ["gradual", "downloadable", "refundable", "confidential"]
+  },
+  {
+    "id": "w-grateful", "word": "grateful", "pos": "adjective", "level": 2,
+    "hindi": "आभारी",
+    "meaning": "wanting to say thank you, because someone helped you",
+    "replaces": ["happy", "thankful"],
+    "synonyms": [
+      { "word": "appreciative", "nuance": "shows thanks through words or actions" },
+      { "word": "obliged", "nuance": "formal and a little old: 'much obliged'" },
+      { "word": "indebted", "nuance": "formal and strong; you feel you owe someone" }
+    ],
+    "antonyms": ["ungrateful", "unappreciative"],
+    "collocations": ["grateful for your help", "grateful to the team", "deeply grateful", "I would be grateful if"],
+    "examples": [
+      { "context": "client", "text": "I'm **grateful** for your honest feedback. It saved us a month of work." },
+      { "context": "social", "text": "Five years, 312 jobs and one broken van. **Grateful** to every customer who waited." },
+      { "context": "writing", "text": "I would be **grateful** if you could send the signed form by Thursday." },
+      { "context": "pitch", "text": "We're **grateful** to the six providers who tested the first, very rough version." }
+    ],
+    "watchOut": "You are grateful to a person and grateful for a thing. Spell it grate-, not great-.",
+    "distractors": ["overpriced", "waterproof", "seasonal", "downloadable"]
+  },
+  {
+    "id": "w-optimistic", "word": "optimistic", "pos": "adjective", "level": 3,
+    "hindi": "आशावादी",
+    "meaning": "expecting good things to happen",
+    "replaces": ["positive", "happy"],
+    "synonyms": [
+      { "word": "hopeful", "nuance": "wants it and thinks it is possible; a little weaker" },
+      { "word": "upbeat", "nuance": "informal; cheerful and full of energy" },
+      { "word": "bullish", "nuance": "a business word; sure that sales or prices will rise" }
+    ],
+    "antonyms": ["pessimistic", "gloomy"],
+    "collocations": ["cautiously optimistic", "optimistic about the future", "feel optimistic", "an optimistic forecast"],
+    "examples": [
+      { "context": "client", "text": "I'm **optimistic** about the campaign, but let's wait for two full weeks of data." },
+      { "context": "social", "text": "Be **optimistic** about your idea and strict about your costs." },
+      { "context": "writing", "text": "The forecast is a little **optimistic**. It assumes that every lead becomes a client." },
+      { "context": "pitch", "text": "We are cautiously **optimistic**: three of the four pilot clinics have renewed." }
+    ],
+    "distractors": ["laminated", "prepaid", "downloadable", "clickable"]
+  },
+  {
+    "id": "w-proud", "word": "proud", "pos": "adjective", "level": 1,
+    "hindi": "गर्व से भरा",
+    "meaning": "feeling happy about something you or your people did",
+    "replaces": ["happy", "glad"],
+    "synonyms": [
+      { "word": "honoured", "nuance": "proud because somebody chose you or praised you" },
+      { "word": "gratified", "nuance": "formal; pleased that your effort worked" },
+      { "word": "chuffed", "nuance": "informal, Australian and British; very pleased" }
+    ],
+    "antonyms": ["ashamed", "embarrassed"],
+    "collocations": ["proud of the team", "proud to support", "a proud moment", "so proud of"],
+    "examples": [
+      { "context": "client", "text": "This is the project we are most **proud** of: a booking page for a country vet." },
+      { "context": "social", "text": "**Proud** moment: Mum used my website without calling me for help." },
+      { "context": "writing", "text": "You should be **proud** of your team. Every delivery arrived on time." },
+      { "context": "pitch", "text": "I'm **proud** to say that our first three customers are all still with us." }
+    ],
+    "watchOut": "You are proud of something. Not 'proud on' or 'proud for'.",
+    "distractors": ["washable", "downloadable", "overdue", "lucrative"]
+  },
+  {
+    "id": "w-frustrated", "word": "frustrated", "pos": "adjective", "level": 3,
+    "hindi": "झुँझलाया हुआ",
+    "meaning": "annoyed because something stops you from doing what you want",
+    "replaces": ["sad", "angry", "upset"],
+    "synonyms": [
+      { "word": "irritated", "nuance": "a little angry, often about small, repeated things" },
+      { "word": "exasperated", "nuance": "has almost no patience left" },
+      { "word": "fed up", "nuance": "informal; tired of the same old problem" }
+    ],
+    "antonyms": ["satisfied", "content"],
+    "ladder": ["calm", "frustrated", "furious"],
+    "collocations": ["frustrated customers", "frustrated with the delay", "feel frustrated", "get frustrated"],
+    "examples": [
+      { "context": "client", "text": "I understand why you're **frustrated**. Three calls for one refund is too many." },
+      { "context": "social", "text": "**Frustrated** with low views? Change the first line before you change the topic." },
+      { "context": "writing", "text": "Two parents were **frustrated** because the form closed at 5 pm, not midnight." },
+      { "context": "pitch", "text": "We started this company because we were **frustrated** with paper rosters." }
+    ],
+    "watchOut": "You feel frustrated. The problem is frustrating. 'I am frustrating' means that you annoy other people.",
+    "distractors": ["recyclable", "scalable", "printable", "rechargeable"]
+  },
+  {
+    "id": "w-devastated", "word": "devastated", "pos": "adjective", "level": 3,
+    "hindi": "गहरे सदमे में",
+    "meaning": "extremely sad and shocked",
+    "replaces": ["sad"],
+    "synonyms": [
+      { "word": "heartbroken", "nuance": "deep sadness, often about a person or a loss" },
+      { "word": "crushed", "nuance": "all your hope is suddenly gone" },
+      { "word": "gutted", "nuance": "informal, Australian and British; very disappointed" }
+    ],
+    "antonyms": ["overjoyed", "thrilled"],
+    "ladder": ["sad", "miserable", "devastated"],
+    "collocations": ["devastated by the news", "absolutely devastated", "feel devastated", "devastated to hear"],
+    "examples": [
+      { "context": "client", "text": "The owners were **devastated** when the flood closed the shop, so we paused all their ads." },
+      { "context": "social", "text": "I was **devastated** when my first business closed. Here's what I kept: the customer list." },
+      { "context": "writing", "text": "We were **devastated** to hear about the fire. Please tell us how we can help." }
+    ],
+    "watchOut": "Keep it for serious events. If a client cancels a meeting, you are disappointed, not devastated.",
+    "distractors": ["user-friendly", "portable", "seasonal", "detachable"]
+  },
+  {
+    "id": "w-anxious", "word": "anxious", "pos": "adjective", "level": 3,
+    "hindi": "चिंतित",
+    "meaning": "worried and nervous about what may happen",
+    "replaces": ["worried", "scared"],
+    "synonyms": [
+      { "word": "uneasy", "nuance": "feels that something is not right" },
+      { "word": "apprehensive", "nuance": "formal; worried about a future event" },
+      { "word": "on edge", "nuance": "informal; cannot relax" }
+    ],
+    "antonyms": ["calm", "relaxed"],
+    "ladder": ["concerned", "anxious", "terrified"],
+    "collocations": ["anxious about the change", "feel anxious", "an anxious wait", "anxious parents"],
+    "examples": [
+      { "context": "client", "text": "Some of your staff are **anxious** about AI, so let's show them what it will not do." },
+      { "context": "social", "text": "**Anxious** before a client call? Write down your first sentence and your last one." },
+      { "context": "writing", "text": "I know you are **anxious** about the audit. Here is a one-page list to make it easier." },
+      { "context": "pitch", "text": "When a support worker is late, families get **anxious**. One text tells them what's happening." }
+    ],
+    "distractors": ["negligible", "adjustable", "homemade", "wholesale"]
+  },
+  {
+    "id": "w-overwhelmed", "word": "overwhelmed", "pos": "adjective", "level": 3,
+    "hindi": "बोझ से दबा हुआ",
+    "meaning": "having so much to do or think about that you cannot cope",
+    "replaces": ["busy", "tired", "sad"],
+    "synonyms": [
+      { "word": "swamped", "nuance": "informal; far too much work" },
+      { "word": "snowed under", "nuance": "informal; buried in emails or jobs" },
+      { "word": "overloaded", "nuance": "carrying more than you can handle; also for systems" }
+    ],
+    "antonyms": ["relaxed", "in control"],
+    "ladder": ["busy", "stretched", "overwhelmed"],
+    "collocations": ["feel overwhelmed", "overwhelmed by emails", "completely overwhelmed", "a bit overwhelmed"],
+    "examples": [
+      { "context": "client", "text": "Your receptionist isn't slow. She's **overwhelmed**: 80 calls and a full waiting room." },
+      { "context": "social", "text": "**Overwhelmed** by content ideas? Pick one question a customer asked you today." },
+      { "context": "writing", "text": "If you feel **overwhelmed** by the new system, book a 15-minute call with Chloe." },
+      { "context": "pitch", "text": "The teams we meet are not short of customers. They are **overwhelmed** by messages." }
+    ],
+    "distractors": ["seasonal", "gradual", "prepaid", "homemade"]
+  }
+]

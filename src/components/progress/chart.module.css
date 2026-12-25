@@ -1,0 +1,46 @@
+.chart { margin-top: 18px; }
+.frame { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px; height: 190px; }
+.axis { position: relative; min-width: 38px; font-size: 0.82rem; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.axis span { position: absolute; right: 0; transform: translateY(-50%); }
+.plot { position: relative; margin-right: 8px; touch-action: pan-y; cursor: crosshair; border-radius: 6px; }
+.plot svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.grid { position: absolute; inset-inline: 0; height: 1px; background: var(--line); }
+.line { fill: none; stroke: var(--lagoon); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.area { fill: var(--lagoon); opacity: 0.11; }
+.dot { position: absolute; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; background: var(--lagoon); border: 2px solid var(--card); }
+.cross { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--ink-2); }
+.mark { position: absolute; inset-inline: 0; height: 0; border-top: 1.500px dashed var(--ink-2); }
+.mark span { position: absolute; left: 0; bottom: 3px; padding: 0 5px; border-radius: 5px; background: color-mix(in srgb, var(--card) 86%, transparent); font-size: 0.86rem; font-weight: 600; color: var(--ink-2); line-height: 1.3; }
+.col { position: absolute; top: 0; bottom: 0; display: grid; align-items: end; justify-items: center; }
+.col i { width: calc(100% - 4px); max-width: 24px; border-radius: 5px 5px 0 0; background: color-mix(in srgb, var(--lagoon) 52%, var(--card)); }
+.col i[data-over] { background: var(--lagoon); }
+.col[data-on] { background: color-mix(in srgb, var(--ink) 7%, transparent); }
+.tip { position: absolute; z-index: 3; transform: translate(-50%, calc(-100% - 14px)); display: grid; justify-items: center; padding: 6px 12px; border-radius: 12px; background: var(--ink); color: var(--bg); font-size: 0.88rem; line-height: 1.25; white-space: nowrap; pointer-events: none; }
+.tip[data-low] { transform: translate(-50%, 16px); }
+.tip strong { font-family: var(--display); font-size: 1.08rem; }
+.ends { display: flex; justify-content: space-between; margin: 8px 8px 0 48px; font-size: 0.86rem; color: var(--ink-2); }
+.numbers { margin-top: 8px; }
+.numbers summary { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; font-size: 0.95rem; color: var(--lagoon-deep); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; list-style: none; }
+.numbers summary::-webkit-details-marker { display: none; }
+.scroll { max-height: 260px; overflow-y: auto; border: 2px solid var(--line); border-radius: 12px; }
+.numbers table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.numbers th, .numbers td { padding: 7px 12px; text-align: left; font-weight: 400; }
+.numbers td, .numbers thead th:not(:first-child) { text-align: right; font-variant-numeric: tabular-nums; }
+.numbers thead th { position: sticky; top: 0; background: var(--bg-2); font-weight: 700; text-transform: capitalize; }
+.numbers tbody tr + tr > * { border-top: 1px solid var(--line); }
+@media (min-width: 960px) { .frame { height: 220px; } }
+
+/* Calendar: one column a week, one square a day. */
+.heat { display: grid; grid-auto-flow: column; grid-template-rows: repeat(7, 1fr); grid-auto-columns: minmax(0, 1fr); gap: 3px; margin-top: 16px; position: relative; touch-action: pan-y; }
+.heat i { aspect-ratio: 1; border-radius: 26%; background: var(--bg-2); }
+:is(.heat, .scale) i[data-l="1"] { background: color-mix(in srgb, var(--gum) 32%, var(--card)); }
+:is(.heat, .scale) i[data-l="2"] { background: color-mix(in srgb, var(--gum) 62%, var(--card)); }
+:is(.heat, .scale) i[data-l="3"] { background: var(--gum); }
+:is(.heat, .scale) i[data-l="4"] { background: var(--gum-deep); }
+:is(.heat, .scale) i[data-l="x"] { background: none; }
+.heat i[data-on] { outline: 3px solid var(--ink); outline-offset: 0; }
+.scale { display: flex; align-items: center; gap: 4px; font-size: 0.88rem; font-weight: 400; color: var(--ink-2); }
+.scale i { width: 15px; height: 15px; border-radius: 26%; background: var(--bg-2); }
+.scale span:first-child { margin-right: 4px; } .scale span:last-child { margin-left: 4px; }
+.months { display: flex; justify-content: space-between; margin-top: 6px; font-size: 0.86rem; color: var(--ink-2); }
+.read { display: flex; align-items: center; min-height: 1.6em; margin-top: 10px; font-weight: 600; }

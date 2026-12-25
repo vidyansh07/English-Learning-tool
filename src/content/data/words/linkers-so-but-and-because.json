@@ -1,0 +1,302 @@
+[
+  {
+    "id": "w-as-a-result", "word": "as a result", "pos": "linker", "level": 2,
+    "hindi": "इस वजह से",
+    "meaning": "used to show what happened because of the thing before",
+    "replaces": ["so"],
+    "synonyms": [
+      { "word": "because of this", "nuance": "Clear and simple. Good in speech." },
+      { "word": "consequently", "nuance": "Formal. Mostly in reports." },
+      { "word": "for this reason", "nuance": "Polite. It explains a decision." }
+    ],
+    "antonyms": ["even so", "despite this"],
+    "collocations": ["as a result of the delay", "as a direct result", "as a result, sales grew"],
+    "examples": [
+      { "context": "client", "text": "Your form had nine questions. **As a result**, most people left before the end." },
+      { "context": "writing", "text": "The photos arrived late. **As a result**, we moved the launch to Monday." },
+      { "context": "pitch", "text": "We removed the setup fee. **As a result**, clinics now decide in days, not weeks." }
+    ],
+    "watchOut": "Add 'of' before a noun: 'as a result of the delay'. Add a comma when it starts a sentence.",
+    "distractors": ["for example", "similarly", "unless", "whether"]
+  },
+  {
+    "id": "w-therefore", "word": "therefore", "pos": "linker", "level": 3,
+    "hindi": "इसलिए",
+    "meaning": "for that reason; used before a logical result",
+    "replaces": ["so"],
+    "synonyms": [
+      { "word": "for this reason", "nuance": "Clear and polite. Good in an email." },
+      { "word": "thus", "nuance": "Very formal. It can sound like a textbook." },
+      { "word": "consequently", "nuance": "Formal. It points to what happened next." }
+    ],
+    "antonyms": ["nevertheless"],
+    "collocations": ["therefore, we recommend", "and therefore cheaper", "it is therefore important"],
+    "examples": [
+      { "context": "writing", "text": "Both options cost the same. **Therefore**, we suggest the faster one." },
+      { "context": "client", "text": "The old plugin isn't safe, and **therefore** we need to replace it." },
+      { "context": "pitch", "text": "Each client needs less support time, and the model is **therefore** cheaper to grow." }
+    ],
+    "watchOut": "In speech, 'so' or 'that's why' sounds warmer. Save 'therefore' for writing and formal slides.",
+    "distractors": ["unless", "whether", "in case", "as long as"]
+  },
+  {
+    "id": "w-which-means", "word": "which means", "pos": "linker", "level": 2,
+    "hindi": "यानी, मतलब",
+    "meaning": "used to turn a fact into its result or its benefit",
+    "replaces": ["so", "and"],
+    "synonyms": [
+      { "word": "meaning", "nuance": "Shorter and casual: 'It's automatic, meaning you save time.'" },
+      { "word": "in other words", "nuance": "You say the same idea again in simpler words." },
+      { "word": "so you can", "nuance": "It goes straight to what the person can do." }
+    ],
+    "antonyms": ["but that doesn't mean"],
+    "collocations": ["which means you save time", "which means less admin", "which also means"],
+    "examples": [
+      { "context": "client", "text": "It works after hours, **which means** you stop losing late-night enquiries." },
+      { "context": "pitch", "text": "We charge monthly, **which means** clients can start without a big bill." },
+      { "context": "social", "text": "The app works offline, **which means** you can write your notes on the train." }
+    ],
+    "watchOut": "This is your bridge from feature to benefit: say the fact, then 'which means', then what the client gets.",
+    "distractors": ["in case", "unless", "as if", "whether"]
+  },
+  {
+    "id": "w-thats-why", "word": "that's why", "pos": "linker", "level": 2,
+    "hindi": "इसीलिए",
+    "meaning": "used after a reason, to explain your choice or your action",
+    "replaces": ["so"],
+    "synonyms": [
+      { "word": "for this reason", "nuance": "More formal. Good in writing." },
+      { "word": "which is why", "nuance": "It joins the reason and the result in one sentence." },
+      { "word": "hence", "nuance": "Very formal and very short." }
+    ],
+    "antonyms": ["in spite of that"],
+    "collocations": ["that's why we start small", "that's why I called", "and that's why"],
+    "examples": [
+      { "context": "client", "text": "Your customers often search on a phone. **That's why** the page needs one big call button." },
+      { "context": "pitch", "text": "I managed rosters for six years. **That's why** I built this tool." },
+      { "context": "social", "text": "Few people read long captions on a train. **That's why** we start with the answer." }
+    ],
+    "distractors": ["for example", "unless", "whether", "as if"]
+  },
+  {
+    "id": "w-in-short", "word": "in short", "pos": "linker", "level": 3,
+    "hindi": "कम शब्दों में",
+    "meaning": "used at the end, to give the main point in a few words",
+    "replaces": ["so", "basically"],
+    "synonyms": [
+      { "word": "to sum up", "nuance": "Good before the last part of a talk or a call." },
+      { "word": "in a nutshell", "nuance": "A friendly idiom. Good in speech and on social media." },
+      { "word": "overall", "nuance": "It gives your general opinion after the details." }
+    ],
+    "antonyms": ["in detail", "at length"],
+    "collocations": ["in short, yes", "in short, it saves time", "in short, we're ready"],
+    "examples": [
+      { "context": "client", "text": "It's cheaper to run, easier to update and faster to load. **In short**, it's time to move." },
+      { "context": "writing", "text": "We tested the ads, the page and the form. **In short**, the form is where people leave." },
+      { "context": "pitch", "text": "We have strong demand, low costs and a skilled team. **In short**, we're ready to grow." }
+    ],
+    "watchOut": "Say one short sentence after it. If you talk for another minute, it isn't 'in short'.",
+    "distractors": ["unless", "in case", "whether", "as if"]
+  },
+  {
+    "id": "w-however", "word": "however", "pos": "linker", "level": 3,
+    "hindi": "लेकिन, मगर",
+    "meaning": "used to add a different or opposite point",
+    "replaces": ["but"],
+    "synonyms": [
+      { "word": "on the other hand", "nuance": "You compare two sides of the same question." },
+      { "word": "nevertheless", "nuance": "Formal. The first fact doesn't change the second." },
+      { "word": "still", "nuance": "Short and casual: 'It's expensive. Still, it works.'" }
+    ],
+    "antonyms": ["similarly", "likewise"],
+    "collocations": ["however, there is one risk", "however, it takes time", "there is, however, a cheaper way"],
+    "examples": [
+      { "context": "writing", "text": "The design is ready. **However**, we are still waiting for your photos." },
+      { "context": "client", "text": "The first option is cheaper. **However**, it won't grow with your business." },
+      { "context": "pitch", "text": "Large hospitals have these tools. **However**, most small clinics can't afford them." }
+    ],
+    "watchOut": "Don't join two sentences with 'however' and a comma. Start a new one: 'It's cheap. However, it's slow.'",
+    "distractors": ["for example", "whether", "unless", "in case"]
+  },
+  {
+    "id": "w-that-said", "word": "that said", "pos": "linker", "level": 4,
+    "hindi": "पर साथ ही",
+    "meaning": "used to soften what you just said, or to add the other side",
+    "replaces": ["but"],
+    "synonyms": [
+      { "word": "having said that", "nuance": "The same meaning, only a little longer." },
+      { "word": "at the same time", "nuance": "Both points are true together." },
+      { "word": "mind you", "nuance": "Casual. You hear it a lot in Australia." },
+      { "word": "even so", "nuance": "Stronger. The first point is true, but it changes nothing." }
+    ],
+    "antonyms": ["likewise", "what's more"],
+    "collocations": ["that said, it isn't perfect", "that said, I understand", "that said, we can help"],
+    "examples": [
+      { "context": "client", "text": "I'd start with the small plan. **That said**, the large one makes sense if you hire this year." },
+      { "context": "writing", "text": "The results are strong. **That said**, two weeks is a short test." },
+      { "context": "pitch", "text": "We're growing every month. **That said**, we know where we still need help." }
+    ],
+    "distractors": ["for example", "unless", "in case", "as long as"]
+  },
+  {
+    "id": "w-even-so", "word": "even so", "pos": "linker", "level": 4,
+    "hindi": "फिर भी",
+    "meaning": "used when the next fact is surprising after what you just said",
+    "replaces": ["but"],
+    "synonyms": [
+      { "word": "all the same", "nuance": "Natural in conversation." },
+      { "word": "nevertheless", "nuance": "Formal. Good in a report." },
+      { "word": "in spite of that", "nuance": "Clear and a little stronger." }
+    ],
+    "antonyms": ["as a result"],
+    "collocations": ["even so, it was worth it", "but even so", "even so, we finished"],
+    "examples": [
+      { "context": "client", "text": "It was a very small test. **Even so**, eleven people booked in one week." },
+      { "context": "writing", "text": "Two files were missing. **Even so**, the team finished on time." },
+      { "context": "pitch", "text": "We spent nothing on ads. **Even so**, 30 providers asked for a demo." }
+    ],
+    "distractors": ["for example", "whether", "as if", "in case"]
+  },
+  {
+    "id": "w-although", "word": "although", "pos": "linker", "level": 3,
+    "hindi": "हालाँकि",
+    "meaning": "used to join two facts when the second one is a surprise",
+    "replaces": ["but"],
+    "synonyms": [
+      { "word": "even though", "nuance": "Stronger. The surprise is bigger." },
+      { "word": "though", "nuance": "Casual. It can also go at the end of a sentence." },
+      { "word": "while", "nuance": "Gentle. Good when you disagree politely." },
+      { "word": "despite", "nuance": "The same idea, but only before a noun or -ing: 'despite the cost'." }
+    ],
+    "antonyms": ["because", "since"],
+    "collocations": ["although it costs more", "although we are a small team", "although it looks simple"],
+    "examples": [
+      { "context": "client", "text": "**Although** it costs more at the start, it needs far less work later." },
+      { "context": "writing", "text": "**Although** we are a small team, someone answers every email the same day." },
+      { "context": "social", "text": "**Although** reels get the views, stories often start the conversation." }
+    ],
+    "watchOut": "Use 'although' or 'but', never both. Say 'Although it's small, it works', not 'Although it's small, but it works'.",
+    "distractors": ["whether", "for example", "in addition", "in case"]
+  },
+  {
+    "id": "w-despite", "word": "despite", "pos": "linker", "level": 4,
+    "hindi": "के बावजूद",
+    "meaning": "used before a noun, to say that something did not stop you",
+    "replaces": ["but"],
+    "synonyms": [
+      { "word": "in spite of", "nuance": "The same meaning. This one needs 'of'." },
+      { "word": "even with", "nuance": "Casual: 'Even with the delay, we finished.'" },
+      { "word": "regardless of", "nuance": "It makes no difference at all." }
+    ],
+    "antonyms": ["because of", "due to"],
+    "collocations": ["despite the delay", "despite a small budget", "despite being new", "despite our best efforts"],
+    "examples": [
+      { "context": "client", "text": "**Despite** the delay, we can still open the booking page on Friday." },
+      { "context": "writing", "text": "**Despite** a small budget, the café sold every ticket to its first event." },
+      { "context": "pitch", "text": "**Despite** being a team of three, we support 40 clients." }
+    ],
+    "watchOut": "Never say 'despite of'. Say 'despite the rain' or 'in spite of the rain'.",
+    "distractors": ["as if", "unless", "whether", "in order to"]
+  },
+  {
+    "id": "w-on-top-of-that", "word": "on top of that", "pos": "linker", "level": 2,
+    "hindi": "इसके साथ-साथ",
+    "meaning": "used in speech, to add one more strong point",
+    "replaces": ["and", "also"],
+    "synonyms": [
+      { "word": "what's more", "nuance": "The next point is stronger or more surprising." },
+      { "word": "besides", "nuance": "Casual. You add another reason." },
+      { "word": "plus", "nuance": "Very casual and short." }
+    ],
+    "antonyms": ["instead of that"],
+    "collocations": ["on top of that, it's free", "and on top of that", "on top of that, we train your staff"],
+    "examples": [
+      { "context": "client", "text": "You get a new site. **On top of that**, we train two of your staff." },
+      { "context": "pitch", "text": "In our pilot, clinics saved six hours a week. **On top of that**, patients got faster answers." },
+      { "context": "social", "text": "A checklist is quick to make. **On top of that**, people save it and come back." }
+    ],
+    "distractors": ["unless", "as if", "in case", "whether"]
+  },
+  {
+    "id": "w-in-addition", "word": "in addition", "pos": "linker", "level": 3,
+    "hindi": "इसके अलावा",
+    "meaning": "used to add another fact, mostly in writing",
+    "replaces": ["also", "and"],
+    "synonyms": [
+      { "word": "furthermore", "nuance": "Very formal. It adds to an argument." },
+      { "word": "moreover", "nuance": "Formal. It adds a stronger point." },
+      { "word": "as well", "nuance": "Natural in speech. It goes at the end: 'We do ads as well.'" },
+      { "word": "plus", "nuance": "Very casual: 'Plus, you get free training.'" }
+    ],
+    "antonyms": ["instead"],
+    "collocations": ["in addition to the report", "in addition, we offer", "in addition to this"],
+    "examples": [
+      { "context": "writing", "text": "The fee covers design and hosting. **In addition**, you receive two hours of training." },
+      { "context": "client", "text": "**In addition** to the website, we can look after your social pages." },
+      { "context": "pitch", "text": "We have 20 paying clients. **In addition**, four larger groups are testing the tool." }
+    ],
+    "watchOut": "Add 'to' before a noun: 'in addition to the website', not 'in addition the website'.",
+    "distractors": ["unless", "whether", "in case", "as if"]
+  },
+  {
+    "id": "w-as-well-as", "word": "as well as", "pos": "linker", "level": 3,
+    "hindi": "के साथ-साथ",
+    "meaning": "used to join two things when both are true",
+    "replaces": ["and"],
+    "synonyms": [
+      { "word": "along with", "nuance": "Natural in speech. The things come together." },
+      { "word": "in addition to", "nuance": "More formal. Good in proposals." },
+      { "word": "plus", "nuance": "Casual. Good for lists and prices." }
+    ],
+    "antonyms": ["rather than", "instead of"],
+    "collocations": ["design as well as hosting", "online as well as in person", "as well as saving time"],
+    "examples": [
+      { "context": "client", "text": "The price covers design **as well as** hosting for one year." },
+      { "context": "writing", "text": "We offer training online **as well as** in person." },
+      { "context": "pitch", "text": "The tool helps families **as well as** care teams." }
+    ],
+    "watchOut": "At the start of a sentence, a verb after it takes -ing: 'As well as saving time, it cuts errors.'",
+    "distractors": ["unless", "even if", "up to", "as far as"]
+  },
+  {
+    "id": "w-since", "word": "since", "pos": "linker", "level": 3,
+    "hindi": "चूँकि",
+    "meaning": "because; used when the listener already knows the reason",
+    "replaces": ["because"],
+    "synonyms": [
+      { "word": "as", "nuance": "More formal. The reason usually comes first." },
+      { "word": "given that", "nuance": "The reason is an important fact." },
+      { "word": "seeing that", "nuance": "Casual. Good in conversation." },
+      { "word": "due to", "nuance": "The same idea, but only before a noun: 'due to rain'." }
+    ],
+    "antonyms": ["although", "even though"],
+    "collocations": ["since you already have a logo", "since you asked", "since it's a public holiday"],
+    "examples": [
+      { "context": "client", "text": "**Since** you already have a logo, we can start with the home page." },
+      { "context": "writing", "text": "**Since** Monday is a public holiday, we'll send the report on Tuesday." },
+      { "context": "pitch", "text": "**Since** most of our users are on a phone, we built for small screens first." }
+    ],
+    "watchOut": "'Since' can also mean 'from that time': 'We've worked together since 2023.' The rest of the sentence tells you which.",
+    "distractors": ["whether", "for example", "in addition", "as if"]
+  },
+  {
+    "id": "w-due-to", "word": "due to", "pos": "linker", "level": 3,
+    "hindi": "के कारण",
+    "meaning": "because of; used before a noun",
+    "replaces": ["because"],
+    "synonyms": [
+      { "word": "because of", "nuance": "The everyday choice." },
+      { "word": "thanks to", "nuance": "Only for a good result." },
+      { "word": "owing to", "nuance": "Formal. You see it on notices." }
+    ],
+    "antonyms": ["despite", "in spite of"],
+    "collocations": ["due to illness", "due to high demand", "due to the public holiday", "the delay was due to"],
+    "examples": [
+      { "context": "writing", "text": "**Due to** the public holiday, our office is closed on Monday." },
+      { "context": "client", "text": "The delay was **due to** a change in the payment provider's rules." },
+      { "context": "pitch", "text": "Most of our growth is **due to** referrals from happy clients." }
+    ],
+    "watchOut": "Put a noun after it: 'due to rain'. Before a full sentence, use 'because': 'because it rained'.",
+    "distractors": ["unless", "in order to", "whether", "for example"]
+  }
+]

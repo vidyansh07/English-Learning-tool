@@ -1,0 +1,161 @@
+[
+  {
+    "id": "w-genuinely", "word": "genuinely", "pos": "adverb", "level": 3,
+    "hindi": "सच में, दिल से",
+    "meaning": "in a true and honest way",
+    "replaces": ["really", "actually"],
+    "synonyms": [
+      { "word": "truly", "nuance": "Warm. Good in a thank-you note." },
+      { "word": "sincerely", "nuance": "Mostly for feelings, and at the end of a formal letter." },
+      { "word": "honestly", "nuance": "Often used just before you give an opinion." }
+    ],
+    "antonyms": ["insincerely", "dishonestly"],
+    "collocations": ["genuinely useful", "genuinely interested", "genuinely care", "genuinely helpful"],
+    "examples": [
+      { "context": "client", "text": "I'm **genuinely** interested in how your team handles the Monday rush." },
+      { "context": "social", "text": "Share something **genuinely** useful, and people will save it." },
+      { "context": "pitch", "text": "We **genuinely** believe that care teams deserve better tools." }
+    ],
+    "watchOut": "Use it once in a conversation. If you say it in every sentence, people start to doubt it.",
+    "distractors": ["hourly", "upstairs", "steeply", "abroad"]
+  },
+  {
+    "id": "w-particularly", "word": "particularly", "pos": "adverb", "level": 3,
+    "hindi": "ख़ासकर",
+    "meaning": "more than usual, or more than others",
+    "replaces": ["very", "really"],
+    "synonyms": [
+      { "word": "especially", "nuance": "The same meaning. More common in speech." },
+      { "word": "in particular", "nuance": "It goes after the noun: 'Mondays in particular'." },
+      { "word": "notably", "nuance": "Formal. It comes before an important example." }
+    ],
+    "antonyms": ["generally"],
+    "collocations": ["particularly useful", "particularly important", "particularly busy", "particularly for small teams"],
+    "examples": [
+      { "context": "client", "text": "This is **particularly** useful for clinics with more than one location." },
+      { "context": "writing", "text": "We were **particularly** pleased with the results from email." },
+      { "context": "pitch", "text": "Demand is strong, **particularly** in regional towns with few providers." }
+    ],
+    "distractors": ["manually", "fluently", "loudly", "verbally"]
+  },
+  {
+    "id": "w-highly", "word": "highly", "pos": "adverb", "level": 3,
+    "hindi": "बेहद",
+    "meaning": "very; used before certain adjectives, such as skilled or likely",
+    "replaces": ["very"],
+    "synonyms": [
+      { "word": "extremely", "nuance": "Stronger than 'very'. It works with most adjectives." },
+      { "word": "exceptionally", "nuance": "Far above normal. Use it rarely." },
+      { "word": "strongly", "nuance": "Used with verbs, such as 'recommend' and 'agree'." }
+    ],
+    "antonyms": ["barely", "slightly"],
+    "ladder": ["fairly", "highly", "exceptionally"],
+    "collocations": ["highly recommended", "highly skilled", "highly effective", "highly unlikely"],
+    "examples": [
+      { "context": "client", "text": "It's **highly** unlikely that you'll need the bigger plan in the first year." },
+      { "context": "writing", "text": "Nikos is a **highly** skilled developer with ten years in health software." },
+      { "context": "social", "text": "A **highly** effective caption asks for one thing only." }
+    ],
+    "watchOut": "It works with words like skilled, likely and effective. Don't say 'highly good' or 'highly big'.",
+    "distractors": ["manually", "loudly", "abroad", "indoors"]
+  },
+  {
+    "id": "w-strongly", "word": "strongly", "pos": "adverb", "level": 2,
+    "hindi": "मज़बूती से, ज़ोर देकर",
+    "meaning": "with a lot of force or feeling",
+    "replaces": ["really", "a lot"],
+    "synonyms": [
+      { "word": "firmly", "nuance": "Calm and sure. Good for beliefs and decisions." },
+      { "word": "wholeheartedly", "nuance": "Warm. With all your heart, and with no doubt." },
+      { "word": "deeply", "nuance": "Used for feelings: 'We care deeply about privacy.'" }
+    ],
+    "antonyms": ["weakly", "mildly"],
+    "collocations": ["strongly recommend", "strongly agree", "strongly believe", "strongly advise"],
+    "examples": [
+      { "context": "client", "text": "I **strongly** recommend a backup before we change anything." },
+      { "context": "writing", "text": "We **strongly** advise you to keep the old domain for a year." },
+      { "context": "pitch", "text": "We **strongly** believe that simple tools win in busy workplaces." }
+    ],
+    "distractors": ["hourly", "manually", "abroad", "overnight"]
+  },
+  {
+    "id": "w-fully", "word": "fully", "pos": "adverb", "level": 2,
+    "hindi": "पूरी तरह",
+    "meaning": "completely; 100 per cent",
+    "replaces": ["really", "very"],
+    "synonyms": [
+      { "word": "completely", "nuance": "The most common choice in speech." },
+      { "word": "entirely", "nuance": "A little more formal: 'It's entirely your choice.'" },
+      { "word": "thoroughly", "nuance": "Carefully, in every detail: 'thoroughly checked'." }
+    ],
+    "antonyms": ["partly", "partially"],
+    "ladder": ["partly", "mostly", "fully"],
+    "collocations": ["fully booked", "fully tested", "fully understand", "fully automatic"],
+    "examples": [
+      { "context": "client", "text": "I **fully** understand that price matters, so let's look at both options." },
+      { "context": "writing", "text": "The app has been **fully** tested on phones and tablets." },
+      { "context": "social", "text": "Our March workshop is **fully** booked. The next one is in April." }
+    ],
+    "distractors": ["loudly", "abroad", "sharply", "politely"]
+  },
+  {
+    "id": "w-essentially", "word": "essentially", "pos": "adverb", "level": 4,
+    "hindi": "मूल रूप से",
+    "meaning": "in the most important way, when you leave out the small details",
+    "replaces": ["basically"],
+    "synonyms": [
+      { "word": "in essence", "nuance": "Formal. Good at the start of a sentence." },
+      { "word": "at its core", "nuance": "Good when you describe a product or a company." },
+      { "word": "fundamentally", "nuance": "More serious. At the deepest level." }
+    ],
+    "antonyms": ["superficially", "on the surface"],
+    "collocations": ["essentially the same", "essentially free", "what this essentially means", "it's essentially a calendar"],
+    "examples": [
+      { "context": "client", "text": "It's **essentially** a receptionist that works after hours." },
+      { "context": "writing", "text": "The two plans are **essentially** the same. Only the number of users is different." },
+      { "context": "pitch", "text": "We're **essentially** a software company with a very good support team." }
+    ],
+    "watchOut": "Use it once, for the big idea. 'Basically' or 'essentially' in every sentence becomes a filler.",
+    "distractors": ["loudly", "hourly", "politely", "manually"]
+  },
+  {
+    "id": "w-briefly", "word": "briefly", "pos": "adverb", "level": 2,
+    "hindi": "संक्षेप में",
+    "meaning": "using only a few words, or for a short time",
+    "replaces": ["quickly", "basically"],
+    "synonyms": [
+      { "word": "in a few words", "nuance": "Friendly. Good before a short answer." },
+      { "word": "concisely", "nuance": "Short and clear, with nothing extra." },
+      { "word": "in passing", "nuance": "You say it quickly while you talk about something else." }
+    ],
+    "antonyms": ["at length", "in detail"],
+    "collocations": ["explain briefly", "mention it briefly", "briefly describe", "speak briefly"],
+    "examples": [
+      { "context": "client", "text": "Let me **briefly** explain the three steps, and then you can ask anything." },
+      { "context": "writing", "text": "As we discussed **briefly** on the call, the trial ends on 30 June." },
+      { "context": "pitch", "text": "I'll **briefly** cover the problem, the product and the numbers." }
+    ],
+    "watchOut": "'Shortly' is different. 'I'll explain shortly' means 'soon'. 'I'll explain briefly' means 'in a few words'.",
+    "distractors": ["hourly", "steeply", "abroad", "tightly"]
+  },
+  {
+    "id": "w-frankly", "word": "frankly", "pos": "adverb", "level": 4,
+    "hindi": "सच कहूँ तो",
+    "meaning": "in an honest and direct way, even if the truth isn't comfortable",
+    "replaces": ["actually"],
+    "synonyms": [
+      { "word": "to be honest", "nuance": "Casual. The most common choice in speech." },
+      { "word": "candidly", "nuance": "Honest and relaxed. A little formal." },
+      { "word": "bluntly", "nuance": "Very direct. It can hurt people." }
+    ],
+    "antonyms": ["dishonestly", "indirectly"],
+    "collocations": ["speak frankly", "quite frankly", "frankly speaking", "talk frankly about money"],
+    "examples": [
+      { "context": "client", "text": "**Frankly**, you don't need a new website yet. You need better photos." },
+      { "context": "writing", "text": "Could we talk **frankly** about the budget on Thursday?" },
+      { "context": "pitch", "text": "Let me speak **frankly**: our first version was too complicated." }
+    ],
+    "watchOut": "It prepares people for a hard truth. Don't use it before good news or small facts.",
+    "distractors": ["hourly", "upstairs", "steeply", "tightly"]
+  }
+]

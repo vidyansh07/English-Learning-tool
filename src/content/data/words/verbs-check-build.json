@@ -1,0 +1,136 @@
+[
+  {
+    "id": "w-review", "word": "review", "pos": "verb", "level": 2,
+    "hindi": "समीक्षा करना",
+    "meaning": "to look at something again, carefully, to see if it needs changes",
+    "replaces": ["check", "look at"],
+    "synonyms": [
+      { "word": "go over", "nuance": "Casual. You look at it from start to end, often together." },
+      { "word": "examine", "nuance": "More formal. You look very closely." },
+      { "word": "evaluate", "nuance": "You judge how good or useful it is." }
+    ],
+    "antonyms": ["overlook", "ignore"],
+    "ladder": ["glance at", "review", "examine"],
+    "collocations": ["review the contract", "review the results", "review a draft", "review your progress"],
+    "examples": [
+      { "context": "client", "text": "Let's **review** the numbers together on the first Monday of each month." },
+      { "context": "writing", "text": "Please **review** the draft and send us your changes by Tuesday." },
+      { "context": "pitch", "text": "A person **reviews** every answer before the AI agent sends it." }
+    ],
+    "distractors": ["recruit", "advertise", "refund", "apologise"]
+  },
+  {
+    "id": "w-verify", "word": "verify", "pos": "verb", "level": 4,
+    "hindi": "सत्यापित करना",
+    "meaning": "to check with proof that something is true or correct",
+    "replaces": ["check"],
+    "synonyms": [
+      { "word": "confirm", "nuance": "You say that something is definitely true or agreed." },
+      { "word": "validate", "nuance": "Formal. You show that an idea or some data is right." },
+      { "word": "double-check", "nuance": "Casual. You look one more time to be sure." }
+    ],
+    "antonyms": ["assume", "disprove"],
+    "collocations": ["verify an email address", "verify the details", "verify someone's identity", "verify the numbers"],
+    "examples": [
+      { "context": "client", "text": "The agent **verifies** the booking number before it changes anything." },
+      { "context": "writing", "text": "Please **verify** your email address to finish the setup." },
+      { "context": "pitch", "text": "An independent accountant has **verified** the figures on this slide." }
+    ],
+    "distractors": ["postpone", "borrow", "recruit", "entertain"]
+  },
+  {
+    "id": "w-monitor", "word": "monitor", "pos": "verb", "level": 3,
+    "hindi": "नज़र रखना",
+    "meaning": "to watch something regularly to see how it changes",
+    "replaces": ["check", "watch"],
+    "synonyms": [
+      { "word": "track", "nuance": "You record the numbers over time." },
+      { "word": "keep an eye on", "nuance": "Casual and friendly. Good on a call." },
+      { "word": "supervise", "nuance": "You watch people and are responsible for their work." }
+    ],
+    "antonyms": ["ignore", "neglect"],
+    "collocations": ["monitor performance", "monitor spending", "monitor the site", "monitor it closely"],
+    "examples": [
+      { "context": "client", "text": "We **monitor** your ads every day and change them once a week." },
+      { "context": "writing", "text": "The system **monitors** the site and sends an alert if it goes down." },
+      { "context": "pitch", "text": "Managers can **monitor** all 40 rosters from one screen." }
+    ],
+    "distractors": ["invite", "translate", "borrow", "forgive"]
+  },
+  {
+    "id": "w-assess", "word": "assess", "pos": "verb", "level": 4,
+    "hindi": "आकलन करना",
+    "meaning": "to study something and judge how good, big or serious it is",
+    "replaces": ["check"],
+    "synonyms": [
+      { "word": "evaluate", "nuance": "You judge the quality or the value, often with a score." },
+      { "word": "measure", "nuance": "You use numbers." },
+      { "word": "gauge", "nuance": "You get a rough idea, for example of people's interest." }
+    ],
+    "antonyms": ["overlook", "disregard"],
+    "collocations": ["assess the risk", "assess the results", "assess a new tool", "assess your needs"],
+    "examples": [
+      { "context": "client", "text": "First we **assess** your current system, and then we suggest what to change." },
+      { "context": "writing", "text": "The provider will meet the participant and their family to **assess** what kind of support would help most." },
+      { "context": "pitch", "text": "After three months, we'll **assess** the pilot and decide what to build next." }
+    ],
+    "distractors": ["donate", "obey", "apologise", "commute"]
+  },
+  {
+    "id": "w-develop", "word": "develop", "pos": "verb", "level": 3,
+    "hindi": "विकसित करना",
+    "meaning": "to build something and improve it over time",
+    "replaces": ["build", "make"],
+    "synonyms": [
+      { "word": "create", "nuance": "You make something new. The start is the main point." },
+      { "word": "build up", "nuance": "You grow it step by step, such as a list or a skill." },
+      { "word": "evolve", "nuance": "It changes slowly, often by itself." }
+    ],
+    "antonyms": ["neglect", "scrap"],
+    "collocations": ["develop an app", "develop a skill", "develop a strategy", "develop a relationship"],
+    "examples": [
+      { "context": "client", "text": "We **develop** the app in two-week blocks, so you see progress early." },
+      { "context": "writing", "text": "Nikos has **developed** a short training course for new support workers." },
+      { "context": "pitch", "text": "We **developed** the first version with one physio clinic in Perth." }
+    ],
+    "distractors": ["refund", "complain", "thank", "interrupt"]
+  },
+  {
+    "id": "w-design", "word": "design", "pos": "verb", "level": 2,
+    "hindi": "रूपरेखा बनाना",
+    "meaning": "to plan how something will look or work before it is made",
+    "replaces": ["make", "build"],
+    "synonyms": [
+      { "word": "lay out", "nuance": "You arrange the parts on a page or a screen." },
+      { "word": "draw up", "nuance": "You prepare a written plan or a contract." },
+      { "word": "plan", "nuance": "You decide the steps. Good for events and projects." }
+    ],
+    "antonyms": ["improvise"],
+    "collocations": ["design a logo", "design a website", "design a process", "design a workshop"],
+    "examples": [
+      { "context": "client", "text": "We **design** the page for phones first, because most of your visitors use one." },
+      { "context": "writing", "text": "The roster was **designed** with support workers, not only for them." },
+      { "context": "social", "text": "**Design** one post, and then change only the photo and the first line." }
+    ],
+    "distractors": ["donate", "repay", "interview", "hesitate"]
+  },
+  {
+    "id": "w-establish", "word": "establish", "pos": "verb", "level": 4,
+    "hindi": "स्थापित करना",
+    "meaning": "to start something that is meant to last, such as a company or a routine",
+    "replaces": ["start", "build"],
+    "synonyms": [
+      { "word": "set up", "nuance": "The everyday choice for businesses, accounts and tools." },
+      { "word": "found", "nuance": "You start a company or a charity. Used for the person who began it." },
+      { "word": "put in place", "nuance": "Used for rules and processes." }
+    ],
+    "antonyms": ["close down", "abolish"],
+    "collocations": ["establish a business", "establish trust", "establish a routine", "establish clear rules"],
+    "examples": [
+      { "context": "client", "text": "In week one, we **establish** a simple routine: report on Monday, changes on Tuesday." },
+      { "context": "writing", "text": "The practice was **established** in 2012 and now has three locations." },
+      { "context": "pitch", "text": "We've **established** strong relationships with six local providers." }
+    ],
+    "distractors": ["interview", "borrow", "translate", "taste"]
+  }
+]

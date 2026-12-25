@@ -1,0 +1,10 @@
+/* Small signs of life. Everything stops under reduced motion. */
+.eye { transform-box: fill-box; transform-origin: 50% 55%; animation: blink 5.6s infinite var(--blink, 0s); }
+.pose { transition: transform 0.38s cubic-bezier(0.3, 1.7, 0.5, 1); }
+.prop { transform-box: fill-box; transform-origin: 50% 100%; animation: propIn 0.4s cubic-bezier(0.3, 1.7, 0.5, 1) both; }
+@keyframes blink { 0%, 95.5%, 100% { transform: scaleY(1); } 97.4% { transform: scaleY(0.08); } }
+@keyframes propIn { from { transform: scale(0.3); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .eye, .prop { animation: none; }
+  .pose { transition: none; }
+}

@@ -1,0 +1,109 @@
+[
+  {
+    "id": "g-question-do-does-did",
+    "group": "questions",
+    "title": "What do you need? Not what you need?",
+    "level": 2,
+    "rule": "Most questions need do, does or did before the person: 'What do you need?', 'When does it start?' With is, are, can and will, just swap the order: 'Is it ready?', 'Can we start?'",
+    "hindiSpeakers": "In Hindi you only add a question word: 'आप कब खोलते हैं?'. So 'When you open?' feels complete. In English a question also needs a helper word: 'When do you open?'",
+    "memoryTrick": "Four steps, always the same: question word, helper, person, verb. What + do + you + need?",
+    "right": [
+      "What do you charge for a logo?",
+      "How does the chatbot work?",
+      "When did you open?",
+      "Are you free on Thursday?",
+      "Who handles your bookings?"
+    ],
+    "wrongRight": [
+      { "wrong": "What you need?", "right": "What do you need?" },
+      { "wrong": "How much it costs?", "right": "How much does it cost?" },
+      { "wrong": "Why you stopped the ads?", "right": "Why did you stop the ads?" },
+      { "wrong": "Where you are based?", "right": "Where are you based?" }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "What ___ from your website?", "options": ["you want", "do you want", "are you want"], "answer": "do you want", "why": "The question needs the helper do before you.", "level": 1 },
+      { "kind": "fix", "wrong": "Why you stopped the campaign?", "right": "Why did you stop the campaign?", "badPart": "you stopped", "goodPart": "did you stop", "why": "For the past, add did. Then the verb goes back to its plain form: stop.", "level": 2 },
+      { "kind": "gap", "text": "How much time ___ on admin each week?", "options": ["do you spend", "you spend", "are you spend"], "answer": "do you spend", "why": "Question word, then do, then you, then the verb.", "level": 2 },
+      { "kind": "order", "sentence": "When does your busy season start?", "why": "Your busy season is one thing (it), so use does + start.", "level": 2 },
+      { "kind": "gap", "text": "Who ___ the phone when you're with a customer?", "options": ["answer", "is answer", "answers"], "answer": "answers", "why": "When who is the person doing the action, you don't need do. Who counts as one, so add -s.", "level": 3 },
+      { "kind": "fix", "wrong": "How long it takes to set up?", "right": "How long does it take to set up?", "badPart": "it takes", "goodPart": "does it take", "why": "Add does before it. The -s moves from takes to does.", "level": 2 },
+      { "kind": "gap", "text": "___ your customers ever ask for weekend times?", "options": ["Are", "Do", "Does"], "answer": "Do", "why": "Customers is plural (they), so use do.", "level": 2 },
+      { "kind": "fix", "wrong": "Where your customers come from?", "right": "Where do your customers come from?", "badPart": "your customers", "goodPart": "do your customers", "why": "The helper do is missing before 'your customers'.", "level": 2 },
+      { "kind": "gap", "text": "Which plan ___ best for a team of six?", "options": ["is", "are", "do"], "answer": "is", "why": "Best is a describing word, so you need is. One plan = is.", "level": 2 },
+      { "kind": "order", "sentence": "Where are you based?", "why": "With are, just swap the order: are you.", "level": 1 },
+      { "kind": "gap", "text": "Can ___ the report as a PDF?", "options": ["do you send me", "you sending me", "you send me"], "answer": "you send me", "why": "Can is already a helper, so don't add do. After can, the verb is plain.", "level": 2 },
+      { "kind": "fix", "wrong": "When the contract ends?", "right": "When does the contract end?", "badPart": "the contract ends", "goodPart": "does the contract end", "why": "Add does, and the verb becomes plain: end.", "level": 2 }
+    ]
+  },
+  {
+    "id": "g-question-tags",
+    "group": "questions",
+    "title": "It's ready, isn't it? You'll come, won't you?",
+    "level": 3,
+    "rule": "The small question at the end must match the sentence. Positive sentence, negative tag: 'You'll come, won't you?' Negative sentence, positive tag: 'You don't host sites, do you?' Not sure? Say 'right?'",
+    "hindiSpeakers": "Hindi adds one word, 'ना', to everything: 'आप कल आएँगे ना?'. So using 'isn't it?' or 'no?' for everything is common in India. In Australia the tag changes with the verb.",
+    "memoryTrick": "Copy the helper word, then flip it: is becomes isn't, will becomes won't, don't becomes do. No helper? Use don't, doesn't or didn't.",
+    "right": [
+      "The demo is at two, isn't it?",
+      "You've met Chloe, haven't you?",
+      "She can join online, can't she?",
+      "You don't need hosting, do you?",
+      "So we start on Monday, right?"
+    ],
+    "wrongRight": [
+      { "wrong": "You will send the quote, isn't it?", "right": "You will send the quote, won't you?" },
+      { "wrong": "They liked the reel, isn't it?", "right": "They liked the reel, didn't they?" },
+      { "wrong": "She can join us, isn't it?", "right": "She can join us, can't she?" },
+      { "wrong": "You don't have a logo, isn't it?", "right": "You don't have a logo, do you?" }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "The launch is on Friday, ___?", "options": ["won't it", "isn't it", "doesn't it"], "answer": "isn't it", "why": "The sentence uses is, so the tag is isn't it.", "level": 1 },
+      { "kind": "gap", "text": "You run two clinics, ___?", "options": ["isn't it", "aren't you", "don't you"], "answer": "don't you", "why": "There is no helper word in 'you run', so use don't in the tag.", "level": 2 },
+      { "kind": "fix", "wrong": "You can email me the files, isn't it?", "right": "You can email me the files, can't you?", "badPart": "isn't it", "goodPart": "can't you", "why": "Copy can and flip it: can't you.", "level": 2 },
+      { "kind": "gap", "text": "Priya hasn't seen the new draft, ___?", "options": ["has she", "hasn't she", "isn't it"], "answer": "has she", "why": "The sentence is negative, so the tag is positive: has she.", "level": 3 },
+      { "kind": "fix", "wrong": "They signed the agreement last week, isn't it?", "right": "They signed the agreement last week, didn't they?", "badPart": "isn't it", "goodPart": "didn't they", "why": "Signed is past with no helper, so use didn't + they.", "level": 3 },
+      { "kind": "order", "sentence": "It works on every phone, doesn't it?", "why": "Works has no helper word, so the tag uses doesn't.", "level": 2 },
+      { "kind": "gap", "text": "You'll be at the workshop, ___?", "options": ["aren't you", "won't you", "isn't it"], "answer": "won't you", "why": "You'll = you will. Flip will: won't you.", "level": 3 },
+      { "kind": "gap", "text": "The app wasn't slow yesterday, ___?", "options": ["wasn't it", "is it", "was it"], "answer": "was it", "why": "Negative sentence, so the tag is positive. It stays in the past: was it.", "level": 3 },
+      { "kind": "fix", "wrong": "Dev has finished the test, isn't he?", "right": "Dev has finished the test, hasn't he?", "badPart": "isn't he", "goodPart": "hasn't he", "why": "The helper in the sentence is has, so the tag is hasn't he.", "level": 3 },
+      { "kind": "order", "sentence": "You liked the second design, didn't you?", "why": "Liked is past, so the tag uses didn't.", "level": 2 },
+      { "kind": "fix", "wrong": "You don't need a printed copy, isn't it?", "right": "You don't need a printed copy, do you?", "badPart": "isn't it", "goodPart": "do you", "why": "Flip don't and it becomes do: do you.", "level": 3 },
+      { "kind": "gap", "text": "Let's start with the budget, ___?", "options": ["shall we", "isn't it", "do we"], "answer": "shall we", "why": "After let's, the matching tag is shall we. It makes the idea sound friendly.", "level": 4 }
+    ]
+  },
+  {
+    "id": "g-question-polite",
+    "group": "questions",
+    "title": "Could you, would you, would you mind",
+    "level": 3,
+    "rule": "To sound polite, start with could or would. After them, use the plain verb: 'Could you send it today?' After 'would you mind', use -ing: 'Would you mind sending it today?'",
+    "hindiSpeakers": "Hindi puts respect inside the verb: 'भेज दीजिए', 'बताइए'. English verbs can't do that, so 'Send me the file' may sound like an order. Could and would bring the respect back.",
+    "memoryTrick": "Could you + do. Would you mind + doing. Two or three extra words change an order into a request.",
+    "right": [
+      "Could you send me the login when you have a minute?",
+      "Would it be okay to record this call?",
+      "Would you mind repeating the last part?",
+      "Would you like a short summary by email?"
+    ],
+    "wrongRight": [
+      { "wrong": "Could you to check the link?", "right": "Could you check the link?" },
+      { "wrong": "Would you mind to wait?", "right": "Would you mind waiting?" },
+      { "wrong": "Do you would like a demo?", "right": "Would you like a demo?" },
+      { "wrong": "Can you please sending the logo?", "right": "Can you please send the logo?" }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "Could you ___ me the invoice number again?", "options": ["to tell", "telling", "tell"], "answer": "tell", "why": "After could you, use the plain verb: tell.", "level": 1 },
+      { "kind": "gap", "text": "Would you mind ___ that a bit more slowly?", "options": ["saying", "to say", "say"], "answer": "saying", "why": "After would you mind, use -ing.", "level": 2 },
+      { "kind": "fix", "wrong": "Would you mind to hold for a minute?", "right": "Would you mind holding for a minute?", "badPart": "to hold", "goodPart": "holding", "why": "Mind takes -ing: would you mind holding.", "level": 2 },
+      { "kind": "order", "sentence": "Could I ask a quick question?", "why": "Could I + plain verb is a polite way to begin.", "level": 1 },
+      { "kind": "gap", "text": "___ a short demo, or is email easier for you?", "options": ["Do you would like", "Would you like", "Are you like"], "answer": "Would you like", "why": "Would you like is how you offer something politely. Would is the helper, so don't add do.", "level": 2 },
+      { "kind": "fix", "wrong": "Can you please to share your screen?", "right": "Can you please share your screen?", "badPart": "to", "goodPart": "", "why": "Please doesn't change the rule. After can you, use the plain verb: share.", "level": 1 },
+      { "kind": "gap", "text": "Could you tell me ___ for this project?", "options": ["what is your budget", "what does your budget", "what your budget is"], "answer": "what your budget is", "why": "'Could you tell me' is already the question, so use normal order after it. This is a soft way to talk about money.", "level": 3 },
+      { "kind": "gap", "text": "Is it okay if I ___ this call for my notes?", "options": ["to record", "record", "recording"], "answer": "record", "why": "After 'Is it okay if I', use the plain present: record.", "level": 3 },
+      { "kind": "order", "sentence": "Would you mind waiting five minutes?", "why": "Would you mind + -ing: waiting.", "level": 2 },
+      { "kind": "fix", "wrong": "Would you able to join us at ten?", "right": "Would you be able to join us at ten?", "badPart": "you able", "goodPart": "you be able", "why": "Able needs be in front of it: would you be able to.", "level": 3 },
+      { "kind": "gap", "text": "Sorry, the line dropped. ___?", "options": ["Could you say that again", "Could you to say that again", "You could say again that"], "answer": "Could you say that again", "why": "Could you + plain verb. Use this when the line is bad or you miss a word.", "level": 2 },
+      { "kind": "fix", "wrong": "Do you would like to see the full price list?", "right": "Would you like to see the full price list?", "badPart": "Do you would", "goodPart": "Would you", "why": "Would is the helper, so it goes first and do is not needed.", "level": 2 }
+    ]
+  }
+]

@@ -1,0 +1,131 @@
+[
+  {
+    "id": "ap-email-after-first-call",
+    "title": "A follow-up email to Grace",
+    "domain": "web",
+    "level": 2,
+    "text": "Hi Grace, thanks for [[the]] call this morning. You told me your café needs [[a]] new website before summer. I've written [[a]] short plan and attached it here. [[The]] plan has three parts and one price. If it suits you, we can start in [[–]] May. If you have [[–]] questions, send me [[an]] email any time. Dev",
+    "reasons": [
+      "You were both on this call, so you both know which one.",
+      "It is one new website that doesn't exist yet.",
+      "Grace hears about this plan for the first time.",
+      "Second mention: it is the plan from the sentence before.",
+      "Months take no article: in May, in October.",
+      "You mean any questions. Plural and not known = no article.",
+      "Any email will do, and email starts with a vowel sound."
+    ]
+  },
+  {
+    "id": "ap-email-late-invoice",
+    "title": "A friendly invoice reminder",
+    "domain": "general",
+    "level": 3,
+    "text": "Hi Nikos, I hope you had [[a]] great weekend. On 2 June I emailed you an invoice for your new menu design. [[The]] invoice was due last Friday, but it is still open. It may be [[an]] honest mistake, or perhaps [[the]] email went to your spam folder. Could you have [[a]] look this week? You can pay by [[–]] card or bank transfer. If there's [[a]] problem, just call me and we'll sort it out together. Thanks, Mei",
+    "reasons": [
+      "'Have a great weekend' is a normal friendly phrase with 'a'.",
+      "Second mention: it is the invoice you emailed on 2 June.",
+      "The h in honest is silent, so you hear a vowel sound.",
+      "It is the email with the invoice, the one you just talked about.",
+      "'Have a look' is a fixed phrase.",
+      "By + a way to pay has no article: by card, by bank transfer.",
+      "You don't know if a problem exists, so it can't be 'the problem'."
+    ]
+  },
+  {
+    "id": "ap-email-ai-next-steps",
+    "title": "Next steps for the AI assistant",
+    "domain": "ai",
+    "level": 3,
+    "text": "Hi Mei, as promised, here are [[the]] next three steps. First, we'll build [[a]] small test version of your AI assistant. [[The]] test version will answer five common questions and nothing else. Second, your team will try it for two weeks and give us [[–]] honest feedback. Third, we'll fix what didn't work, and then your assistant can go [[–]] live. You'll get one report [[a]] week, so you'll always know where we are. [[The]] only thing we need from you now is [[a]] quick 'yes'.",
+    "reasons": [
+      "These are the exact three steps you promised to send.",
+      "The test version is mentioned for the first time.",
+      "Second mention: Mei now knows which version you mean.",
+      "You can't count feedback, so no 'an', even before 'honest'.",
+      "'Go live' is a fixed phrase with no article.",
+      "It means 'for each week': one report a week.",
+      "Only one thing, so it is the only thing.",
+      "It is one short answer, and you don't have it yet."
+    ]
+  },
+  {
+    "id": "ap-email-moving-a-meeting",
+    "title": "Moving a meeting",
+    "domain": "general",
+    "level": 1,
+    "text": "Hi Tom, I'm sorry, but I can't come to [[the]] meeting tomorrow. My son has [[a]] dentist appointment at 10 am. Can we meet at [[the]] same time on Thursday? We only need half [[an]] hour. I'll bring [[the]] photos you asked for. If Thursday is bad for you, send me [[a]] message and we'll find another day. Thanks, Aisha",
+    "reasons": [
+      "Tom knows which meeting: the one tomorrow.",
+      "Tom hears about this appointment for the first time.",
+      "'Same' needs 'the': at the same time.",
+      "Half an hour. The h is silent, so use 'an'.",
+      "'You asked for' says exactly which photos.",
+      "Any message is fine, so use 'a'."
+    ]
+  },
+  {
+    "id": "ap-email-site-was-down",
+    "title": "Your site was down: what happened",
+    "domain": "web",
+    "level": 4,
+    "text": "Hi Liam, your website was down for 50 minutes last night, and I'm sorry. [[The]] cause was [[a]] software update that didn't finish properly. We restarted your server at 9:40 pm, and [[the]] site has been stable since then. No orders were lost. As a rule, we'll now install [[–]] updates only after 2 am, when your shop is quiet. We've also set up [[an]] alert that texts me in less than [[a]] minute if anything goes wrong. I'll send you [[a]] short report by lunchtime.",
+    "reasons": [
+      "This problem had one cause, so use 'the'.",
+      "Liam hears about this update for the first time.",
+      "Second mention: it is the website you already talked about.",
+      "'As a rule' shows you mean updates in general.",
+      "The alert is new, and alert starts with a vowel sound.",
+      "'Less than a minute' means 'less than one minute'.",
+      "Liam hasn't seen this report yet, so it is new."
+    ]
+  },
+  {
+    "id": "ap-email-care-welcome",
+    "title": "Welcoming a new participant",
+    "domain": "care",
+    "level": 2,
+    "text": "Dear Mrs Haddad, welcome to our service. From Monday, Sione will be your son's main support worker. He has worked in [[–]] disability support for six years, and he is [[an]] excellent cook. On [[the]] first day, he will visit you at [[–]] home for about [[an]] hour. You can ask him anything you like. We have also made [[a]] simple folder for your family. [[The]] folder has Sione's phone number, your weekly roster and our after-hours number.",
+    "reasons": [
+      "This is a field of work in general, so no article.",
+      "One of many good cooks. Excellent starts with a vowel sound.",
+      "'First' takes 'the': there is only one first day.",
+      "'At home' is a fixed phrase with no article.",
+      "The h in hour is silent, so use 'an'.",
+      "The family hears about this folder for the first time.",
+      "Second mention: the family now knows which folder."
+    ]
+  },
+  {
+    "id": "ap-email-saying-yes-not-free",
+    "title": "When extra ideas cost extra",
+    "domain": "web",
+    "level": 5,
+    "text": "Hi Chloe, thanks for [[the]] extra ideas you sent on Sunday. I like all three, and [[the]] one about gift cards is especially strong. However, none of them is part of [[the]] work we agreed on in March, so I can't add them for [[–]] free. We have two options. We can finish the current version first and treat your ideas as [[a]] separate project, or we can pause and write [[an]] updated quote now. In my view, [[the]] first option is safer, because changing direction late usually costs both [[–]] time and money.",
+    "reasons": [
+      "'You sent on Sunday' says exactly which ideas.",
+      "'About gift cards' says which one of the three.",
+      "'We agreed on in March' says which work.",
+      "'For free' is a fixed phrase with no article.",
+      "It would be one new project, not one you already share.",
+      "This quote doesn't exist yet. Updated starts with a vowel sound.",
+      "'First' points to one exact option.",
+      "Time in general can't be counted: it costs time and money."
+    ]
+  },
+  {
+    "id": "ap-email-asking-for-introduction",
+    "title": "Asking for an introduction",
+    "domain": "marketing",
+    "level": 3,
+    "text": "Hi Priya, I'm glad [[the]] campaign worked so well for your gym. Could I ask [[a]] favour? I'm looking for two more local businesses to work with this year. If you know [[an]] owner who is tired of paying for ads that don't work, would you introduce us by [[–]] email? There's no pressure, and I won't send anyone [[–]] spam. My first chat is always free, and it takes about half [[an]] hour. Either way, thank you for being such [[a]] great client.",
+    "reasons": [
+      "You ran it together, so you both know which campaign.",
+      "'Ask a favour' is a fixed phrase, and this favour is new.",
+      "Any owner like this is fine. Owner starts with a vowel sound.",
+      "'By email' is a fixed phrase with no article.",
+      "You can't count spam, and you mean it in general.",
+      "Half an hour. The h is silent, so use 'an'.",
+      "After 'such', one person or thing needs 'a' or 'an'."
+    ]
+  }
+]

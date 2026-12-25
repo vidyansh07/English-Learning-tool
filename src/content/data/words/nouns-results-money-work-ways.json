@@ -1,0 +1,237 @@
+[
+  {
+    "id": "w-outcome", "word": "outcome", "pos": "noun", "level": 3,
+    "hindi": "नतीजा",
+    "meaning": "what happens at the end of a project, a meeting or a decision",
+    "replaces": ["result"],
+    "synonyms": [
+      { "word": "end result", "nuance": "Casual. How things are when everything is finished." },
+      { "word": "consequence", "nuance": "Often negative. It happens because of an action." },
+      { "word": "conclusion", "nuance": "The end of a talk, or the decision you reach." }
+    ],
+    "antonyms": ["starting point", "cause"],
+    "collocations": ["a positive outcome", "the expected outcome", "a clear outcome", "focus on outcomes"],
+    "examples": [
+      { "context": "client", "text": "What **outcome** would make this project a success for you?" },
+      { "context": "writing", "text": "The **outcome** of today's call: we start with bookings and leave payments for later." },
+      { "context": "pitch", "text": "We get paid for the final **outcome**, not for the hours we spend on the way there." }
+    ],
+    "distractors": ["airport", "umbrella", "uniform", "landlord"]
+  },
+  {
+    "id": "w-impact", "word": "impact", "pos": "noun", "level": 3,
+    "hindi": "असर",
+    "meaning": "a strong effect that one thing has on another",
+    "replaces": ["result", "effect"],
+    "synonyms": [
+      { "word": "influence", "nuance": "The power to change how people think or act." },
+      { "word": "difference", "nuance": "Everyday and warm: 'It made a real difference.'" },
+      { "word": "consequence", "nuance": "Often negative. It comes after an action." }
+    ],
+    "antonyms": ["cause"],
+    "collocations": ["a real impact", "have an impact on sales", "measure the impact", "a lasting impact"],
+    "examples": [
+      { "context": "client", "text": "Faster replies had a bigger **impact** than the new logo." },
+      { "context": "writing", "text": "We'll measure the **impact** on bookings after 30 days." },
+      { "context": "pitch", "text": "Small delays have a big **impact** on a family that is waiting for support." }
+    ],
+    "watchOut": "Say 'an impact on something': 'It had an impact on sales', not 'an impact to sales'.",
+    "distractors": ["invoice", "accent", "inbox", "salary"]
+  },
+  {
+    "id": "w-milestone", "word": "milestone", "pos": "noun", "level": 3,
+    "hindi": "अहम पड़ाव",
+    "meaning": "an important point that shows how far a project has come",
+    "replaces": ["result", "step"],
+    "synonyms": [
+      { "word": "checkpoint", "nuance": "A planned moment to stop and review." },
+      { "word": "landmark", "nuance": "Stronger. A very important event." },
+      { "word": "achievement", "nuance": "Something good that you did with effort." }
+    ],
+    "antonyms": ["setback"],
+    "collocations": ["reach a milestone", "a major milestone", "the first milestone", "a milestone payment"],
+    "examples": [
+      { "context": "client", "text": "You pay in three parts, one at each **milestone**." },
+      { "context": "social", "text": "A small **milestone** today: our tool has answered its 1,000th question." },
+      { "context": "pitch", "text": "Our next **milestone** is 20 paying clients, which we plan to reach in September." }
+    ],
+    "distractors": ["rumour", "password", "rival", "recipe"]
+  },
+  {
+    "id": "w-component", "word": "component", "pos": "noun", "level": 4,
+    "hindi": "हिस्सा, पुर्ज़ा",
+    "meaning": "one of the parts that a system or a plan is made of",
+    "replaces": ["part"],
+    "synonyms": [
+      { "word": "element", "nuance": "A basic part. Also good for ideas and designs." },
+      { "word": "module", "nuance": "A part of a course or some software that can work alone." },
+      { "word": "building block", "nuance": "A simple part that you use to make something bigger." }
+    ],
+    "antonyms": ["whole"],
+    "collocations": ["a key component", "the main components", "a software component", "a component of the plan"],
+    "examples": [
+      { "context": "client", "text": "The system has three **components**: a form, a calendar and a reminder." },
+      { "context": "writing", "text": "Training is a key **component** of the plan, not an extra." },
+      { "context": "pitch", "text": "We reuse the same **components** for each client, so new builds are faster." }
+    ],
+    "distractors": ["visitor", "holiday", "rumour", "receipt"]
+  },
+  {
+    "id": "w-stage", "word": "stage", "pos": "noun", "level": 2,
+    "hindi": "चरण",
+    "meaning": "one step or period in a longer process",
+    "replaces": ["part", "step"],
+    "synonyms": [
+      { "word": "phase", "nuance": "A period with a clear start and end. Common in project plans." },
+      { "word": "point", "nuance": "One moment: 'at this point'." },
+      { "word": "round", "nuance": "One of several repeated steps, such as funding or interviews." }
+    ],
+    "antonyms": ["whole process"],
+    "collocations": ["the first stage", "at this stage", "the final stage", "an early stage"],
+    "examples": [
+      { "context": "client", "text": "In the first **stage**, we only connect your calendar." },
+      { "context": "writing", "text": "At this **stage**, we don't need your customer list." },
+      { "context": "pitch", "text": "We're at an early **stage**, with four paying clients and one product." }
+    ],
+    "watchOut": "Say 'at this stage', not 'in this stage', when you mean 'now'.",
+    "distractors": ["salary", "rumour", "landlord", "password"]
+  },
+  {
+    "id": "w-revenue", "word": "revenue", "pos": "noun", "level": 3,
+    "hindi": "कुल आमदनी",
+    "meaning": "all the money that a business brings in, before costs are taken out",
+    "replaces": ["money"],
+    "synonyms": [
+      { "word": "turnover", "nuance": "Common in Australia for the total sales in a year." },
+      { "word": "income", "nuance": "Money that comes in, for a person or a business." },
+      { "word": "takings", "nuance": "The money that a shop or a café gets in one day or week." }
+    ],
+    "antonyms": ["costs", "expenses"],
+    "collocations": ["monthly revenue", "recurring revenue", "revenue growth", "a new revenue stream"],
+    "examples": [
+      { "context": "client", "text": "Last month the new menu brought in $4,200 of extra **revenue**." },
+      { "context": "pitch", "text": "Our **revenue** is $9,000 a month, and about $5,000 is left after costs." },
+      { "context": "writing", "text": "The table below shows the **revenue** for each month from January to June." }
+    ],
+    "watchOut": "Revenue isn't profit. Profit is what is left after you pay the costs.",
+    "distractors": ["furniture", "luggage", "weather", "homework"]
+  },
+  {
+    "id": "w-budget", "word": "budget", "pos": "noun", "level": 2,
+    "hindi": "ख़र्च की तय रकम",
+    "meaning": "the amount of money that you plan to spend on something",
+    "replaces": ["money", "plan"],
+    "synonyms": [
+      { "word": "spending plan", "nuance": "It shows where the money will go, line by line." },
+      { "word": "allowance", "nuance": "A fixed amount that someone is allowed to spend." },
+      { "word": "spending limit", "nuance": "The most that you will spend." }
+    ],
+    "antonyms": ["unlimited spending"],
+    "collocations": ["a monthly budget", "a tight budget", "stay within budget", "set a budget"],
+    "examples": [
+      { "context": "client", "text": "What **budget** do you have in mind for the first three months of ads?" },
+      { "context": "writing", "text": "We finished the project on time and $300 under **budget**." },
+      { "context": "pitch", "text": "Half of the **budget** goes to product, and a third goes to sales." }
+    ],
+    "watchOut": "In Australia it's fine to ask about budget early. Ask kindly: 'Do you have a budget in mind?'",
+    "distractors": ["rumour", "visitor", "uniform", "password"]
+  },
+  {
+    "id": "w-investment", "word": "investment", "pos": "noun", "level": 3,
+    "hindi": "निवेश",
+    "meaning": "money or time that you put in now to get something better later",
+    "replaces": ["money"],
+    "synonyms": [
+      { "word": "funding", "nuance": "Money that someone gives to a project or a company." },
+      { "word": "outlay", "nuance": "Formal. The money you spend at the start." },
+      { "word": "contribution", "nuance": "Money or effort that you add to something shared." }
+    ],
+    "antonyms": ["withdrawal", "waste"],
+    "collocations": ["a good investment", "return on investment", "a one-off investment", "an investment in training"],
+    "examples": [
+      { "context": "client", "text": "The setup is a one-off **investment** of $1,800, and then it's $90 a month." },
+      { "context": "writing", "text": "Staff training is an **investment** that pays off in fewer mistakes." },
+      { "context": "pitch", "text": "We're looking for an **investment** of $150,000 to grow our sales team." }
+    ],
+    "watchOut": "Don't use 'investment' to hide a price. Say the number clearly in the same sentence.",
+    "distractors": ["accent", "airport", "apology", "inbox"]
+  },
+  {
+    "id": "w-workload", "word": "workload", "pos": "noun", "level": 3,
+    "hindi": "काम का बोझ",
+    "meaning": "the amount of work that a person or a team has to do",
+    "replaces": ["work"],
+    "synonyms": [
+      { "word": "volume of work", "nuance": "A little formal: 'We have a high volume of work in June.'" },
+      { "word": "caseload", "nuance": "The number of people that one care or health worker supports." },
+      { "word": "to-do list", "nuance": "The tasks that you wrote down for a day or a week." }
+    ],
+    "antonyms": ["free time"],
+    "collocations": ["a heavy workload", "reduce the workload", "share the workload", "manage your workload"],
+    "examples": [
+      { "context": "client", "text": "The agent answers the simple questions, which cuts your team's **workload**." },
+      { "context": "writing", "text": "Because of a heavy **workload** this week, I'll send the report on Monday." },
+      { "context": "pitch", "text": "Coordinators told us that their **workload** doubles at the end of the month." }
+    ],
+    "distractors": ["password", "souvenir", "suburb", "recipe"]
+  },
+  {
+    "id": "w-task", "word": "task", "pos": "noun", "level": 1,
+    "hindi": "एक काम",
+    "meaning": "one piece of work that you need to do",
+    "replaces": ["work", "thing"],
+    "synonyms": [
+      { "word": "job", "nuance": "The everyday word. It can also mean your employment." },
+      { "word": "assignment", "nuance": "A piece of work that someone gave you." },
+      { "word": "chore", "nuance": "A boring job that you have to do often." }
+    ],
+    "antonyms": ["break"],
+    "collocations": ["a daily task", "a simple task", "complete a task", "a repetitive task"],
+    "examples": [
+      { "context": "client", "text": "Which **task** does your team repeat most often?" },
+      { "context": "social", "text": "Pick one boring **task** this week and let software do it." },
+      { "context": "writing", "text": "Each **task** has an owner and a date, so nothing is forgotten." }
+    ],
+    "watchOut": "You can count tasks but not work. Say 'three tasks', never 'three works'.",
+    "distractors": ["airport", "salary", "suburb", "visitor"]
+  },
+  {
+    "id": "w-solution", "word": "solution", "pos": "noun", "level": 2,
+    "hindi": "समाधान",
+    "meaning": "an answer that makes a problem go away",
+    "replaces": ["way", "answer"],
+    "synonyms": [
+      { "word": "fix", "nuance": "Casual. Quick, and often small." },
+      { "word": "remedy", "nuance": "Formal. It puts something right again." },
+      { "word": "workaround", "nuance": "It helps for now, but the real problem is still there." }
+    ],
+    "antonyms": ["problem"],
+    "collocations": ["a simple solution", "find a solution", "a long-term solution", "a solution to the problem"],
+    "examples": [
+      { "context": "client", "text": "There's a cheaper **solution**: keep your site and replace only the booking page." },
+      { "context": "writing", "text": "The long-term **solution** is to train two people, not one." },
+      { "context": "pitch", "text": "The problem is missed calls. Our **solution** is an assistant that answers every one." }
+    ],
+    "watchOut": "Say 'a solution to a problem', not 'a solution of a problem'. Then say what it is, in plain words.",
+    "distractors": ["rumour", "visitor", "password", "accent"]
+  },
+  {
+    "id": "w-method", "word": "method", "pos": "noun", "level": 3,
+    "hindi": "तरीका",
+    "meaning": "a planned way of doing something, with clear steps",
+    "replaces": ["way"],
+    "synonyms": [
+      { "word": "technique", "nuance": "A skilful way of doing one thing." },
+      { "word": "procedure", "nuance": "Official steps that everyone must follow." },
+      { "word": "approach", "nuance": "Your general way of dealing with a problem." }
+    ],
+    "antonyms": ["guesswork"],
+    "collocations": ["a simple method", "a payment method", "a reliable method", "a step-by-step method"],
+    "examples": [
+      { "context": "client", "text": "Our **method** has three steps: listen, test and build." },
+      { "context": "social", "text": "My **method** for a clear caption: one problem, one tip, one question." },
+      { "context": "writing", "text": "Please choose a payment **method**: card or bank transfer." }
+    ],
+    "distractors": ["visitor", "rival", "suburb", "birthday"]
+  }
+]

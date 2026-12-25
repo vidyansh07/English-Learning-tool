@@ -1,0 +1,108 @@
+[
+  {
+    "id": "a-word-stress-basics",
+    "title": "One strong beat in every word",
+    "group": "stress",
+    "symbol": "de-VEL-op",
+    "level": 2,
+    "why": "Hindi gives each beat nearly the same weight. English makes one beat louder, longer and higher. With the weight in the wrong place, Australians can miss a word even when every sound is right.",
+    "mouth": [
+      "Find the strong beat and say it louder, longer and a little higher.",
+      "Not sure where it is? Look the word up. Most dictionaries put a small mark before the strong beat: de'velop.",
+      "Make the other beats short and quiet.",
+      "Tap the table once per word, on the strong beat: de-VEL-op, REV-e-nue."
+    ],
+    "words": ["develop", "revenue", "category", "percentage", "automate", "automation", "customer", "engagement", "strategy", "opportunity", "industry", "determine"],
+    "sentences": [
+      "We develop a simple strategy first.",
+      "Revenue grew in every category.",
+      "A small percentage of customers reply.",
+      "Automation gives the team more time.",
+      "This is a real opportunity for local shops.",
+      "What determines the level of engagement?"
+    ],
+    "pairs": []
+  },
+  {
+    "id": "a-noun-verb-stress",
+    "title": "A REcord or to reCORD?",
+    "group": "stress",
+    "symbol": "REcord / reCORD",
+    "level": 3,
+    "why": "Some words change their job when the strong beat moves: a REcord is a thing, to reCORD is an action. Hindi doesn't do this, so it is easy to miss. The wrong beat makes a client stop and think.",
+    "mouth": [
+      "For the thing (noun), hit the first beat: a PREsent, an INcrease.",
+      "For the action (verb), hit the second beat: to preSENT, to inCREASE.",
+      "Make the weak beat quick. In \"to record\" the first part is just \"ruh\".",
+      "Not every word moves. \"Report\", \"reply\" and \"support\" are always strong on the second beat."
+    ],
+    "aussieNote": "In Australia it is a PROject (a thing) and to proJECT (to show or to guess ahead).",
+    "words": ["a record", "to record", "an increase", "to increase", "a present", "to present", "an upgrade", "to upgrade", "a refund", "to refund", "a contract", "to contract"],
+    "sentences": [
+      "Can I record this call for our records?",
+      "Fees will increase in July, but the increase is small.",
+      "Mei presents the numbers and gives each guest a present.",
+      "We can refund the deposit, and the refund takes three days.",
+      "Send me an update once you update the site.",
+      "They import the tiles, so import costs are in the quote."
+    ],
+    "pairs": []
+  },
+  {
+    "id": "a-compound-stress",
+    "title": "Two words, one beat: BOOKing system",
+    "group": "stress",
+    "symbol": "PHONE number",
+    "level": 3,
+    "why": "When two nouns join to name one thing, the first one is usually the strong one: CREDit card, PHONE number. If you hit both words equally, it sounds like two separate things.",
+    "mouth": [
+      "Say the first word strong and a bit higher: BOOKing system.",
+      "Let the second word drop, low and quick.",
+      "An adjective plus a noun works the other way. In \"a new SYStem\", the noun is strong.",
+      "Compare: a GREENhouse is for growing plants. A green HOUSE is painted green."
+    ],
+    "words": ["website", "chatbot", "deadline", "phone number", "booking system", "credit card", "landing page", "business card", "care plan", "sales team", "job site", "data entry"],
+    "sentences": [
+      "The booking system sends a text message.",
+      "Put the phone number on the landing page.",
+      "You can pay by credit card on the website.",
+      "The sales team has a new team leader.",
+      "Every care plan has its own due date.",
+      "The chatbot takes care of the data entry."
+    ],
+    "pairs": []
+  },
+  {
+    "id": "a-teen-or-ty",
+    "title": "Fifteen or fifty?",
+    "group": "stress",
+    "symbol": "-teen and -ty",
+    "level": 2,
+    "why": "A client who hears \"fifty\" when you said \"fifteen\" hears the wrong price. The two words are close in sound, so the strong beat and the last sound are your best tools.",
+    "mouth": [
+      "For -teen, put the weight on the end and hold it: fif-TEEN. Finish with a clear n.",
+      "For -ty, put the weight on the start and keep the end short: FIF-ty.",
+      "Before another word, -teen can lose its weight: FIFteen DOLlars. Then the long \"ee\" and the n are your clues.",
+      "When money is involved, say the digits too: \"fifteen, one five\"."
+    ],
+    "aussieNote": "Many Australians say \"thirty\", \"forty\" and \"eighty\" with a quick, soft d: \"thir-dee\", \"for-dee\", \"ay-dee\".",
+    "words": ["thirteen", "thirty", "fourteen", "forty", "fifteen", "fifty", "sixteen", "sixty", "seventeen", "seventy", "eighteen", "eighty", "nineteen", "ninety"],
+    "sentences": [
+      "The setup takes fifteen days, not fifty.",
+      "That's eighteen dollars a month, one eight.",
+      "We have thirty seats and thirteen are taken.",
+      "Forty per cent of the callers are over sixty.",
+      "The train leaves at two forty from platform fourteen.",
+      "Nineteen people replied within ninety minutes."
+    ],
+    "pairs": [
+      { "a": "thirteen", "b": "thirty" },
+      { "a": "fourteen", "b": "forty" },
+      { "a": "fifteen", "b": "fifty" },
+      { "a": "sixteen", "b": "sixty" },
+      { "a": "seventeen", "b": "seventy" },
+      { "a": "eighteen", "b": "eighty" },
+      { "a": "nineteen", "b": "ninety" }
+    ]
+  }
+]

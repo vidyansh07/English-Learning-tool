@@ -1,0 +1,198 @@
+[
+  {
+    "id": "w-deliver", "word": "deliver", "pos": "verb", "level": 2,
+    "hindi": "पूरा करके देना",
+    "meaning": "to finish something you promised and hand it over",
+    "replaces": ["do", "give"],
+    "synonyms": [
+      { "word": "hand over", "nuance": "Only the moment when you pass the finished work to someone." },
+      { "word": "follow through on", "nuance": "You really do what you promised, even when it is hard." },
+      { "word": "provide", "nuance": "More general. It doesn't say that you finished a promise." }
+    ],
+    "antonyms": ["withhold", "hold back"],
+    "collocations": ["deliver results", "deliver on time", "deliver a project", "deliver a presentation"],
+    "examples": [
+      { "context": "client", "text": "We'll **deliver** the new booking page by Friday, 14 March." },
+      { "context": "writing", "text": "Each month we **deliver** a one-page report that shows what worked and what didn't." },
+      { "context": "pitch", "text": "We don't sell hours. We **deliver** a working tool in four weeks." }
+    ],
+    "watchOut": "Say 'deliver the report to you', not 'deliver you the report'.",
+    "distractors": ["apologise", "compare", "memorise", "disagree"]
+  },
+  {
+    "id": "w-handle", "word": "handle", "pos": "verb", "level": 2,
+    "hindi": "संभालना",
+    "meaning": "to take care of a job, a person or a problem",
+    "replaces": ["do"],
+    "synonyms": [
+      { "word": "manage", "nuance": "You control something over a longer time, not only once." },
+      { "word": "take care of", "nuance": "Warm and casual. Good when a client is worried." },
+      { "word": "deal with", "nuance": "Often used for problems and complaints." },
+      { "word": "look after", "nuance": "Friendly and very Australian. Good for people and accounts." }
+    ],
+    "antonyms": ["ignore", "neglect"],
+    "collocations": ["handle enquiries", "handle a complaint", "handle the setup", "handle payments"],
+    "examples": [
+      { "context": "client", "text": "You run the clinic. We'll **handle** the website, the hosting and the updates." },
+      { "context": "social", "text": "Our chatbot **handles** the simple questions, so your team can focus on people." },
+      { "context": "writing", "text": "Grace will **handle** your account while I'm away next week." }
+    ],
+    "distractors": ["apologise", "celebrate", "whisper", "decorate"]
+  },
+  {
+    "id": "w-finalise", "word": "finalise", "pos": "verb", "level": 3,
+    "hindi": "अंतिम रूप देना",
+    "meaning": "to make the last decisions, so that something is complete",
+    "replaces": ["do", "finish"],
+    "synonyms": [
+      { "word": "wrap up", "nuance": "Casual. Good at the end of a call or a project." },
+      { "word": "settle", "nuance": "You agree on the last open point, such as a price or a date." },
+      { "word": "lock in", "nuance": "Casual and common in Australia. You fix a date or a choice so that it won't change." }
+    ],
+    "antonyms": ["leave open", "start"],
+    "collocations": ["finalise the contract", "finalise the details", "finalise a date", "finalise the design"],
+    "examples": [
+      { "context": "client", "text": "Can we **finalise** the design today, so that the build can start on Monday?" },
+      { "context": "writing", "text": "Once you approve the quote, we'll **finalise** the contract and send it for signing." },
+      { "context": "pitch", "text": "We're **finalising** our first partnership with a group of dental clinics." }
+    ],
+    "distractors": ["borrow", "blame", "multiply", "taste"]
+  },
+  {
+    "id": "w-tackle", "word": "tackle", "pos": "verb", "level": 3,
+    "hindi": "डटकर निपटना",
+    "meaning": "to start dealing with a difficult problem in a serious way",
+    "replaces": ["do", "fix"],
+    "synonyms": [
+      { "word": "address", "nuance": "More formal. Good in emails and reports." },
+      { "word": "take on", "nuance": "You accept a hard job or a challenge." },
+      { "word": "work on", "nuance": "Softer. It doesn't say that you will finish." },
+      { "word": "deal with", "nuance": "Neutral. Good for everyday problems." }
+    ],
+    "antonyms": ["avoid", "ignore"],
+    "collocations": ["tackle a problem", "tackle the backlog", "tackle a big challenge", "tackle one thing at a time"],
+    "examples": [
+      { "context": "client", "text": "Let's **tackle** the slow checkout first, because that's where you lose most buyers." },
+      { "context": "social", "text": "Three admin jobs that every gym owner can **tackle** before lunch." },
+      { "context": "pitch", "text": "We want to **tackle** missed calls, a costly problem for small clinics." }
+    ],
+    "watchOut": "Don't add 'with'. Say 'tackle the problem', not 'tackle with the problem'.",
+    "distractors": ["admire", "celebrate", "photograph", "permit"]
+  },
+  {
+    "id": "w-conduct", "word": "conduct", "pos": "verb", "level": 4,
+    "hindi": "संचालित करना",
+    "meaning": "to do a planned activity, such as a survey or an interview",
+    "replaces": ["do"],
+    "synonyms": [
+      { "word": "carry out", "nuance": "The same meaning, but less formal." },
+      { "word": "run", "nuance": "The everyday choice for tests, ads and workshops." },
+      { "word": "hold", "nuance": "Used for meetings, interviews and events." }
+    ],
+    "antonyms": ["cancel", "call off"],
+    "collocations": ["conduct a survey", "conduct an interview", "conduct an audit", "conduct research"],
+    "examples": [
+      { "context": "writing", "text": "We **conducted** a short survey of 40 gym members before we changed the app." },
+      { "context": "client", "text": "Before we send a quote, we'd like to **conduct** a quick audit of your ad account." },
+      { "context": "pitch", "text": "We **conducted** 25 interviews with NDIS providers before we wrote any code." }
+    ],
+    "watchOut": "It is formal. On a casual call, 'do a survey' or 'run a survey' sounds more natural.",
+    "distractors": ["arrive", "convince", "wear", "borrow"]
+  },
+  {
+    "id": "w-create", "word": "create", "pos": "verb", "level": 1,
+    "hindi": "नया बनाना",
+    "meaning": "to make something new that did not exist before",
+    "replaces": ["make"],
+    "synonyms": [
+      { "word": "develop", "nuance": "You build it step by step and improve it over time." },
+      { "word": "design", "nuance": "You plan how it will look or work." },
+      { "word": "put together", "nuance": "Casual. Good for quotes, plans and lists." }
+    ],
+    "antonyms": ["destroy", "delete"],
+    "collocations": ["create content", "create a campaign", "create an account", "create jobs"],
+    "examples": [
+      { "context": "social", "text": "We **create** short videos that explain one idea in 30 seconds." },
+      { "context": "client", "text": "I'll **create** a simple plan for your first month of posts." },
+      { "context": "writing", "text": "You can **create** an account in two minutes, and you don't need a card." }
+    ],
+    "distractors": ["attend", "forgive", "apologise", "interrupt"]
+  },
+  {
+    "id": "w-produce", "word": "produce", "pos": "verb", "level": 3,
+    "hindi": "तैयार करना",
+    "meaning": "to make or cause a finished result, such as a video, a report or sales",
+    "replaces": ["make"],
+    "synonyms": [
+      { "word": "create", "nuance": "You make something new. The idea is the main point." },
+      { "word": "generate", "nuance": "Used for numbers, leads, money and AI text." },
+      { "word": "turn out", "nuance": "Informal. You make a lot of something, quickly." }
+    ],
+    "antonyms": ["consume"],
+    "collocations": ["produce results", "produce a video", "produce a report", "produce content"],
+    "examples": [
+      { "context": "client", "text": "One filming day **produces** enough clips for a month of posts." },
+      { "context": "writing", "text": "The system **produces** a weekly report that lists every missed shift." },
+      { "context": "social", "text": "This small change **produced** 18 extra enquiries for one café in March." }
+    ],
+    "distractors": ["interrupt", "admire", "persuade", "owe"]
+  },
+  {
+    "id": "w-generate", "word": "generate", "pos": "verb", "level": 3,
+    "hindi": "पैदा करना",
+    "meaning": "to make something come in or appear, such as leads, sales or text",
+    "replaces": ["make", "get"],
+    "synonyms": [
+      { "word": "bring in", "nuance": "Casual. Very natural for customers, sales and money." },
+      { "word": "drive", "nuance": "A marketing word. You push more traffic or sales." },
+      { "word": "produce", "nuance": "A general word for making a result." }
+    ],
+    "antonyms": ["lose"],
+    "collocations": ["generate leads", "generate revenue", "generate interest", "generate a report"],
+    "examples": [
+      { "context": "client", "text": "The campaign **generated** 62 leads in four weeks, at about $18 each." },
+      { "context": "pitch", "text": "We **generate** most of our revenue from monthly plans, not from one-off projects." },
+      { "context": "writing", "text": "The AI agent can **generate** a draft reply, but a person always approves it." }
+    ],
+    "distractors": ["obey", "attend", "forgive", "park"]
+  },
+  {
+    "id": "w-craft", "word": "craft", "pos": "verb", "level": 4,
+    "hindi": "ध्यान से बनाना",
+    "meaning": "to make something with skill and care, especially words",
+    "replaces": ["make", "write"],
+    "synonyms": [
+      { "word": "shape", "nuance": "You form an idea or a message step by step." },
+      { "word": "compose", "nuance": "Formal. Used for letters, emails and music." },
+      { "word": "draft", "nuance": "You write a first version that will change later." }
+    ],
+    "antonyms": ["throw together", "rush"],
+    "collocations": ["craft a message", "craft an offer", "craft a caption", "craft a pitch"],
+    "examples": [
+      { "context": "social", "text": "Spend ten minutes **crafting** the first line. That's the line people judge." },
+      { "context": "client", "text": "We'll **craft** an offer that fits a small café, not a big chain." },
+      { "context": "writing", "text": "I've **crafted** two versions of the email, so that you can compare the tone." }
+    ],
+    "watchOut": "Use it for words, offers and designs. 'Craft an invoice' or 'craft a server' sounds strange.",
+    "distractors": ["attend", "recruit", "repay", "escape"]
+  },
+  {
+    "id": "w-prepare", "word": "prepare", "pos": "verb", "level": 2,
+    "hindi": "पहले से तैयार करना",
+    "meaning": "to get something or someone ready before the time comes",
+    "replaces": ["make", "do"],
+    "synonyms": [
+      { "word": "get ready", "nuance": "Casual and friendly. Good in speech." },
+      { "word": "put together", "nuance": "You collect the parts into one thing, such as a quote." },
+      { "word": "set up", "nuance": "You arrange equipment, software or a meeting." }
+    ],
+    "antonyms": ["improvise"],
+    "collocations": ["prepare a quote", "prepare a report", "prepare for a meeting", "prepare the slides"],
+    "examples": [
+      { "context": "client", "text": "I'll **prepare** a quote tonight and email it to you tomorrow morning." },
+      { "context": "writing", "text": "We have **prepared** a short summary for you to read before Thursday's call." },
+      { "context": "pitch", "text": "To **prepare** for this launch, we tested the app with twelve support workers." }
+    ],
+    "distractors": ["persuade", "obey", "refund", "arrive"]
+  }
+]

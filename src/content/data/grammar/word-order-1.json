@@ -1,0 +1,142 @@
+[
+  {
+    "id": "g-order-adverbs",
+    "group": "word-order",
+    "title": "Where do always, also and really go?",
+    "level": 2,
+    "rule": "Put always, usually, often, never and also before the main verb (we always test), but after am/is/are (she is always early). Keep the verb next to the thing it is about: 'I like it very much.'",
+    "hindiSpeakers": "In Hindi the verb comes last, so 'हमेशा' and 'बहुत' can move around in front of it. In English, a sentence like 'I like very much your idea' pulls the verb away from its partner.",
+    "memoryTrick": "Am, is and are go first: is always. Other verbs wait: always works. And 'like' holds hands with the thing you like.",
+    "right": [
+      "We always reply within one business day.",
+      "The chatbot is never offline for long.",
+      "I really like your idea.",
+      "You can also book by phone.",
+      "She speaks English very well."
+    ],
+    "wrongRight": [
+      { "wrong": "We send always a summary.", "right": "We always send a summary." },
+      { "wrong": "I like very much this design.", "right": "I like this design very much." },
+      { "wrong": "She speaks very well English.", "right": "She speaks English very well." },
+      { "wrong": "They check rarely their messages.", "right": "They rarely check their messages." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "We ___ a short report on Fridays.", "options": ["send always", "always send", "are always send"], "answer": "always send", "why": "Always goes before the main verb: always send.", "level": 2 },
+      { "kind": "fix", "wrong": "I like very much your new brand colours.", "right": "I like your new brand colours very much.", "badPart": "very much your new brand colours", "goodPart": "your new brand colours very much", "why": "Keep like and the thing you like together. 'Very much' goes to the end.", "level": 2 },
+      { "kind": "order", "sentence": "Our receptionist is never late.", "why": "Never goes after is.", "level": 1 },
+      { "kind": "gap", "text": "The café ___ busy before nine.", "options": ["usually", "is usual", "is usually"], "answer": "is usually", "why": "Usually goes after is, and you can't leave out is.", "level": 2 },
+      { "kind": "fix", "wrong": "He explains very clearly the numbers.", "right": "He explains the numbers very clearly.", "badPart": "very clearly the numbers", "goodPart": "the numbers very clearly", "why": "First say what he explains, then say how.", "level": 2 },
+      { "kind": "gap", "text": "You can ___ your visit by text.", "options": ["also change", "change also", "also changing"], "answer": "also change", "why": "Also goes before the main verb: can also change.", "level": 2 },
+      { "kind": "order", "sentence": "We have never raised our prices.", "why": "Never goes between have and the main verb.", "level": 2 },
+      { "kind": "fix", "wrong": "Sione forgets often to attach the file.", "right": "Sione often forgets to attach the file.", "badPart": "forgets often", "goodPart": "often forgets", "why": "Often goes before the main verb: often forgets.", "level": 2 },
+      { "kind": "gap", "text": "I ___ agree with your point about price.", "options": ["complete", "am completely", "completely"], "answer": "completely", "why": "To make agree stronger, use the -ly word before it: completely agree.", "level": 3 },
+      { "kind": "fix", "wrong": "We offer also a weekend service.", "right": "We also offer a weekend service.", "badPart": "offer also", "goodPart": "also offer", "why": "Also goes before offer, so the verb stays next to 'a weekend service'.", "level": 2 },
+      { "kind": "gap", "text": "Mei ___ the new system in one morning.", "options": ["learned quickly", "quickly learned", "quick learned"], "answer": "quickly learned", "why": "Don't put quickly between learned and 'the new system'. Put it before the verb.", "level": 3 },
+      { "kind": "order", "sentence": "Tom always answers his phone.", "why": "Always goes before answers.", "level": 1 }
+    ]
+  },
+  {
+    "id": "g-order-indirect-questions",
+    "group": "word-order",
+    "title": "Can you tell me what the price is?",
+    "level": 3,
+    "rule": "After 'Can you tell me', 'Do you know' or 'I'd like to know', go back to normal order: first the thing, then the verb. 'Can you tell me what the price is?' Don't add do, does or did.",
+    "hindiSpeakers": "In Hindi the question part doesn't change inside a longer sentence: 'बताइए कि कीमत क्या है'. So the direct question gets copied too: 'Tell me what is the price'. English changes the order back.",
+    "memoryTrick": "One question at a time. 'Can you tell me' has already asked, so the rest is a normal sentence: the price is, it works, they open.",
+    "right": [
+      "Can you tell me where the office is?",
+      "Do you know how much it costs?",
+      "I'd like to know when you want to launch.",
+      "Could you check if the payment went through?",
+      "Nobody knows why the ad stopped."
+    ],
+    "wrongRight": [
+      { "wrong": "Can you tell me what is the price?", "right": "Can you tell me what the price is?" },
+      { "wrong": "Do you know where is the clinic?", "right": "Do you know where the clinic is?" },
+      { "wrong": "I want to know what do you need.", "right": "I want to know what you need." },
+      { "wrong": "Can you explain how does it work?", "right": "Can you explain how it works?" }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "Can you tell me where ___?", "options": ["is the entrance", "the entrance is", "does the entrance"], "answer": "the entrance is", "why": "After 'Can you tell me', put the thing first and is last.", "level": 2 },
+      { "kind": "fix", "wrong": "Do you know when is the next workshop?", "right": "Do you know when the next workshop is?", "badPart": "is the next workshop", "goodPart": "the next workshop is", "why": "'Do you know' is the question. After it, use normal order: the next workshop is.", "level": 2 },
+      { "kind": "gap", "text": "I'd like to understand how ___ your leads today.", "options": ["you track", "do you track", "are you track"], "answer": "you track", "why": "This is not a direct question, so there is no do: how you track.", "level": 3 },
+      { "kind": "order", "sentence": "Could you tell me how much it costs?", "why": "After 'Could you tell me', use it costs, not does it cost.", "level": 2 },
+      { "kind": "fix", "wrong": "Could you explain how does the refund work?", "right": "Could you explain how the refund works?", "badPart": "does the refund work", "goodPart": "the refund works", "why": "Take out does. The -s then goes back to the verb: works.", "level": 3 },
+      { "kind": "gap", "text": "I'm not sure why ___ twice.", "options": ["was the customer charged", "did the customer charged", "the customer was charged"], "answer": "the customer was charged", "why": "After 'I'm not sure why', use normal order: the customer was charged.", "level": 3 },
+      { "kind": "gap", "text": "Do you remember what ___ in the first meeting?", "options": ["did we decide", "we decided", "we did decided"], "answer": "we decided", "why": "No did after 'Do you remember what'. The past goes into the verb: decided.", "level": 3 },
+      { "kind": "fix", "wrong": "I don't know where did the client get that number.", "right": "I don't know where the client got that number.", "badPart": "did the client get", "goodPart": "the client got", "why": "Take out did and put the past back in the verb: got.", "level": 4 },
+      { "kind": "order", "sentence": "Do you know who signed the contract?", "why": "Who is the person doing the action, so the verb comes straight after it.", "level": 2 },
+      { "kind": "gap", "text": "I'm not sure ___ the backup ran last night.", "options": ["did", "if", "is"], "answer": "if", "why": "For a yes/no question inside a sentence, use if and then normal order.", "level": 3 },
+      { "kind": "fix", "wrong": "Please ask the owner what time do they open on Sunday.", "right": "Please ask the owner what time they open on Sunday.", "badPart": "do they open", "goodPart": "they open", "why": "'Please ask' starts a normal sentence, so there is no do.", "level": 3 }
+    ]
+  },
+  {
+    "id": "g-order-adjectives",
+    "group": "word-order",
+    "title": "A lovely big blue button, not a blue big button",
+    "level": 3,
+    "rule": "When you use two or three describing words, keep this order: opinion, size, age, colour, where it's from, what it's made of, then the thing: 'a lovely small old wooden table'.",
+    "hindiSpeakers": "In Hindi, 'नीला बड़ा बटन' and 'बड़ा नीला बटन' are both fine. English has one natural order, so 'a blue big button' sounds strange even though every word is correct.",
+    "memoryTrick": "Feelings before facts. Say what you think first (lovely), then what anyone can see: big, then new, then blue, then wooden.",
+    "right": [
+      "We designed a simple new booking page.",
+      "She wants a big red button at the top.",
+      "They run a lovely old Italian café.",
+      "I have a very important meeting today."
+    ],
+    "wrongRight": [
+      { "wrong": "Add a blue big button here.", "right": "Add a big blue button here." },
+      { "wrong": "It's an old lovely building.", "right": "It's a lovely old building." },
+      { "wrong": "We need a wooden small sign.", "right": "We need a small wooden sign." },
+      { "wrong": "I have a meeting very important today.", "right": "I have a very important meeting today." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "Add a ___ button under the headline.", "options": ["green big", "big green"], "answer": "big green", "why": "Size comes before colour.", "level": 1 },
+      { "kind": "fix", "wrong": "Nikos runs a Greek small restaurant in Geelong.", "right": "Nikos runs a small Greek restaurant in Geelong.", "badPart": "Greek small", "goodPart": "small Greek", "why": "Size comes first. Where it's from goes close to the thing.", "level": 2 },
+      { "kind": "gap", "text": "Their office is in ___ near the station.", "options": ["a lovely old building", "an old lovely building", "a building lovely old"], "answer": "a lovely old building", "why": "Opinion (lovely) comes before age (old), and both come before the thing.", "level": 3 },
+      { "kind": "order", "sentence": "She bought a small red van.", "why": "Size before colour: small red.", "level": 1 },
+      { "kind": "fix", "wrong": "Please use the blue dark background for the banner.", "right": "Please use the dark blue background for the banner.", "badPart": "blue dark", "goodPart": "dark blue", "why": "Light and dark go before the colour: dark blue, light green.", "level": 2 },
+      { "kind": "gap", "text": "The shop sells ___ bags made in Tasmania.", "options": ["leather beautiful", "beautiful leather", "beautifully leather"], "answer": "beautiful leather", "why": "Opinion comes first, and what it's made of goes last: beautiful leather.", "level": 2 },
+      { "kind": "fix", "wrong": "We had a meeting very productive with the investors.", "right": "We had a very productive meeting with the investors.", "badPart": "meeting very productive", "goodPart": "very productive meeting", "why": "Describing words go before the thing, not after it.", "level": 2 },
+      { "kind": "gap", "text": "Tom drives the ___ truck with our logo on it.", "options": ["old white", "white old"], "answer": "old white", "why": "Age comes before colour: old white.", "level": 3 },
+      { "kind": "order", "sentence": "They sell beautiful handmade soap.", "why": "What you think (beautiful) comes before the fact (handmade).", "level": 2 },
+      { "kind": "fix", "wrong": "We replaced the plastic ugly sign with a digital one.", "right": "We replaced the ugly plastic sign with a digital one.", "badPart": "plastic ugly", "goodPart": "ugly plastic", "why": "Opinion first (ugly), then what it's made of (plastic).", "level": 3 },
+      { "kind": "gap", "text": "I'd like ___ photos for the homepage.", "options": ["big three", "three bigs", "three big"], "answer": "three big", "why": "Numbers come before all describing words, and big never takes -s.", "level": 1 }
+    ]
+  },
+  {
+    "id": "g-order-too-very-enough",
+    "group": "word-order",
+    "title": "Very, too and enough",
+    "level": 2,
+    "rule": "Very = a lot. Too = more than is good, so there's a problem. Enough goes after a describing word (fast enough) but before a thing (enough time).",
+    "hindiSpeakers": "Hindi uses 'बहुत' for both very and too, so 'too happy' feels like 'extra happy'. Australians may think there is a problem. Also, 'काफ़ी' goes before the word, but enough goes after it: big enough.",
+    "memoryTrick": "Too means trouble. Very just turns up the volume. Enough follows a describing word like a tail: fast enough.",
+    "right": [
+      "Your team was very helpful.",
+      "This form is too long, so people leave.",
+      "The page isn't fast enough on mobile.",
+      "We have enough budget for a small test."
+    ],
+    "wrongRight": [
+      { "wrong": "I am too happy with the result.", "right": "I am very happy with the result." },
+      { "wrong": "The text is not enough big.", "right": "The text is not big enough." },
+      { "wrong": "It's too much expensive.", "right": "It's too expensive." },
+      { "wrong": "We don't have enough of time.", "right": "We don't have enough time." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "The ad was ___ long, so most people skipped it.", "options": ["enough", "too", "too much"], "answer": "too", "why": "The length caused a problem, so use too. 'Too much' goes before a thing: too much text.", "level": 1 },
+      { "kind": "fix", "wrong": "The logo is not enough big on a phone screen.", "right": "The logo is not big enough on a phone screen.", "badPart": "enough big", "goodPart": "big enough", "why": "Enough goes after a describing word: big enough.", "level": 2 },
+      { "kind": "gap", "text": "Thanks, Grace. Your notes were ___ helpful, and I used all of them.", "options": ["too", "enough", "very"], "answer": "very", "why": "This is praise with no problem, so use very.", "level": 2 },
+      { "kind": "gap", "text": "We don't have ___ to test five ads.", "options": ["enough budget", "enough of budget", "budget too"], "answer": "enough budget", "why": "Before a thing, just say enough: enough budget, enough time. No 'of'.", "level": 2 },
+      { "kind": "fix", "wrong": "This software is too much complicated for our volunteers.", "right": "This software is too complicated for our volunteers.", "badPart": "much", "goodPart": "", "why": "Before a describing word, use too alone: too complicated.", "level": 2 },
+      { "kind": "order", "sentence": "The page isn't loading fast enough.", "why": "Enough comes after fast.", "level": 2 },
+      { "kind": "gap", "text": "The banner goes to print in ten minutes. It's ___ late to change the design.", "options": ["enough", "too", "too much"], "answer": "too", "why": "Too late to change = you can't change it now.", "level": 2 },
+      { "kind": "fix", "wrong": "I'm too happy with how the launch went, so thank you!", "right": "I'm very happy with how the launch went, so thank you!", "badPart": "too", "goodPart": "very", "why": "Too tells people there is a problem. For good news, say very happy or really happy.", "level": 2 },
+      { "kind": "gap", "text": "The signal here isn't ___ for a video call.", "options": ["enough strong", "enough strongly", "strong enough"], "answer": "strong enough", "why": "Describing word first, then enough.", "level": 2 },
+      { "kind": "gap", "text": "There were ___ questions on the form, so people gave up.", "options": ["too many", "too much", "too"], "answer": "too many", "why": "You can count questions, so use too many. Use too much for things you can't count.", "level": 2 },
+      { "kind": "order", "sentence": "We don't have enough parking spaces.", "why": "Enough goes before a thing: enough parking spaces.", "level": 1 },
+      { "kind": "fix", "wrong": "There is too many text on this slide.", "right": "There is too much text on this slide.", "badPart": "many", "goodPart": "much", "why": "Text can't be counted here, so use too much.", "level": 3 }
+    ]
+  }
+]

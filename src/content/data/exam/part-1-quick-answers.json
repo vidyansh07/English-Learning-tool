@@ -1,0 +1,156 @@
+[
+  {
+    "id": "x-1-what-do-you-do",
+    "part": 1,
+    "prompt": "You're at a business lunch. The person beside you asks, 'So, what do you do?' Say who you help, what you do for them, and one real example.",
+    "prepSeconds": 8,
+    "talkSeconds": 30,
+    "level": 2,
+    "keyPoints": [
+      { "label": "Say who you help", "cues": ["small businesses", "small clinics", "tradies", "cafés", "we help", "i help", "i work with", "business owners", "providers"] },
+      { "label": "Say what you do for them", "cues": ["we build", "i build", "answer", "phone assistant", "websites", "run ads", "bookings", "enquiries", "automate"] },
+      { "label": "Give one example", "cues": ["for example", "last month", "one client", "a dentist", "a client", "for instance", "recently", "one of our"] }
+    ],
+    "modelAnswer": "I run a small company called Brightdesk. We help small businesses answer their customers faster. For example, last month we built a phone assistant for a dentist. When nobody can pick up, it answers, takes the details and books a time. The front desk used to miss about ten calls a day. Now they miss one or two. What about you? What keeps you busy?"
+  },
+  {
+    "id": "x-1-why-choose-you",
+    "part": 1,
+    "prompt": "A client asks, 'Why should I choose you and not a bigger agency?' Give an honest answer with two reasons. Don't say anything bad about big agencies.",
+    "prepSeconds": 10,
+    "talkSeconds": 30,
+    "level": 3,
+    "keyPoints": [
+      { "label": "Be fair to bigger agencies", "cues": ["a bigger agency", "big agencies", "great choice", "might be better", "bigger team", "do great work", "right choice"] },
+      { "label": "Give two clear reasons", "cues": ["two things", "two reasons", "first", "second", "you'll talk to me", "same person", "direct", "small team"] },
+      { "label": "Suggest an easy next step", "cues": ["start with", "small project", "try us", "ring one of", "one of our clients", "trial", "speak to one of"] }
+    ],
+    "modelAnswer": "A bigger agency might be a great choice if you need ten people at once. With us, you get two things. First, you'll talk to me, the person who does the work, so nothing gets lost on the way. Second, we only take six clients at a time, so you'll never wait a week for an answer. If you're not sure, ring one of our clients and ask what we're like."
+  },
+  {
+    "id": "x-1-ai-agent-plain",
+    "part": 1,
+    "prompt": "A café owner says, 'Everybody talks about AI agents. What is that, in normal words?' Explain it without any technical words, and use her café as an example.",
+    "prepSeconds": 10,
+    "talkSeconds": 30,
+    "level": 2,
+    "keyPoints": [
+      { "label": "Compare it with something simple", "cues": ["like a helper", "helper", "assistant", "a new staff member", "think of", "imagine", "it's like"] },
+      { "label": "Use the café", "cues": ["catering", "orders", "coffee", "your menu", "the menu", "table", "café", "lunch"] },
+      { "label": "Say the person stays in charge", "cues": ["you check", "you decide", "the boss", "you say yes", "ask you", "in charge", "you still", "approve"] }
+    ],
+    "modelAnswer": "Think of a helper who works on the computer, not behind the counter. You give it one job. Say somebody emails about catering at midnight. The helper sends your menu, asks how many people are coming, and puts it all in one neat message for you. In the morning, you read it with your first coffee and say yes or no. So it does the typing, and you're still the boss."
+  },
+  {
+    "id": "x-1-thirty-second-call",
+    "part": 1,
+    "prompt": "You ring Bec, a real estate agent. She says, 'I've got thirty seconds.' Say who you are, why you're calling, and one small thing you want from her.",
+    "prepSeconds": 8,
+    "talkSeconds": 20,
+    "level": 3,
+    "keyPoints": [
+      { "label": "Say who you are", "cues": ["my name is", "i'm", "this is", "calling from", "from"] },
+      { "label": "Say why you're calling", "cues": ["your website", "your ads", "i noticed", "the form", "broken", "i saw", "because", "about your"] },
+      { "label": "Ask for one small thing", "cues": ["can i send", "could i send", "can i email", "ten minutes", "one screenshot", "would you", "is that okay", "who should i"] }
+    ],
+    "modelAnswer": "Hi Bec, it's Sam from Brightdesk. I'll be quick. I tried the appraisal form on your website this morning, and it's broken on phones. You may be losing enquiries. Can I send you one screenshot, so your team can fix it today?"
+  },
+  {
+    "id": "x-1-how-long-website",
+    "part": 1,
+    "prompt": "A client asks, 'How long does a new website take?' Give a time, the main steps, and the one thing that usually slows it down.",
+    "prepSeconds": 10,
+    "talkSeconds": 30,
+    "level": 2,
+    "keyPoints": [
+      { "label": "Give a time", "cues": ["six weeks", "weeks", "a month", "two months", "about six", "around", "days"] },
+      { "label": "Name the main steps", "cues": ["plan", "design", "build", "test", "first", "pages"] },
+      { "label": "Say what slows it down", "cues": ["photos", "the words", "waiting", "slow", "late", "text", "feedback", "take longer"] }
+    ],
+    "modelAnswer": "For a site like yours, about six weeks. We spend the first week on a plan, the next two on the design, and then two weeks building it. The last week is for testing on real phones. To be honest, the building isn't what slows things down. It's usually the photos and the words. If you can send me those by the end of week two, we'll be fine."
+  },
+  {
+    "id": "x-1-i-dont-know",
+    "part": 1,
+    "prompt": "A client asks, 'Will your chatbot work with our old booking software? It's from 2011.' You don't know. Say so, say how you'll find out, and give a day.",
+    "prepSeconds": 8,
+    "talkSeconds": 25,
+    "level": 2,
+    "keyPoints": [
+      { "label": "Say you don't know", "cues": ["i don't know", "i'm not sure", "not sure yet", "i can't say", "i haven't", "don't want to guess", "unsure"] },
+      { "label": "Say how you'll find out", "cues": ["i'll check", "i'll ask", "i'll test", "find out", "the name", "send me", "look at it", "call them", "check", "test"] },
+      { "label": "Give a day", "cues": ["thursday", "tomorrow", "friday", "monday", "this week", "by the end of", "wednesday", "tuesday"] }
+    ],
+    "modelAnswer": "Good question. I don't know yet, and I don't want to guess. Some older systems can share their bookings with other tools, and some can't. Could you send me the exact name of the software? I'll test it tomorrow and tell you on Thursday, yes or no. If it's a no, I'll show you what else we could do."
+  },
+  {
+    "id": "x-1-last-month",
+    "part": 1,
+    "prompt": "At a meet-up, somebody asks, 'What have you been working on lately?' Talk about one thing: what it was, what happened, and what's next.",
+    "prepSeconds": 8,
+    "talkSeconds": 30,
+    "level": 2,
+    "keyPoints": [
+      { "label": "Name one thing", "cues": ["i've been", "we've been", "working on", "last month", "a new", "a project", "we built", "we finished"] },
+      { "label": "Say what happened", "cues": ["it went", "it worked", "the result", "we learned", "in the end", "surprised", "it saved", "turned out"] },
+      { "label": "Say what's next", "cues": ["next", "now we're", "this month", "we're going to", "soon", "the next step", "we want to"] }
+    ],
+    "modelAnswer": "I've been working on a roster tool for a care provider. When somebody calls in sick, it finds three support workers who are free and who know the participant. We tested it for two weeks, and it turned out that the hard part wasn't the software. Half the staff profiles were out of date! So next, we're helping them fix those. It's not very glamorous, but it matters."
+  },
+  {
+    "id": "x-1-leave-a-voicemail",
+    "part": 1,
+    "prompt": "Priya runs a dental clinic. She asked you about ads yesterday. You ring her and get her voicemail. Leave a clear message: who, why, and when you'll try again.",
+    "prepSeconds": 10,
+    "talkSeconds": 25,
+    "level": 2,
+    "keyPoints": [
+      { "label": "Say your name and why you called", "cues": ["my name is", "this is", "you asked", "your message", "about the ads", "about ads", "your question", "name's"] },
+      { "label": "Give one useful detail", "cues": ["i had a look", "i looked at", "two ideas", "one idea", "i can show", "i found", "i noticed"] },
+      { "label": "Say when you'll call again", "cues": ["i'll try again", "i'll call", "tomorrow", "at ten", "call me back", "my number", "text me", "i'll ring"] }
+    ],
+    "modelAnswer": "Hi Priya, it's Sam from Brightdesk. You asked about ads for your clinic yesterday. I had a look at your page last night, and I've got two ideas. One of them won't cost you anything. I'll ring again tomorrow at ten. If another time is better, just send me a text on this number. Talk soon. Bye."
+  },
+  {
+    "id": "x-1-instagram-or-linkedin",
+    "part": 1,
+    "prompt": "A gym owner asks, 'Should I spend my time on Instagram or on LinkedIn?' Choose one, give a reason, and say when you'd change your mind.",
+    "prepSeconds": 8,
+    "talkSeconds": 25,
+    "level": 3,
+    "keyPoints": [
+      { "label": "Choose one clearly", "cues": ["instagram", "linkedin", "i'd choose", "i'd go with", "i'd start with", "definitely"] },
+      { "label": "Give a reason", "cues": ["because", "your members", "locals", "people nearby", "they can see", "the reason", "that's where", "that's how"] },
+      { "label": "Say when you'd change your mind", "cues": ["unless", "if you", "but if", "it changes", "one exception", "companies", "office"] }
+    ],
+    "modelAnswer": "Instagram, easily. People join a gym because they can picture themselves in it, and Instagram is good at pictures. Show real members, short clips and the friendly face at the front desk. I'd only change my mind if you started selling to companies, like lunchtime classes for offices. Then I'd spend two hours a week on LinkedIn as well."
+  },
+  {
+    "id": "x-1-common-marketing-mistake",
+    "part": 1,
+    "prompt": "In a short video interview, you're asked, 'What's one marketing mistake that small businesses make?' Name one, say why it hurts, and give a simple fix.",
+    "prepSeconds": 10,
+    "talkSeconds": 30,
+    "level": 3,
+    "keyPoints": [
+      { "label": "Name one mistake", "cues": ["the mistake", "mistake", "they talk about", "about themselves", "they forget", "they don't", "too many", "they try"] },
+      { "label": "Say why it hurts", "cues": ["people don't care", "customers leave", "nobody", "so people", "lose", "they stop", "it costs", "they scroll"] },
+      { "label": "Give a simple fix", "cues": ["instead", "try this", "start with", "simple fix", "ask your", "change", "write down", "first line"] }
+    ],
+    "modelAnswer": "They talk about themselves. You open the website and read, 'We are passionate, we are experienced, we are number one.' But customers come with a problem, and they can't find it on the page, so they leave. Here's a simple fix. Ask your last five customers why they rang you. Then use their exact words in your first line. It costs nothing, and it sounds like a real person."
+  },
+  {
+    "id": "x-1-ai-in-care",
+    "part": 1,
+    "prompt": "The manager of a care provider asks, 'Is it okay to use AI in our work with participants?' Give a careful, helpful answer. Say one good use, and one thing you'd leave to people.",
+    "prepSeconds": 10,
+    "talkSeconds": 30,
+    "level": 4,
+    "keyPoints": [
+      { "label": "Name a good use", "cues": ["paperwork", "notes", "rosters", "roster", "typing", "forms", "reminders", "admin", "drafts"] },
+      { "label": "Say what you'd leave to people", "cues": ["decisions", "people", "a person", "support worker", "never", "not for", "conversation", "about someone's care"] },
+      { "label": "Mention permission or privacy", "cues": ["privacy", "permission", "consent", "tell participants", "ask them", "private information", "say no", "be open"] }
+    ],
+    "modelAnswer": "It can be, if you're careful about where you use it. I like it for paperwork, for example turning a support worker's voice note into a draft that they check. I wouldn't use it for decisions about someone's support. Those belong to the participant and the people who know them. And be open about it. Tell participants what you use, check your privacy rules, and make it easy to say no."
+  }
+]

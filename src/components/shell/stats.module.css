@@ -1,0 +1,13 @@
+/* A number and the word that says what it counts. */
+.stat { display: grid; justify-items: start; line-height: 1.05; }
+.stat small { font-family: var(--body); font-weight: 600; font-size: 0.78rem; line-height: 1; color: var(--ink-2); }
+.wideOnly { display: none; }
+/* On a laptop the page is a grid: all bars share the one cell above the page. */
+.bars { display: contents; }
+.unsaved { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 16px; margin: 0 16px 8px; padding: 10px 14px; border-radius: 14px; background: var(--bottlebrush-tint); color: var(--bottlebrush-deep); line-height: 1.35; }
+.unsaved[data-first] { margin-top: calc(env(safe-area-inset-top) + 8px); }
+.unsaved p { flex: 1 1 220px; max-width: 60ch; font-weight: 600; }
+@media (min-width: 960px) {
+  .wideOnly { display: flex; }
+  .bars { grid-column: 2; display: block; }
+}

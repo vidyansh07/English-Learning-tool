@@ -1,0 +1,145 @@
+[
+  {
+    "id": "w-significantly", "word": "significantly", "pos": "adverb", "level": 3,
+    "hindi": "काफ़ी ज़्यादा",
+    "meaning": "by a large and important amount",
+    "replaces": ["a lot", "much"],
+    "synonyms": [
+      { "word": "substantially", "nuance": "Formal. Good for amounts and money in reports." },
+      { "word": "markedly", "nuance": "Formal. The change is clear and easy to see." },
+      { "word": "greatly", "nuance": "Good with thanks and feelings: 'We greatly appreciate it.'" }
+    ],
+    "antonyms": ["slightly", "marginally"],
+    "ladder": ["slightly", "noticeably", "significantly"],
+    "collocations": ["significantly faster", "significantly reduce costs", "improve significantly", "significantly more"],
+    "examples": [
+      { "context": "client", "text": "The new checkout is **significantly** faster on older phones." },
+      { "context": "writing", "text": "Enquiries rose **significantly** after we moved the phone number to the top." },
+      { "context": "pitch", "text": "Our support costs are **significantly** lower than they were a year ago." }
+    ],
+    "watchOut": "If you have a number, use it. '22% lower' is stronger than 'significantly lower'.",
+    "distractors": ["politely", "verbally", "manually", "indoors"]
+  },
+  {
+    "id": "w-considerably", "word": "considerably", "pos": "adverb", "level": 4,
+    "hindi": "काफ़ी हद तक",
+    "meaning": "much, or a lot, in a way that matters",
+    "replaces": ["a lot", "much"],
+    "synonyms": [
+      { "word": "significantly", "nuance": "The change is large, and it is also important." },
+      { "word": "far", "nuance": "Short and natural before comparisons: 'far cheaper'." },
+      { "word": "a great deal", "nuance": "Warm and a little formal: 'It helped us a great deal.'" }
+    ],
+    "antonyms": ["slightly", "marginally"],
+    "ladder": ["slightly", "considerably", "enormously"],
+    "collocations": ["considerably cheaper", "vary considerably", "considerably longer", "considerably easier"],
+    "examples": [
+      { "context": "client", "text": "A template is **considerably** cheaper than a custom design." },
+      { "context": "writing", "text": "Prices vary **considerably**, so we compared three suppliers." },
+      { "context": "pitch", "text": "It is **considerably** easier to keep a client than to find a new one." }
+    ],
+    "watchOut": "Don't mix it up with 'considerately', which means 'in a kind and thoughtful way'.",
+    "distractors": ["politely", "verbally", "patiently", "fluently"]
+  },
+  {
+    "id": "w-noticeably", "word": "noticeably", "pos": "adverb", "level": 4,
+    "hindi": "साफ़ नज़र आने जितना",
+    "meaning": "so much that people can easily see it or feel it",
+    "replaces": ["really", "a lot"],
+    "synonyms": [
+      { "word": "visibly", "nuance": "You can see it with your eyes." },
+      { "word": "clearly", "nuance": "It is easy to see or to understand." },
+      { "word": "markedly", "nuance": "Formal. Good in reports." }
+    ],
+    "antonyms": ["barely", "hardly"],
+    "ladder": ["slightly", "noticeably", "dramatically"],
+    "collocations": ["noticeably faster", "noticeably better", "noticeably quieter", "improve noticeably"],
+    "examples": [
+      { "context": "client", "text": "Your front desk has been **noticeably** calmer since the chatbot started." },
+      { "context": "social", "text": "We changed one word in the headline, and the replies were **noticeably** warmer." },
+      { "context": "writing", "text": "After the update, the pages load **noticeably** faster on mobile." }
+    ],
+    "distractors": ["fluently", "legally", "manually", "hourly"]
+  },
+  {
+    "id": "w-sharply", "word": "sharply", "pos": "adverb", "level": 4,
+    "hindi": "अचानक और बहुत ज़्यादा",
+    "meaning": "quickly and by a large amount",
+    "replaces": ["a lot", "quickly"],
+    "synonyms": [
+      { "word": "steeply", "nuance": "Good for prices and for lines on a chart." },
+      { "word": "dramatically", "nuance": "The change is very large and surprising." },
+      { "word": "rapidly", "nuance": "It is fast, but it may not be large." }
+    ],
+    "antonyms": ["gradually", "slightly"],
+    "collocations": ["rise sharply", "fall sharply", "drop sharply", "increase sharply"],
+    "examples": [
+      { "context": "client", "text": "Ad costs often rise **sharply** in December, so let's plan your budget now." },
+      { "context": "writing", "text": "Missed calls fell **sharply** in April, from 90 to 25." },
+      { "context": "pitch", "text": "Demand grew **sharply** when we added Hindi and Arabic versions." }
+    ],
+    "watchOut": "Use it for numbers. With people it means 'in an angry way': 'He answered sharply.'",
+    "distractors": ["online", "manually", "fluently", "verbally"]
+  },
+  {
+    "id": "w-rapidly", "word": "rapidly", "pos": "adverb", "level": 3,
+    "hindi": "तेज़ी से",
+    "meaning": "very fast, over a short time",
+    "replaces": ["quickly", "very fast"],
+    "synonyms": [
+      { "word": "swiftly", "nuance": "Fast and smooth. A little formal." },
+      { "word": "fast", "nuance": "The everyday word: 'It's growing fast.'" },
+      { "word": "at a fast pace", "nuance": "Natural when you describe how a team works." }
+    ],
+    "antonyms": ["slowly", "gradually"],
+    "ladder": ["gradually", "steadily", "rapidly"],
+    "collocations": ["grow rapidly", "change rapidly", "spread rapidly", "a rapidly growing team"],
+    "examples": [
+      { "context": "client", "text": "AI tools change **rapidly**, so we review your setup every quarter." },
+      { "context": "writing", "text": "The list grew **rapidly** after the workshop, from 40 names to 260." },
+      { "context": "pitch", "text": "We work in a **rapidly** growing market with few local options." }
+    ],
+    "watchOut": "Use it for growth and change. For a person's reply, 'quickly' or 'promptly' sounds more natural.",
+    "distractors": ["politely", "verbally", "fluently", "kindly"]
+  },
+  {
+    "id": "w-promptly", "word": "promptly", "pos": "adverb", "level": 3,
+    "hindi": "बिना देर किए",
+    "meaning": "quickly and without delay",
+    "replaces": ["quickly"],
+    "synonyms": [
+      { "word": "straight away", "nuance": "Friendly, and very common in Australia." },
+      { "word": "without delay", "nuance": "Clear and firm. Good in a contract or an email." },
+      { "word": "on time", "nuance": "At the agreed time. It may not be quick." }
+    ],
+    "antonyms": ["late", "slowly"],
+    "ladder": ["eventually", "promptly", "instantly"],
+    "collocations": ["reply promptly", "act promptly", "pay promptly", "start promptly at nine"],
+    "examples": [
+      { "context": "client", "text": "If something breaks, call me, and we'll act **promptly**." },
+      { "context": "writing", "text": "Thank you for paying the invoice so **promptly**." },
+      { "context": "social", "text": "Answer comments **promptly** in the first hour, while people are still reading." }
+    ],
+    "distractors": ["steeply", "barely", "tightly", "abroad"]
+  },
+  {
+    "id": "w-immediately", "word": "immediately", "pos": "adverb", "level": 2,
+    "hindi": "तुरंत",
+    "meaning": "now, without waiting at all",
+    "replaces": ["quickly", "right now"],
+    "synonyms": [
+      { "word": "at once", "nuance": "Firm. It can sound like an order." },
+      { "word": "instantly", "nuance": "In one second. Good for software." },
+      { "word": "on the spot", "nuance": "At that moment and in that place." }
+    ],
+    "antonyms": ["later", "eventually"],
+    "collocations": ["reply immediately", "stop immediately", "available immediately", "immediately after the call"],
+    "examples": [
+      { "context": "client", "text": "If a payment fails, the customer hears about it **immediately**." },
+      { "context": "writing", "text": "Please change your password **immediately** after you log in for the first time." },
+      { "context": "pitch", "text": "Clinics see the benefit **immediately**: the first missed call gets a reply." }
+    ],
+    "watchOut": "Don't promise 'immediately' if you mean 'today'. Clients remember that word.",
+    "distractors": ["steeply", "tightly", "fluently", "narrowly"]
+  }
+]

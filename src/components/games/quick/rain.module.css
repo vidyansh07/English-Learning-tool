@@ -1,0 +1,38 @@
+.keysNote { display: none; }
+@media (hover: hover) and (pointer: fine) { .keysNote { display: inline; } }
+.play { flex: 1; display: flex; flex-direction: column; }
+.lives { display: inline-flex; gap: 2px; color: var(--bottlebrush); }
+.lost { color: var(--line-2); }
+.target { display: flex; align-items: center; gap: 16px; margin: 14px 0 12px; }
+.target > div { flex: 1; min-width: 0; padding: 8px 18px 7px; }
+.targetWord { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 10px; line-height: 1.2; animation: pop 0.35s; }
+.targetWord strong { font-family: var(--display); font-weight: 800; font-size: clamp(1.7rem, 7.4vw, 2.3rem); line-height: 1.05; color: var(--jacaranda-deep); }
+.targetWord > span:first-child { flex-basis: 100%; font-size: 0.95rem; }
+
+.sky { position: relative; flex: 1; min-height: 320px; overflow: hidden; border-radius: var(--r-l); background: var(--reef-tint); touch-action: manipulation; contain: strict; }
+.clouds { position: absolute; top: 0; left: 0; width: 100%; height: 44px; opacity: 0.85; }
+.ground { position: absolute; bottom: 0; left: 0; width: 100%; height: 26px; }
+
+.drop { position: absolute; top: 0; left: 0; z-index: 1; padding: 0; border: 0; background: none; will-change: transform; -webkit-tap-highlight-color: transparent; }
+.drop::before { content: ""; position: absolute; inset: -9px -8px; } /* easier to hit while it moves */
+.body { position: relative; display: inline-flex; align-items: center; gap: 7px; min-height: 48px; padding: 5px 17px 3px; border-radius: 24px; background: var(--card); color: var(--ink); box-shadow: 0 0 0 2px var(--reef), 0 4px 0 2px var(--reef); font-family: var(--display); font-weight: 700; font-size: 1.12rem; line-height: 1; white-space: nowrap; }
+.sky:not([data-calm]) .body::before { content: ""; position: absolute; left: 50%; bottom: calc(100% + 1px); translate: -50% 0; border: 8px solid transparent; border-top-width: 0; border-bottom: 11px solid var(--reef); }
+.drop:hover .body { background: var(--bg); }
+.drop kbd { display: none; min-width: 24px; padding: 4px 0 2px; margin-left: -8px; border-radius: 8px; background: var(--reef); color: var(--reef-on); font: inherit; font-size: 0.95rem; text-align: center; }
+@media (hover: hover) and (pointer: fine) { .drop kbd { display: inline-block; } }
+.drop[data-state="caught"] { z-index: 3; }
+.drop[data-state="caught"] .body { background: var(--gum); color: var(--gum-on); box-shadow: 0 0 0 2px var(--gum); animation: catch 0.6s forwards; }
+.drop[data-state="caught"] .body::before { opacity: 0; }
+.drop[data-state="wrong"] .body, .drop[data-state="missed"] .body { background: var(--bottlebrush); color: var(--bottlebrush-on); box-shadow: 0 0 0 2px var(--bottlebrush); animation: shake 0.3s, away 0.3s 0.4s forwards; }
+.drop[data-state="wrong"] .body::before, .drop[data-state="missed"] .body::before { opacity: 0; }
+.drop[data-state="gone"] .body { animation: away 0.25s forwards; }
+@keyframes catch { 30% { transform: scale(1.16); opacity: 1; } 60% { transform: scale(1.08); opacity: 1; } 100% { transform: scale(0.7) translateY(-26px); opacity: 0; } }
+@keyframes away { to { transform: scale(0.8); opacity: 0; } }
+
+.note { position: absolute; z-index: 2; left: 10px; right: 10px; bottom: 34px; margin: 0 auto; width: fit-content; max-width: calc(100% - 20px); display: flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 16px; background: var(--ink); color: var(--bg); font-size: 0.96rem; line-height: 1.3; pointer-events: none; animation: note 3s forwards; }
+.sign { flex: none; display: grid; place-items: center; width: 22px; height: 22px; border-radius: 7px; background: var(--bottlebrush); color: var(--bottlebrush-on); }
+.note[data-good] .sign { border-radius: 50%; background: var(--gum); color: var(--gum-on); }
+@keyframes note { 0% { transform: translateY(12px); opacity: 0; } 7%, 88% { transform: none; opacity: 1; } 100% { opacity: 0; } }
+.pause { position: absolute; inset: 0; z-index: 4; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 20px; text-align: center; background: var(--reef-tint); }
+@media (max-height: 700px) { .target { margin: 8px 0; } .target svg { width: 54px; height: 54px; } }
+@media (prefers-reduced-motion: reduce) { .note { animation: none; } }

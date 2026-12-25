@@ -1,0 +1,58 @@
+.score { display: grid; gap: 8px; }
+.score strong { font-family: var(--display); font-size: 1.15rem; }
+
+/* ---------- The waiting room: each client says their first line ---------- */
+.room { display: grid; gap: var(--s6) var(--s5); }
+.client { display: flex; flex-direction: column; min-width: 0; padding-bottom: var(--s4); border-bottom: 2px solid var(--line); }
+.says { flex: 1; font-size: 1.08rem; }
+.who { display: flex; align-items: center; gap: 14px; margin: 14px 0 12px; border-radius: var(--r); color: inherit; text-decoration: none; }
+.who strong { display: block; font-family: var(--display); font-size: 1.25rem; line-height: 1.2; }
+.who :global(.grow) > :last-child { display: block; }
+.who > svg:last-child { color: var(--ink-2); transition: transform 0.15s; }
+.who:hover > svg:last-child { transform: translateX(4px); }
+.who:hover strong { text-decoration: underline; text-underline-offset: 4px; }
+
+/* ---------- One client ---------- */
+.hero { display: grid; gap: var(--s4); }
+.back { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; margin-top: -8px; justify-self: start; color: var(--ink-2); font-weight: 600; text-decoration: none; }
+.back:hover { color: var(--ink); }
+.perch { position: relative; display: grid; justify-items: center; }
+.perch > svg:first-child { position: relative; z-index: 1; margin-bottom: -24px; }
+.branch { max-width: 340px; }
+.intro { display: grid; gap: 8px; justify-items: start; }
+.intro h1 { margin-top: 6px; }
+.quote { position: relative; margin-bottom: 4px; font-size: 1.12rem; }
+.style { font-size: 1.12rem; max-width: 68ch; }
+.pair { display: grid; gap: var(--s3); }
+.pair > div { padding: 16px 20px; border-radius: var(--r); background: var(--tint); }
+.pair h3 { color: var(--deep); margin-bottom: 2px; }
+.calls { display: grid; }
+.calls li { display: grid; gap: 6px; padding: 18px 0; border-top: 2px solid var(--line); }
+.calls li:first-child { border-top: 0; padding-top: 0; }
+.calls .result { flex: none; display: grid; justify-items: end; }
+.calls li > :last-child { margin-top: 6px; }
+.live { display: flex; flex-direction: column; align-items: flex-start; gap: var(--s4); padding: var(--s5); border-radius: var(--r-l); background: var(--jacaranda-tint); }
+.live h2 { margin-bottom: 6px; }
+.next { display: flex; align-items: center; gap: 14px; padding: 10px 18px 10px 12px; border: 2px solid var(--line); border-radius: var(--r-l); background: var(--card); color: inherit; text-decoration: none; }
+.next:hover { border-color: var(--line-2); }
+.next :global(.grow) > * { display: block; }
+.next strong { font-family: var(--display); font-size: 1.15rem; line-height: 1.2; }
+
+/* On a phone the client sits above the bubble, so the tail points up. */
+@media (max-width: 959px) {
+  .quote::before, .quote::after { left: calc(50% - 11px); border-right-color: transparent; }
+  .quote::before { top: -23px; border-bottom-color: var(--line); }
+  .quote::after { top: -19.5px; border-bottom-color: var(--card); }
+}
+@media (min-width: 700px) {
+  .room { grid-template-columns: 1fr 1fr; }
+  .pair { grid-template-columns: 1fr 1fr; }
+}
+@media (min-width: 960px) {
+  .room { grid-template-columns: repeat(3, 1fr); }
+  .hero { grid-template-columns: 340px 1fr; align-items: center; column-gap: var(--s6); }
+  .back { grid-column: 1 / -1; }
+  .calls { grid-template-columns: 1fr 1fr; gap: 0 var(--s6); }
+  .calls li:nth-child(2) { border-top: 0; padding-top: 0; }
+  .live { flex-direction: row; align-items: center; padding: var(--s5) var(--s6); }
+}

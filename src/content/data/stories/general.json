@@ -1,0 +1,175 @@
+[
+  {
+    "id": "s-sorry-for-my-english",
+    "title": "Sorry for My English",
+    "domain": "general",
+    "stage": "intro",
+    "level": 2,
+    "takeaway": "Don't open with an apology. Open with what you do for people, and let them listen to your idea.",
+    "paragraphs": [
+      "Neha started every client call in the same way. 'Hi, I'm Neha. Sorry for my English.' She said it quickly, the way you take off your shoes at someone's door. It felt polite.",
+      "One day, she was on a call with Frank, who owned three hardware shops in Tasmania. Frank liked to talk straight. 'Can I tell you something?' he said. 'Your English is fine. But when you say sorry first, I spend the next ten minutes listening for mistakes. I should be listening to your idea.'",
+      "Neha didn't sleep much that night. In the morning, she wrote a new first line and stuck it on her screen: 'Hi, I'm Neha. I help shops get their customers to come back.' She practised it while the kettle boiled.",
+      "On the next call, her heart was beating fast. She said the line, and then she stopped. There was a short silence. 'Really?' said the woman on the phone. 'How do you do that?'",
+      "They talked for forty minutes. Neha mixed up 'a' and 'the' a few times. If the client noticed, she never said so."
+    ],
+    "vocab": [
+      { "word": "polite", "meaning": "kind and correct in the way you speak to people" },
+      { "word": "hardware", "meaning": "tools, screws, paint and other things for building" },
+      { "word": "talk straight", "meaning": "say honestly what you think" },
+      { "word": "kettle", "meaning": "a pot for boiling water" },
+      { "word": "mixed up", "meaning": "used one thing when she needed the other" }
+    ],
+    "questions": [
+      { "q": "Why did Neha say sorry at the start of her calls?", "options": ["She was often late.", "She thought it was polite.", "She couldn't hear the clients well.", "Her manager had told her to."], "answer": 1, "why": "It felt polite to her, like taking off your shoes at someone's door." },
+      { "q": "What happened to Frank when he heard 'sorry'?", "options": ["He listened for mistakes.", "He ended the call.", "He spoke more slowly.", "He asked for another person."], "answer": 0, "why": "He said he spent ten minutes listening for mistakes, not listening to her idea." },
+      { "q": "What was in Neha's new first line?", "options": ["Where she was born", "How long she had studied", "The names of her best clients", "What she does for shops"], "answer": 3, "why": "'I help shops get their customers to come back.'" },
+      { "q": "How did the next client react?", "options": ["She corrected Neha's grammar.", "She wanted to know more.", "She said sorry too.", "She asked to speak to Frank."], "answer": 1, "why": "She asked, 'How do you do that?', and they talked for forty minutes." }
+    ],
+    "keyPoints": [
+      { "label": "Neha began each call with an apology", "cues": ["sorry for my english", "said sorry", "say sorry", "apologised", "apology", "every client call"] },
+      { "label": "Frank told her the truth", "cues": ["frank", "talk straight", "your english is fine", "hardware", "listening for mistakes"] },
+      { "label": "She wrote a new first line", "cues": ["new first line", "i help shops", "customers to come back", "on her screen", "new sentence"] },
+      { "label": "She said it and stopped", "cues": ["heart was beating", "then she stopped", "short silence", "nervous", "practised"] },
+      { "label": "The client was interested", "cues": ["how do you do that", "forty minutes", "40 minutes", "interested", "never said so"] }
+    ]
+  },
+  {
+    "id": "s-eight-seconds",
+    "title": "Eight Seconds",
+    "domain": "general",
+    "stage": "closing",
+    "level": 3,
+    "takeaway": "Say your price, and then stop talking. A silent client is often just thinking.",
+    "paragraphs": [
+      "Marcus knew his price. It was $6,000, and it was fair. The trouble was what came next. 'It's $6,000, but we can talk about it, or do a bit less, or I could do five...' Clients didn't even have to ask. He took a thousand dollars off before they opened their mouths.",
+      "His business partner, Leila, had an idea. 'After you say the price, drink some water,' she said. 'You can't talk and drink.'",
+      "On Wednesday, he was on a video call with a vet from Orange. 'The whole project is $6,000,' he said, and he picked up his glass. One second. Two. Three. The vet was looking down. Four. Five. His ears felt hot. Six. Seven. Eight.",
+      "'Sorry,' said the vet. 'I was just checking the calendar. We're closed in the first week of July. Could you start then?'",
+      "Marcus put the glass down slowly. She hadn't been unhappy at all. She had only been thinking. He still keeps a glass of water on his desk. Some days, he isn't even thirsty."
+    ],
+    "vocab": [
+      { "word": "fair", "meaning": "reasonable, not too high and not too low" },
+      { "word": "trouble", "meaning": "the problem" },
+      { "word": "took a thousand dollars off", "meaning": "made the price $1,000 lower" },
+      { "word": "vet", "meaning": "a doctor for animals" },
+      { "word": "thirsty", "meaning": "needing a drink" }
+    ],
+    "questions": [
+      { "q": "What was Marcus's mistake?", "options": ["He forgot to say his price.", "He lowered the price before anyone asked.", "His price was much too high.", "He always called his clients too early in the day."], "answer": 1, "why": "He kept talking after the price and offered less, although nobody had asked." },
+      { "q": "Why did Leila tell him to drink water?", "options": ["So that he would stay healthy", "So that he would speak more loudly", "So that the call would be shorter", "So that he would stop talking"], "answer": 3, "why": "She said, 'You can't talk and drink.'" },
+      { "q": "Why was the vet silent for eight seconds?", "options": ["She was looking at her calendar.", "She was angry about the price.", "Her internet had stopped.", "She was writing to someone else."], "answer": 0, "why": "She was looking for a week when he could start." }
+    ],
+    "keyPoints": [
+      { "label": "Marcus lowered his price too quickly", "cues": ["thousand dollars off", "lowered the price", "lowered his price", "reduced the price", "reduced his price", "dropped his price", "before they opened", "before they asked", "discount"] },
+      { "label": "Leila told him to drink water", "cues": ["drink some water", "glass", "water", "can't talk and drink", "leila"] },
+      { "label": "There was a long silence", "cues": ["one second", "eight seconds", "silence", "silent", "looking down", "his ears"] },
+      { "label": "The vet was only thinking", "cues": ["checking the calendar", "calendar", "only been thinking", "july", "could you start"] },
+      { "label": "He learned to stop after the price", "cues": ["still keeps a glass", "on his desk", "stop talking", "stay quiet", "stay silent", "stays quiet"] }
+    ]
+  },
+  {
+    "id": "s-third-email",
+    "title": "The Third Email",
+    "domain": "general",
+    "stage": "followup",
+    "level": 2,
+    "takeaway": "Silence is not always a no. Follow up with something useful, not with 'just checking in'.",
+    "paragraphs": [
+      "Daniela sent a proposal to a law firm on the first of August. Nothing. A week later, she wrote, 'Just checking in!' Nothing again. 'They hate it,' she told her flatmate. 'If I write again, I'll look desperate.'",
+      "'What would you write if you were sure they liked you?' asked her flatmate.",
+      "It was a strange question, but it helped. Daniela thought about the firm's real problem: new clients waited too long for a reply. So this time she wrote, 'Hi Martin, I tried your contact form on Monday, and I got a reply on Wednesday. I've marked the two places where the message gets stuck. The picture is attached. Please use it, even if we don't work together.'",
+      "The answer came in six minutes. 'I'm so sorry,' wrote Martin. 'I've been on leave. We had a baby on the second of August. Your proposal is great, and this picture is just what our partners need to see. Are you free on Thursday?'",
+      "Daniela read it twice. Nobody had hated anything. Martin had been changing nappies."
+    ],
+    "vocab": [
+      { "word": "proposal", "meaning": "a document that explains your plan and your price" },
+      { "word": "desperate", "meaning": "wanting something so much that it looks bad" },
+      { "word": "gets stuck", "meaning": "stops and can't move forward" },
+      { "word": "on leave", "meaning": "away from work with permission" },
+      { "word": "nappies", "meaning": "what babies wear before they can use a toilet" }
+    ],
+    "questions": [
+      { "q": "What did Daniela think when nobody replied?", "options": ["The firm didn't like her proposal.", "Her email address was wrong.", "Martin had left the firm.", "The price was too low."], "answer": 0, "why": "She told her flatmate, 'They hate it.'" },
+      { "q": "How was the third email different?", "options": ["It offered a big discount.", "It was sent to another person.", "It gave Martin something useful.", "It asked Martin why he was so slow."], "answer": 2, "why": "She tested the firm's form and showed him where messages got stuck." },
+      { "q": "Why hadn't Martin replied?", "options": ["He was talking to another company.", "He had a new baby and was on leave.", "He never read her first email.", "He was waiting for her to offer a lower price."], "answer": 1, "why": "The baby was born one day after she sent the proposal." }
+    ],
+    "keyPoints": [
+      { "label": "Daniela got no reply to her proposal", "cues": ["proposal", "no reply", "no answer", "nothing", "law firm", "first of august"] },
+      { "label": "She wrote 'just checking in'", "cues": ["checking in", "second email", "a week later", "they hate it", "desperate"] },
+      { "label": "Her flatmate asked a good question", "cues": ["flatmate", "sure they liked you", "strange question", "friend asked"] },
+      { "label": "The third email was useful", "cues": ["contact form", "two places", "gets stuck", "picture", "something useful", "third email"] },
+      { "label": "Martin had been on leave", "cues": ["on leave", "baby", "nappies", "are you free on thursday", "six minutes"] }
+    ]
+  },
+  {
+    "id": "s-coin-jar",
+    "title": "The Coin Jar",
+    "domain": "general",
+    "stage": "conclusion",
+    "level": 3,
+    "takeaway": "Replace 'um' with a short pause, and learn your last sentence by heart so that you finish strongly.",
+    "paragraphs": [
+      "Samir's calls began well. The endings were the problem. 'So, yeah, basically, that's kind of, um, it, I guess,' he'd say, and you could feel the energy leave the room.",
+      "His workmate Bec put an empty jar on his desk. 'Every \"um\" and every \"basically\" costs you 20 cents,' she said. 'We'll buy lunch with it.' On the first day, Samir paid $9.40. He was shocked. He honestly hadn't heard himself.",
+      "Trying not to say the words only made it worse. So Bec gave him something to do instead. 'When an \"um\" is coming, close your mouth and breathe,' she said. 'And learn your last line by heart, so you know where you're going.'",
+      "It felt terrible. Each pause seemed to last a year. But on the recording, the pauses were about one second long, and he sounded calm. His new last line was short: 'So that's three weeks, one price, and we can begin on Monday. Shall we?'",
+      "By the end of the month, the jar was almost empty. There was no free lunch. But that Friday, two clients said yes, and Samir paid for everyone."
+    ],
+    "vocab": [
+      { "word": "jar", "meaning": "a glass container with a wide top" },
+      { "word": "workmate", "meaning": "a person you work with" },
+      { "word": "shocked", "meaning": "very surprised in a bad way" },
+      { "word": "by heart", "meaning": "so well that you don't need to read it" },
+      { "word": "calm", "meaning": "relaxed, not worried or in a hurry" }
+    ],
+    "questions": [
+      { "q": "What was wrong with Samir's calls?", "options": ["They were too short.", "They began too late.", "He spoke too loudly.", "They ended badly."], "answer": 3, "why": "He finished with words like 'basically', 'um' and 'I guess'." },
+      { "q": "Why was he shocked on the first day?", "options": ["Bec had taken his lunch money.", "He hadn't noticed how often he said those words.", "Someone had broken the jar on his desk.", "A client had heard him talking about the jar."], "answer": 1, "why": "He paid $9.40, so he had said them 47 times without hearing himself." },
+      { "q": "What did Bec tell him to do when an 'um' was coming?", "options": ["Speak a little faster", "Say sorry to the client", "Drink a full glass of water", "Close his mouth and breathe"], "answer": 3, "why": "A quiet breath fills the space where the 'um' would be." },
+      { "q": "How did the pauses sound on the recording?", "options": ["Short and calm", "Long and strange", "Funny", "Too quiet to hear"], "answer": 0, "why": "They felt like a year to him, but they lasted about one second." }
+    ],
+    "keyPoints": [
+      { "label": "Samir's endings were weak", "cues": ["endings", "basically", "i guess", "the end of his calls", "finished badly", "weak ending"] },
+      { "label": "Bec put a jar on his desk", "cues": ["jar", "20 cents", "twenty cents", "bec", "9.40", "coins"] },
+      { "label": "He learned to pause and breathe", "cues": ["close your mouth", "closed his mouth", "breathe", "pause", "one second"] },
+      { "label": "He learned his last line by heart", "cues": ["by heart", "last line", "last sentence", "three weeks, one price", "shall we"] },
+      { "label": "The jar was empty, and clients said yes", "cues": ["almost empty", "two clients", "said yes", "paid for everyone", "no free lunch"] }
+    ]
+  },
+  {
+    "id": "s-uncle-raj",
+    "title": "Uncle Raj Wants to Know",
+    "domain": "general",
+    "stage": "money",
+    "level": 3,
+    "takeaway": "Say who pays, how much, and what they get back. If your uncle understands it, an investor will too.",
+    "paragraphs": [
+      "There were three hundred guests at the wedding in Dandenong, and Uncle Raj found Anika next to the desserts. 'So,' he said. 'You left a good job at the bank. How does this company of yours make money?'",
+      "Anika smiled and talked about platforms, growth and the market. Uncle Raj ate a gulab jamun. 'Very nice,' he said. 'But who pays you?' She tried again. She talked about monthly plans and active users. He ate another one. 'Who pays, and why don't they stop?'",
+      "Anika put down her plate. 'Physios pay me,' she said. '$150 a month. My app reminds their patients to come. Each missed visit costs a physio about $90, and I save them four or five a month. So they get back more than twice what they pay. I have forty of them. That's $6,000 a month, and about half of it is left after costs.'",
+      "Uncle Raj wiped his fingers. 'Now I understand your business,' he said.",
+      "Three weeks later, an investor in Collingwood asked Anika the same question. She didn't open her slides. She told him what she had told Uncle Raj, but without the gulab jamun."
+    ],
+    "vocab": [
+      { "word": "desserts", "meaning": "sweet food you eat at the end of a meal" },
+      { "word": "growth", "meaning": "getting bigger, here about a business" },
+      { "word": "physios", "meaning": "people who treat sore muscles and joints (short for physiotherapists)" },
+      { "word": "missed visit", "meaning": "an appointment that the patient didn't come to" },
+      { "word": "investor", "meaning": "a person who puts money into a business to earn more" }
+    ],
+    "questions": [
+      { "q": "What was wrong with Anika's first answers?", "options": ["They were rude to her uncle.", "They didn't say who pays her.", "They had too many numbers in them.", "They were about her old job."], "answer": 1, "why": "She talked about platforms, growth and users, so he asked, 'But who pays you?'" },
+      { "q": "Who pays Anika?", "options": ["Patients", "The bank", "Wedding guests", "Physios"], "answer": 3, "why": "Forty physios pay her $150 a month each." },
+      { "q": "Why do her customers keep paying?", "options": ["They get back more than they pay.", "They signed for five years.", "They are friends of the family.", "The app is free for the first six months."], "answer": 0, "why": "She saves them four or five missed visits a month, at about $90 each." },
+      { "q": "What did she tell the investor?", "options": ["The same thing she told her uncle", "That she needed more slides", "A longer story about platforms and growth", "That he should ask Uncle Raj"], "answer": 0, "why": "The simple answer worked at the wedding, so she used it again." }
+    ],
+    "keyPoints": [
+      { "label": "Uncle Raj asked how she makes money", "cues": ["uncle", "wedding", "make money", "makes money", "how does this company"] },
+      { "label": "Her first answers were too general", "cues": ["platforms", "growth", "active users", "big words", "not clear", "too general"] },
+      { "label": "He asked who pays", "cues": ["who pays", "who is paying", "who gives you", "why don't they stop", "asked again", "asked her again"] },
+      { "label": "She explained it with simple numbers", "cues": ["physio", "$150", "150 a month", "missed visit", "forty of them", "$6,000", "twice what they pay"] },
+      { "label": "She used the same words with an investor", "cues": ["investor", "three weeks later", "didn't open her slides", "the same question", "same answer"] }
+    ]
+  }
+]

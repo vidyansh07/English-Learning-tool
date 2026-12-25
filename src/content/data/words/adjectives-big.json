@@ -1,0 +1,195 @@
+[
+  {
+    "id": "w-substantial", "word": "substantial", "pos": "adjective", "level": 4,
+    "hindi": "काफ़ी बड़ा",
+    "meaning": "large enough to matter",
+    "replaces": ["big", "large", "a lot of"],
+    "synonyms": [
+      { "word": "considerable", "nuance": "formal; a lot of: considerable effort" },
+      { "word": "sizeable", "nuance": "fairly large; for amounts and groups" },
+      { "word": "hefty", "nuance": "informal; large and often not welcome: a hefty bill" }
+    ],
+    "antonyms": ["negligible", "small"],
+    "ladder": ["modest", "substantial", "enormous"],
+    "collocations": ["a substantial saving", "a substantial increase", "substantial progress", "a substantial amount"],
+    "examples": [
+      { "context": "client", "text": "Moving to one supplier gives you a **substantial** saving: about $700 a month." },
+      { "context": "social", "text": "You don't need a **substantial** following. This florist sold out with 800 followers." },
+      { "context": "writing", "text": "We have made **substantial** progress: 40 of the 55 pages are ready to check." },
+      { "context": "pitch", "text": "A **substantial** part of the budget, around 60 per cent, goes into the product itself." }
+    ],
+    "distractors": ["anxious", "printable", "wireless", "considerate"]
+  },
+  {
+    "id": "w-significant", "word": "significant", "pos": "adjective", "level": 3,
+    "hindi": "उल्लेखनीय",
+    "meaning": "big enough to be important or easy to notice",
+    "replaces": ["big", "important"],
+    "synonyms": [
+      { "word": "meaningful", "nuance": "makes a real difference to people" },
+      { "word": "notable", "nuance": "worth mentioning" },
+      { "word": "marked", "nuance": "easy to see: a marked improvement" }
+    ],
+    "antonyms": ["insignificant", "trivial"],
+    "ladder": ["minor", "significant", "enormous"],
+    "collocations": ["a significant increase", "a significant difference", "a significant change", "a significant number of"],
+    "examples": [
+      { "context": "client", "text": "The drop in no-shows is **significant**: from 14 a week to six." },
+      { "context": "social", "text": "One small edit made a **significant** difference. I put the price in the first line." },
+      { "context": "writing", "text": "There is one **significant** change in this contract: the notice period is now 60 days." },
+      { "context": "pitch", "text": "Wages are our most **significant** cost. Rent is second and software is third." }
+    ],
+    "watchOut": "In a report, show the number too. 'A significant rise' alone makes people ask, 'How much?'",
+    "distractors": ["bilingual", "musical", "recyclable", "courteous"]
+  },
+  {
+    "id": "w-massive", "word": "massive", "pos": "adjective", "level": 2,
+    "hindi": "विशाल",
+    "meaning": "extremely big; a friendly, spoken word",
+    "replaces": ["big", "huge"],
+    "synonyms": [
+      { "word": "enormous", "nuance": "works in both speech and writing" },
+      { "word": "immense", "nuance": "more formal; for value, pressure and effort" },
+      { "word": "gigantic", "nuance": "playful; mostly for real, physical size" }
+    ],
+    "antonyms": ["tiny", "small"],
+    "ladder": ["medium-sized", "large", "massive"],
+    "collocations": ["a massive difference", "a massive improvement", "a massive effort", "a massive thank you"],
+    "examples": [
+      { "context": "client", "text": "Smaller photo files will make a **massive** difference to people on slow mobile internet." },
+      { "context": "social", "text": "A **massive** thank you to the 62 people who came to our first open day!" },
+      { "context": "writing", "text": "The team made a **massive** effort this week, and the new roster is live." },
+      { "context": "pitch", "text": "For the salon owners we interviewed, late cancellations are a **massive** headache." }
+    ],
+    "watchOut": "Massive is casual. In a formal report, choose 'substantial' or 'significant'.",
+    "distractors": ["eligible", "printable", "devastated", "licensed"]
+  },
+  {
+    "id": "w-extensive", "word": "extensive", "pos": "adjective", "level": 4,
+    "hindi": "व्यापक",
+    "meaning": "covering a large area, or including a lot of things",
+    "replaces": ["big", "wide", "a lot of"],
+    "synonyms": [
+      { "word": "broad", "nuance": "covers many types: a broad range" },
+      { "word": "comprehensive", "nuance": "includes everything you need" },
+      { "word": "wide-ranging", "nuance": "covers many different topics" },
+      { "word": "far-reaching", "nuance": "affects many people or things: far-reaching changes" }
+    ],
+    "antonyms": ["limited", "narrow"],
+    "ladder": ["limited", "reasonable", "extensive"],
+    "collocations": ["extensive experience", "extensive research", "extensive testing", "an extensive range"],
+    "examples": [
+      { "context": "client", "text": "Dev has **extensive** experience with booking systems: 11 clinics in four years." },
+      { "context": "social", "text": "An **extensive** menu can slow you down. This café cut 40 items and serves people faster." },
+      { "context": "writing", "text": "After **extensive** testing on 30 devices, the checkout page is ready to go live." },
+      { "context": "pitch", "text": "We did **extensive** research before we built anything: 45 interviews in eight weeks." }
+    ],
+    "watchOut": "Extensive means large in range. Expensive means it costs a lot. One letter changes everything.",
+    "distractors": ["proud", "allergic", "polite", "refundable"]
+  },
+  {
+    "id": "w-ambitious", "word": "ambitious", "pos": "adjective", "level": 3,
+    "hindi": "महत्वाकांक्षी",
+    "meaning": "aiming high; hard to reach but exciting",
+    "replaces": ["big", "high"],
+    "synonyms": [
+      { "word": "bold", "nuance": "brave and confident, not afraid of risk" },
+      { "word": "driven", "nuance": "for a person who pushes hard to succeed" },
+      { "word": "audacious", "nuance": "so bold that it surprises people" }
+    ],
+    "antonyms": ["unambitious", "modest"],
+    "ladder": ["safe", "ambitious", "impossible"],
+    "collocations": ["an ambitious goal", "an ambitious plan", "an ambitious target", "highly ambitious"],
+    "examples": [
+      { "context": "client", "text": "Doubling your bookings in 30 days is **ambitious**. Let's aim for 20 per cent first." },
+      { "context": "social", "text": "Set one **ambitious** goal for the year, then one boring task for today." },
+      { "context": "writing", "text": "The timeline is **ambitious**, but we can meet it if the photos arrive by Monday." },
+      { "context": "pitch", "text": "Our goal is **ambitious**: a voice assistant in 500 clinics within three years." }
+    ],
+    "distractors": ["underground", "rechargeable", "soundproof", "frustrated"]
+  },
+  {
+    "id": "w-widespread", "word": "widespread", "pos": "adjective", "level": 4,
+    "hindi": "दूर-दूर तक फैला",
+    "meaning": "happening in many places or among many people",
+    "replaces": ["big", "common"],
+    "synonyms": [
+      { "word": "prevalent", "nuance": "formal; common in one group or place" },
+      { "word": "commonplace", "nuance": "so common that nobody is surprised" },
+      { "word": "pervasive", "nuance": "formal; it is everywhere, and often not welcome" }
+    ],
+    "antonyms": ["isolated", "rare"],
+    "ladder": ["isolated", "widespread", "universal"],
+    "collocations": ["a widespread problem", "widespread support", "widespread use", "widespread confusion"],
+    "examples": [
+      { "context": "client", "text": "The login problem isn't **widespread**. It affects only two people with old phones." },
+      { "context": "social", "text": "There's a **widespread** belief that you must post daily. My best month had nine posts." },
+      { "context": "writing", "text": "There is **widespread** support for the new roster: 31 of 35 staff voted yes." },
+      { "context": "pitch", "text": "The confusion is **widespread**: 38 of the 45 owners we asked could not explain their ad report." }
+    ],
+    "distractors": ["printable", "fluent", "handheld", "frustrated"]
+  },
+  {
+    "id": "w-generous", "word": "generous", "pos": "adjective", "level": 2,
+    "hindi": "उदार",
+    "meaning": "giving more than people expect",
+    "replaces": ["big", "nice", "kind"],
+    "synonyms": [
+      { "word": "big-hearted", "nuance": "warm; only for people" },
+      { "word": "lavish", "nuance": "very rich and costly: a lavish party" },
+      { "word": "ample", "nuance": "more than enough: ample time, ample parking" }
+    ],
+    "antonyms": ["stingy", "mean"],
+    "ladder": ["stingy", "fair", "generous"],
+    "collocations": ["a generous offer", "a generous discount", "a generous budget", "generous with your time"],
+    "examples": [
+      { "context": "client", "text": "A 60-day free trial is **generous**. Thirty days is enough for most people to decide." },
+      { "context": "social", "text": "Be **generous** with your knowledge. People hire the person who taught them something." },
+      { "context": "writing", "text": "Thank you for your **generous** donation. It will pay for 12 art classes." },
+      { "context": "pitch", "text": "Our partners get a **generous** referral fee: 20 per cent of the first year." }
+    ],
+    "distractors": ["wireless", "laminated", "recyclable", "detachable"]
+  },
+  {
+    "id": "w-dramatic", "word": "dramatic", "pos": "adjective", "level": 3,
+    "hindi": "ज़बरदस्त, नाटकीय",
+    "meaning": "sudden, large and easy to notice",
+    "replaces": ["big", "huge"],
+    "synonyms": [
+      { "word": "striking", "nuance": "impossible to miss" },
+      { "word": "sharp", "nuance": "sudden and steep; for numbers" },
+      { "word": "drastic", "nuance": "extreme and often harsh: drastic cuts" }
+    ],
+    "antonyms": ["slight", "gradual"],
+    "ladder": ["slight", "noticeable", "dramatic"],
+    "collocations": ["a dramatic change", "a dramatic increase", "a dramatic drop", "dramatic results"],
+    "examples": [
+      { "context": "client", "text": "We cut the form to three questions, and there was a **dramatic** rise in replies: from 30 a week to 75." },
+      { "context": "social", "text": "The most **dramatic** before-and-after I've seen: same room, same camera, one open curtain." },
+      { "context": "writing", "text": "There was a **dramatic** drop in visits on 3 June, the day the site was offline." },
+      { "context": "pitch", "text": "The change was **dramatic**. The average reply time went from two days to 15 minutes." }
+    ],
+    "watchOut": "Be careful with people. 'She is dramatic' means she makes a big scene about small problems.",
+    "distractors": ["polite", "courteous", "salaried", "licensed"]
+  },
+  {
+    "id": "w-scalable", "word": "scalable", "pos": "adjective", "level": 4,
+    "hindi": "आसानी से बढ़ने वाला",
+    "meaning": "able to grow without breaking or costing much more",
+    "replaces": ["easy to grow", "big"],
+    "synonyms": [
+      { "word": "expandable", "nuance": "you can add more space, users or parts" },
+      { "word": "extensible", "nuance": "technical; new features can be added later" },
+      { "word": "growth-ready", "nuance": "simple and informal; good on a website" }
+    ],
+    "antonyms": ["unscalable", "limited"],
+    "collocations": ["a scalable system", "a scalable business model", "highly scalable", "a scalable service"],
+    "examples": [
+      { "context": "client", "text": "The booking system is **scalable**: it works for one clinic today and ten next year." },
+      { "context": "writing", "text": "We chose a **scalable** setup, so a busy December will not slow your shop down." },
+      { "context": "pitch", "text": "Coaching by the hour isn't **scalable**. One course plus a weekly group call is." }
+    ],
+    "watchOut": "Many clients do not know this word. Say it once, then explain: 'It can grow with you.'",
+    "distractors": ["edible", "anxious", "retired", "polite"]
+  }
+]

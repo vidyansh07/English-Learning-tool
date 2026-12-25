@@ -1,0 +1,276 @@
+[
+  {
+    "id": "s-reel-with-212-views",
+    "title": "The Reel With 212 Views",
+    "domain": "marketing",
+    "stage": "proof",
+    "level": 2,
+    "takeaway": "Show clients the number that changes their business, not the number that looks the biggest.",
+    "paragraphs": [
+      "Liam ran the Instagram page for a small gym in Newcastle. In March, he filmed the trainers dancing in koala hats. The reel got 40,000 views, and he put that number in big letters on the first page of his report.",
+      "Sofia, the owner, looked at it for a while. 'That's lovely,' she said. 'Who joined?'",
+      "Liam checked. Then he checked again. Nobody had joined because of that video. Most of the people who watched it lived in other countries.",
+      "But the week before, he had posted a tiny reel. A trainer called Joy showed how to get up from the floor with a sore knee. It had only 212 views. It also had nine messages, and they all said something like, 'I'm 60. Would I be welcome at your gym?' Seven of those people were now members.",
+      "Liam wrote the report again. The new first page had one line: 'Seven new members from one video. Here's how we'll make more like it.' The koala hats moved to page four."
+    ],
+    "vocab": [
+      { "word": "filmed", "meaning": "made a video of something" },
+      { "word": "views", "meaning": "how many times a video was watched" },
+      { "word": "tiny", "meaning": "very small" },
+      { "word": "sore", "meaning": "painful, but not badly hurt" },
+      { "word": "members", "meaning": "people who pay to belong to a club or a gym" }
+    ],
+    "questions": [
+      { "q": "What did Sofia ask when she saw the big number?", "options": ["'How much did it cost?'", "'Can we do it again?'", "'Who joined?'", "'Why koala hats?'"], "answer": 2, "why": "She cared about new members, not about views." },
+      { "q": "Why didn't the dancing video help the gym?", "options": ["Most viewers lived far away.", "The video was too long.", "The trainers were angry about it.", "It had only 212 views."], "answer": 0, "why": "Most of the people who watched it lived in other countries." },
+      { "q": "What was the small reel about?", "options": ["A new class for dancers", "How to choose a gym", "The price of a gym membership", "Getting up with a sore knee"], "answer": 3, "why": "Joy showed how to get up from the floor with a sore knee." },
+      { "q": "What was on the first page of the new report?", "options": ["A photo of the koala hats", "The 40,000 views", "Seven new members", "Nine unhappy messages"], "answer": 2, "why": "He put the result that mattered to Sofia on page one." }
+    ],
+    "keyPoints": [
+      { "label": "One video got 40,000 views", "cues": ["40,000", "40000", "forty thousand", "koala hats", "dancing", "big number"] },
+      { "label": "Nobody joined because of it", "cues": ["who joined", "nobody had joined", "nobody joined", "no one joined", "other countries"] },
+      { "label": "A small reel had 212 views", "cues": ["212", "two hundred", "tiny reel", "small reel", "sore knee", "joy"] },
+      { "label": "It brought seven new members", "cues": ["seven", "7 new", "new members", "nine messages", "became members"] },
+      { "label": "Liam changed his report", "cues": ["wrote the report again", "new report", "first page", "page four", "changed the report"] }
+    ]
+  },
+  {
+    "id": "s-burnt-croissants",
+    "title": "Forty Burnt Croissants",
+    "domain": "marketing",
+    "stage": "hook",
+    "level": 2,
+    "takeaway": "Open with a real moment that makes people want to know what happens next. Your logo can wait.",
+    "paragraphs": [
+      "Hana made a beautiful video for a bakery in Fremantle. It opened with the logo, then soft music, then the words 'Passion in every bite'. Most people left after one second.",
+      "On Saturday, she went back at four in the morning to film again. Marco, the baker, was late and tired, and he forgot a tray. When he opened the oven, forty croissants were black. He looked at the camera and said, 'Well, there goes two hundred dollars.'",
+      "Hana was about to delete it. Then she watched it once more, and she couldn't look away. So that moment went first: black croissants, smoke, and Marco's face. After that, he threw them all out and started again. 'I can't sell you those,' he said. 'Come at eight.'",
+      "This time, people stayed to the end. They wanted to know if he would make it.",
+      "On Sunday, there was a queue outside the door before eight. One customer asked for 'a burnt one, please'."
+    ],
+    "vocab": [
+      { "word": "logo", "meaning": "the picture or sign that stands for a company" },
+      { "word": "tray", "meaning": "a flat piece of metal for baking or carrying food" },
+      { "word": "was about to", "meaning": "was going to do it in the next moment" },
+      { "word": "threw them all out", "meaning": "put all of them in the bin" },
+      { "word": "queue", "meaning": "a line of people who are waiting" }
+    ],
+    "questions": [
+      { "q": "What was wrong with the first video?", "options": ["It started with a logo and soft music.", "It showed burnt croissants.", "It was filmed too early in the morning.", "It had the wrong opening hours."], "answer": 0, "why": "The slow opening gave people no reason to stay, so most left after one second." },
+      { "q": "What happened to the first croissants on Saturday?", "options": ["Marco sold them for two hundred dollars.", "Hana ate one on camera.", "They burnt, and Marco threw them out.", "A customer took the whole tray."], "answer": 2, "why": "Marco forgot a tray, and all forty croissants came out black." },
+      { "q": "Why did people watch the new video to the end?", "options": ["They liked the new music and the logo.", "They wanted a discount on croissants.", "They were friends of the baker.", "They wanted to see if he'd make it."], "answer": 3, "why": "The opening made them ask a question, so they stayed for the answer." }
+    ],
+    "keyPoints": [
+      { "label": "The first video opened with a logo", "cues": ["logo", "soft music", "passion in every bite", "beautiful video", "first video"] },
+      { "label": "People left after one second", "cues": ["one second", "people left", "didn't watch", "did not watch", "nobody watched"] },
+      { "label": "The croissants burnt", "cues": ["burnt", "burned", "black", "smoke", "forgot a tray", "oven"] },
+      { "label": "Hana put that moment first", "cues": ["went first", "put it first", "that moment", "at the start", "at the beginning", "started with that", "started with the burnt"] },
+      { "label": "People stayed, and customers came", "cues": ["stayed to the end", "queue", "watched to the end", "come at eight", "before eight"] }
+    ]
+  },
+  {
+    "id": "s-six-dollars-back",
+    "title": "Six Dollars Back",
+    "domain": "marketing",
+    "stage": "money",
+    "level": 4,
+    "takeaway": "Sales are not profit. Follow one order from start to finish before you celebrate.",
+    "paragraphs": [
+      "'Six dollars of sales for every dollar you put into ads,' said Jack. He had run the ads for an online candle shop for two months, and he was proud of that number. He waited for Zoya to smile. 'Then why is my bank balance going down?' she asked.",
+      "So they took one order and followed the money. The customer paid $60. The candles, jars and box cost $31. Postage was $15, and the card fee was $1. The ad had cost $10. Then there was the free candle, which had been Jack's idea. That was $6.",
+      "Zoya added it up, turned the page around and pushed it across the table. Minus three dollars. Every order lost a little money, and better ads would only lose it faster.",
+      "That afternoon, they dropped the free candle and asked customers to pay part of the postage. Fewer people bought. Jack's number fell from six to four. But each order now left about $8 in the business.",
+      "Jack still reports on the ads. These days, though, his first line is always the same: 'Here's what you kept.'"
+    ],
+    "vocab": [
+      { "word": "bank balance", "meaning": "how much money is in your account" },
+      { "word": "postage", "meaning": "the cost of sending something by mail" },
+      { "word": "fee", "meaning": "money you pay for a service" },
+      { "word": "added it up", "meaning": "put the numbers together to get a total" },
+      { "word": "dropped", "meaning": "stopped doing or offering something" }
+    ],
+    "questions": [
+      { "q": "Why was Zoya worried?", "options": ["The ads had stopped running.", "Her bank balance was falling.", "Jack wanted a higher fee.", "Customers were sending candles back."], "answer": 1, "why": "Jack's number looked great, but she had less money in the bank." },
+      { "q": "What did they find when they followed one order?", "options": ["The customer had paid twice.", "The ad was the biggest cost.", "Each order lost three dollars.", "The candles were free to make."], "answer": 2, "why": "The costs came to $63, but the customer paid $60." },
+      { "q": "What happened after they changed the offer?", "options": ["Sales doubled, but the costs doubled as well.", "Jack's number went up to eight.", "The shop closed for a month.", "Fewer people bought, but orders made money."], "answer": 3, "why": "Jack's number fell to four, but each order left about $8 in the business." },
+      { "q": "What does Jack's report start with now?", "options": ["How much money the client kept", "How many people saw the ads last month", "The cost of each candle", "A photo of the best ad"], "answer": 0, "why": "His first line is always 'Here's what you kept.'" }
+    ],
+    "keyPoints": [
+      { "label": "The ad number looked great", "cues": ["six dollars", "$6 of sales", "for every dollar", "proud", "good number", "six times"] },
+      { "label": "But the bank balance was going down", "cues": ["bank balance", "going down", "less money", "losing money", "lost a little money"] },
+      { "label": "They followed one order", "cues": ["one order", "followed the money", "$60", "sixty dollars", "added it up", "postage"] },
+      { "label": "They changed the offer", "cues": ["free candle", "pay part of the postage", "dropped the", "stopped the free"] },
+      { "label": "Now each order leaves money", "cues": ["$8", "eight dollars", "what you kept", "left about", "makes a profit", "make a profit"] }
+    ]
+  },
+  {
+    "id": "s-free-month",
+    "title": "The Free Month",
+    "domain": "marketing",
+    "stage": "objection",
+    "level": 3,
+    "takeaway": "If a client asks for free work, offer a small paid test with one clear number.",
+    "paragraphs": [
+      "'Do the first month for free,' said Mr Haddad. 'If it works, I'll pay you for a year.' He owned four carpet shops in Adelaide, and a year with him was worth more than everything Elif had earned that spring.",
+      "She wanted to say yes. But she remembered her last free month. That client had never sent the photos, never answered her emails and never looked at the results. It had cost him nothing, so it had meant nothing.",
+      "'I can't do a free month,' she said. 'But I can make this easy to try. One shop, four weeks, $900. We agree today on one number. If we don't reach it, you can walk away, and you owe me nothing more.'",
+      "Mr Haddad was silent for a moment. 'What number?' 'Twenty people who book a home visit.' 'I get six a month now,' he said slowly. He sent the photos that same afternoon.",
+      "Four weeks later, twenty-three people had booked. When he signed for all four shops, he admitted something. 'I ask everyone for a free month,' he said. 'You're the first one who said no and still made me want to say yes.'"
+    ],
+    "vocab": [
+      { "word": "carpet", "meaning": "thick, soft material that covers a floor" },
+      { "word": "walk away", "meaning": "leave a deal without finishing it" },
+      { "word": "owe", "meaning": "need to pay someone money" },
+      { "word": "silent", "meaning": "not speaking" },
+      { "word": "admitted", "meaning": "said something true that was a little hard to say" }
+    ],
+    "questions": [
+      { "q": "What did Mr Haddad ask for?", "options": ["A year of free ads", "A free first month", "A discount for four shops", "New photos of his shops"], "answer": 1, "why": "He said, 'Do the first month for free.'" },
+      { "q": "What had Elif learned from her last free month?", "options": ["Free work brings the best clients.", "People don't value what costs them nothing.", "Four weeks is never long enough to test an ad.", "Photos are not important."], "answer": 1, "why": "The client had never sent photos, answered emails or looked at the results." },
+      { "q": "What did she offer him?", "options": ["A small paid test with one goal", "Four shops for the price of one", "A free week and then full price", "The name of a cheaper agency"], "answer": 0, "why": "One shop, four weeks, $900, and one number to reach." },
+      { "q": "How did the test end?", "options": ["Six people booked, so he left.", "He didn't send the photos in time.", "It passed the goal, and he signed.", "She gave him his money back."], "answer": 2, "why": "The goal was twenty bookings. They got twenty-three, and he signed for all four shops." }
+    ],
+    "keyPoints": [
+      { "label": "The client wanted a free month", "cues": ["free month", "for free", "first month", "mr haddad", "carpet"] },
+      { "label": "Her last free month went badly", "cues": ["last free month", "never sent", "never answered", "cost him nothing", "meant nothing"] },
+      { "label": "She offered a small paid test", "cues": ["$900", "900", "one shop", "four weeks", "paid test", "small test", "easy to try"] },
+      { "label": "They agreed on one number", "cues": ["one number", "twenty people", "20 people", "home visit", "twenty bookings"] },
+      { "label": "It worked, and he signed", "cues": ["twenty-three", "23", "signed", "all four shops", "want to say yes"] }
+    ]
+  },
+  {
+    "id": "s-electrician-who-turns-up",
+    "title": "The Electrician Who Turns Up",
+    "domain": "marketing",
+    "stage": "intro",
+    "level": 2,
+    "takeaway": "Your best introduction is often a sentence your customers already say about you.",
+    "paragraphs": [
+      "Sione's website said, 'Quality electrical solutions for all your needs.' So did the websites of about thirty other electricians in Logan. 'Everybody says quality,' said his niece Lani, who was helping him for the weekend. 'What do your customers say?'",
+      "He didn't know, so they rang ten of them. Lani expected to hear about safety or price. The first customer said, 'He came when he said he would.' The second said, 'He actually turned up.' By the sixth call, they were both laughing. Eight out of ten said the same thing.",
+      "They threw away the old sentence. Now his van, his website and his first words on the phone all say, 'I'm Sione. I'm the electrician who turns up.'",
+      "If he's going to be more than fifteen minutes late, he sends a message and takes $50 off the bill. It happens about twice a year. 'That's the best hundred dollars I spend,' he says."
+    ],
+    "vocab": [
+      { "word": "niece", "meaning": "the daughter of your brother or sister" },
+      { "word": "expected", "meaning": "thought that something would happen" },
+      { "word": "turned up", "meaning": "came or arrived, as promised" },
+      { "word": "threw away", "meaning": "got rid of something you don't want" },
+      { "word": "takes $50 off", "meaning": "makes the price $50 lower" }
+    ],
+    "questions": [
+      { "q": "What was the problem with Sione's old sentence?", "options": ["It was too long to read.", "It had a spelling mistake.", "Many others said the same thing.", "It promised a low price."], "answer": 2, "why": "About thirty other electricians in Logan used the same kind of sentence." },
+      { "q": "What did most customers like about him?", "options": ["He was the cheapest.", "He came when he said he would.", "He explained the safety rules very well.", "He worked at weekends."], "answer": 1, "why": "Eight out of ten said that he really turned up." },
+      { "q": "What does Sione do if he's very late?", "options": ["He cancels the job.", "He sends his niece Lani to do the job.", "He works for free that day.", "He sends a message and charges less."], "answer": 3, "why": "He writes to the customer and takes $50 off." }
+    ],
+    "keyPoints": [
+      { "label": "His old sentence was like everyone else's", "cues": ["quality", "electrical solutions", "thirty other", "same as everyone", "everybody says", "same sentence"] },
+      { "label": "They rang his customers", "cues": ["rang ten", "called ten", "ten customers", "what do your customers say", "asked his customers", "his niece"] },
+      { "label": "Customers said that he turns up", "cues": ["turned up", "came when he said", "on time", "eight out of ten", "comes when he says"] },
+      { "label": "He uses that as his introduction", "cues": ["electrician who turns up", "his van", "first words", "new sentence", "his website and"] },
+      { "label": "He keeps the promise", "cues": ["fifteen minutes late", "$50", "fifty dollars", "sends a message", "if he's late", "off the bill"] }
+    ]
+  },
+  {
+    "id": "s-one-star",
+    "title": "One Star",
+    "domain": "marketing",
+    "stage": "followup",
+    "level": 3,
+    "takeaway": "Answer a bad review for the next hundred people who read it: agree, say sorry, and say what you've changed.",
+    "paragraphs": [
+      "The review arrived at eleven at night. One star. 'I waited 40 minutes with a crying baby. Nobody said a word.' Simone ran a small hair salon in Ballarat, and two of her staff had been sick that day. She started to type: 'You clearly don't understand how hard...'",
+      "Her husband looked over her shoulder. 'Who are you writing that for?' he asked. 'Her,' said Simone. 'She's gone,' he said. 'Write it for the next hundred people who read it.'",
+      "Simone deleted everything and went to bed. In the morning, she wrote, 'You're right. You waited 40 minutes, and we should have told you why. That was our mistake. From today, if we're running late, we'll send you a message before you leave home. I'd like to call you this week, if that's OK.'",
+      "The customer never came back. But in June, a man with twin girls sat down in the chair. 'I read your bad review,' he said. 'That's why I'm here.'"
+    ],
+    "vocab": [
+      { "word": "review", "meaning": "what a customer writes about a business online" },
+      { "word": "clearly", "meaning": "used when you think something is easy to see" },
+      { "word": "over her shoulder", "meaning": "from behind her, to see what she was doing" },
+      { "word": "running late", "meaning": "behind the planned time" },
+      { "word": "twin", "meaning": "one of two children born together to the same mother" }
+    ],
+    "questions": [
+      { "q": "Why did the customer give one star?", "options": ["Nobody told her why she had to wait.", "Her haircut was too short.", "The price was higher than she expected.", "The baby wasn't welcome in the salon."], "answer": 0, "why": "She waited 40 minutes, and nobody said a word." },
+      { "q": "What was Simone's first answer like?", "options": ["Short and a bit funny", "Kind and very honest", "Angry and defensive", "Long but polite"], "answer": 2, "why": "She began, 'You clearly don't understand how hard...', but she deleted it." },
+      { "q": "What did her husband want her to remember?", "options": ["The customer would come back soon.", "Bad reviews are always wrong.", "Many other people would read her answer.", "She should ask the website to delete it."], "answer": 2, "why": "He said, 'Write it for the next hundred people who read it.'" },
+      { "q": "Why did the man with the twins choose her salon?", "options": ["It was the cheapest in Ballarat.", "He knew her husband.", "It had only five-star reviews.", "He liked how she answered the bad review."], "answer": 3, "why": "He read the review and her honest answer. 'That's why I'm here,' he said." }
+    ],
+    "keyPoints": [
+      { "label": "She got a one-star review", "cues": ["one star", "one-star", "bad review", "review", "40 minutes", "forty minutes"] },
+      { "label": "Her first answer was angry", "cues": ["you clearly don't", "started to type", "angry", "deleted", "how hard"] },
+      { "label": "Her husband gave good advice", "cues": ["her husband", "next hundred people", "who are you writing", "other people who read", "next 100"] },
+      { "label": "She said sorry and promised a change", "cues": ["you're right", "our mistake", "send you a message", "should have told you", "said sorry", "apologised"] },
+      { "label": "A new customer came because of it", "cues": ["twin", "that's why i'm here", "new customer", "a man with", "in june"] }
+    ]
+  },
+  {
+    "id": "s-seven-packages",
+    "title": "Seven Packages",
+    "domain": "marketing",
+    "stage": "closing",
+    "level": 3,
+    "takeaway": "When it's time to decide, give the client two clear choices, and say what each one means for their day.",
+    "paragraphs": [
+      "Zara was proud of her price page. It had seven packages: Bronze, Silver, Gold, Platinum, and three more with clever names. Clients could choose exactly what they wanted. So why did they all say, 'I'll think about it'?",
+      "One Thursday, her internet went down in the middle of a sales call. She finished the call on her phone. She couldn't share her screen, and she couldn't remember all seven packages. So she just talked.",
+      "'There are two ways to do this,' she told Ben, who ran a removals company. 'We plan the posts, and your team films them. That's $800 a month. Or we do all of it, and you get your evenings back. That's $1,900.'",
+      "Ben didn't say he would think about it. 'I'm asleep on the couch by eight,' he said. 'I need the second one.'",
+      "That night, Zara looked at her price page again. She had thought that more choice was a kindness. In fact, she had been giving her clients homework. On Friday, five packages disappeared."
+    ],
+    "vocab": [
+      { "word": "packages", "meaning": "sets of services sold together for one price" },
+      { "word": "went down", "meaning": "stopped working (about the internet or a system)" },
+      { "word": "removals company", "meaning": "a business that moves people's furniture to a new home" },
+      { "word": "kindness", "meaning": "something nice that you do for someone" },
+      { "word": "disappeared", "meaning": "went away, so nobody could see them any more" }
+    ],
+    "questions": [
+      { "q": "What did clients say when they saw seven packages?", "options": ["'That's too expensive.'", "'I'll think about it.'", "'I'll take the Gold one.'", "'Can I have a free trial?'"], "answer": 1, "why": "There was too much to choose from, so nobody decided." },
+      { "q": "Why didn't Zara show her price page to Ben?", "options": ["She had already deleted it.", "He had seen it before.", "Her prices had just changed.", "Her internet had stopped working."], "answer": 3, "why": "She finished the call on her phone and couldn't share her screen." },
+      { "q": "Why did Ben choose the second option?", "options": ["He was always tired.", "It was the cheapest one.", "He loved making videos.", "His team asked for it."], "answer": 0, "why": "He was asleep on the couch by eight, so he wanted someone to do all of it." },
+      { "q": "What did Zara do on Friday?", "options": ["She added two new packages.", "She gave Ben a discount.", "She kept only two packages.", "She called all her old clients."], "answer": 2, "why": "Seven minus five is two. Two choices had worked on the call." }
+    ],
+    "keyPoints": [
+      { "label": "She offered seven packages", "cues": ["seven", "7 packages", "bronze", "gold", "price page", "too many choices"] },
+      { "label": "Clients couldn't decide", "cues": ["think about it", "couldn't decide", "could not decide", "didn't decide", "didn't choose", "did not choose", "couldn't choose"] },
+      { "label": "Her internet stopped during a call", "cues": ["internet went down", "internet", "share her screen", "on her phone", "couldn't remember"] },
+      { "label": "She gave Ben two choices", "cues": ["two ways", "two choices", "two options", "$800", "$1,900", "evenings back"] },
+      { "label": "He chose, and she cut the packages", "cues": ["the second one", "five packages", "disappeared", "asleep on the couch", "removed five", "kept two"] }
+    ]
+  },
+  {
+    "id": "s-meeting-with-no-ending",
+    "title": "The Meeting With No Ending",
+    "domain": "marketing",
+    "stage": "conclusion",
+    "level": 2,
+    "takeaway": "End each meeting with three things: what you agreed, who does what, and when you'll talk next.",
+    "paragraphs": [
+      "It was the best meeting of Rohan's month. Olivia, who owned three pet shops, loved his campaign idea. She even laughed at his jokes. After an hour, everyone stood up. 'This is great,' she said. 'Let's talk soon.' 'Definitely,' said Rohan.",
+      "Soon never came. Rohan waited for Olivia to call. Olivia was waiting for Rohan to send her something. Five weeks later, he saw her new ads at a bus stop. Another agency had made them.",
+      "He rang her, and she was truly surprised. 'I thought you were too busy for us,' she said. 'You never sent me a plan.'",
+      "It hurt, but it was useful. These days, Rohan keeps the last three minutes of each meeting for the same three sentences: 'Here's what we agreed. I'll send you the plan by Wednesday. Can we talk on Friday at ten?' People often look relieved. Then they open their calendars."
+    ],
+    "vocab": [
+      { "word": "campaign", "meaning": "a group of ads or posts with one goal" },
+      { "word": "truly", "meaning": "really" },
+      { "word": "hurt", "meaning": "made him feel bad" },
+      { "word": "agreed", "meaning": "both sides said yes to it" },
+      { "word": "relieved", "meaning": "happy because a worry has gone" }
+    ],
+    "questions": [
+      { "q": "How did the first meeting end?", "options": ["With a signed contract", "With an argument about the price", "With a date for the next call", "With 'Let's talk soon'"], "answer": 3, "why": "Nobody said who would do what, or when." },
+      { "q": "What was Olivia waiting for?", "options": ["A plan from Rohan", "A lower price", "A new pet shop", "A call from another agency"], "answer": 0, "why": "She told him, 'You never sent me a plan.'" },
+      { "q": "What does Rohan do at the end of his meetings now?", "options": ["He tells one more joke.", "He leaves five minutes early.", "He says what was agreed and what comes next.", "He asks the client to write the plan for the campaign."], "answer": 2, "why": "He says what they agreed, what he will send and when they'll talk again." }
+    ],
+    "keyPoints": [
+      { "label": "The meeting went very well", "cues": ["best meeting", "loved his campaign", "loved the idea", "laughed at his jokes", "good meeting", "great meeting"] },
+      { "label": "It ended with 'Let's talk soon'", "cues": ["talk soon", "definitely", "no plan", "no next step", "soon never came"] },
+      { "label": "Both sides waited", "cues": ["waited for olivia", "was waiting", "both waited", "waiting for each other", "five weeks"] },
+      { "label": "Another agency got the work", "cues": ["another agency", "bus stop", "someone else", "lost the client", "her new ads"] },
+      { "label": "Now he ends with clear next steps", "cues": ["what we agreed", "by wednesday", "friday at ten", "last three minutes", "next step", "three sentences"] }
+    ]
+  }
+]

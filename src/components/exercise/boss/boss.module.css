@@ -1,0 +1,35 @@
+.meet { flex: 1; display: flex; flex-direction: column; gap: var(--s4); animation: rise 0.3s; }
+.stage { position: relative; display: grid; justify-items: center; padding: 26px 20px 0; border-radius: var(--r-l); background: var(--bottlebrush-tint); overflow: hidden; }
+.desk { width: calc(100% + 40px); height: 16px; margin-top: -4px; background: var(--bottlebrush); }
+.who { text-align: center; }
+.who h2 { font-size: clamp(1.8rem, 7.5vw, 2.4rem); }
+.facts { display: grid; gap: 10px; }
+.facts div { display: grid; grid-template-columns: 78px minmax(0, 1fr); gap: 12px; }
+.facts dt { font-weight: 700; color: var(--ink-2); }
+.rules { display: flex; flex-wrap: wrap; gap: 8px; }
+.go { position: sticky; bottom: 0; margin: auto -16px 0; padding: 14px 16px calc(env(safe-area-inset-bottom) + 8px); display: flex; flex-direction: column; gap: 8px; background: linear-gradient(to top, var(--bg) 82%, transparent); }
+
+.top { display: flex; align-items: center; gap: 10px; min-height: 48px; margin-bottom: 8px; }
+.trust { flex: 1; display: grid; gap: 4px; min-width: 0; }
+.trustRow { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 3px; }
+.pip { height: 13px; border-radius: 5px; background: var(--bg-2); }
+.pipOn { background: var(--gum); animation: pop 0.35s; }
+.trustRow .pip:first-child { border-radius: 9px 5px 5px 9px; } .trustRow .pip:last-child { border-radius: 5px 9px 9px 5px; }
+.trustLabel { font-weight: 600; font-size: 0.92rem; line-height: 1.1; color: var(--ink-2); }
+.client { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: end; gap: 18px; margin-bottom: 14px; padding: 12px 16px 0 14px; border-radius: 24px 24px 0 0; border-bottom: 7px solid var(--bottlebrush); background: var(--bottlebrush-tint); }
+.client > :first-child { margin-bottom: -1px; }
+.saying { align-self: center; margin-bottom: 12px; padding: 10px 16px 9px; min-height: 48px; font-weight: 600; line-height: 1.32; animation: pop 0.24s; }
+.client .saying::before, .client .saying::after { top: 14px !important; }
+
+.end { flex: 1; display: flex; flex-direction: column; gap: var(--s5); animation: rise 0.35s; }
+.medal { display: flex; align-items: center; gap: 18px; padding: 20px 22px; border-radius: var(--r-l); background: var(--wattle); color: var(--wattle-on); }
+.medal h2 { font-size: 1.6rem; }
+.buttons { display: flex; flex-direction: column; gap: 12px; margin-top: auto; }
+@media (min-width: 720px) { .go { position: static; margin: 0; padding: 0; } .buttons { margin-top: 0; } .meet, .end { padding-top: 2vh; } .meet .stage { padding-top: 36px; } .saying { font-size: 1.1rem; } }
+/* Small phones: the clock is running, so the answers come first. */
+@media (max-height: 700px) and (max-width: 719px) {
+  .top { min-height: 44px; margin-bottom: 4px; }
+  .client { margin-bottom: 12px; padding-top: 7px; border-radius: 20px 20px 0 0; border-bottom-width: 5px; }
+  .client > :first-child { width: 58px; height: 58px; }
+  .saying { margin-bottom: 7px; padding: 7px 14px 6px; min-height: 40px; }
+}

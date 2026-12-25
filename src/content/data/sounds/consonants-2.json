@@ -1,0 +1,224 @@
+[
+  {
+    "id": "a-s-or-z-endings",
+    "title": "Word endings: s or z?",
+    "group": "consonant",
+    "symbol": "/s/ and /z/",
+    "level": 3,
+    "why": "The letter s at the end of a word is often a z sound: \"jobs\", \"emails\", \"is\". Hindi spelling shows you the sound, but English spelling hides this one. With an s sound, \"eyes\" turns into \"ice\".",
+    "mouth": [
+      "For z, turn your voice on and hold the vowel before it longer. \"Price\" is short, \"prize\" is long.",
+      "Adding -s after a vowel sound or after b, d, g, l, m, n or v? Say z: days, jobs, emails.",
+      "Adding -s after p, t, k or f? Say s: shops, clients, weeks.",
+      "After s, z, sh, ch or j, add one small extra beat that ends in z: prices, changes."
+    ],
+    "words": ["days", "jobs", "emails", "calls", "fees", "leads", "shops", "clients", "weeks", "reports", "prices", "changes", "businesses"],
+    "sentences": [
+      "Our fees cover calls, emails and visits.",
+      "Reels and ads bring in most of our leads.",
+      "Both shops open at seven most days.",
+      "Prices change, but the rules stay the same.",
+      "He runs two businesses and three websites.",
+      "The clients choose the times that suit them."
+    ],
+    "pairs": [
+      { "a": "price", "b": "prize" },
+      { "a": "rice", "b": "rise" },
+      { "a": "race", "b": "raise" },
+      { "a": "place", "b": "plays" },
+      { "a": "loose", "b": "lose" },
+      { "a": "ice", "b": "eyes" },
+      { "a": "peace", "b": "peas" },
+      { "a": "once", "b": "ones" },
+      { "a": "course", "b": "cause" },
+      { "a": "advice", "b": "advise" },
+      { "a": "bus", "b": "buzz" },
+      { "a": "pence", "b": "pens" }
+    ]
+  },
+  {
+    "id": "a-f-not-ph",
+    "title": "f with teeth, not two lips",
+    "group": "consonant",
+    "symbol": "/f/ and /p/",
+    "level": 2,
+    "why": "Hindi फ can be an f or a p with a puff of air. If \"feel\" starts with closed lips, Australians may hear \"peel\". A clear f helps with \"offer\", \"follow-up\" and \"fifty\".",
+    "mouth": [
+      "Rest your top teeth on the inside of your bottom lip.",
+      "Blow air out softly and keep it going: ffff.",
+      "Your two lips must never close. If they touch, you get p.",
+      "Keep your voice off for f. The same mouth with your voice on gives you v."
+    ],
+    "words": ["fee", "first", "free", "feature", "focus", "follow", "offer", "profit", "phone", "photo", "half", "staff", "brief"],
+    "sentences": [
+      "Feel free to phone me before five.",
+      "The first feature fixes the form.",
+      "We offer a fixed fee for staff photos.",
+      "Half the profit comes from five clients.",
+      "Let's focus on the brief first.",
+      "Fiona left the office after the follow-up call."
+    ],
+    "pairs": [
+      { "a": "fan", "b": "pan" },
+      { "a": "fast", "b": "past" },
+      { "a": "fill", "b": "pill" },
+      { "a": "four", "b": "pour" },
+      { "a": "feel", "b": "peel" },
+      { "a": "full", "b": "pull" },
+      { "a": "fair", "b": "pair" },
+      { "a": "coffee", "b": "copy" },
+      { "a": "leaf", "b": "leap" },
+      { "a": "chief", "b": "cheap" },
+      { "a": "wife", "b": "wipe" },
+      { "a": "cuff", "b": "cup" }
+    ]
+  },
+  {
+    "id": "a-final-consonant-groups",
+    "title": "Crowded endings: costs, facts, asked",
+    "group": "consonant",
+    "symbol": "-sts, -cts, -skt",
+    "level": 4,
+    "why": "Hindi words rarely end in three consonants, so it is easy to lose the last one: \"asked\" becomes \"ask\" and \"costs\" becomes \"cost\". Those tiny endings tell your client about time and number.",
+    "mouth": [
+      "Say the word slowly without the ending, then glue the last sound on: cost, cost-s.",
+      "Don't put a vowel inside the group. \"Asked\" is one beat: aahskt.",
+      "When three sounds meet, make the middle one very light: facts, tests.",
+      "If the next word starts with a vowel, let the ending jump onto it: \"asked us\" is \"aahsk-tuss\"."
+    ],
+    "aussieNote": "Australians make these lighter in fast speech too. \"Next month\" often sounds like \"nex month\".",
+    "words": ["asked", "costs", "tests", "lists", "facts", "products", "results", "clients", "contacts", "texts", "helped", "worked", "months", "launched"],
+    "sentences": [
+      "She asked what it costs.",
+      "The first tests found two faults.",
+      "Grace asked for facts, not guesses.",
+      "It costs less than most contracts.",
+      "The bot texts guests who missed a call.",
+      "They worked on lists of contacts for months."
+    ],
+    "pairs": [
+      { "a": "guess", "b": "guest" },
+      { "a": "fine", "b": "find" },
+      { "a": "ask", "b": "asked" },
+      { "a": "cost", "b": "costs" },
+      { "a": "test", "b": "tests" },
+      { "a": "fact", "b": "facts" },
+      { "a": "list", "b": "lists" },
+      { "a": "help", "b": "helped" },
+      { "a": "work", "b": "worked" },
+      { "a": "launch", "b": "launched" },
+      { "a": "client", "b": "clients" },
+      { "a": "plan", "b": "planned" }
+    ]
+  },
+  {
+    "id": "a-starting-consonant-groups",
+    "title": "Start clean: school, street, plan",
+    "group": "consonant",
+    "symbol": "sk-, st-, sp-, pl-",
+    "level": 3,
+    "why": "Many Hindi speakers add a small vowel at the start: \"ischool\" or \"sakool\". With that extra beat, \"state\" can sound like \"estate\" and \"sport\" like \"support\".",
+    "mouth": [
+      "Add no vowel before the group or inside it: \"state\", not \"estate\"; \"sport\", not \"support\".",
+      "Begin with a long s: sssschool. Then go straight to the next consonant without opening your mouth.",
+      "After s, the p, t and k have no puff of air: speak, start, skill.",
+      "Put pl, br, cl and tr together in one move: \"plan\", not \"pa-lan\"."
+    ],
+    "words": ["school", "start", "speak", "street", "staff", "strategy", "screen", "skill", "spend", "plan", "brand", "client", "track"],
+    "sentences": [
+      "Let's start with a small step.",
+      "The strategy starts with your staff.",
+      "Speak to the school on Smith Street.",
+      "Stella spends less on print now.",
+      "Scroll to the screen with the stats.",
+      "Our client tracks every sale from the store."
+    ],
+    "pairs": [
+      { "a": "state", "b": "estate" },
+      { "a": "steam", "b": "esteem" },
+      { "a": "sport", "b": "support" },
+      { "a": "sleep", "b": "asleep" },
+      { "a": "cross", "b": "across" },
+      { "a": "broad", "b": "abroad" },
+      { "a": "blow", "b": "below" },
+      { "a": "train", "b": "terrain" },
+      { "a": "plight", "b": "polite" },
+      { "a": "claps", "b": "collapse" },
+      { "a": "prayed", "b": "parade" },
+      { "a": "drive", "b": "derive" }
+    ]
+  },
+  {
+    "id": "a-l-at-the-end",
+    "title": "The dark l: call, sale, people",
+    "group": "consonant",
+    "symbol": "/l/ at the end",
+    "level": 3,
+    "why": "Hindi ल is a light l, made at the front of the mouth. At the end of a word, English uses a heavier, darker l. It gives \"call\", \"deal\" and \"goal\" their full, finished sound.",
+    "mouth": [
+      "Touch the ridge behind your top teeth with your tongue tip.",
+      "At the same time, lift the back of your tongue, as if you are about to say \"oo\".",
+      "Hold it for a moment: calllll.",
+      "In \"people\" and \"local\" there is almost no vowel before the l: peep-l, loke-l."
+    ],
+    "aussieNote": "Many Australians hardly touch the ridge here, so \"milk\" sounds close to \"miwk\". Listen for it, but you don't need to copy it.",
+    "words": ["call", "sale", "goal", "email", "deal", "small", "total", "people", "local", "model", "skill", "result", "help", "full"],
+    "sentences": [
+      "Call me when the deal is final.",
+      "A small sale is still a sale.",
+      "The whole goal is to help local people.",
+      "I'll email the full schedule.",
+      "April was a normal month for retail.",
+      "Will the model handle a typical call?"
+    ],
+    "pairs": [
+      { "a": "call", "b": "core" },
+      { "a": "sale", "b": "say" },
+      { "a": "mail", "b": "may" },
+      { "a": "tool", "b": "two" },
+      { "a": "feel", "b": "fee" },
+      { "a": "mile", "b": "my" },
+      { "a": "while", "b": "why" },
+      { "a": "trail", "b": "tray" },
+      { "a": "goal", "b": "go" },
+      { "a": "meal", "b": "me" }
+    ]
+  },
+  {
+    "id": "a-australian-r",
+    "title": "The Australian r: say it or drop it?",
+    "group": "consonant",
+    "symbol": "/ɹ/",
+    "level": 3,
+    "why": "Hindi speakers usually say every written r. Australians say it only before a vowel sound: yes in \"rent\", no in \"car\" and \"work\". Knowing this helps you follow them, even if you keep your own r.",
+    "mouth": [
+      "If a vowel sound comes next, say the r: \"grow\", \"very\". If not, drop it and hold the vowel: \"cart\" is \"kaaht\".",
+      "To say r, pull your tongue back a little with the tip up, touching nothing. Don't tap it like Hindi र.",
+      "Push your lips forward slightly: rrrun.",
+      "When the r is dropped, length does its job: \"much\" is short, \"march\" is long."
+    ],
+    "aussieNote": "Because this r is silent, \"court\" and \"caught\" sound exactly the same in Australia. So do \"source\" and \"sauce\".",
+    "words": ["right", "rate", "run", "result", "brand", "very", "car", "card", "work", "market", "order", "report", "partner", "customer"],
+    "sentences": [
+      "Park the car near the market.",
+      "Our partner is very proud of the brand.",
+      "Your order arrives before Friday.",
+      "Rob started work at four.",
+      "Four more customers paid by card.",
+      "Are you sure the rate is right?"
+    ],
+    "pairs": [
+      { "a": "brand", "b": "band" },
+      { "a": "free", "b": "fee" },
+      { "a": "grow", "b": "go" },
+      { "a": "crash", "b": "cash" },
+      { "a": "bread", "b": "bed" },
+      { "a": "carry", "b": "caddy" },
+      { "a": "march", "b": "much" },
+      { "a": "cart", "b": "cut" },
+      { "a": "dark", "b": "duck" },
+      { "a": "heart", "b": "hut" },
+      { "a": "barn", "b": "bun" }
+    ]
+  }
+]

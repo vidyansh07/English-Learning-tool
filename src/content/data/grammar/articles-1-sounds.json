@@ -1,0 +1,122 @@
+[
+  {
+    "id": "g-articles-a-or-an-sound",
+    "group": "articles",
+    "title": "A or an? Listen, don't look",
+    "level": 2,
+    "rule": "Use 'an' before a vowel SOUND and 'a' before a consonant SOUND. Say the next word out loud: the sound decides, not the spelling.",
+    "hindiSpeakers": "In Hindi, एक never changes its shape. At school you may also have learned 'an before a, e, i, o, u'. That letter rule breaks on words like hour and user, because English follows the sound.",
+    "memoryTrick": "Silent h? Use 'an': an hour, an honest price. Starts like 'you' or 'won'? Use 'a': a user, a one-page site.",
+    "right": [
+      "The setup call takes about an hour.",
+      "We tested the app with a user who had never seen it.",
+      "She gave us an honest review.",
+      "It's a one-page website for a café.",
+      "He studied marketing at a university in Perth."
+    ],
+    "wrongRight": [
+      { "wrong": "I need a hour to check the numbers.", "right": "I need an hour to check the numbers." },
+      { "wrong": "Each page has an unique title.", "right": "Each page has a unique title." },
+      { "wrong": "That is a honest price.", "right": "That is an honest price." },
+      { "wrong": "We ran an one-day sale.", "right": "We ran a one-day sale." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "Our first call takes about ___ hour, so please keep 10 to 11 am free.", "options": ["a", "an", "the", "–"], "answer": "an", "why": "The h in hour is silent. You hear 'our', which starts with a vowel sound, so use 'an'.", "level": 2 },
+      { "kind": "gap", "text": "We need to test this with ___ user who has never seen the app. Can you find us one?", "options": ["a", "an", "the", "–"], "answer": "a", "why": "User starts with the sound 'you', so it takes 'a'. Any new user is fine, so 'the' is wrong here.", "level": 2 },
+      { "kind": "gap", "text": "My cousin works at ___ university in Brisbane, but I can't remember which one.", "options": ["a", "an", "the", "–"], "answer": "a", "why": "University starts with the sound 'you', so use 'a'. You don't know which one, so it can't be 'the'.", "level": 2 },
+      { "kind": "gap", "text": "What do you say when a client asks for ___ honest opinion of an ugly logo?", "options": ["a", "an", "the", "–"], "answer": "an", "why": "The h in honest is silent. You hear 'onest', a vowel sound, so use 'an'.", "level": 3 },
+      { "kind": "gap", "text": "A small café doesn't need ten pages. ___ one-page site is enough.", "options": ["A", "An"], "answer": "A", "why": "'One' sounds like 'won', and w is a consonant sound. So: a one-page site.", "level": 3 },
+      { "kind": "gap", "text": "The campaign got off to ___ unusual start: the first comment came from a parrot shop.", "options": ["a", "an", "the", "–"], "answer": "an", "why": "Unusual starts with 'un', as in under. That is a vowel sound, so use 'an'.", "level": 3 },
+      { "kind": "gap", "text": "Your logo is ___ unique mix of colours, so people remember it.", "options": ["a", "an"], "answer": "a", "why": "Unique starts with the sound 'you'. The letter is a vowel, but the sound is not, so use 'a'.", "level": 2 },
+      { "kind": "gap", "text": "Each new support worker gets ___ uniform on day one.", "options": ["a", "an"], "answer": "a", "why": "Uniform starts with the sound 'you', so use 'a', even though you see the letter U.", "level": 3 },
+      { "kind": "gap", "text": "Thank you for asking me. It would be ___ honour to speak at your event.", "options": ["a", "an", "the", "–"], "answer": "an", "why": "The h in honour is silent. You hear 'onour', so use 'an'.", "level": 3 },
+      { "kind": "gap", "text": "Our biggest online order this year came from ___ European bike shop.", "options": ["a", "an"], "answer": "a", "why": "European starts with the sound 'you', so it takes 'a', even though you see the letter E.", "level": 3 },
+      { "kind": "fix", "wrong": "We sent the client a honest report about the ads.", "right": "We sent the client an honest report about the ads.", "badPart": "a honest", "goodPart": "an honest", "why": "You don't say the h in honest, so the word starts with a vowel sound. Use 'an'.", "level": 2 },
+      { "kind": "fix", "wrong": "The form asks new customers to choose an username.", "right": "The form asks new customers to choose a username.", "badPart": "an username", "goodPart": "a username", "why": "Username starts with the sound 'you', so use 'a'.", "level": 2 },
+      { "kind": "fix", "wrong": "The app sends an one-time code to your phone.", "right": "The app sends a one-time code to your phone.", "badPart": "an one-time", "goodPart": "a one-time", "why": "'One' is said 'won'. W is a consonant sound, so use 'a'.", "level": 3 },
+      { "kind": "fix", "wrong": "We booked a eleven o'clock call with Nikos.", "right": "We booked an eleven o'clock call with Nikos.", "badPart": "a eleven", "goodPart": "an eleven", "why": "Eleven starts with a vowel sound, so use 'an'.", "level": 2 },
+      { "kind": "order", "sentence": "She gave us an honest answer.", "why": "'An' goes right before honest, because the h is silent.", "level": 2 },
+      { "kind": "order", "sentence": "It takes an hour to open a user account.", "why": "'An' goes with hour (silent h). 'A' goes with user (it sounds like 'you').", "level": 3 }
+    ]
+  },
+  {
+    "id": "g-articles-abbreviations",
+    "group": "articles",
+    "title": "An API, a CRM: a or an before letters",
+    "level": 3,
+    "rule": "With short forms, say the first letter out loud. Letters like A, E, F, I, L, M, N, O, R, S and X start with a vowel sound, so use 'an'. If people say it as a word, like SaaS ('sass'), follow that sound.",
+    "hindiSpeakers": "In Hindi you can say 'API बनाना है' with no article at all, so it is easy to leave it out in English too. Also, F, L, M, N, R and S trick your eye, because they look like consonants.",
+    "memoryTrick": "Say the letter names: 'ef', 'em', 'en', 'ess'. They all open with e. So: an FAQ, an MVP, an NDIS plan, an SEO report.",
+    "right": [
+      "We built an MVP in three weeks.",
+      "Do you already use a CRM?",
+      "It's a SaaS product for accountants.",
+      "He is waiting for an NDIS plan review.",
+      "Please send me a URL I can test."
+    ],
+    "wrongRight": [
+      { "wrong": "We need a SEO report for the café.", "right": "We need an SEO report for the café." },
+      { "wrong": "Is there a FAQ on your site?", "right": "Is there an FAQ on your site?" },
+      { "wrong": "Every startup needs an CEO who listens.", "right": "Every startup needs a CEO who listens." },
+      { "wrong": "I sent you an URL, not a file.", "right": "I sent you a URL, not a file." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "Before we start, do you have ___ CRM, or do you keep your contacts in a spreadsheet?", "options": ["a", "an", "the", "–"], "answer": "a", "why": "C is said 'see', which starts with a consonant sound. So: a CRM.", "level": 2 },
+      { "kind": "gap", "text": "This café has never had ___ SEO report, so let's start by making one.", "options": ["a", "an", "the", "–"], "answer": "an", "why": "S is said 'ess', which starts with a vowel sound. So: an SEO report.", "level": 3 },
+      { "kind": "gap", "text": "Is there ___ API we can connect to, or do we have to copy the data by hand?", "options": ["a", "an", "the", "–"], "answer": "an", "why": "The letter A is said 'ay', a vowel sound, so use 'an'. You don't know yet if one exists, so 'the' is wrong.", "level": 2 },
+      { "kind": "gap", "text": "What do we sell? It's ___ SaaS product, so customers pay monthly to use it online.", "options": ["a", "an", "–"], "answer": "a", "why": "People say SaaS as one word, 'sass'. It starts with a consonant sound, so use 'a'.", "level": 3 },
+      { "kind": "gap", "text": "Could you paste ___ URL here? Any page from your site will do.", "options": ["a", "an", "–"], "answer": "a", "why": "The letter U is said 'you', which starts with a consonant sound. So: a URL, never 'an URL'.", "level": 3 },
+      { "kind": "gap", "text": "Can a person without ___ NDIS plan still book through your site?", "options": ["a", "an", "the", "–"], "answer": "an", "why": "N is said 'en', a vowel sound. So: an NDIS plan.", "level": 3 },
+      { "kind": "gap", "text": "People ask the same five questions every day, so let's write ___ FAQ page.", "options": ["a", "an", "–"], "answer": "an", "why": "Say the letters F-A-Q. F is 'ef', which starts with a vowel sound, so use 'an'.", "level": 3 },
+      { "kind": "gap", "text": "You don't need a call centre. You need ___ AI agent that answers missed calls.", "options": ["a", "an", "–"], "answer": "an", "why": "The A in AI is said 'ay', a vowel sound, so use 'an'.", "level": 2 },
+      { "kind": "gap", "text": "Every startup we met had ___ CEO who answered emails at midnight.", "options": ["a", "an", "the", "–"], "answer": "a", "why": "C is said 'see', so use 'a'. Each startup had its own CEO, so it is not one person you both know.", "level": 3 },
+      { "kind": "gap", "text": "After you book, you'll get ___ SMS with the time and the address.", "options": ["a", "an"], "answer": "an", "why": "S is said 'ess', a vowel sound. So: an SMS, but a text.", "level": 2 },
+      { "kind": "fix", "wrong": "We are building a MVP to test the idea with ten users.", "right": "We are building an MVP to test the idea with ten users.", "badPart": "a MVP", "goodPart": "an MVP", "why": "M is said 'em', which starts with a vowel sound, so use 'an'.", "level": 3 },
+      { "kind": "fix", "wrong": "The restaurant has an QR code on every table.", "right": "The restaurant has a QR code on every table.", "badPart": "an QR", "goodPart": "a QR", "why": "Q is said 'kyoo', which starts with a consonant sound, so use 'a'.", "level": 3 },
+      { "kind": "fix", "wrong": "Mei manages a NDIS provider in Geelong.", "right": "Mei manages an NDIS provider in Geelong.", "badPart": "a NDIS", "goodPart": "an NDIS", "why": "N is said 'en', a vowel sound, so use 'an'.", "level": 3 },
+      { "kind": "fix", "wrong": "Sione is looking for an UX designer for his app.", "right": "Sione is looking for a UX designer for his app.", "badPart": "an UX", "goodPart": "a UX", "why": "U is said 'you', a consonant sound, so use 'a'.", "level": 4 },
+      { "kind": "order", "sentence": "Our new chatbot uses an LLM.", "why": "L is said 'el', a vowel sound, so it is an LLM.", "level": 3 },
+      { "kind": "order", "sentence": "They sell a SaaS product to gyms.", "why": "SaaS is said 'sass', so use 'a'. It goes before the whole group: a SaaS product.", "level": 3 }
+    ]
+  },
+  {
+    "id": "g-articles-adjective-changes-sound",
+    "group": "articles",
+    "title": "An ad, a great ad: the next word decides",
+    "level": 3,
+    "rule": "'A' or 'an' matches the very next word, not the noun. Add an adjective and the article can change: an ad, a great ad; a plan, an easy plan.",
+    "hindiSpeakers": "You may have learned 'an idea' and 'a plan' as fixed pairs. When you put a describing word in the middle, the pair breaks, but the old article often stays there by habit.",
+    "memoryTrick": "Cover everything except the next word. 'An' + easy, 'a' + great. The noun has no vote.",
+    "right": [
+      "We need an effective ad, not a loud one.",
+      "That was a useful idea.",
+      "She wrote an easy guide for new staff.",
+      "It was a great example of plain English.",
+      "They signed an eight-week agreement."
+    ],
+    "wrongRight": [
+      { "wrong": "That was an great idea.", "right": "That was a great idea." },
+      { "wrong": "This is a effective ad.", "right": "This is an effective ad." },
+      { "wrong": "We made an useful tool for builders.", "right": "We made a useful tool for builders." },
+      { "wrong": "He sent me a 11-page report.", "right": "He sent me an 11-page report." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "You don't need a louder ad. You need ___ effective ad.", "options": ["a", "an", "the", "–"], "answer": "an", "why": "The next word is effective, which starts with a vowel sound, so use 'an'.", "level": 2 },
+      { "kind": "gap", "text": "That's ___ useful idea. Let's test it this week.", "options": ["a", "an", "–"], "answer": "a", "why": "Idea takes 'an', but the next word is useful. It sounds like 'you', so use 'a'.", "level": 2 },
+      { "kind": "gap", "text": "I've had ___ amazing week: four new clients!", "options": ["a", "an", "the", "–"], "answer": "an", "why": "Week takes 'a', but the next word is amazing. It starts with a vowel sound, so use 'an'.", "level": 2 },
+      { "kind": "gap", "text": "It's ___ easy-to-use app, even for people who hate technology.", "options": ["a", "an"], "answer": "an", "why": "The next word starts with easy, a vowel sound, so use 'an'.", "level": 2 },
+      { "kind": "gap", "text": "Can you give me ___ rough estimate? I don't need exact numbers.", "options": ["a", "an", "the", "–"], "answer": "a", "why": "An estimate, but a rough estimate. Rough starts with a consonant sound.", "level": 3 },
+      { "kind": "gap", "text": "What ___ interesting question! Let me think for a second.", "options": ["a", "an", "the", "–"], "answer": "an", "why": "After 'what', one thing needs 'a' or 'an': What a day! Interesting starts with a vowel sound, so use 'an'.", "level": 3 },
+      { "kind": "gap", "text": "Have you got ___ old phone? We need to test the app on one.", "options": ["a", "an", "the", "–"], "answer": "an", "why": "A phone, but an old phone. Any old phone will do, so 'the' is wrong.", "level": 2 },
+      { "kind": "gap", "text": "One builder paid ___ $800 invoice in ten minutes.", "options": ["a", "an"], "answer": "an", "why": "You say 'eight hundred dollar', and eight starts with a vowel sound. So: an $800 invoice.", "level": 4 },
+      { "kind": "gap", "text": "Think carefully before you sign ___ 18-month contract.", "options": ["a", "an"], "answer": "an", "why": "Read the number out loud: eighteen. It starts with a vowel sound, so use 'an'.", "level": 4 },
+      { "kind": "gap", "text": "It was such ___ ugly form that nobody wanted to finish it.", "options": ["a", "an", "the", "–"], "answer": "an", "why": "After 'such', one thing needs 'a' or 'an'. Ugly starts with a vowel sound, so it is 'an'.", "level": 3 },
+      { "kind": "fix", "wrong": "Our accountant found an big mistake in the spreadsheet.", "right": "Our accountant found a big mistake in the spreadsheet.", "badPart": "an big", "goodPart": "a big", "why": "Big starts with a consonant sound, so use 'a'.", "level": 2 },
+      { "kind": "fix", "wrong": "We're looking for a experienced editor for our reels.", "right": "We're looking for an experienced editor for our reels.", "badPart": "a experienced", "goodPart": "an experienced", "why": "Experienced starts with a vowel sound, so use 'an'.", "level": 2 },
+      { "kind": "fix", "wrong": "The brand needs an uniform look on every platform.", "right": "The brand needs a uniform look on every platform.", "badPart": "an uniform", "goodPart": "a uniform", "why": "Uniform starts with the sound 'you', so use 'a'.", "level": 4 },
+      { "kind": "fix", "wrong": "They gave us a urgent job late on Friday.", "right": "They gave us an urgent job late on Friday.", "badPart": "a urgent", "goodPart": "an urgent", "why": "Urgent starts with a vowel sound, as in 'earn'. So: an urgent job.", "level": 3 },
+      { "kind": "order", "sentence": "It was an unusual but useful idea.", "why": "'An' must sit before unusual. It can't sit before useful, which sounds like 'you'.", "level": 4 },
+      { "kind": "order", "sentence": "She is a very organised person.", "why": "An organised person, but a very organised person. The next word is very.", "level": 3 }
+    ]
+  }
+]

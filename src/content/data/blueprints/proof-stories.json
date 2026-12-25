@@ -1,0 +1,298 @@
+[
+  {
+    "id": "b-proof-case-study",
+    "title": "The 45-second case study",
+    "stage": "proof",
+    "channel": "call",
+    "domain": "general",
+    "level": 3,
+    "seconds": 45,
+    "goal": "Tell one client's story with a start, a middle and a number.",
+    "when": "When a client asks, 'Have you done this for someone like us?'",
+    "steps": [
+      { "label": "Who and what hurt", "purpose": "Introduce the client by their problem. Keep the name private if you must.", "starter": "Let me tell you about one client. They were struggling with …" },
+      { "label": "What they had tried", "purpose": "Show that this wasn't an easy case.", "starter": "They'd already tried …, and nothing had …" },
+      { "label": "What you did", "purpose": "Say what you did first, then what you built.", "starter": "We spent the first week just …" },
+      { "label": "The result", "purpose": "One number, said slowly.", "starter": "The result was {result}." },
+      { "label": "Back to them", "purpose": "Link the story to the listener without promising the same.", "starter": "Every business is different, of course, but …" }
+    ],
+    "script": "Yes, we have. Let me tell you about one client. They were struggling with {problem}. They'd already tried two other tools, and nothing had stuck. We spent the first week just watching how they worked. Then we built {project}. It {solution}. The result was {result}. What I like most is what happened next. They stopped talking about the problem and started talking about growth. Every business is different, of course, but we'd start with you in the same way. Shall I show you what that first week looks like?",
+    "powerWords": ["Let me tell you about one client", "nothing had stuck", "just watching how they worked", "What I like most", "Every business is different", "in the same way"],
+    "swaps": [
+      { "weak": "We have 50+ happy clients across the globe.", "strong": "Let me tell you about one client.", "why": "Fifty strangers are a number. One client is a story the listener can see." },
+      { "weak": "They were facing many problems in their business, in sales, in service, in staffing, everywhere.", "strong": "They were struggling with {problem}.", "why": "'Many problems' could be anyone. Name the exact one." },
+      { "weak": "Same thing we will do for you also.", "strong": "Every business is different, of course, but we'd start with you in the same way.", "why": "Clients want to feel special. Promise the process, not the same number." }
+    ],
+    "keyPoints": [
+      { "label": "Introduce one client", "cues": ["one client", "one of our clients", "a client of ours", "worked with", "last year"] },
+      { "label": "Say what was hard", "cues": ["struggling", "the problem", "tried", "nothing had", "they were losing", "stuck"] },
+      { "label": "Say what you did", "cues": ["we built", "first week", "we started", "we made", "we watched"] },
+      { "label": "Give the number", "cues": ["the result was", "went from", "went up", "in the end", "we saw"] },
+      { "label": "Link it to the listener", "cues": ["every business", "your business", "in the same way", "shall i show you", "in your case"] }
+    ],
+    "mistakes": [
+      "Using a client's name without permission. Say 'a clinic in Geelong' instead.",
+      "Telling the story in the present tense. It's finished, so say 'they were', 'we built', 'the result was'."
+    ],
+    "prompt": "A client asks, 'Have you done this for someone like us?' Tell one true story in 45 seconds, with a problem, a project and a number."
+  },
+  {
+    "id": "b-proof-numbers-context",
+    "title": "A number with its whole family",
+    "stage": "proof",
+    "channel": "call",
+    "domain": "marketing",
+    "level": 4,
+    "seconds": 50,
+    "goal": "Explain a result with a start, a time, a comparison and a cost.",
+    "when": "When you report a percentage and want a careful client to believe it.",
+    "steps": [
+      { "label": "The headline", "purpose": "Say the percentage, then slow down.", "starter": "Enquiries went up by forty per cent. That sounds great, but …" },
+      { "label": "From, to, in", "purpose": "Give the first number, the last number and the time.", "starter": "They went from … to … in …" },
+      { "label": "Compare fairly", "purpose": "Check the same month last year, not only last month.", "starter": "Compared with March last year, …" },
+      { "label": "Your fair share", "purpose": "Say how much of the change came from your work.", "starter": "So I'd say our work added about …" },
+      { "label": "What each one cost", "purpose": "Divide the cost, so the client can judge the value.", "starter": "That works out to … for each extra enquiry." }
+    ],
+    "script": "Enquiries went up by forty per cent. That sounds great, but let me give you the whole picture. They went from fifty a month to seventy in three months. March is usually a busy month for this shop, though, so some of that would have happened anyway. In March last year, they had fifty-five. So I'd say our work added about fifteen enquiries a month, not twenty. The campaign cost nine hundred dollars a month, so that works out to sixty dollars for each extra enquiry. One sale makes them about four hundred dollars in profit, so even if only one in five becomes a sale, the campaign pays for itself.",
+    "powerWords": ["the whole picture", "went from fifty a month to seventy", "would have happened anyway", "I'd say our work added", "that works out to", "pays for itself"],
+    "swaps": [
+      { "weak": "Sales increased with 40%.", "strong": "Enquiries went up by forty per cent, from fifty a month to seventy.", "why": "We say 'increased by', not 'increased with'. The two numbers show how big the change really was." },
+      { "weak": "All the growth is because of us and our hard work.", "strong": "Some of that would have happened anyway.", "why": "When you take only your fair share, people believe the rest." },
+      { "weak": "The ROI is very good.", "strong": "That works out to sixty dollars for each extra enquiry.", "why": "Let the client compare sixty dollars with the value of one sale." }
+    ],
+    "keyPoints": [
+      { "label": "Give the start and the end", "cues": ["went from", "from fifty", "to seventy", "up from", "we started with", "started at"] },
+      { "label": "Say how long it took", "cues": ["in three months", "in a month", "over three", "in eight weeks", "since january"] },
+      { "label": "Compare it fairly", "cues": ["last year", "compared with", "compared to", "anyway", "busy month", "normal month"] },
+      { "label": "Say your fair share", "cues": ["our work added", "i'd say", "came from us", "not twenty", "about fifteen", "because of the campaign"] },
+      { "label": "Give the cost of each one", "cues": ["works out to", "for each", "per enquiry", "each one cost", "sixty dollars"] }
+    ],
+    "mistakes": [
+      "Saying 'forty percentage'. Say 'forty per cent'. 'Percentage' is the name of the idea: 'a high percentage'.",
+      "Giving only the percentage. From two to four customers is 'a hundred per cent', but it's only two more customers."
+    ],
+    "prompt": "Enquiries went from 50 to 70 a month in three months. Last March there were 55. The campaign cost $900 a month. Explain the result fairly."
+  },
+  {
+    "id": "b-proof-honest-test",
+    "title": "When the test result is 'we don't know yet'",
+    "stage": "proof",
+    "channel": "email",
+    "domain": "marketing",
+    "level": 4,
+    "seconds": 45,
+    "goal": "Report an unclear result honestly and still move the work forward.",
+    "when": "After an ad test or a trial where nobody clearly won.",
+    "steps": [
+      { "label": "What we tested", "purpose": "Say the one thing you changed and what stayed the same.", "starter": "What we tested: two headlines for …" },
+      { "label": "What happened", "purpose": "Give both numbers side by side.", "starter": "What happened: A brought in …, and B …" },
+      { "label": "What it means", "purpose": "Say clearly that it's too close to call.", "starter": "What it means: that's too close to call." },
+      { "label": "What surprised us", "purpose": "Share the useful thing you learned by accident.", "starter": "What surprised us: most of them came …" },
+      { "label": "Next test", "purpose": "Suggest one new test, with a day and a cost.", "starter": "So I'd stop testing … and test …" }
+    ],
+    "script": "Subject: The headline test, and what I'd do next\n\nHi {client},\n\nHere are the results of our two-week test.\n\nWhat we tested: two headlines, with the same photo and the same budget.\n\nWhat happened: headline A brought in 42 enquiries, and headline B brought in 45.\n\nWhat it means: that's too close to call. I wouldn't pick a winner because of three enquiries.\n\nWhat surprised us: most of the enquiries came after 8 pm, whichever headline people saw.\n\nSo I'd stop testing headlines and test the time of day instead. It won't cost any extra. If you're happy with that, I'll start on Monday and write to you again in two weeks.\n\nThanks,\n{name}",
+    "powerWords": ["the same budget", "too close to call", "pick a winner", "What surprised us", "whichever headline", "If you're happy with that"],
+    "swaps": [
+      { "weak": "Headline B is the clear winner!", "strong": "That's too close to call.", "why": "Three enquiries could be luck. If you call it a win, next month may embarrass you." },
+      { "weak": "Unfortunately, the test was failed.", "strong": "What surprised us: most of the enquiries came after 8 pm.", "why": "The test didn't fail, because it taught you something. (Also: 'the test failed', not 'was failed'.)" },
+      { "weak": "We will do some more experiments with a few different things, and then update you accordingly.", "strong": "I'll start on Monday and write to you again in two weeks.", "why": "'Some more experiments' sounds like spending without a plan." }
+    ],
+    "keyPoints": [
+      { "label": "Say what you tested", "cues": ["we tested", "two headlines", "the same photo", "the test", "same budget"] },
+      { "label": "Give both results", "cues": ["brought in", "42", "45", "forty-two", "forty-five", "headline b"] },
+      { "label": "Say it isn't clear", "cues": ["too close", "not clear", "can't say", "no winner", "don't know yet", "could be luck"] },
+      { "label": "Share what you learned", "cues": ["surprised", "we learned", "after 8", "in the evening", "we noticed"] },
+      { "label": "Suggest the next test", "cues": ["next test", "instead", "i'd stop", "time of day", "on monday", "i'd test"] }
+    ],
+    "mistakes": [
+      "Changing two things in one test. Then you can't know which one made the difference.",
+      "Hiding a flat result until the client asks. Send it on the day you promised."
+    ],
+    "prompt": "Headline A got 42 enquiries and headline B got 45. Most came after 8 pm. Write an honest email to {client} and suggest the next test."
+  },
+  {
+    "id": "b-proof-testimonial-story",
+    "title": "Share a client's real words as a story",
+    "stage": "proof",
+    "channel": "video",
+    "domain": "care",
+    "level": 3,
+    "seconds": 45,
+    "goal": "Let a client's own sentence do the selling, with their permission.",
+    "when": "In a reel or on a call, after a client has sent you a message you're proud of.",
+    "steps": [
+      { "label": "Permission", "purpose": "Say that the client is happy for you to share it.", "starter": "A client sent me a message, and she's happy for me to …" },
+      { "label": "Who she is", "purpose": "One line about the person and her work.", "starter": "Her name is Grace, and she runs …" },
+      { "label": "The old feeling", "purpose": "Say what life was like, using a day or a time.", "starter": "She told me she hated Sundays, because …" },
+      { "label": "The exact quote", "purpose": "Say her real words. Don't polish them.", "starter": "Here's what she wrote: '…'" },
+      { "label": "What you notice", "purpose": "Point to what the quote is really about.", "starter": "She didn't mention the software at all." }
+    ],
+    "script": "A client sent me a message last month, and she's happy for me to share it. Her name is Grace, and she runs a small home care team with fourteen support workers. When we first met, she told me she hated Sundays, because Sunday was roster day. Here's what she wrote: 'I went to the beach on Sunday and forgot about the roster.' She didn't mention the software at all, and that's the part I love. Nobody wants a roster tool. They want their Sunday back. If your Sundays look the way Grace's used to look, send me a message.",
+    "powerWords": ["she's happy for me to share it", "When we first met", "Sunday was roster day", "She didn't mention", "that's the part I love", "They want their Sunday back"],
+    "swaps": [
+      { "weak": "Our client is very much satisfied with our services.", "strong": "She wrote, 'I went to the beach on Sunday and forgot about the roster.'", "why": "'Satisfied' is your word. The beach is her word, and people believe her." },
+      { "weak": "The client said that your product is amazing, highly recommended, five star.", "strong": "She didn't mention the software at all, and that's the part I love.", "why": "Perfect praise sounds invented. A real, slightly odd detail sounds true." },
+      { "weak": "Contact us today for a free consultation.", "strong": "If your Sundays look the way Grace's used to look, send me a message.", "why": "End inside the story, not with a line from a brochure." }
+    ],
+    "keyPoints": [
+      { "label": "Say you have permission", "cues": ["happy for me to share", "with her permission", "with his permission", "she said i could", "gave me permission", "allowed me"] },
+      { "label": "Say who the client is", "cues": ["her name is", "his name is", "she runs", "he runs", "a client of mine", "they run"] },
+      { "label": "Describe life before", "cues": ["when we first met", "hated", "used to", "roster day", "before that", "every sunday"] },
+      { "label": "Quote the real words", "cues": ["message said", "she said", "he said", "she wrote", "told me", "in her words"] },
+      { "label": "Say what it shows", "cues": ["didn't mention", "the part i love", "they want", "that's why", "it's not about"] }
+    ],
+    "mistakes": [
+      "Inventing or 'improving' a quote. Never do it. Use real words and ask before you share.",
+      "Sharing anything about the people Grace supports. This story is about her Sunday, not their care."
+    ],
+    "prompt": "A client has sent you a message you love, and they said you may share it. Tell the story in 45 seconds and use their exact words."
+  },
+  {
+    "id": "b-proof-small-win",
+    "title": "Share a small win on WhatsApp",
+    "stage": "proof",
+    "channel": "whatsapp",
+    "domain": "ai",
+    "level": 2,
+    "seconds": 25,
+    "goal": "Show early progress without shouting, and add one useful idea.",
+    "when": "In the first week or two of a project, before there are big results.",
+    "steps": [
+      { "label": "Call it small", "purpose": "Set the right size, so nobody expects a miracle.", "starter": "Hi {client}, a small win to share." },
+      { "label": "Two numbers", "purpose": "Give the total and the part that worked.", "starter": "This week, reminders went to 40 people, and 31 …" },
+      { "label": "What it saved", "purpose": "Compare it with the old way.", "starter": "Your team used to make those calls by hand, …" },
+      { "label": "Stay careful", "purpose": "Say when you will check again.", "starter": "It's only one week, so I'll check again on …" },
+      { "label": "One idea", "purpose": "Offer one small improvement they can say yes to.", "starter": "Five people asked about …, so shall I …" }
+    ],
+    "script": "Hi {client}, a small win to share.\n\nThis week, the reminders went to 40 people, and 31 of them confirmed without a phone call. Your team used to make those calls by hand, which took about three hours a week.\n\nIt's only one week, so let's not celebrate too early. I'll check again next Friday.\n\nOne idea: five people asked where to park. Shall I add that to the message?",
+    "powerWords": ["a small win", "31 of them confirmed", "without a phone call", "It's only one week", "let's not celebrate too early", "One idea"],
+    "swaps": [
+      { "weak": "Congratulations! The project is a huge success!!!", "strong": "A small win to share.", "why": "One week is too early for 'huge'. Calm words are easier to trust." },
+      { "weak": "Please find attached the weekly performance report.", "strong": "31 of 40 people confirmed without a phone call.", "why": "Few people open a report on WhatsApp. Put the best number in the message." },
+      { "weak": "Any other thing you want, tell me.", "strong": "Five people asked where to park. Shall I add that to the message?", "why": "Don't give the client homework. Bring one idea and ask for a yes." }
+    ],
+    "keyPoints": [
+      { "label": "Say it's a small win", "cues": ["small win", "good news", "quick update", "early result", "nice result"] },
+      { "label": "Give two numbers", "cues": ["40 people", "31", "out of", "confirmed", "forty", "thirty-one"] },
+      { "label": "Compare it with before", "cues": ["used to", "by hand", "three hours", "last month", "before this", "instead of"] },
+      { "label": "Stay careful", "cues": ["only one week", "too early", "check again", "early days", "let's wait"] },
+      { "label": "Offer one idea", "cues": ["one idea", "shall i add", "we could", "i suggest", "asked where", "should i add"] }
+    ],
+    "mistakes": [
+      "Sending only thumbs-up and party pictures. Give the number, then one picture if you like.",
+      "Writing 'one of the customer'. After 'one of', use the plural: 'one of the customers'."
+    ],
+    "prompt": "The first week went well: 31 of 40 people confirmed by text. Send {client} a short, honest WhatsApp message with one idea to make it better."
+  },
+  {
+    "id": "b-proof-failed-first-version",
+    "title": "The first version that didn't work",
+    "stage": "proof",
+    "channel": "pitch",
+    "domain": "general",
+    "level": 4,
+    "seconds": 45,
+    "goal": "Use an honest failure to explain why you work the way you do.",
+    "when": "When a client or a partner asks, 'What has gone wrong before?'",
+    "steps": [
+      { "label": "Say it plainly", "purpose": "Admit it without a joke or an excuse.", "starter": "Can I tell you about a mistake? When we built …" },
+      { "label": "What went wrong", "purpose": "Give the detail that proves you studied it.", "starter": "There were nine buttons, and people only …" },
+      { "label": "What you did about it", "purpose": "Show the action, not only the feeling.", "starter": "So we sat beside two people and …" },
+      { "label": "What works now", "purpose": "Say what it does today.", "starter": "Now it {solution}." },
+      { "label": "The rule you keep", "purpose": "Turn the lesson into something good for this client.", "starter": "That's why I always ask for a small trial …" }
+    ],
+    "script": "Can I tell you about a mistake? When we built {project}, the first version wasn't good enough. It tried to do too much. There were nine buttons, and people only used two of them. After a week, the team quietly went back to their old way. That hurt, but it taught us something. So we sat beside two people from the team, watched where they got stuck and removed seven buttons. Now it {solution}. That's why I always ask for a small trial first. I'd rather hear 'this is confusing' in week one than in month six.",
+    "powerWords": ["the first version wasn't good enough", "It tried to do too much", "quietly went back to their old way", "it taught us something", "watched where they got stuck", "a small trial first"],
+    "swaps": [
+      { "weak": "We never had any failure till date.", "strong": "The first version wasn't good enough.", "why": "Nobody believes a perfect history. ('Till date' is Indian English. Say 'so far'.)" },
+      { "weak": "The users were not understanding how to use it, even after we explained it to them so many times.", "strong": "There were nine buttons, and people only used two of them.", "why": "Don't blame the users. The nine buttons were your choice." },
+      { "weak": "Then we fixed all the issues.", "strong": "We watched where they got stuck and removed seven buttons.", "why": "'Fixed all the issues' hides the best part. Tell them how." }
+    ],
+    "keyPoints": [
+      { "label": "Admit the mistake clearly", "cues": ["a mistake", "wasn't good enough", "didn't work", "got it wrong", "we failed", "went wrong"] },
+      { "label": "Explain what was wrong", "cues": ["too much", "nine buttons", "too many", "confusing", "nobody used", "only used"] },
+      { "label": "Say what you changed", "cues": ["removed", "we sat", "we changed", "we took out", "made it simpler", "started again"] },
+      { "label": "Say what it does now", "cues": ["now it", "today it", "these days", "since then"] },
+      { "label": "Share the rule you follow now", "cues": ["that's why", "small trial", "now i always", "i'd rather hear", "in week one", "since that day"] }
+    ],
+    "mistakes": [
+      "Using a fake weakness, like 'We care too much'. Choose a mistake that really cost you something.",
+      "Staying in the sad part. Spend one line on the pain and three on what you changed."
+    ],
+    "prompt": "A careful client asks, 'What has gone wrong before?' Tell them about a first version that didn't work and what you do differently now."
+  },
+  {
+    "id": "b-proof-care-before-after",
+    "title": "Before and after in a care team",
+    "stage": "proof",
+    "channel": "call",
+    "domain": "care",
+    "level": 4,
+    "seconds": 50,
+    "goal": "Show a real improvement in office work without claiming better care.",
+    "when": "When a care provider asks what changed for another provider.",
+    "steps": [
+      { "label": "Privacy first", "purpose": "Say why there are no names. It is part of the proof.", "starter": "I've left out the names, because …" },
+      { "label": "Before", "purpose": "Describe the late work and who felt it.", "starter": "Before, support workers wrote their notes at home …" },
+      { "label": "Now", "purpose": "Describe the same task today, with a person still checking.", "starter": "Now, they speak the note into …, then they …" },
+      { "label": "What did NOT change", "purpose": "Say clearly that you don't claim credit for the care.", "starter": "The care itself didn't change, and we don't …" },
+      { "label": "Why it matters", "purpose": "Finish with one family and one phone call.", "starter": "What changed is that when a family calls, …" }
+    ],
+    "script": "This is about a provider we worked with. I've left out the names, because people's privacy comes first. Before, support workers wrote their notes at home at night, often from memory. Some notes came in two days late. If a family called with a question, the office had to ring around for the answer. Now, workers speak the note into their phone before they leave. They read it, fix it and save it, and most notes arrive within the hour. The care itself didn't change, and we don't claim it did. What changed is that the office can usually answer a family on the first call.",
+    "powerWords": ["people's privacy comes first", "often from memory", "ring around for the answer", "within the hour", "we don't claim it did", "on the first call"],
+    "swaps": [
+      { "weak": "We improved the quality of care by 50%.", "strong": "The care itself didn't change, and we don't claim it did.", "why": "You can't measure care like that, and you didn't give the care. Honesty wins here." },
+      { "weak": "The workers were lazy with their notes.", "strong": "Support workers wrote their notes at home at night, often from memory.", "why": "Describe the hard situation, not the person. These are the people who will use your tool." },
+      { "weak": "Now everything is digital.", "strong": "They speak the note into their phone before they leave.", "why": "'Digital' is a big, cold word. A phone at the end of a shift is real." }
+    ],
+    "keyPoints": [
+      { "label": "Protect people's privacy", "cues": ["left out the names", "privacy", "can't share names", "no names", "won't say who"] },
+      { "label": "Describe the work before", "cues": ["at home at night", "from memory", "days late", "used to", "ring around", "back then"] },
+      { "label": "Describe the work now", "cues": ["now, workers", "speak the note", "into their phone", "within the hour", "before they leave", "same day"] },
+      { "label": "Say what you don't claim", "cues": ["don't claim", "didn't change", "can't promise", "not the care", "we didn't improve"] },
+      { "label": "Say why it helps families", "cues": ["when a family", "answer a family", "first call", "families", "answer their question"] }
+    ],
+    "mistakes": [
+      "Giving details that could identify a participant, even without the name. Leave out the suburb and the story.",
+      "Saying 'the workers was'. Two or more people take 'were': 'the workers were'."
+    ],
+    "prompt": "A care manager asks, 'What changed for the last provider you worked with?' Tell a before-and-after story. Protect privacy and don't overclaim."
+  },
+  {
+    "id": "b-proof-social-proof",
+    "title": "Social proof without bragging",
+    "stage": "proof",
+    "channel": "call",
+    "domain": "general",
+    "level": 4,
+    "seconds": 45,
+    "goal": "Give your clients the credit and offer a real person to talk to.",
+    "when": "When someone asks why they should trust you and you don't want to sound proud.",
+    "steps": [
+      { "label": "Skip the logos", "purpose": "Say you won't read out a list of names.", "starter": "I could show you a page of logos, but …" },
+      { "label": "Who and one result", "purpose": "Give the kind of client and one honest number.", "starter": "We mostly work with {audience}. For one client, …" },
+      { "label": "Share the credit", "purpose": "Say what the client's team did to earn that result.", "starter": "A lot of the credit goes to their team. They …" },
+      { "label": "Offer a call", "purpose": "Let a past client speak for you.", "starter": "I could ask a client if they'd take a …" },
+      { "label": "Invite hard questions", "purpose": "Show that you aren't afraid of the answers.", "starter": "You can ask them anything, including …" }
+    ],
+    "script": "I could show you a page of logos, but I don't think that would help you much. We mostly work with {audience}. For one client, the result was {result}. A lot of the credit goes to their team. They answered our questions, tested everything and told us when we were wrong. I'm not the best person to judge our work, though. If you like, I can ask a client whether they'd take a five-minute call from you. You can ask them anything, including what annoyed them about us. Would that be useful?",
+    "powerWords": ["a page of logos", "We mostly work with", "A lot of the credit goes to", "told us when we were wrong", "a five-minute call", "what annoyed them about us"],
+    "swaps": [
+      { "weak": "We are the number one agency in Australia.", "strong": "A lot of the credit goes to their team.", "why": "'Number one' needs proof. Sharing the credit makes people trust you more." },
+      { "weak": "Everything is on Google. You can check our reviews, photos and all our social media there.", "strong": "I can ask a client whether they'd take a five-minute call from you.", "why": "Don't send people away to search. Offering a real conversation shows confidence." },
+      { "weak": "All our clients are 100% happy.", "strong": "You can ask them anything, including what annoyed them about us.", "why": "Nobody is happy all the time. This line shows that you have nothing to hide." }
+    ],
+    "keyPoints": [
+      { "label": "Say who you work with", "cues": ["we mostly work with", "we work with", "our clients are", "most of our clients", "i work with"] },
+      { "label": "Give one honest result", "cues": ["the result was", "for one client", "for one of them", "in one project", "last year"] },
+      { "label": "Give the credit away", "cues": ["the credit", "their team", "they did the hard", "thanks to them", "they worked hard", "told us when"] },
+      { "label": "Offer a chat with a client", "cues": ["five-minute call", "talk to one of", "speak to a client", "ask a client", "put you in touch", "call from you"] },
+      { "label": "Invite hard questions", "cues": ["ask them anything", "annoyed", "what went wrong", "anything you like", "the bad things"] }
+    ],
+    "mistakes": [
+      "Giving out a client's phone number before you ask them. Always check with the client first.",
+      "Saying 'not to brag, but …'. As soon as people hear it, they expect bragging."
+    ],
+    "prompt": "The client asks, 'Why should we trust you?' Answer without bragging. Share the credit and offer them a call with a real client."
+  }
+]

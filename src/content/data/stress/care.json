@@ -1,0 +1,22 @@
+[
+  { "id": "st-participant", "word": "participant", "syllables": ["par", "tic", "i", "pant"], "stress": 1, "sentence": "Each participant chooses how they want to be contacted.", "note": "Not PAR-ti-ci-pant. The beat is on \"tic\", and that c sounds like s: pah-TIS-uh-punt.", "level": 2 },
+  { "id": "st-disability", "word": "disability", "syllables": ["dis", "a", "bil", "i", "ty"], "stress": 2, "sentence": "Our client is a disability support provider in Perth.", "level": 2 },
+  { "id": "st-accommodation", "word": "accommodation", "syllables": ["ac", "com", "mo", "da", "tion"], "stress": 3, "sentence": "The provider offers short-term accommodation near the beach.", "level": 3 },
+  { "id": "st-community", "word": "community", "syllables": ["com", "mu", "ni", "ty"], "stress": 1, "sentence": "The app lists community events near each person's home.", "level": 2 },
+  { "id": "st-eligible", "word": "eligible", "syllables": ["el", "i", "gi", "ble"], "stress": 0, "sentence": "Please check with the agency whether you're eligible.", "note": "Not e-LI-gi-ble. The beat is right at the start.", "level": 3 },
+  { "id": "st-independent", "word": "independent", "syllables": ["in", "de", "pen", "dent"], "stress": 2, "sentence": "Aisha has felt more independent since she started cooking classes.", "level": 2 },
+  { "id": "st-medication", "word": "medication", "syllables": ["med", "i", "ca", "tion"], "stress": 2, "sentence": "Support workers record any medication in the shift notes.", "level": 2 },
+  { "id": "st-hospital", "word": "hospital", "syllables": ["hos", "pi", "tal"], "stress": 0, "sentence": "The family asked for extra support after the hospital stay.", "level": 1 },
+  { "id": "st-physiotherapist", "word": "physiotherapist", "syllables": ["phys", "i", "o", "ther", "a", "pist"], "stress": 3, "sentence": "The physiotherapist sends her notes through the app.", "note": "Australians usually shorten it to \"physio\": FIZ-ee-oh.", "level": 4 },
+  { "id": "st-rehabilitation", "word": "rehabilitation", "syllables": ["re", "ha", "bil", "i", "ta", "tion"], "stress": 4, "sentence": "Nikos books his rehabilitation visits by text.", "note": "People often shorten it to \"rehab\": REE-hab.", "level": 4 },
+  { "id": "st-transport", "word": "transport", "syllables": ["trans", "port"], "stress": 0, "sentence": "Is transport to the day program included?", "note": "TRANS-port is the thing. As an action, many people say trans-PORT.", "level": 2 },
+  { "id": "st-referral", "word": "referral", "syllables": ["re", "fer", "ral"], "stress": 1, "sentence": "Most new families come to us by referral.", "note": "Not REF-er-ral. The beat is on \"fer\".", "level": 3 },
+  { "id": "st-consent", "word": "consent", "syllables": ["con", "sent"], "stress": 1, "sentence": "We ask for consent before we share any photo.", "level": 3 },
+  { "id": "st-respite", "word": "respite", "syllables": ["res", "pite"], "stress": 0, "sentence": "Respite care gives the family a weekend to rest.", "note": "RES-pyte is what you'll mostly hear in Australian care. Some people say RES-pit.", "level": 4 },
+  { "id": "st-advocate", "word": "advocate", "syllables": ["ad", "vo", "cate"], "stress": 0, "sentence": "You're welcome to bring an advocate to the meeting.", "note": "The person is an AD-vuh-kut. The action ends clearly: to AD-vuh-kate.", "level": 4 },
+  { "id": "st-rapport", "word": "rapport", "syllables": ["rap", "port"], "stress": 1, "sentence": "Good support workers build rapport before anything else.", "note": "The t is silent: ruh-PAW.", "level": 4 },
+  { "id": "st-routine", "word": "routine", "syllables": ["rou", "tine"], "stress": 1, "sentence": "The morning routine is written in plain steps.", "note": "Not ROU-tine. Say roo-TEEN.", "level": 2 },
+  { "id": "st-certificate", "word": "certificate", "syllables": ["cer", "tif", "i", "cate"], "stress": 1, "sentence": "The system warns you before a first aid certificate expires.", "note": "The end is weak: suh-TIF-uh-kut.", "level": 3 },
+  { "id": "st-volunteer", "word": "volunteer", "syllables": ["vol", "un", "teer"], "stress": 2, "sentence": "Tom is a volunteer driver on Tuesdays.", "level": 2 },
+  { "id": "st-interview", "word": "interview", "syllables": ["in", "ter", "view"], "stress": 0, "sentence": "We interview each support worker with a participant in the room.", "note": "The beat stays at the start for both the thing and the action.", "level": 1 }
+]

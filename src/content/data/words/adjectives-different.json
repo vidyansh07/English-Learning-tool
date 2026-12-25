@@ -1,0 +1,149 @@
+[
+  {
+    "id": "w-distinct", "word": "distinct", "pos": "adjective", "level": 4,
+    "hindi": "साफ़ तौर पर अलग",
+    "meaning": "clearly separate or different",
+    "replaces": ["different"],
+    "synonyms": [
+      { "word": "separate", "nuance": "not joined: two separate bills" },
+      { "word": "distinctive", "nuance": "has a special quality that you recognise" },
+      { "word": "clear-cut", "nuance": "the line between two things is easy to see" }
+    ],
+    "antonyms": ["similar", "identical"],
+    "ladder": ["similar", "distinct", "opposite"],
+    "collocations": ["two distinct groups", "a distinct advantage", "distinct from", "three distinct stages"],
+    "examples": [
+      { "context": "client", "text": "You have two **distinct** groups of buyers: parents on weekdays and tourists on weekends." },
+      { "context": "social", "text": "Give each series a **distinct** colour, so people know your post before they read it." },
+      { "context": "writing", "text": "The project has three **distinct** stages, and each one has its own invoice." },
+      { "context": "pitch", "text": "We have one **distinct** advantage: our founder has run a clinic herself." }
+    ],
+    "watchOut": "The partner word is from: 'Coaching is distinct from training.'",
+    "distractors": ["laminated", "soundproof", "extinct", "fluent"]
+  },
+  {
+    "id": "w-unique", "word": "unique", "pos": "adjective", "level": 2,
+    "hindi": "अनोखा",
+    "meaning": "the only one of its kind",
+    "replaces": ["different", "special"],
+    "synonyms": [
+      { "word": "one-of-a-kind", "nuance": "warm; for handmade things and people" },
+      { "word": "unmatched", "nuance": "nobody else is as good" },
+      { "word": "exclusive", "nuance": "only for some people, or only sold in one place" }
+    ],
+    "antonyms": ["common", "ordinary"],
+    "ladder": ["common", "rare", "unique"],
+    "collocations": ["a unique design", "a unique feature", "unique to Australia", "a unique code"],
+    "examples": [
+      { "context": "client", "text": "What is **unique** about your clinic? 'We care' doesn't count, because everyone says it." },
+      { "context": "social", "text": "Your process may not be **unique**. Your story is. Start there." },
+      { "context": "writing", "text": "Every table is **unique**, because each one is made from a single old door." },
+      { "context": "pitch", "text": "Our data is **unique**: 4,000 real calls, recorded with permission, in Australian accents." }
+    ],
+    "watchOut": "Say 'a unique', not 'an unique', because it starts with a 'you' sound. Also skip 'very unique'.",
+    "distractors": ["punctual", "soundproof", "eligible", "grateful"]
+  },
+  {
+    "id": "w-diverse", "word": "diverse", "pos": "adjective", "level": 3,
+    "hindi": "विविध",
+    "meaning": "including many different types of people or things",
+    "replaces": ["different", "many"],
+    "synonyms": [
+      { "word": "varied", "nuance": "many kinds, which keeps things interesting" },
+      { "word": "mixed", "nuance": "several types together" },
+      { "word": "multicultural", "nuance": "people from many cultures" }
+    ],
+    "antonyms": ["uniform", "identical"],
+    "collocations": ["a diverse team", "a diverse range", "diverse backgrounds", "culturally diverse"],
+    "examples": [
+      { "context": "client", "text": "Your customers are **diverse**, so the chatbot should answer in more than one language." },
+      { "context": "social", "text": "Western Sydney food is as **diverse** as its people. Here are five lunches under $15." },
+      { "context": "writing", "text": "We hire people from **diverse** backgrounds: nurses, teachers, cooks and coders." },
+      { "context": "pitch", "text": "We tested the voice tool with a **diverse** group: 60 speakers of 14 languages." }
+    ],
+    "distractors": ["laminated", "soundproof", "printable", "washable"]
+  },
+  {
+    "id": "w-unusual", "word": "unusual", "pos": "adjective", "level": 2,
+    "hindi": "असामान्य, हटकर",
+    "meaning": "not common; different from what you expect",
+    "replaces": ["different", "strange"],
+    "synonyms": [
+      { "word": "uncommon", "nuance": "does not happen often" },
+      { "word": "out of the ordinary", "nuance": "surprising enough that you notice it" },
+      { "word": "atypical", "nuance": "formal; not the normal pattern" }
+    ],
+    "antonyms": ["usual", "typical"],
+    "ladder": ["ordinary", "unusual", "bizarre"],
+    "collocations": ["an unusual request", "an unusual name", "nothing unusual", "highly unusual"],
+    "examples": [
+      { "context": "client", "text": "I saw an **unusual** jump in clicks on Sunday. It came from your radio interview." },
+      { "context": "social", "text": "Three **unusual** places where I've met clients: a car park, a bus queue and a wedding." },
+      { "context": "writing", "text": "This is an **unusual** request, but could you deliver the cake by boat?" },
+      { "context": "pitch", "text": "It's **unusual** for people to ask for more forms. Ours did, because the forms fill themselves in." }
+    ],
+    "watchOut": "Say 'an unusual request' but 'a usual request'. Usual starts with a 'you' sound; unusual does not.",
+    "distractors": ["salaried", "washable", "rechargeable", "skilled"]
+  },
+  {
+    "id": "w-tailored", "word": "tailored", "pos": "adjective", "level": 3,
+    "hindi": "ज़रूरत के मुताबिक बना",
+    "meaning": "made or changed to fit one person or business",
+    "replaces": ["different", "special"],
+    "synonyms": [
+      { "word": "customised", "nuance": "a standard version that was changed for you" },
+      { "word": "personalised", "nuance": "uses the person's own name, details or taste" },
+      { "word": "bespoke", "nuance": "made completely new for one client; sounds expensive" }
+    ],
+    "antonyms": ["generic", "one-size-fits-all"],
+    "collocations": ["a tailored plan", "tailored advice", "tailored to your needs", "a tailored message"],
+    "examples": [
+      { "context": "client", "text": "You'll get a **tailored** plan. Your gym doesn't need what the café next door needs." },
+      { "context": "social", "text": "Same product, three **tailored** messages: one for owners, one for managers, one for staff." },
+      { "context": "writing", "text": "The attached quote is **tailored** to your two locations in Cairns." },
+      { "context": "pitch", "text": "Each agent is **tailored** to the client's own price list and opening hours." }
+    ],
+    "watchOut": "The usual partner word is to: 'tailored to your needs'.",
+    "distractors": ["soundproof", "detachable", "forgetful", "devastated"]
+  },
+  {
+    "id": "w-versatile", "word": "versatile", "pos": "adjective", "level": 4,
+    "hindi": "कई कामों में उपयोगी",
+    "meaning": "useful in many different ways or situations",
+    "replaces": ["different", "useful"],
+    "synonyms": [
+      { "word": "multi-purpose", "nuance": "one tool, many uses" },
+      { "word": "adaptable", "nuance": "changes easily for a new situation" },
+      { "word": "all-round", "nuance": "good at everything: an all-round designer" }
+    ],
+    "antonyms": ["single-purpose", "limited"],
+    "collocations": ["a versatile tool", "a versatile team member", "a versatile format", "highly versatile"],
+    "examples": [
+      { "context": "client", "text": "This template is **versatile**: use it for sales, hiring or event posts." },
+      { "context": "social", "text": "The most **versatile** thing in my camera bag costs $12: a small clamp." },
+      { "context": "writing", "text": "Mei is our most **versatile** designer. She does logos, packaging and short videos." },
+      { "context": "pitch", "text": "The agent is **versatile**. The same core handles bookings, refunds and reminders." }
+    ],
+    "distractors": ["taxable", "eligible", "anxious", "overdue"]
+  },
+  {
+    "id": "w-flexible", "word": "flexible", "pos": "adjective", "level": 2,
+    "hindi": "लचीला",
+    "meaning": "able to change easily when needs change",
+    "replaces": ["open", "easy"],
+    "synonyms": [
+      { "word": "adaptable", "nuance": "changes well for a new situation; for people and systems" },
+      { "word": "accommodating", "nuance": "for a person who is happy to change plans for you" },
+      { "word": "adjustable", "nuance": "you can change its size or settings" }
+    ],
+    "antonyms": ["rigid", "inflexible"],
+    "collocations": ["flexible hours", "a flexible plan", "flexible payment terms", "flexible about dates"],
+    "examples": [
+      { "context": "client", "text": "We're **flexible** about the start date, but not about the payment terms." },
+      { "context": "social", "text": "**Flexible** hours sound great until every hour is a work hour. Set a finish time." },
+      { "context": "writing", "text": "The roster is **flexible**: staff can swap shifts in the app until 6 pm the day before." },
+      { "context": "pitch", "text": "The contract is **flexible**, so clients can add or remove a location each month." }
+    ],
+    "distractors": ["wireless", "laminated", "waterproof", "eye-catching"]
+  }
+]

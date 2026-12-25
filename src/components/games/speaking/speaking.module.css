@@ -1,0 +1,79 @@
+/* Shared by the speaking games. */
+.screen { flex: 1; display: flex; flex-direction: column; gap: 20px; min-width: 0; animation: rise 0.3s; }
+/* The main button stays near the thumb, even when the screen is long. */
+.foot { position: sticky; bottom: 0; z-index: 5; margin-top: auto; display: flex; flex-direction: column; gap: 10px; padding: 10px 0 max(10px, env(safe-area-inset-bottom)); background: linear-gradient(to top, var(--bg) 82%, transparent); }
+.tail { margin-top: auto; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.topic { font-family: var(--display); font-weight: 700; font-size: 1.28rem; line-height: 1.25; text-wrap: balance; }
+.start { margin-top: 8px; }
+.inBubble { margin: 6px 0 -8px -14px; }
+.h { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
+.mark { display: flex; align-items: flex-start; gap: 10px; }
+.markOk, .markNo { flex: none; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; }
+.markOk { background: var(--gum-tint); color: var(--gum-deep); }
+.markNo { background: var(--bottlebrush-tint); color: var(--bottlebrush-deep); }
+.said { display: flex; align-items: flex-start; gap: 18px; }
+.more { min-width: 0; animation: rise 0.3s; display: flex; flex-direction: column; gap: var(--s4); padding-bottom: var(--s6); }
+
+/* Tick & Talk: six word tickets. */
+.tickets { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+@media (min-width: 640px) { .tickets { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.ticket { position: relative; display: flex; flex-direction: column; gap: 1px; padding: 10px 13px 11px; border: 2px solid var(--line); border-radius: 16px; background: var(--card); min-width: 0; animation: pop 0.3s backwards; }
+.ticket strong { font-family: var(--display); font-size: 1.16rem; line-height: 1.2; overflow-wrap: anywhere; }
+.ticket span { font-size: 0.93rem; line-height: 1.32; }
+.linker { border-style: dashed; border-color: var(--line-2); }
+.used { display: flex; flex-wrap: wrap; gap: 8px; }
+.usedWord { display: inline-flex; align-items: center; gap: 6px; min-height: 38px; padding: 4px 14px 4px 8px; border-radius: 99px; background: var(--gum-tint); color: var(--gum-deep); font-weight: 700; }
+.unused { display: grid; gap: 4px; padding: 14px 0; border-top: 2px solid var(--line); }
+.unused:first-child { border-top: 0; padding-top: 0; }
+.count { font-weight: 600; text-align: center; min-height: 1.5em; }
+
+/* Filler Free: a jumping pit seen from the side. Time is distance. */
+.pit { position: relative; height: 172px; margin: 0 0 4px; }
+.air { position: absolute; inset: 0 0 52px; }
+.jumper { position: absolute; bottom: -10px; margin-left: -34px; transition: left 0.25s linear; }
+.jumper > svg { position: relative; z-index: 1; }
+.fly > svg { animation: float 1.1s ease-in-out infinite alternate; }
+.fly::after { content: ""; position: absolute; left: 14px; bottom: 6px; width: 42px; height: 8px; border-radius: 50%; background: color-mix(in srgb, var(--wattle-deep) 30%, transparent); }
+@keyframes float { from { transform: translateY(-13px) rotate(-4deg); } to { transform: translateY(-27px) rotate(3deg); } }
+.landed { transition: none; animation: thud 0.35s; }
+@keyframes thud { 0% { transform: translateY(-26px); } 60% { transform: translateY(5px); } 100% { transform: none; } }
+.sand { position: absolute; inset: auto 0 22px; height: 30px; border-radius: 10px; background: var(--wattle-tint); border: 2px solid color-mix(in srgb, var(--wattle) 55%, var(--line)); overflow: hidden; }
+.trail { height: 100%; background: var(--wattle); transition: width 0.25s linear; }
+.flag { position: absolute; bottom: 22px; width: 0; border-left: 3px solid var(--lagoon); height: 104px; }
+.flag span { position: absolute; top: -2px; left: -3px; padding: 2px 10px 1px; border-radius: 0 9px 9px 0; background: var(--lagoon); color: var(--lagoon-on); font-weight: 700; font-size: 0.86rem; white-space: nowrap; }
+.flagLeft span { left: auto; right: 0; border-radius: 9px 0 0 9px; }
+.tickMark { position: absolute; bottom: 0; transform: translateX(-50%); color: var(--ink-2); font-size: 0.86rem; font-variant-numeric: tabular-nums; }
+.dent { position: absolute; top: 9px; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; border: 2px solid var(--wattle-deep); background: var(--wattle-tint); }
+
+/* Jargon Taboo: a real card on a deck. */
+.deck { position: relative; width: min(100%, 420px); margin: 6px auto 12px; }
+.deck::before, .deck::after { content: ""; position: absolute; inset: 0; border-radius: var(--r-l); border: 2px solid var(--line-2); background: var(--card); }
+.deck::before { transform: rotate(-2.6deg) translate(-3px, 7px); }
+.deck::after { transform: rotate(1.8deg) translate(4px, 6px); }
+.deckLast::before, .deckLast::after { display: none; }
+.taboo { position: relative; z-index: 1; overflow: hidden; border-radius: var(--r-l); border: 2px solid var(--line-2); background: var(--card); text-align: center; animation: deal 0.35s; }
+@keyframes deal { from { transform: translateY(26px) rotate(4deg); opacity: 0; } to { transform: none; opacity: 1; } }
+.term { padding: 20px 18px 17px; background: var(--jacaranda); color: var(--jacaranda-on); font-family: var(--display); font-weight: 800; font-size: 1.75rem; line-height: 1.1; text-wrap: balance; }
+.term small { display: block; margin-top: 4px; font-size: 1rem; font-weight: 600; }
+.bans { padding: 12px 18px 14px; display: flex; flex-direction: column; }
+.bansCompact { flex-flow: row wrap; justify-content: center; gap: 4px 16px; }
+.ban { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 5px 0; font-weight: 700; font-size: 1.2rem; }
+.bansCompact .ban { font-size: 1.05rem; padding: 2px 0; }
+.ban svg { color: var(--bottlebrush); }
+.banHit { color: var(--bottlebrush-deep); text-decoration: line-through; text-decoration-thickness: 3px; }
+.dots { display: flex; gap: 6px; }
+.dot { width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--line-2); background: transparent; }
+.dot[data-v="now"] { border-color: var(--jacaranda); background: var(--jacaranda-tint); }
+.dot[data-v="clear"] { border-color: var(--gum); background: var(--gum); }
+.dot[data-v="close"], .dot[data-v="thin"] { border-color: var(--wattle); background: var(--wattle); }
+.dot[data-v="banned"] { border-color: var(--bottlebrush); background: var(--bottlebrush); }
+.reveal { display: grid; gap: 14px; }
+.reveal > div { display: grid; gap: 2px; }
+.reveal dt { color: var(--ink-2); font-weight: 600; }
+.reveal dd { font-size: 1.1rem; }
+.roundRow { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; border-top: 2px solid var(--line); }
+.roundRow:first-child { border-top: 0; }
+.quote { font-size: 1.15rem; line-height: 1.6; }
+.quote mark { padding: 1px 7px; border-radius: 7px; background: var(--wattle-tint); color: var(--wattle-deep); font-weight: 700; }
+.starters { display: flex; flex-direction: column; gap: 2px; margin-top: 4px; font-weight: 700; font-size: 1.1rem; }
+.pull { margin-left: -12px; }

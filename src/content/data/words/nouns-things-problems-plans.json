@@ -1,0 +1,258 @@
+[
+  {
+    "id": "w-feature", "word": "feature", "pos": "noun", "level": 2,
+    "hindi": "ख़ास सुविधा",
+    "meaning": "one useful part of a product or a service",
+    "replaces": ["thing", "part"],
+    "synonyms": [
+      { "word": "function", "nuance": "What one part does: 'the search function'." },
+      { "word": "capability", "nuance": "Formal. What a product or a team is able to do." },
+      { "word": "add-on", "nuance": "An extra feature that you can buy or turn on later." }
+    ],
+    "antonyms": ["limitation", "drawback"],
+    "collocations": ["a key feature", "a new feature", "a popular feature", "a feature request"],
+    "examples": [
+      { "context": "client", "text": "Which **feature** would save your team the most time each week?" },
+      { "context": "social", "text": "Don't list every **feature**. Show one, and tell us what it changes." },
+      { "context": "pitch", "text": "Our most-used **feature** is also the simplest: one button to fill an empty shift." }
+    ],
+    "watchOut": "A feature is what the product has. A benefit is what the client gets. Say both, and end with the benefit.",
+    "distractors": ["invoice", "rival", "salary", "receipt"]
+  },
+  {
+    "id": "w-factor", "word": "factor", "pos": "noun", "level": 3,
+    "hindi": "असर डालने वाली बात",
+    "meaning": "one of the things that affects a result or a decision",
+    "replaces": ["thing", "reason"],
+    "synonyms": [
+      { "word": "element", "nuance": "One part of a whole." },
+      { "word": "influence", "nuance": "Something that changes how people think or act." },
+      { "word": "consideration", "nuance": "Something you should think about before you decide." }
+    ],
+    "antonyms": ["outcome"],
+    "collocations": ["a key factor", "the deciding factor", "a risk factor", "several factors"],
+    "examples": [
+      { "context": "client", "text": "Price is one **factor**, but how often your staff will use it matters more." },
+      { "context": "writing", "text": "Three **factors** affect the cost: pages, languages and deadlines." },
+      { "context": "pitch", "text": "The deciding **factor** for most clinics is how fast we reply." }
+    ],
+    "distractors": ["invoice", "meeting", "visitor", "warehouse"]
+  },
+  {
+    "id": "w-aspect", "word": "aspect", "pos": "noun", "level": 4,
+    "hindi": "पहलू",
+    "meaning": "one side of a situation, a plan or a subject",
+    "replaces": ["part", "thing"],
+    "synonyms": [
+      { "word": "side", "nuance": "The everyday word: 'the business side'." },
+      { "word": "angle", "nuance": "One way of looking at a topic. Good for content ideas." },
+      { "word": "element", "nuance": "One of the parts that make the whole." }
+    ],
+    "antonyms": ["whole"],
+    "collocations": ["every aspect of the project", "the financial aspect", "a key aspect", "the human aspect"],
+    "examples": [
+      { "context": "client", "text": "Let's look at the financial **aspect** first, and then the design." },
+      { "context": "writing", "text": "This report covers every **aspect** of the campaign, from cost to comments." },
+      { "context": "pitch", "text": "The most important **aspect** of our service is the human check." }
+    ],
+    "distractors": ["rival", "suburb", "password", "shortage"]
+  },
+  {
+    "id": "w-priority", "word": "priority", "pos": "noun", "level": 2,
+    "hindi": "प्राथमिकता",
+    "meaning": "the thing that you must do or think about first",
+    "replaces": ["thing"],
+    "synonyms": [
+      { "word": "main focus", "nuance": "Where you put most of your energy now." },
+      { "word": "first concern", "nuance": "What you care or worry about most." },
+      { "word": "must-have", "nuance": "Casual. Something you can't go without." }
+    ],
+    "antonyms": ["afterthought"],
+    "collocations": ["a top priority", "set priorities", "make it a priority", "a high priority"],
+    "examples": [
+      { "context": "client", "text": "What is your top **priority** this quarter: more leads or fewer missed calls?" },
+      { "context": "writing", "text": "Our **priority** this week is to fix the payment page." },
+      { "context": "pitch", "text": "Privacy is a **priority** for us, not something we add at the end." }
+    ],
+    "watchOut": "'Top priority' means number one. If everything is a top priority, nothing is.",
+    "distractors": ["salary", "courier", "battery", "suburb"]
+  },
+  {
+    "id": "w-challenge", "word": "challenge", "pos": "noun", "level": 2,
+    "hindi": "चुनौती",
+    "meaning": "something difficult that needs effort and skill",
+    "replaces": ["problem"],
+    "synonyms": [
+      { "word": "difficulty", "nuance": "Neutral. Something that is hard to do." },
+      { "word": "hurdle", "nuance": "One thing that you must get past before you continue." },
+      { "word": "issue", "nuance": "A problem that people need to discuss or fix." }
+    ],
+    "antonyms": ["easy win"],
+    "collocations": ["face a challenge", "the main challenge", "overcome a challenge", "a daily challenge"],
+    "examples": [
+      { "context": "client", "text": "What is the biggest **challenge** your team faces on a busy Monday?" },
+      { "context": "writing", "text": "The main **challenge** was time: we had nine days before the opening." },
+      { "context": "pitch", "text": "Finding staff is a **challenge** for every provider we have spoken to." }
+    ],
+    "watchOut": "Don't use it to hide a real problem. If the site is down, say 'The site is down', not 'We have a challenge'.",
+    "distractors": ["discount", "refund", "password", "receipt"]
+  },
+  {
+    "id": "w-obstacle", "word": "obstacle", "pos": "noun", "level": 4,
+    "hindi": "रुकावट",
+    "meaning": "something that stops you or makes it hard to move forward",
+    "replaces": ["problem"],
+    "synonyms": [
+      { "word": "barrier", "nuance": "It keeps people out. Cost and language are common barriers." },
+      { "word": "hurdle", "nuance": "You get past it, and then you continue." },
+      { "word": "roadblock", "nuance": "It stops all progress for now." }
+    ],
+    "antonyms": ["help", "stepping stone"],
+    "collocations": ["a major obstacle", "remove an obstacle", "the main obstacle to growth", "an obstacle for new users"],
+    "examples": [
+      { "context": "client", "text": "If price is the only **obstacle**, we can split the work into two stages." },
+      { "context": "writing", "text": "The long form is an **obstacle** for people who visit on a phone." },
+      { "context": "pitch", "text": "We remove the biggest **obstacle** to using AI: not knowing where to start." }
+    ],
+    "watchOut": "Say 'an obstacle to growth', not 'an obstacle of growth'.",
+    "distractors": ["invoice", "employee", "audience", "logo"]
+  },
+  {
+    "id": "w-bottleneck", "word": "bottleneck", "pos": "noun", "level": 4,
+    "hindi": "काम अटकने की जगह",
+    "meaning": "the slow point that holds up the whole process",
+    "replaces": ["problem"],
+    "synonyms": [
+      { "word": "hold-up", "nuance": "Casual. Something that causes a delay." },
+      { "word": "choke point", "nuance": "Strong. The one place where everything slows down." },
+      { "word": "roadblock", "nuance": "It stops everything, not only one slow step." }
+    ],
+    "antonyms": ["smooth flow"],
+    "collocations": ["find the bottleneck", "remove a bottleneck", "the main bottleneck", "a bottleneck in the process"],
+    "examples": [
+      { "context": "client", "text": "The **bottleneck** isn't your staff. It's the one inbox that everybody shares." },
+      { "context": "writing", "text": "Approvals are our main **bottleneck**: each post waits three days." },
+      { "context": "pitch", "text": "We find the **bottleneck** first, because a faster tool won't fix a slow decision." }
+    ],
+    "distractors": ["discount", "logo", "salary", "refund"]
+  },
+  {
+    "id": "w-setback", "word": "setback", "pos": "noun", "level": 4,
+    "hindi": "झटका",
+    "meaning": "a problem that delays you or puts you back for a while",
+    "replaces": ["problem"],
+    "synonyms": [
+      { "word": "hiccup", "nuance": "Friendly. A small problem that is over quickly." },
+      { "word": "hold-up", "nuance": "Casual. It makes you late, but nothing else is wrong." },
+      { "word": "blow", "nuance": "Bad news that really hurts." }
+    ],
+    "antonyms": ["breakthrough", "step forward"],
+    "ladder": ["hiccup", "setback", "disaster"],
+    "collocations": ["a small setback", "suffer a setback", "recover from a setback", "a temporary setback"],
+    "examples": [
+      { "context": "client", "text": "We had a small **setback** with the payment system, but we're still on track for May." },
+      { "context": "social", "text": "A failed launch was our first **setback**. Here are three things it taught us." },
+      { "context": "pitch", "text": "After an early **setback**, we changed our pricing and kept eight of our ten clients." }
+    ],
+    "distractors": ["souvenir", "brochure", "recipe", "suburb"]
+  },
+  {
+    "id": "w-concept", "word": "concept", "pos": "noun", "level": 3,
+    "hindi": "मूल विचार",
+    "meaning": "the main idea behind a product, a design or a plan",
+    "replaces": ["idea"],
+    "synonyms": [
+      { "word": "notion", "nuance": "A general idea or belief, often not proven." },
+      { "word": "theme", "nuance": "One idea that comes back again and again in a campaign." },
+      { "word": "principle", "nuance": "A basic rule about how something works." }
+    ],
+    "antonyms": ["finished product"],
+    "collocations": ["a simple concept", "explain the concept", "a design concept", "proof of concept"],
+    "examples": [
+      { "context": "client", "text": "The **concept** is simple: one assistant that answers after hours." },
+      { "context": "writing", "text": "I've attached two design **concepts** for your new menu." },
+      { "context": "pitch", "text": "We tested the **concept** with nine gyms before we built anything." }
+    ],
+    "distractors": ["receptionist", "souvenir", "suburb", "refund"]
+  },
+  {
+    "id": "w-insight", "word": "insight", "pos": "noun", "level": 4,
+    "hindi": "गहरी समझ",
+    "meaning": "a new and useful understanding of a person or a situation",
+    "replaces": ["idea"],
+    "synonyms": [
+      { "word": "finding", "nuance": "Something you learned from a test or from research." },
+      { "word": "observation", "nuance": "Something that you noticed." },
+      { "word": "takeaway", "nuance": "Casual. The main point that people should remember." }
+    ],
+    "antonyms": ["misunderstanding"],
+    "collocations": ["a useful insight", "customer insights", "gain an insight into", "share an insight"],
+    "examples": [
+      { "context": "client", "text": "Here's one **insight** from the calls: people ask about parking before they ask about price." },
+      { "context": "writing", "text": "The report ends with three **insights** and one action for each." },
+      { "context": "social", "text": "Our best **insight** this year came from an angry customer." }
+    ],
+    "watchOut": "Not every number is an insight. '300 clicks' is data. 'People click on Sunday because they plan their week then' is an insight.",
+    "distractors": ["invoice", "appliance", "inbox", "ingredient"]
+  },
+  {
+    "id": "w-proposal", "word": "proposal", "pos": "noun", "level": 3,
+    "hindi": "प्रस्ताव",
+    "meaning": "a plan that you offer, so that someone can accept it or refuse it",
+    "replaces": ["plan", "idea"],
+    "synonyms": [
+      { "word": "offer", "nuance": "What you will give, and at what price." },
+      { "word": "suggestion", "nuance": "A small, informal idea." },
+      { "word": "pitch", "nuance": "Usually spoken. You want to win support." },
+      { "word": "bid", "nuance": "A formal price offer, usually against other companies." }
+    ],
+    "antonyms": ["final decision", "done deal"],
+    "collocations": ["send a proposal", "a written proposal", "accept a proposal", "a project proposal"],
+    "examples": [
+      { "context": "client", "text": "I'll send a two-page **proposal** tonight, with the price on page one." },
+      { "context": "writing", "text": "Thank you for reading our **proposal**. Could we talk on Thursday?" },
+      { "context": "pitch", "text": "Our **proposal** is simple: $50,000 to test the tool with ten providers." }
+    ],
+    "watchOut": "'Proposal' is the noun, and 'propose' is the verb: 'In our proposal, we propose a small pilot.'",
+    "distractors": ["visitor", "queue", "warehouse", "password"]
+  },
+  {
+    "id": "w-strategy", "word": "strategy", "pos": "noun", "level": 3,
+    "hindi": "रणनीति",
+    "meaning": "a long-term plan to reach an important goal",
+    "replaces": ["plan", "way"],
+    "synonyms": [
+      { "word": "game plan", "nuance": "Casual. Good when you talk to your team." },
+      { "word": "approach", "nuance": "The general way you choose to deal with something." },
+      { "word": "blueprint", "nuance": "A detailed plan that other people can follow." }
+    ],
+    "antonyms": ["guesswork"],
+    "collocations": ["a marketing strategy", "a clear strategy", "a pricing strategy", "a long-term strategy"],
+    "examples": [
+      { "context": "client", "text": "Posting every day isn't a **strategy**. First, we need to know who you're talking to." },
+      { "context": "writing", "text": "The attached **strategy** covers goals, audience, budget and dates." },
+      { "context": "pitch", "text": "Our **strategy** is to win one suburb at a time." }
+    ],
+    "watchOut": "A strategy is the big choice. A tactic is one action inside it, such as a reel or a discount.",
+    "distractors": ["visitor", "refund", "battery", "receipt"]
+  },
+  {
+    "id": "w-roadmap", "word": "roadmap", "pos": "noun", "level": 3,
+    "hindi": "आगे की योजना",
+    "meaning": "a plan that shows the main steps and dates ahead",
+    "replaces": ["plan"],
+    "synonyms": [
+      { "word": "timeline", "nuance": "It shows mostly the dates." },
+      { "word": "schedule", "nuance": "More detailed. It gives a time for each task." },
+      { "word": "action plan", "nuance": "A list of tasks, and who will do them." }
+    ],
+    "antonyms": ["improvisation", "guesswork"],
+    "collocations": ["a product roadmap", "a 12-month roadmap", "share the roadmap", "on the roadmap"],
+    "examples": [
+      { "context": "client", "text": "Voice calls are on our **roadmap** for June, so they aren't ready today." },
+      { "context": "pitch", "text": "Here is our 12-month **roadmap**: three releases and one new market." },
+      { "context": "writing", "text": "I've updated the **roadmap**, and the changes since our last call are in blue." }
+    ],
+    "distractors": ["receipt", "neighbour", "rumour", "salary"]
+  }
+]

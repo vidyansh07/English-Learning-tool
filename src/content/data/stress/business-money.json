@@ -1,0 +1,260 @@
+[
+  {
+    "id": "st-accountant",
+    "word": "accountant",
+    "syllables": [
+      "ac",
+      "coun",
+      "tant"
+    ],
+    "stress": 1,
+    "sentence": "Check the tax side with your accountant.",
+    "level": 2
+  },
+  {
+    "id": "st-benefit",
+    "word": "benefit",
+    "syllables": [
+      "ben",
+      "e",
+      "fit"
+    ],
+    "stress": 0,
+    "sentence": "The main benefit is fewer missed calls.",
+    "level": 2
+  },
+  {
+    "id": "st-deposit",
+    "word": "deposit",
+    "syllables": [
+      "de",
+      "pos",
+      "it"
+    ],
+    "stress": 1,
+    "sentence": "A thirty per cent deposit secures your start date.",
+    "note": "Not DE-po-sit. The beat is on \"pos\".",
+    "level": 2
+  },
+  {
+    "id": "st-economy",
+    "word": "economy",
+    "syllables": [
+      "e",
+      "con",
+      "o",
+      "my"
+    ],
+    "stress": 1,
+    "sentence": "Tourism is a big part of the local economy.",
+    "level": 3
+  },
+  {
+    "id": "st-economic",
+    "word": "economic",
+    "syllables": [
+      "ec",
+      "o",
+      "nom",
+      "ic"
+    ],
+    "stress": 2,
+    "sentence": "The report covers the economic impact of the new road.",
+    "note": "The beat moves: e-CON-o-my, but ec-o-NOM-ic.",
+    "level": 4
+  },
+  {
+    "id": "st-estimate",
+    "word": "estimate",
+    "syllables": [
+      "es",
+      "ti",
+      "mate"
+    ],
+    "stress": 0,
+    "sentence": "This is an estimate, not a fixed quote.",
+    "note": "As a thing the end is weak: ES-ti-mut. As an action it is clear: ES-ti-mate.",
+    "level": 2
+  },
+  {
+    "id": "st-finance",
+    "word": "finance",
+    "syllables": [
+      "fi",
+      "nance"
+    ],
+    "stress": 0,
+    "sentence": "Grace from finance will approve the payment.",
+    "note": "FY-nance is the usual Australian way. You may also hear fuh-NANCE.",
+    "level": 2,
+    "alsoHeard": 1
+  },
+  {
+    "id": "st-financial",
+    "word": "financial",
+    "syllables": [
+      "fi",
+      "nan",
+      "cial"
+    ],
+    "stress": 1,
+    "sentence": "The Australian financial year ends on 30 June.",
+    "level": 3
+  },
+  {
+    "id": "st-guarantee",
+    "word": "guarantee",
+    "syllables": [
+      "guar",
+      "an",
+      "tee"
+    ],
+    "stress": 2,
+    "sentence": "We can't guarantee sales, but we can show you the data.",
+    "level": 3
+  },
+  {
+    "id": "st-inventory",
+    "word": "inventory",
+    "syllables": [
+      "in",
+      "ven",
+      "to",
+      "ry"
+    ],
+    "stress": 0,
+    "sentence": "The inventory updates each time you sell an item.",
+    "note": "The safe choice is IN-ven-tree. You may also hear in-VEN-tuh-ree.",
+    "level": 3,
+    "alsoHeard": 1
+  },
+  {
+    "id": "st-invoice",
+    "word": "invoice",
+    "syllables": [
+      "in",
+      "voice"
+    ],
+    "stress": 0,
+    "sentence": "I'll send the invoice this afternoon.",
+    "note": "The beat stays at the start for the action too: \"I'll IN-voice you.\"",
+    "level": 1
+  },
+  {
+    "id": "st-negotiate",
+    "word": "negotiate",
+    "syllables": [
+      "ne",
+      "go",
+      "ti",
+      "ate"
+    ],
+    "stress": 1,
+    "sentence": "We can negotiate the timeline, but not the quality.",
+    "level": 3
+  },
+  {
+    "id": "st-opportunity",
+    "word": "opportunity",
+    "syllables": [
+      "op",
+      "por",
+      "tu",
+      "ni",
+      "ty"
+    ],
+    "stress": 2,
+    "sentence": "There's an opportunity to win back old customers.",
+    "note": "Say op-uh-TYOO-nuh-tee. The r is silent in Australia.",
+    "level": 2
+  },
+  {
+    "id": "st-percentage",
+    "word": "percentage",
+    "syllables": [
+      "per",
+      "cen",
+      "tage"
+    ],
+    "stress": 1,
+    "sentence": "What percentage of callers book a visit?",
+    "note": "Not PER-cen-tage. The beat is on \"cen\".",
+    "level": 2
+  },
+  {
+    "id": "st-profitable",
+    "word": "profitable",
+    "syllables": [
+      "prof",
+      "it",
+      "a",
+      "ble"
+    ],
+    "stress": 0,
+    "sentence": "The lunch menu is their most profitable service.",
+    "note": "Not pro-FIT-a-ble. The beat is right at the start.",
+    "level": 3
+  },
+  {
+    "id": "st-purchase",
+    "word": "purchase",
+    "syllables": [
+      "pur",
+      "chase"
+    ],
+    "stress": 0,
+    "sentence": "Customers can purchase a gift card online.",
+    "note": "The end is weak: PUR-chus. It doesn't rhyme with \"chase\".",
+    "level": 2
+  },
+  {
+    "id": "st-receipt",
+    "word": "receipt",
+    "syllables": [
+      "re",
+      "ceipt"
+    ],
+    "stress": 1,
+    "sentence": "The app emails a receipt after each payment.",
+    "note": "The p is silent: ruh-SEET.",
+    "level": 2
+  },
+  {
+    "id": "st-revenue",
+    "word": "revenue",
+    "syllables": [
+      "rev",
+      "e",
+      "nue"
+    ],
+    "stress": 0,
+    "sentence": "Monthly revenue grew by eight per cent for one client.",
+    "note": "Not re-VE-nue. Say REV-uh-nyoo.",
+    "level": 2
+  },
+  {
+    "id": "st-success",
+    "word": "success",
+    "syllables": [
+      "suc",
+      "cess"
+    ],
+    "stress": 1,
+    "sentence": "For Tom, success means being home by five.",
+    "note": "Not SUC-cess. The first beat is quick: suk-SESS.",
+    "level": 1
+  },
+  {
+    "id": "st-variable",
+    "word": "variable",
+    "syllables": [
+      "var",
+      "i",
+      "a",
+      "ble"
+    ],
+    "stress": 0,
+    "sentence": "Ad spend is a variable cost, so it goes up and down each month.",
+    "level": 4
+  }
+]

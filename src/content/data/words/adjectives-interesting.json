@@ -1,0 +1,128 @@
+[
+  {
+    "id": "w-engaging", "word": "engaging", "pos": "adjective", "level": 3,
+    "hindi": "बाँधे रखने वाला",
+    "meaning": "keeping people interested and involved",
+    "replaces": ["interesting", "good", "fun"],
+    "synonyms": [
+      { "word": "absorbing", "nuance": "you forget the time while you read or watch" },
+      { "word": "lively", "nuance": "full of energy" },
+      { "word": "entertaining", "nuance": "fun to watch or listen to" }
+    ],
+    "antonyms": ["dull", "boring"],
+    "ladder": ["watchable", "engaging", "addictive"],
+    "collocations": ["engaging content", "an engaging speaker", "an engaging story", "highly engaging"],
+    "examples": [
+      { "context": "client", "text": "Your posts are useful, but not yet **engaging**. Let's end each one with a question." },
+      { "context": "social", "text": "Want **engaging** videos? Start with the result, then show how you got there." },
+      { "context": "writing", "text": "Thank you for such an **engaging** workshop. Nobody looked at their phone." },
+      { "context": "pitch", "text": "We made safety training **engaging**: a five-minute quiz instead of a 60-page file." }
+    ],
+    "distractors": ["taxable", "jealous", "licensed", "devastated"]
+  },
+  {
+    "id": "w-compelling", "word": "compelling", "pos": "adjective", "level": 4,
+    "hindi": "दमदार",
+    "meaning": "so interesting or strong that you cannot ignore it",
+    "replaces": ["interesting", "strong", "good"],
+    "synonyms": [
+      { "word": "gripping", "nuance": "you cannot stop reading or watching" },
+      { "word": "convincing", "nuance": "makes you believe it" },
+      { "word": "forceful", "nuance": "strong and direct; for arguments and speakers" }
+    ],
+    "antonyms": ["unconvincing", "feeble"],
+    "ladder": ["thin", "decent", "compelling"],
+    "collocations": ["a compelling story", "a compelling offer", "a compelling reason", "a compelling case"],
+    "examples": [
+      { "context": "client", "text": "Give people a **compelling** reason to book today, such as a free first session." },
+      { "context": "social", "text": "A **compelling** first line isn't loud. It names a problem the reader has right now." },
+      { "context": "writing", "text": "You made a **compelling** case for the new van, so the board has said yes." },
+      { "context": "pitch", "text": "The most **compelling** number on this slide is not revenue. It is our 94 per cent renewal rate." }
+    ],
+    "distractors": ["grateful", "furnished", "insured", "licensed"]
+  },
+  {
+    "id": "w-fascinating", "word": "fascinating", "pos": "adjective", "level": 2,
+    "hindi": "बेहद दिलचस्प",
+    "meaning": "extremely interesting",
+    "replaces": ["interesting"],
+    "synonyms": [
+      { "word": "intriguing", "nuance": "makes you want to know more" },
+      { "word": "captivating", "nuance": "holds all your attention, like magic" },
+      { "word": "riveting", "nuance": "you cannot look away" }
+    ],
+    "antonyms": ["boring", "tedious"],
+    "ladder": ["dull", "interesting", "fascinating"],
+    "collocations": ["a fascinating story", "a fascinating question", "absolutely fascinating", "find it fascinating"],
+    "examples": [
+      { "context": "client", "text": "It's **fascinating** that most of your orders arrive after 9 pm. Let's use that." },
+      { "context": "social", "text": "Something **fascinating** happened when we hid our prices: people stopped calling." },
+      { "context": "writing", "text": "I read your article about city beekeeping. It was **fascinating**." },
+      { "context": "pitch", "text": "One result was **fascinating**: people asked the bot questions they were too shy to ask staff." }
+    ],
+    "watchOut": "The story is fascinating. You are fascinated by it. And skip 'very fascinating': the word is already strong.",
+    "distractors": ["rechargeable", "sleepy", "skilled", "punctual"]
+  },
+  {
+    "id": "w-eye-catching", "word": "eye-catching", "pos": "adjective", "level": 2,
+    "hindi": "ध्यान खींचने वाला",
+    "meaning": "attractive and easy to notice at first look",
+    "replaces": ["interesting", "nice", "beautiful"],
+    "synonyms": [
+      { "word": "striking", "nuance": "has a strong, unusual look" },
+      { "word": "vibrant", "nuance": "bright and full of life; for colours" },
+      { "word": "attention-grabbing", "nuance": "made so that people must notice it" }
+    ],
+    "antonyms": ["plain", "drab"],
+    "ladder": ["plain", "eye-catching", "jaw-dropping"],
+    "collocations": ["an eye-catching design", "an eye-catching headline", "eye-catching colours", "an eye-catching cover"],
+    "examples": [
+      { "context": "client", "text": "The poster is **eye-catching**, but nobody can read the phone number from a car." },
+      { "context": "social", "text": "An **eye-catching** cover gets the click. A useful video gets the follow." },
+      { "context": "writing", "text": "We need an **eye-catching** sign for the market stall, about one metre wide." }
+    ],
+    "watchOut": "Say 'an eye-catching design', with an, because eye starts with a vowel sound.",
+    "distractors": ["salaried", "grateful", "punctual", "allergic"]
+  },
+  {
+    "id": "w-relatable", "word": "relatable", "pos": "adjective", "level": 3,
+    "hindi": "अपना-सा लगने वाला",
+    "meaning": "easy to connect with, because it feels like your own life",
+    "replaces": ["interesting", "real", "nice"],
+    "synonyms": [
+      { "word": "familiar", "nuance": "you have seen it or felt it before" },
+      { "word": "true-to-life", "nuance": "shows life as it really is" },
+      { "word": "down-to-earth", "nuance": "practical and simple, not showing off" }
+    ],
+    "antonyms": ["unrelatable", "distant"],
+    "collocations": ["a relatable story", "relatable content", "a relatable problem", "funny and relatable"],
+    "examples": [
+      { "context": "client", "text": "Show a messy desk, not a perfect office. It's more **relatable** for your customers." },
+      { "context": "social", "text": "The most **relatable** post I ever wrote: 'I sent the invoice to the wrong client.'" },
+      { "context": "writing", "text": "The draft is clear, but the example isn't **relatable**. Could we use a café, not a bank?" },
+      { "context": "pitch", "text": "I'll start with a **relatable** problem: it's 8 pm and you still have 14 messages to answer." }
+    ],
+    "distractors": ["delighted", "wireless", "taxable", "licensed"]
+  },
+  {
+    "id": "w-memorable", "word": "memorable", "pos": "adjective", "level": 2,
+    "hindi": "यादगार",
+    "meaning": "easy to remember, because it is special",
+    "replaces": ["interesting", "good", "nice"],
+    "synonyms": [
+      { "word": "catchy", "nuance": "stays in your head; for names, songs and slogans" },
+      { "word": "unforgettable", "nuance": "stronger; you will always remember it" },
+      { "word": "notable", "nuance": "worth remembering; more formal" }
+    ],
+    "antonyms": ["forgettable", "unremarkable"],
+    "ladder": ["forgettable", "memorable", "unforgettable"],
+    "collocations": ["a memorable name", "a memorable line", "a memorable day", "short and memorable"],
+    "examples": [
+      { "context": "client", "text": "Choose a **memorable** web address: short, easy to spell and easy to say on the phone." },
+      { "context": "social", "text": "Make your last line **memorable**. It's the one people repeat to a friend." },
+      { "context": "writing", "text": "Thank you for making Dad's 80th birthday so **memorable**. The staff were wonderful." },
+      { "context": "pitch", "text": "Our slogan is **memorable** because it is only four words long." }
+    ],
+    "distractors": ["rechargeable", "eligible", "salaried", "frustrated"]
+  }
+]

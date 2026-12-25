@@ -1,0 +1,193 @@
+[
+  {
+    "id": "w-rapid", "word": "rapid", "pos": "adjective", "level": 3,
+    "hindi": "तेज़",
+    "meaning": "happening very quickly",
+    "replaces": ["fast", "quick"],
+    "synonyms": [
+      { "word": "swift", "nuance": "quick and smooth; more formal" },
+      { "word": "speedy", "nuance": "friendly and everyday: a speedy recovery" },
+      { "word": "brisk", "nuance": "quick and full of energy: a brisk walk" }
+    ],
+    "antonyms": ["slow", "gradual"],
+    "ladder": ["slow", "steady", "rapid", "explosive"],
+    "collocations": ["rapid growth", "a rapid response", "rapid change", "a rapid rise"],
+    "examples": [
+      { "context": "client", "text": "After **rapid** growth in spring, your phone team now misses one call in five." },
+      { "context": "social", "text": "**Rapid** cuts are tiring to watch. Let one shot stay on the screen for three seconds." },
+      { "context": "writing", "text": "Thank you for the **rapid** response to our support request last night." },
+      { "context": "pitch", "text": "In care, **rapid** growth can hurt quality, so we add only two providers a month." }
+    ],
+    "watchOut": "Rapid usually describes a change or an action. For a person or a car, say fast.",
+    "distractors": ["homemade", "laminated", "jealous", "proud"]
+  },
+  {
+    "id": "w-prompt", "word": "prompt", "pos": "adjective", "level": 3,
+    "hindi": "बिना देरी का",
+    "meaning": "done without delay; on time",
+    "replaces": ["fast", "quick"],
+    "synonyms": [
+      { "word": "timely", "nuance": "comes at the right moment" },
+      { "word": "punctual", "nuance": "arrives exactly on time; mostly for people" },
+      { "word": "speedy", "nuance": "quick; friendly and everyday" }
+    ],
+    "antonyms": ["late", "delayed"],
+    "ladder": ["late", "prompt", "immediate"],
+    "collocations": ["a prompt reply", "prompt payment", "prompt service", "prompt and polite"],
+    "examples": [
+      { "context": "client", "text": "Your customers want a **prompt** answer, even if it's only 'We'll call you at four.'" },
+      { "context": "social", "text": "Send your own business a message tonight. Was the reply **prompt**?" },
+      { "context": "writing", "text": "Thank you for your **prompt** payment. The receipt is attached." },
+      { "context": "pitch", "text": "Every missed call gets a **prompt** text back, so the customer knows someone is there." }
+    ],
+    "watchOut": "As a noun, a prompt is the instruction you type into an AI tool.",
+    "distractors": ["furnished", "licensed", "soundproof", "devastated"]
+  },
+  {
+    "id": "w-instant", "word": "instant", "pos": "adjective", "level": 2,
+    "hindi": "तुरंत मिलने वाला",
+    "meaning": "happening at once, with no waiting",
+    "replaces": ["fast", "quick"],
+    "synonyms": [
+      { "word": "immediate", "nuance": "right now; a little more formal" },
+      { "word": "on-the-spot", "nuance": "done there and then: an on-the-spot quote" },
+      { "word": "real-time", "nuance": "changes while you watch: real-time numbers" }
+    ],
+    "antonyms": ["delayed", "slow"],
+    "ladder": ["delayed", "quick", "instant"],
+    "collocations": ["an instant reply", "instant access", "an instant quote", "instant results"],
+    "examples": [
+      { "context": "client", "text": "The driver taps once, and your customer gets an **instant** text with the arrival time." },
+      { "context": "social", "text": "Nobody gets **instant** results from posting. Give it 90 days." },
+      { "context": "writing", "text": "You will have **instant** access to the recordings as soon as you pay." },
+      { "context": "pitch", "text": "A roofer on a ladder can't pick up the phone. Our agent gives callers an **instant** reply." }
+    ],
+    "distractors": ["furnished", "insured", "jealous", "proud"]
+  },
+  {
+    "id": "w-responsive", "word": "responsive", "pos": "adjective", "level": 3,
+    "hindi": "तुरंत जवाब देने वाला",
+    "meaning": "answering or reacting quickly",
+    "replaces": ["fast", "quick", "helpful"],
+    "synonyms": [
+      { "word": "attentive", "nuance": "listens and watches carefully" },
+      { "word": "alert", "nuance": "notices things at once" },
+      { "word": "quick off the mark", "nuance": "informal; acts before other people do" }
+    ],
+    "antonyms": ["unresponsive", "slow"],
+    "collocations": ["a responsive team", "a responsive website", "responsive support", "responsive to feedback"],
+    "examples": [
+      { "context": "client", "text": "If a reply takes more than an hour, tell us. We want to be your most **responsive** supplier." },
+      { "context": "social", "text": "Being **responsive** beats being brilliant. Reply before lunch." },
+      { "context": "writing", "text": "Thank you for being so **responsive**: five questions, and five answers on the same day." },
+      { "context": "pitch", "text": "The design is **responsive**, so the same page works on a phone, a tablet and a laptop." }
+    ],
+    "watchOut": "In web design, a responsive site changes its layout to fit any screen.",
+    "distractors": ["edible", "taxable", "negligible", "prepaid"]
+  },
+  {
+    "id": "w-hasty", "word": "hasty", "pos": "adjective", "level": 4,
+    "hindi": "जल्दबाज़ी वाला",
+    "meaning": "done too quickly, without enough thought",
+    "replaces": ["fast", "quick"],
+    "synonyms": [
+      { "word": "rushed", "nuance": "not enough time was given; the most common choice" },
+      { "word": "impulsive", "nuance": "follows a sudden feeling" },
+      { "word": "rash", "nuance": "quick and also risky" }
+    ],
+    "antonyms": ["careful", "unhurried"],
+    "ladder": ["quick", "hasty", "reckless"],
+    "collocations": ["a hasty decision", "a hasty reply", "too hasty", "a hasty promise"],
+    "examples": [
+      { "context": "client", "text": "I don't want you to make a **hasty** decision. Take the proposal home and sleep on it." },
+      { "context": "social", "text": "One **hasty** comment can cost you a client. Write it, wait ten minutes, then read it again." },
+      { "context": "writing", "text": "I'm sorry for my **hasty** reply yesterday. I had not read the second page." },
+      { "context": "pitch", "text": "We were too **hasty** with our second city. We opened before we had staff there." }
+    ],
+    "distractors": ["detachable", "overpriced", "waterproof", "frozen"]
+  },
+  {
+    "id": "w-gradual", "word": "gradual", "pos": "adjective", "level": 3,
+    "hindi": "धीरे-धीरे होने वाला",
+    "meaning": "happening slowly, in small steps",
+    "replaces": ["slow"],
+    "synonyms": [
+      { "word": "step-by-step", "nuance": "for plans and instructions" },
+      { "word": "phased", "nuance": "planned in stages: a phased launch" },
+      { "word": "progressive", "nuance": "formal; grows a little at a time" }
+    ],
+    "antonyms": ["sudden", "abrupt"],
+    "ladder": ["gradual", "quick", "sudden"],
+    "collocations": ["a gradual change", "a gradual increase", "gradual improvement", "a gradual process"],
+    "examples": [
+      { "context": "client", "text": "We suggest a **gradual** change: one location this month and the other two in May." },
+      { "context": "social", "text": "Growth is **gradual** for months. Then one post does well and people call it luck." },
+      { "context": "writing", "text": "There has been a **gradual** improvement in reviews since you hired the second cook." },
+      { "context": "pitch", "text": "The move away from paper is **gradual**. Staff can use both systems for a month." }
+    ],
+    "distractors": ["insured", "printable", "jealous", "delighted"]
+  },
+  {
+    "id": "w-sluggish", "word": "sluggish", "pos": "adjective", "level": 4,
+    "hindi": "सुस्त",
+    "meaning": "slower than it should be, with little energy",
+    "replaces": ["slow"],
+    "synonyms": [
+      { "word": "slow-moving", "nuance": "neutral; for traffic, queues and stock" },
+      { "word": "laggy", "nuance": "informal; for apps, games and video calls" },
+      { "word": "lethargic", "nuance": "for people who have no energy" }
+    ],
+    "antonyms": ["brisk", "lively"],
+    "ladder": ["sluggish", "steady", "booming"],
+    "collocations": ["sluggish sales", "a sluggish website", "a sluggish start", "sluggish growth"],
+    "examples": [
+      { "context": "client", "text": "The website feels **sluggish** because the home page loads 14 large photos." },
+      { "context": "social", "text": "Is your laptop **sluggish** when you edit? Close the other 30 tabs first." },
+      { "context": "writing", "text": "Sales were **sluggish** in the first week of January, then picked up after the 12th." },
+      { "context": "pitch", "text": "Growth was **sluggish** until we stopped selling to everyone and chose dentists." }
+    ],
+    "distractors": ["curious", "eligible", "laminated", "proud"]
+  },
+  {
+    "id": "w-steady", "word": "steady", "pos": "adjective", "level": 2,
+    "hindi": "लगातार, स्थिर",
+    "meaning": "continuing at the same level or speed, without surprises",
+    "replaces": ["regular", "good", "slow"],
+    "synonyms": [
+      { "word": "stable", "nuance": "not likely to change or fall" },
+      { "word": "constant", "nuance": "never stops" },
+      { "word": "consistent", "nuance": "the same quality every time" }
+    ],
+    "antonyms": ["irregular", "erratic"],
+    "ladder": ["patchy", "steady", "unstoppable"],
+    "collocations": ["steady growth", "a steady income", "a steady stream of enquiries", "a steady pace"],
+    "examples": [
+      { "context": "client", "text": "Two posts a week is a **steady** pace that your team can keep." },
+      { "context": "social", "text": "I gave up big launches for **steady** work: eight regular clients and quiet weekends." },
+      { "context": "writing", "text": "Demand has been **steady** since March, at around 40 orders a week." },
+      { "context": "pitch", "text": "Subscriptions give us a **steady** income, so we can plan wages three months ahead." }
+    ],
+    "distractors": ["edible", "forgetful", "frustrated", "laminated"]
+  },
+  {
+    "id": "w-time-consuming", "word": "time-consuming", "pos": "adjective", "level": 3,
+    "hindi": "समय खाने वाला",
+    "meaning": "taking a lot of time",
+    "replaces": ["slow", "long", "hard"],
+    "synonyms": [
+      { "word": "lengthy", "nuance": "long in time or in pages" },
+      { "word": "laborious", "nuance": "needs long, hard effort" },
+      { "word": "tedious", "nuance": "long and also boring" }
+    ],
+    "antonyms": ["quick", "time-saving"],
+    "ladder": ["quick", "time-consuming", "never-ending"],
+    "collocations": ["a time-consuming task", "a time-consuming process", "too time-consuming", "time-consuming paperwork"],
+    "examples": [
+      { "context": "client", "text": "Which task is the most **time-consuming** for your staff? We'll start with that one." },
+      { "context": "social", "text": "Editing is **time-consuming** until you save a template. Here is mine." },
+      { "context": "writing", "text": "Checking each photo by hand is **time-consuming**, so please allow two extra days." },
+      { "context": "pitch", "text": "Shift notes are **time-consuming**. In our survey, they took each worker 20 minutes a day." }
+    ],
+    "distractors": ["vacant", "polite", "insured", "eligible"]
+  }
+]

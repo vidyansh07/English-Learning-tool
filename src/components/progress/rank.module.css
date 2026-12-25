@@ -1,0 +1,23 @@
+.climb { position: relative; height: 250px; }
+.hill { position: absolute; inset: 0; width: 100%; height: 100%; }
+.hill path { fill: color-mix(in srgb, var(--gum) 34%, var(--card)); }
+.flag { position: absolute; }
+.pole { position: absolute; left: -1.500px; bottom: -3px; width: 4px; height: 40px; border-radius: 3px; background: var(--ink-2); }
+.cloth { position: absolute; left: 4px; top: 0; display: grid; place-items: center; width: 27px; height: 20px; border-radius: 0 6px 6px 0; background: var(--line-2); color: var(--card); }
+.flag[data-state="won"] .cloth { background: var(--gum-deep); color: var(--card); }
+.flag[data-state="open"] .cloth { background: var(--wattle); color: var(--wattle-on); animation: wave 1.6s ease-in-out infinite; transform-origin: left center; }
+.flag[data-state="next"] .cloth { background: var(--wattle); }
+@keyframes wave { 50% { transform: skewY(-9deg) scaleX(1.12); } }
+.name { position: absolute; top: 9px; left: 0; transform: translateX(-50%); display: grid; justify-items: center; font-size: 0.82rem; line-height: 1.2; white-space: nowrap; color: var(--ink); }
+.name strong { display: none; font-family: var(--display); }
+.flag[data-state="later"] .name, .flag[data-state="won"] .name { color: var(--ink-2); }
+.flag[data-state="later"] .name { opacity: 1; }
+.roo { position: absolute; transform: translate(-50%, -96%); }
+@media (min-width: 720px) {
+  .climb { height: 290px; }
+  .name { font-size: 0.95rem; }
+  .name strong { display: block; font-size: 1.02rem; }
+  .roo svg { width: 88px; height: 88px; }
+  .pole { height: 50px; }
+  .cloth { width: 34px; height: 25px; }
+}

@@ -1,0 +1,201 @@
+[
+  {
+    "id": "st-logistics",
+    "word": "logistics",
+    "syllables": [
+      "lo",
+      "gis",
+      "tics"
+    ],
+    "stress": 1,
+    "sentence": "Who handles the logistics on the day?",
+    "level": 3
+  },
+  {
+    "id": "st-maintenance",
+    "word": "maintenance",
+    "syllables": [
+      "main",
+      "te",
+      "nance"
+    ],
+    "stress": 0,
+    "sentence": "Website maintenance is included for the first three months.",
+    "note": "Not main-TAIN-ance. The verb is main-TAIN, but the thing is MAIN-tuh-nuns.",
+    "level": 3
+  },
+  {
+    "id": "st-necessary",
+    "word": "necessary",
+    "syllables": [
+      "nec",
+      "es",
+      "sar",
+      "y"
+    ],
+    "stress": 0,
+    "sentence": "Is the second form really necessary?",
+    "note": "Often squashed at the end: NES-uh-sree.",
+    "level": 2
+  },
+  {
+    "id": "st-priority",
+    "word": "priority",
+    "syllables": [
+      "pri",
+      "or",
+      "i",
+      "ty"
+    ],
+    "stress": 1,
+    "sentence": "Speed is our first priority this month.",
+    "level": 2
+  },
+  {
+    "id": "st-process",
+    "word": "process",
+    "syllables": [
+      "pro",
+      "cess"
+    ],
+    "stress": 0,
+    "sentence": "Let me walk you through the process.",
+    "note": "Australians say PROH-sess. Americans say PRAH-sess.",
+    "level": 1
+  },
+  {
+    "id": "st-schedule",
+    "word": "schedule",
+    "syllables": [
+      "sched",
+      "ule"
+    ],
+    "stress": 0,
+    "sentence": "The project is on schedule.",
+    "note": "SHED-yool and SKED-yool are both common in Australia.",
+    "level": 2
+  },
+  {
+    "id": "st-supervisor",
+    "word": "supervisor",
+    "syllables": [
+      "su",
+      "per",
+      "vi",
+      "sor"
+    ],
+    "stress": 0,
+    "sentence": "The supervisor checks each roster on Thursday.",
+    "note": "Not su-PER-vi-sor. The beat is right at the start.",
+    "level": 2
+  },
+  {
+    "id": "st-alternative",
+    "word": "alternative",
+    "syllables": [
+      "al",
+      "ter",
+      "na",
+      "tive"
+    ],
+    "stress": 1,
+    "sentence": "If that costs too much, here's an alternative.",
+    "level": 3
+  },
+  {
+    "id": "st-deliverable",
+    "word": "deliverable",
+    "syllables": [
+      "de",
+      "liv",
+      "er",
+      "a",
+      "ble"
+    ],
+    "stress": 1,
+    "sentence": "The first deliverable is a clickable design.",
+    "level": 4
+  },
+  {
+    "id": "st-contribute",
+    "word": "contribute",
+    "syllables": [
+      "con",
+      "trib",
+      "ute"
+    ],
+    "stress": 1,
+    "sentence": "Everyone in the workshop can contribute an idea.",
+    "note": "You may also hear CON-trib-ute. The safe choice is con-TRIB-ute.",
+    "level": 3,
+    "alsoHeard": 0
+  },
+  {
+    "id": "st-distribute",
+    "word": "distribute",
+    "syllables": [
+      "dis",
+      "trib",
+      "ute"
+    ],
+    "stress": 1,
+    "sentence": "We distribute the leads evenly across the sales team.",
+    "note": "You may also hear DIS-trib-ute. The safe choice is dis-TRIB-ute.",
+    "level": 3,
+    "alsoHeard": 0
+  },
+  {
+    "id": "st-coordinate",
+    "word": "coordinate",
+    "syllables": [
+      "co",
+      "or",
+      "di",
+      "nate"
+    ],
+    "stress": 1,
+    "sentence": "Sione will coordinate the launch with your team.",
+    "level": 3
+  },
+  {
+    "id": "st-temporary",
+    "word": "temporary",
+    "syllables": [
+      "tem",
+      "po",
+      "rar",
+      "y"
+    ],
+    "stress": 0,
+    "sentence": "This is a temporary fix until Monday.",
+    "note": "Often squashed: TEM-pruh-ree. Not tem-po-RA-ry.",
+    "level": 3
+  },
+  {
+    "id": "st-separate",
+    "word": "separate",
+    "syllables": [
+      "sep",
+      "a",
+      "rate"
+    ],
+    "stress": 0,
+    "sentence": "Hosting is on a separate invoice.",
+    "note": "As a describing word it is short: SEP-rut. As an action the end is clear: SEP-uh-rate.",
+    "level": 2
+  },
+  {
+    "id": "st-productivity",
+    "word": "productivity",
+    "syllables": [
+      "pro",
+      "duc",
+      "tiv",
+      "i",
+      "ty"
+    ],
+    "stress": 2,
+    "sentence": "Fewer meetings did more for productivity than any app.",
+    "level": 3
+  }
+]

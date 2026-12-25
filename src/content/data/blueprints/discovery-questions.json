@@ -1,0 +1,253 @@
+[
+  {
+    "id": "b-discovery-goals",
+    "title": "Find the goal behind the request",
+    "stage": "discovery",
+    "channel": "call",
+    "domain": "marketing",
+    "level": 3,
+    "seconds": 35,
+    "goal": "Move the client from 'I want an app' to 'I want this to change'.",
+    "when": "When a client asks for a tool in the first five minutes. The client answers after each question.",
+    "steps": [
+      { "label": "Park the tool", "purpose": "Politely put the tool aside so you can talk about the reason.", "starter": "Before we talk about tools, can I ask …" },
+      { "label": "Jump to the future", "purpose": "Ask them to describe a good result in their own words.", "starter": "If this goes well, what will be different …" },
+      { "label": "Put a size on it", "purpose": "Turn a wish into a number.", "starter": "How many would feel like a real win?" },
+      { "label": "Why now", "purpose": "Find out what makes this important today.", "starter": "And why does that matter now, …" },
+      { "label": "Say the goal back", "purpose": "Finish with one clear goal, with the tool in second place.", "starter": "So the goal is …, and the app is just …" }
+    ],
+    "script": "Before we talk about tools, can I ask about the goal? If this project goes well, what will be different for you in six months?\n\nMore bookings, that makes sense. How many would feel like a real win?\n\nOkay, ten a week. And why does that matter now, rather than last year?\n\nThank you, that helps. So the goal is ten extra bookings a week before summer, and the app is just one way to get there. Let's look at the other ways too.",
+    "powerWords": ["Before we talk about tools", "what will be different", "a real win", "rather than last year", "just one way to get there"],
+    "swaps": [
+      { "weak": "Kindly share your complete requirements, like which features you want, how many pages and which colours.", "strong": "If this project goes well, what will be different for you in six months?", "why": "'Requirements' gets you a list of features. This question gets you the real reason." },
+      { "weak": "Yes, yes, we can make the app.", "strong": "Before we talk about tools, can I ask about the goal?", "why": "A fast 'yes' can lead you to build the wrong thing." },
+      { "weak": "What is the reason of this project?", "strong": "Why does that matter now, rather than last year?", "why": "We say 'reason for', not 'reason of'. 'Why now' also brings out the true story." }
+    ],
+    "keyPoints": [
+      { "label": "Put the tool aside first", "cues": ["before we talk about", "before we get into", "forget the app", "leave the tool", "about the goal"] },
+      { "label": "Ask what will be different", "cues": ["what will be different", "what would change", "in six months", "what would success", "hoping for", "want to achieve"] },
+      { "label": "Ask for a number", "cues": ["how many", "how much", "what number", "how big", "roughly how"] },
+      { "label": "Ask why now", "cues": ["why now", "matter now", "why this year", "what changed", "why is this important"] },
+      { "label": "Say the goal back", "cues": ["so the goal is", "so your goal", "so what you want", "just one way", "if i understand"] }
+    ],
+    "mistakes": [
+      "Asking 'What is your goal?' and accepting 'growth'. Ask one more question to get a number.",
+      "Asking three questions in one breath. Ask one, then wait."
+    ],
+    "prompt": "A client says, 'I want an app, like everyone else has.' Find out what they really want to change. Finish by saying the goal back to them."
+  },
+  {
+    "id": "b-discovery-pain",
+    "title": "Ask about the last time it went wrong",
+    "stage": "discovery",
+    "channel": "call",
+    "domain": "general",
+    "level": 3,
+    "seconds": 35,
+    "goal": "Get one true story and find out what the problem costs in time.",
+    "when": "When a client says something is 'a bit of a headache' and you need the facts. They answer after each question.",
+    "steps": [
+      { "label": "The last time", "purpose": "Ask for one real event. General questions get general answers.", "starter": "Can you tell me about the last time …" },
+      { "label": "Follow the story", "purpose": "Ask who fixed it and how long it took.", "starter": "Who had to fix it, and how long …" },
+      { "label": "How often", "purpose": "Find out if it is a bad day or a pattern.", "starter": "How often does that happen in …" },
+      { "label": "Do the sum together", "purpose": "Say the cost out loud and let them check it.", "starter": "So that's … every month. Have I got that right?" }
+    ],
+    "script": "You mentioned {problem}. Can you tell me about the last time this caused you real trouble?\n\nOh no. What happened next? Who had to fix it, and how long did it take?\n\nHalf a day, and on a Friday too. That sounds tiring. How often does that happen in a normal month?\n\nSo it's about four times a month, and each time you lose half a day. That's two full days every month. Have I got that right?",
+    "powerWords": ["the last time", "What happened next", "That sounds tiring", "in a normal month", "two full days every month", "Have I got that right"],
+    "swaps": [
+      { "weak": "Please list all the problems you are facing.", "strong": "Can you tell me about the last time this caused you real trouble?", "why": "People find it hard to list problems, but everyone can tell a story." },
+      { "weak": "Oh my God, that is a disaster for your business!", "strong": "That sounds tiring. How often does that happen?", "why": "Too much drama sounds like selling. Be kind, then ask for facts." },
+      { "weak": "You are losing so much money. Just imagine how much you have already lost in the last few years!", "strong": "That's two full days every month. Have I got that right?", "why": "Use their own numbers and let them agree. Don't scare them." }
+    ],
+    "keyPoints": [
+      { "label": "Ask about the last time", "cues": ["the last time", "last time it", "a recent example", "when did it last", "tell me about a time"] },
+      { "label": "Ask who fixed it and how long it took", "cues": ["how long", "who had to", "who fixed", "how much time", "what happened next"] },
+      { "label": "Show you care", "cues": ["sounds tiring", "sounds hard", "must be", "i can imagine", "that's frustrating", "sounds stressful", "oh no"] },
+      { "label": "Ask how often", "cues": ["how often", "how many times", "in a normal month", "every week", "in a month"] },
+      { "label": "Say the cost and check it", "cues": ["got that right", "is that right", "does that sound right", "so that's", "so it's about", "two full days"] }
+    ],
+    "mistakes": [
+      "Offering a solution after the first sentence. Wait until you know how often it happens.",
+      "Saying 'How much time it took?' The question needs 'did': 'How long did it take?'"
+    ],
+    "prompt": "{client} says, 'It's a bit of a headache, to be honest.' Get one real story and work out how much time the problem costs each month."
+  },
+  {
+    "id": "b-discovery-budget",
+    "title": "Talk about money early and calmly",
+    "stage": "discovery",
+    "channel": "call",
+    "domain": "general",
+    "level": 3,
+    "seconds": 35,
+    "goal": "Share a real price first, then find out if it fits.",
+    "when": "In the middle of a first call, before you promise a proposal. The client answers after your question.",
+    "steps": [
+      { "label": "Say why you ask", "purpose": "Explain that early money talk saves them time.", "starter": "Can we talk about money for a minute?" },
+      { "label": "Go first", "purpose": "Give your own number, so they don't feel tested.", "starter": "To give you an idea, our standard service costs …" },
+      { "label": "Ask a two-way question", "purpose": "Let them answer without feeling poor or rich.", "starter": "Is that close to what you had in mind, or …" },
+      { "label": "Make both answers safe", "purpose": "Offer a smaller first step, never a sudden discount.", "starter": "If it's a stretch, we can …" }
+    ],
+    "script": "Can we talk about money for a minute? I like to do it early, so I don't waste your time. To give you an idea, our standard service costs {price}. Is that close to what you had in mind, or is it a stretch?\n\nThanks for being straight with me. If it's a stretch, we can make the first step smaller. I'd rather start with one part and do it well than start something you can't finish.",
+    "powerWords": ["Can we talk about money", "To give you an idea", "close to what you had in mind", "a stretch", "Thanks for being straight with me", "I'd rather start"],
+    "swaps": [
+      { "weak": "First tell me your budget, then I will tell you our price.", "strong": "Our standard service costs {price}. Is that close to what you had in mind?", "why": "The first line sounds like a trick, as if the price depends on what they have. When you go first, they relax." },
+      { "weak": "Don't worry about the price at all. You tell me your figure, and we will adjust.", "strong": "If it's a stretch, we can make the first step smaller.", "why": "'Adjust' sounds as if the first price wasn't honest. Change the work, not the truth." },
+      { "weak": "Our rate is very cheap only.", "strong": "To give you an idea, our standard service costs {price}.", "why": "'Cheap' makes your work sound poor. A clear number is more confident." }
+    ],
+    "keyPoints": [
+      { "label": "Bring up money politely", "cues": ["talk about money", "talk about budget", "talk about price", "before we go further", "waste your time"] },
+      { "label": "Give your number first", "cues": ["costs", "it's usually", "our price", "standard service", "starts at", "give you an idea"] },
+      { "label": "Ask if it fits", "cues": ["had in mind", "a stretch", "does that work", "is that close", "comfortable with", "in the range"] },
+      { "label": "Offer a smaller first step", "cues": ["first step", "start small", "make it smaller", "one part", "start with", "in stages"] }
+    ],
+    "mistakes": [
+      "Saying the price and then talking to fill the silence. Say the number, ask the question and wait.",
+      "Saying 'two thousands dollars'. After a number, 'thousand' has no 's': 'two thousand dollars'."
+    ],
+    "prompt": "You are halfway through a first call with {client}. Bring up money before they do. Give your real price and find out if it fits."
+  },
+  {
+    "id": "b-discovery-timeline",
+    "title": "Ask for the reason behind the date",
+    "stage": "discovery",
+    "channel": "email",
+    "domain": "web",
+    "level": 3,
+    "seconds": 45,
+    "goal": "Learn what is really driving the deadline and who could slow it down.",
+    "when": "After a call where the client said 'as soon as possible' and nothing more.",
+    "steps": [
+      { "label": "Quote their words", "purpose": "Show exactly which part was unclear to you.", "starter": "You said you'd like the new site live 'as soon as possible', so …" },
+      { "label": "Three small questions", "purpose": "Ask about the event, the cost of being late and the people.", "starter": "Is there an event or a season behind the date?" },
+      { "label": "Offer a plan B", "purpose": "Show that a fixed date can still work with less inside it.", "starter": "If the date is fixed, we can launch …" },
+      { "label": "Be honest early", "purpose": "Explain why you ask today and not later.", "starter": "I'd rather sort this out now than …" }
+    ],
+    "script": "Subject: The date for your new website\n\nHi Chloe,\n\nThanks for the call this morning. You said you'd like the new site live 'as soon as possible', so I want to be sure I understand the date.\n\nCould you help me with three quick questions?\n\n1. Is there an event or a season behind the date?\n2. What happens if we go live two weeks later?\n3. Who needs to approve the design, and will they be away at any point?\n\nIf the date is fixed, we can launch a smaller version first and add the online shop in May. I'd rather sort this out now than surprise you in April.\n\nThanks,\n{name}",
+    "powerWords": ["I want to be sure I understand", "behind the date", "go live", "Who needs to approve", "a smaller version first", "I'd rather sort this out now"],
+    "swaps": [
+      { "weak": "Kindly share your deadline.", "strong": "Is there an event or a season behind the date?", "why": "'Kindly share' sounds like an order in a letter. Also, the reason behind a date tells you what can move." },
+      { "weak": "We will try our level best to finish it fast. Our team is ready to work day and night for you.", "strong": "If the date is fixed, we can launch a smaller version first.", "why": "'Level best' is a feeling, not a plan. Give them a plan." },
+      { "weak": "Please check the points below and confirm the same at the earliest.", "strong": "Could you help me with three quick questions?", "why": "'Confirm the same' is old office English. A short, friendly question gets answered." }
+    ],
+    "keyPoints": [
+      { "label": "Check what the date means", "cues": ["as soon as possible", "understand the date", "the deadline", "when do you need", "the date"] },
+      { "label": "Ask what is behind the date", "cues": ["event", "a season", "why that date", "what happens in", "reason for the date", "behind the date"] },
+      { "label": "Ask what happens if it's late", "cues": ["two weeks later", "if we're late", "what happens if", "if it slips", "a bit later"] },
+      { "label": "Ask who approves", "cues": ["approve", "sign off", "who decides", "on leave", "be away", "who else needs"] },
+      { "label": "Offer a smaller first version", "cues": ["smaller version", "first version", "add the rest", "launch with", "in two stages", "phase"] }
+    ],
+    "mistakes": [
+      "Saying yes to a date before you know what must be ready. Ask first, then promise.",
+      "Writing 'on March' or 'in 14 March'. We say 'in March', but 'on 14 March'."
+    ],
+    "prompt": "Chloe wants her new website 'as soon as possible'. Write a short email to find out the real date, the reason behind it and who approves the work."
+  },
+  {
+    "id": "b-discovery-decision-maker",
+    "title": "Find out who decides, without being rude",
+    "stage": "discovery",
+    "channel": "call",
+    "domain": "general",
+    "level": 4,
+    "seconds": 40,
+    "goal": "Learn how the decision is made and help your contact explain it to others.",
+    "when": "When your contact likes the idea, but someone else may hold the budget. They answer between your lines.",
+    "steps": [
+      { "label": "Ask about the process", "purpose": "Ask how decisions happen, not who the boss is.", "starter": "How do decisions like this usually get made …" },
+      { "label": "Name each person's part", "purpose": "Repeat who chooses and who pays.", "starter": "So you choose the tool, and … signs off …" },
+      { "label": "Think like the third person", "purpose": "Find out what the missing person cares about.", "starter": "What will Tom want to know before …" },
+      { "label": "Offer real help", "purpose": "Give your contact something easy to pass on, or invite the other person.", "starter": "Would it help if I wrote …" }
+    ],
+    "script": "I'd love to make this easy for you. How do decisions like this usually get made at your place?\n\nGot it. So you choose the tool, and Tom signs off the money. What will Tom want to know before he says yes?\n\nThat's fair. Would it help if I wrote a one-page summary for him? It would show the cost, the risk and what happens in the first month. Or we could invite him to our next call for just ten minutes. Which would be easier for you?",
+    "powerWords": ["make this easy for you", "How do decisions like this", "signs off the money", "before he says yes", "a one-page summary", "Which would be easier"],
+    "swaps": [
+      { "weak": "Are you the decision-maker, or is there someone senior to you I should be talking to?", "strong": "How do decisions like this usually get made at your place?", "why": "The first question can hurt if the answer is no. The second is safe for everyone." },
+      { "weak": "Can I talk to your boss directly?", "strong": "We could invite him to our next call for just ten minutes.", "why": "Don't jump over your contact. Keep them in the room." },
+      { "weak": "You please convince him somehow. You know him better than me.", "strong": "Would it help if I wrote a one-page summary for him?", "why": "Selling the idea is your job, not theirs. Make their part easy." }
+    ],
+    "keyPoints": [
+      { "label": "Ask how decisions are made", "cues": ["how do decisions", "how does it work", "usually get made", "who else is involved", "what's the process", "how do you usually decide"] },
+      { "label": "Repeat who does what", "cues": ["so you choose", "signs off", "sign off", "so you decide", "looks after the budget", "approves"] },
+      { "label": "Ask what the other person cares about", "cues": ["want to know", "what matters to", "worried about", "care about", "what will he", "what will she"] },
+      { "label": "Offer to help", "cues": ["one-page", "one page", "summary", "would it help", "invite", "join the next call"] }
+    ],
+    "mistakes": [
+      "Forgetting your contact once the boss arrives. Thank them by name and keep asking for their view.",
+      "Guessing the boss is a man. Listen for the name, or say 'they' until you know."
+    ],
+    "prompt": "Your contact loves the idea, but you think someone else approves the money. Find out how the decision is made and offer to help."
+  },
+  {
+    "id": "b-discovery-current-tools",
+    "title": "Ask to see how they do it today",
+    "stage": "discovery",
+    "channel": "video",
+    "domain": "web",
+    "level": 3,
+    "seconds": 35,
+    "goal": "See the real process on their screen and keep the parts that work.",
+    "when": "On a video call when the client can share their screen. They talk while they show you.",
+    "steps": [
+      { "label": "Ask to look", "purpose": "Ask kindly. Many people feel shy about a messy system.", "starter": "Would you mind sharing your screen for …" },
+      { "label": "Say what you see", "purpose": "Repeat each step in simple words, with no judgement.", "starter": "So an enquiry comes in here, and you …" },
+      { "label": "Protect the good parts", "purpose": "Ask what they like, so you don't break it.", "starter": "What do you like about this setup?" },
+      { "label": "One step to remove", "purpose": "Let them choose the most annoying step.", "starter": "If you could remove one step tomorrow, …" }
+    ],
+    "script": "I'd love to see how you do this today. Would you mind sharing your screen for two minutes? It doesn't have to be tidy.\n\nSo an enquiry comes in here, and you copy it into the spreadsheet by hand. What happens after that?\n\nI see. What do you like about this setup? I don't want to break the parts that work.\n\nAnd if you could remove one step tomorrow, which one would it be?\n\nGreat. Then we'll keep the spreadsheet and get rid of the copying.",
+    "powerWords": ["Would you mind sharing your screen", "It doesn't have to be tidy", "What happens after that", "break the parts that work", "remove one step", "get rid of the copying"],
+    "swaps": [
+      { "weak": "Which software you are using?", "strong": "I'd love to see how you do this today.", "why": "A name tells you little, and the correct question is 'Which software are you using?' Seeing it is better." },
+      { "weak": "This is a very outdated method. Nobody does it like this now, even small shops have moved on.", "strong": "What do you like about this setup?", "why": "Somebody in the room may have built it. Ask what works before you change it." },
+      { "weak": "We will replace everything with our system, so you can forget all your old files.", "strong": "We'll keep the spreadsheet and get rid of the copying.", "why": "Big change scares people. One small change feels safe." }
+    ],
+    "keyPoints": [
+      { "label": "Ask to see the process", "cues": ["share your screen", "sharing your screen", "show me", "see how you do", "walk me through", "take me through"] },
+      { "label": "Describe the steps you see", "cues": ["comes in here", "so first you", "then you", "by hand", "you copy", "so you open"] },
+      { "label": "Ask what works well", "cues": ["what do you like", "what works", "parts that work", "happy with", "want to keep"] },
+      { "label": "Ask what they would remove", "cues": ["remove one", "get rid of", "which step", "most annoying", "stop doing", "take away"] }
+    ],
+    "mistakes": [
+      "Making a face at their spreadsheet. They can see you on camera.",
+      "Talking while they click. Watch quietly, then ask about the step you didn't understand."
+    ],
+    "prompt": "You are on a video call. Ask the client to show you how they handle an enquiry today. Find one step to remove and one thing to keep."
+  },
+  {
+    "id": "b-discovery-success",
+    "title": "Agree on what success and failure look like",
+    "stage": "discovery",
+    "channel": "call",
+    "domain": "ai",
+    "level": 4,
+    "seconds": 45,
+    "goal": "Agree on today's number, the target number and the point where you would stop.",
+    "when": "Near the end of a first call, before you write any plan. The client answers after each question.",
+    "steps": [
+      { "label": "Say why", "purpose": "Explain that a clear test protects both of you.", "starter": "Let's agree now on how we'll judge this, so …" },
+      { "label": "Today's number", "purpose": "You can't show a change if you don't know where you started.", "starter": "How fast is a typical reply today?" },
+      { "label": "The target", "purpose": "Suggest a number and a date, then ask if they agree.", "starter": "If it were under … by …, would you call that a success?" },
+      { "label": "The stopping point", "purpose": "Ask what would make them end the project.", "starter": "And what result would make you stop?" },
+      { "label": "Write both down", "purpose": "Repeat the two numbers so nobody remembers them differently.", "starter": "I'll write both numbers down: …" }
+    ],
+    "script": "Let's agree now on how we'll judge this, so nobody has to guess later. You mentioned faster replies. How fast is a typical reply today?\n\nAbout six hours, okay. If it were under thirty minutes by the end of June, would you call that a success?\n\nGreat. And what result would make you stop?\n\nThanks, that's an honest answer. I'll write both numbers down. Under thirty minutes by the end of June is a win. If nothing has changed after eight weeks, we stop, and you don't pay for a ninth week.",
+    "powerWords": ["how we'll judge this", "a typical reply", "would you call that a success", "what result would make you stop", "an honest answer", "I'll write both numbers down"],
+    "swaps": [
+      { "weak": "We will give you the best results.", "strong": "If it were under thirty minutes by the end of June, would you call that a success?", "why": "'Best' can't be measured. A number and a date can." },
+      { "weak": "Let us see how it goes.", "strong": "If nothing has changed after eight weeks, we stop.", "why": "A clear stopping point makes it easier for a client to begin." },
+      { "weak": "What are your KPIs, and what is the baseline for each one?", "strong": "How fast is a typical reply today?", "why": "Not everyone knows the letters KPI. Ask about one real thing." }
+    ],
+    "keyPoints": [
+      { "label": "Suggest agreeing on a test", "cues": ["let's agree", "how we'll judge", "how will we know", "measure", "so nobody has to guess"] },
+      { "label": "Ask for today's number", "cues": ["typical", "at the moment", "right now", "how fast is", "how many do you get", "reply today", "these days"] },
+      { "label": "Suggest a target and a date", "cues": ["by the end of", "would you call that", "a success", "the target", "under thirty"] },
+      { "label": "Ask when they would stop", "cues": ["make you stop", "we stop", "when would you", "if nothing", "walk away", "not working"] },
+      { "label": "Repeat the numbers", "cues": ["write both", "write that down", "i'll write", "so the numbers are", "to confirm", "is a win"] }
+    ],
+    "mistakes": [
+      "Choosing five numbers to watch. One or two are enough, and people will look at them.",
+      "Being afraid of the word 'stop'. Clients trust a person who says it first."
+    ],
+    "prompt": "The client wants 'faster replies'. Before you write a plan, agree on today's number, the target, the date and the point where you would both stop."
+  }
+]

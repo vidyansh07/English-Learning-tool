@@ -1,0 +1,342 @@
+[
+  {
+    "id": "j-revenue",
+    "term": "Revenue",
+    "category": "finance",
+    "level": 1,
+    "hindi": "खर्च घटाने से पहले की कुल बिक्री",
+    "plain": "The full amount you charge customers in a period, before you take out any costs.",
+    "analogy": "Like the whole pizza before anyone takes a slice. Wages, rent and tax are all still hungry.",
+    "clientLine": "We sold $80,000 of work last quarter. That's the top number, not what we kept.",
+    "confusing": "Top-line consideration recognised on satisfaction of our performance obligations, so deferred amounts aren't in there until delivery.",
+    "taboo": ["money", "sales", "income", "earn"],
+    "wrongMeanings": [
+      "The amount that is still left in the business after you have paid all of your bills.",
+      "The amount that is in the company's bank account this morning.",
+      "The amount that an investor puts into your business to help it grow, in return for a part of it."
+    ]
+  },
+  {
+    "id": "j-gross-profit",
+    "term": "Gross profit",
+    "category": "finance",
+    "level": 3,
+    "hindi": "बिक्री में से सामान और सीधे काम का खर्च घटाकर बचा पैसा",
+    "plain": "What you keep from your sales after paying for the things and work that went into them, but not rent or office bills.",
+    "analogy": "You sell a cake for $40. The eggs, flour and butter came to $12. The other $28 is this, and the rent is still waiting.",
+    "clientLine": "On a $5,000 website, about $2,000 goes to the people who build it. The other $3,000 runs the rest of the business.",
+    "confusing": "Net sales less COGS, exclusive of opex.",
+    "taboo": ["revenue", "costs", "minus", "money"],
+    "wrongMeanings": [
+      "What the owner can take home at the end of the year, after wages, rent, tax and every other bill has been paid in full.",
+      "Everything that customers paid you this year, before you take out anything for the work, the rent or the office bills.",
+      "A profit that is so high that customers think your prices are unfair."
+    ]
+  },
+  {
+    "id": "j-net-profit",
+    "term": "Net profit",
+    "category": "finance",
+    "level": 2,
+    "hindi": "सारे बिल चुकाने के बाद सच में बचा पैसा",
+    "plain": "What the business really keeps once every single bill has been paid.",
+    "analogy": "Like your pay after rent, food, fuel and the phone. Whatever is still there on the last day is truly yours.",
+    "clientLine": "We brought in $80,000 and kept $9,000 after wages, rent, software and tax. That's the number I watch.",
+    "confusing": "Bottom-line earnings after interest, tax, depreciation and amortisation.",
+    "taboo": ["left", "costs", "expenses", "minus"],
+    "wrongMeanings": [
+      "The total of all the invoices the business sent to customers this year.",
+      "What the business makes from orders on the internet, not in the shop.",
+      "What the owner hopes the business will make next year."
+    ]
+  },
+  {
+    "id": "j-profit-margin",
+    "term": "Profit margin",
+    "category": "finance",
+    "level": 3,
+    "hindi": "हर 100 डॉलर की बिक्री में से कितना आपके पास बचता है",
+    "plain": "Out of every $100 you sell, how many dollars stay with you.",
+    "analogy": "Like squeezing oranges. A big orange looks great, but what matters is how much juice ends up in your glass.",
+    "clientLine": "We keep about $30 of every $100 we bill. If we take $10 off, we lose a third of that.",
+    "confusing": "That's EBIT expressed as a ratio of net sales, once we've adjusted for any non-recurring items.",
+    "taboo": ["percentage", "price", "cost", "keep"],
+    "wrongMeanings": [
+      "Out of every 100 people who ask for a quote, how many say yes.",
+      "How many days your customers have before they must settle an invoice.",
+      "How many different products you sell in one month."
+    ]
+  },
+  {
+    "id": "j-cash-flow",
+    "term": "Cash flow",
+    "category": "finance",
+    "level": 2,
+    "hindi": "पैसा कब आता है और कब जाता है",
+    "plain": "The timing of payments coming in and bills going out, and whether there's enough on the day you need it.",
+    "analogy": "Like water in a tank. Rain is coming next week, but you're thirsty today.",
+    "clientLine": "We make a profit, but three clients are paying late. So this month is tight, and next month looks fine.",
+    "confusing": "Net movement in liquid assets across operating, investing and financing activities.",
+    "taboo": ["money", "bank", "account", "income"],
+    "wrongMeanings": [
+      "The total profit that a business has made since its first day, before the owner takes anything out for themselves.",
+      "The coins and notes that customers leave on the table to thank your staff at the end of a good meal.",
+      "A chart that shows who owns the company and how big each person's part is."
+    ]
+  },
+  {
+    "id": "j-burn-rate",
+    "term": "Burn rate",
+    "category": "finance",
+    "level": 4,
+    "hindi": "नई कंपनी हर महीने अपनी बचत कितनी तेज़ी से खर्च करती है",
+    "plain": "How quickly a young company uses up its savings each month, because it pays out more than it brings in.",
+    "analogy": "Like a phone battery with too many apps open. The question isn't how full it is, but how fast it drops.",
+    "clientLine": "We use about $15,000 a month more than we bring in, and we have enough for ten months. Sales are growing.",
+    "confusing": "Net monthly cash outflow from operations, exclusive of financing inflows.",
+    "taboo": ["spend", "lose", "cash", "startup"],
+    "wrongMeanings": [
+      "How quickly a young company wins new customers in its first year, because people tell their friends about it.",
+      "How many members of staff leave each year because they are too tired.",
+      "How much extra a young company must pay the bank each month when it borrows money for a short time."
+    ]
+  },
+  {
+    "id": "j-runway",
+    "term": "Runway",
+    "category": "finance",
+    "level": 3,
+    "hindi": "बचत खत्म होने से पहले कंपनी कितने समय चल सकती है",
+    "plain": "How long a company can keep going before its savings run out, if nothing changes.",
+    "analogy": "Like the road in front of a plane. You need enough of it to take off before it ends.",
+    "clientLine": "If nothing changes, we can pay everyone until October. So we want the next contract signed by July.",
+    "confusing": "Take the cash balance, divide it by the trailing average net burn, and you get months to zero, assuming there's no bridge round.",
+    "taboo": ["months", "money", "cash", "burn"],
+    "wrongMeanings": [
+      "How long a customer has to settle an invoice before you send them a reminder.",
+      "A plan for opening new offices in other cities, one after another, over the next few years.",
+      "The day when a new product goes on sale for the first time."
+    ]
+  },
+  {
+    "id": "j-mrr",
+    "term": "MRR (monthly recurring revenue)",
+    "category": "finance",
+    "level": 3,
+    "hindi": "नियमित प्लान वाले ग्राहकों से हर महीने आने वाली रकम",
+    "plain": "The amount you can expect each month from customers on a regular plan, not from one-off jobs.",
+    "analogy": "Like rent from an apartment you own. It comes every month, and you don't have to find a new tenant each time.",
+    "clientLine": "Twenty clients pay us $500 a month, so we start each month with $10,000 before we sell anything new.",
+    "confusing": "Normalised contracted subscription value per calendar month, net of contraction, churn and credits.",
+    "taboo": ["subscription", "income", "repeat", "steady"],
+    "wrongMeanings": [
+      "The total amount you received this month from every kind of work, including one-off jobs and old invoices.",
+      "The highest amount that your business has ever made in one month since the day it opened its doors.",
+      "The amount you pay each month to use other companies' apps."
+    ]
+  },
+  {
+    "id": "j-arr",
+    "term": "ARR (annual recurring revenue)",
+    "category": "finance",
+    "level": 4,
+    "hindi": "नियमित प्लान वाले ग्राहकों से एक साल में आने वाली रकम",
+    "plain": "What customers on regular plans would pay you over the next twelve months if nothing changed.",
+    "analogy": "Like counting the footy club's season memberships, not the pies it sold at one match.",
+    "clientLine": "Our regular clients bring in $10,000 a month. If everyone stays, that's $120,000 over a year.",
+    "confusing": "It's the annualised run-rate of contracted recurring subscriptions, excluding usage, services and anything in a trial.",
+    "taboo": ["subscription", "income", "yearly", "repeat"],
+    "wrongMeanings": [
+      "What a business owes the tax office at the end of the year, after its accountant has done all the sums.",
+      "What you put up your prices by each July to cover higher wages.",
+      "What you received last year from all of your work, including one-off projects and the sale of old computers."
+    ]
+  },
+  {
+    "id": "j-churn",
+    "term": "Churn",
+    "category": "finance",
+    "level": 3,
+    "hindi": "एक तय समय में कितने ग्राहक आपको छोड़ गए",
+    "plain": "The share of paying clients who stop using you in a month or a year.",
+    "analogy": "Like a leaky bucket. You can keep pouring water in at the top, or you can fix the hole.",
+    "clientLine": "Three of our 60 clients stopped last month. Two closed their business, and one found us slow, so we're fixing that.",
+    "confusing": "It's period-over-period logo attrition, expressed as a percentage of the opening cohort and segmented by plan, tenure and acquisition channel.",
+    "taboo": ["leave", "customers", "cancel", "lose"],
+    "wrongMeanings": [
+      "The share of people who open your page and then buy something on the same day.",
+      "The number of times a year that your staff ask to change their hours.",
+      "The number of clients who complain to you but stay anyway."
+    ]
+  },
+  {
+    "id": "j-ltv",
+    "term": "LTV (customer lifetime value)",
+    "category": "finance",
+    "level": 4,
+    "hindi": "एक ग्राहक पहले से आखिरी भुगतान तक आपके लिए कितने का है",
+    "plain": "How much one client is worth to you from their first payment to their last.",
+    "analogy": "A café sells one coffee for $5. But someone who comes in every morning until they move away is worth thousands.",
+    "clientLine": "A new patient pays $90 today, but most stay with the clinic for a long time. That's why the first visit matters so much.",
+    "confusing": "ARPU multiplied by gross margin over churn, discounted to present value.",
+    "taboo": ["total", "spend", "customer", "years"],
+    "wrongMeanings": [
+      "How long your product keeps working before the owner has to buy a new one.",
+      "How much your single biggest client paid you in the last twelve months.",
+      "How old your clients are, on average, when they first pay you."
+    ]
+  },
+  {
+    "id": "j-cac",
+    "term": "CAC (customer acquisition cost)",
+    "category": "finance",
+    "level": 4,
+    "hindi": "एक नया ग्राहक लाने में विज्ञापन और सेल्स का औसत खर्च",
+    "plain": "What you pay in ads, tools and sales time, on average, to win one more client.",
+    "analogy": "Like throwing a party to make one friend. Add up the food, the drinks and your whole Saturday.",
+    "clientLine": "We put $3,000 into ads and sales time, and we signed six clients. So each one took $500 to win.",
+    "confusing": "It's blended sales and marketing expenditure over net-new logos in the period, sanity-checked against cohort payback.",
+    "taboo": ["cost", "marketing", "customer", "acquire"],
+    "wrongMeanings": [
+      "What you pay in gifts, discounts and calls to keep the clients you already have.",
+      "What a new client pays you, on average, when they place their first order.",
+      "What you pay each time a person taps your ad."
+    ]
+  },
+  {
+    "id": "j-break-even-point",
+    "term": "Break-even point",
+    "category": "finance",
+    "level": 3,
+    "hindi": "जब बिक्री ने सारे खर्च पूरे कर दिए, न फ़ायदा न नुकसान",
+    "plain": "The moment when your sales have covered all your bills, and the next sale starts to earn you something.",
+    "analogy": "Like riding your bike up a hill. This is the top, where you stop pushing and start rolling.",
+    "clientLine": "Your fixed bills are $6,000, and each booking leaves you $60. So booking number 101 is the first one that earns you anything.",
+    "confusing": "The volume at which contribution margin fully absorbs fixed overheads.",
+    "taboo": ["profit", "loss", "equal", "zero"],
+    "wrongMeanings": [
+      "The moment when a customer has paid half of the price, and you agree to start the second half of the work.",
+      "The moment when you tell a customer the lowest price you can accept, and they have to say yes or no.",
+      "The day when you have exactly as many customers as the shop next door."
+    ]
+  },
+  {
+    "id": "j-overheads",
+    "term": "Overheads",
+    "category": "finance",
+    "level": 2,
+    "hindi": "किराया, बीमा जैसे खर्च, जो बिक्री न हो तब भी लगते हैं",
+    "plain": "What you pay just to keep the business open, even on a day when you sell nothing.",
+    "analogy": "Like a parked car. You aren't driving it, but you still pay for the insurance and the parking spot.",
+    "clientLine": "Our office, software and insurance come to $4,000 a month, whether we have two clients or twenty.",
+    "confusing": "They're indirect operating expenditures, not attributable to a specific cost object, so we apportion them across your cost centres.",
+    "taboo": ["rent", "bills", "fixed", "expenses"],
+    "wrongMeanings": [
+      "What you pay for the materials that go into one product, such as wood, paint or fabric.",
+      "What you pay your staff when they work late at night or on a public holiday.",
+      "What you add to the cost of a product to get the price in the shop."
+    ]
+  },
+  {
+    "id": "j-retainer",
+    "term": "Retainer",
+    "category": "finance",
+    "level": 3,
+    "hindi": "नियमित भुगतान, ताकि कोई हर महीने आपके लिए काम करे",
+    "plain": "A regular payment that keeps someone available for you, usually for a set amount of work each month.",
+    "analogy": "Like booking a personal trainer every Tuesday. They know your goals, and you don't start from zero each time.",
+    "clientLine": "For $1,800 a month, you get 12 hours of our time, and the report shows you where each hour went.",
+    "confusing": "It's a pre-committed capacity arrangement with rollover provisions, drawdown reporting and a quarterly true-up.",
+    "taboo": ["monthly", "fee", "agreement", "ongoing"],
+    "wrongMeanings": [
+      "A single payment that you make at the very end, when the whole project is finished and you are happy with it.",
+      "Money that a business gives back to a client who is not happy with the work, usually within thirty days.",
+      "A bonus for staff who stay with the company for more than five years."
+    ]
+  },
+  {
+    "id": "j-payment-terms",
+    "term": "Payment terms",
+    "category": "finance",
+    "level": 2,
+    "hindi": "बिल कब और कैसे चुकाना है, इसकी तय शर्तें",
+    "plain": "What you and a client agree about when and how your bill will be settled, such as within two weeks.",
+    "analogy": "Like borrowing a library book. Everybody knows the return date before they walk out of the door.",
+    "clientLine": "We ask for 40 per cent to start, and the rest within 14 days of launch. It's all on the first page.",
+    "confusing": "Net 30 EOM with a two per cent early-settlement discount.",
+    "taboo": ["invoice", "days", "due", "pay"],
+    "wrongMeanings": [
+      "The small machine in a shop or a café that reads your card and prints a receipt when you buy something.",
+      "The list of jobs you did for a client this month, with the hours for each one and the person who did it.",
+      "The reasons a client gives you when the bill hasn't been settled."
+    ]
+  },
+  {
+    "id": "j-gst",
+    "term": "GST (goods and services tax)",
+    "category": "finance",
+    "level": 2,
+    "hindi": "ऑस्ट्रेलिया में ज़्यादातर चीज़ों और सेवाओं पर 10% टैक्स",
+    "plain": "A 10 per cent Australian tax on most goods and services, which registered businesses collect for the tax office.",
+    "analogy": "Like holding cash for a friend. It's in your account, but it was never yours.",
+    "clientLine": "The price is $2,000 plus GST, so the invoice will say $2,200.",
+    "confusing": "A broad-based consumption tax remitted via the BAS, net of input tax credits.",
+    "taboo": ["government", "extra", "add", "charge"],
+    "wrongMeanings": [
+      "A 30 per cent Australian tax on the yearly profit of very large companies, which small businesses never have to think about.",
+      "A discount that a shop gives you when you buy a product and a service together.",
+      "The part of a worker's pay that an employer puts away for when they retire."
+    ]
+  },
+  {
+    "id": "j-valuation",
+    "term": "Valuation",
+    "category": "finance",
+    "level": 4,
+    "hindi": "पूरी कंपनी की आज की अनुमानित कीमत",
+    "plain": "An estimate of how much a whole business would sell for today.",
+    "analogy": "Like asking three agents about your house. You'll get three numbers, and the real one is what a buyer agrees to pay.",
+    "clientLine": "If someone puts in $200,000 for ten per cent, they're saying the whole company is worth $2 million.",
+    "confusing": "Pre-money, we're deriving enterprise value from forward ARR multiples and recent comparable transactions.",
+    "taboo": ["worth", "value", "price", "investor"],
+    "wrongMeanings": [
+      "The total amount a business has sold since the day it opened.",
+      "The number of stars that customers give a business online.",
+      "How much a business has in the bank at the end of the month."
+    ]
+  },
+  {
+    "id": "j-equity",
+    "term": "Equity",
+    "category": "finance",
+    "level": 4,
+    "hindi": "कंपनी में आपका अपना हिस्सा",
+    "plain": "A slice of a business that belongs to you, so you gain if it does well.",
+    "analogy": "Like having part of a house instead of renting a room. If the house goes up in value, so does your part.",
+    "clientLine": "We can't match a big salary, but we can offer you two per cent of the business, earned over four years.",
+    "confusing": "Fully diluted ordinary shares subject to vesting, a one-year cliff and drag-along rights.",
+    "taboo": ["shares", "own", "company", "percentage"],
+    "wrongMeanings": [
+      "Money that a business borrows and has to give back, with interest, each month.",
+      "The wage that a founder takes home every fortnight, before tax.",
+      "A yearly bonus for the best person in the sales team."
+    ]
+  },
+  {
+    "id": "j-unit-economics",
+    "term": "Unit economics",
+    "category": "finance",
+    "level": 5,
+    "hindi": "हर एक बिक्री पर फ़ायदा होता है या नुकसान",
+    "plain": "Whether you make or lose money on each single sale, before you look at the whole business.",
+    "analogy": "If you lose a dollar on each lemonade, a longer queue only makes you poorer.",
+    "clientLine": "Each booking brings in $40 and takes $25 to deliver. That leaves $15 each time, so every extra booking helps to pay the rent.",
+    "confusing": "Contribution per cohort-level transaction relative to blended CAC and payback period, before any allocation of fixed opex.",
+    "taboo": ["profit", "customer", "cost", "margin"],
+    "wrongMeanings": [
+      "How much it takes to run the whole business for one year, from the rent to the coffee machine.",
+      "How many people you need on each shift to keep one shop open.",
+      "How much one small part of a company sells for on the stock market at the end of each working day."
+    ]
+  }
+]

@@ -1,0 +1,109 @@
+[
+  {
+    "id": "g-agree-he-she-it",
+    "group": "agreement",
+    "title": "He doesn't, she needs, it works",
+    "level": 1,
+    "rule": "With he, she, it, or one person or thing, add -s to the verb: the app sends, she needs, it works. For the negative, use doesn't + the plain verb: he doesn't know.",
+    "hindiSpeakers": "Hindi changes the verb for almost everyone: 'करता हूँ', 'करते हैं', 'करती है'. English changes it only for he, she and it. Because it is one tiny -s, it is easy to drop.",
+    "memoryTrick": "There is only one s to spend. Either the verb has it (she needs) or does has it (she doesn't need). Never both.",
+    "right": [
+      "Our chatbot answers questions after hours.",
+      "He doesn't use email much.",
+      "Does the price include hosting?",
+      "My manager handles all the invoices."
+    ],
+    "wrongRight": [
+      { "wrong": "He don't like long emails.", "right": "He doesn't like long emails." },
+      { "wrong": "The system send a reminder.", "right": "The system sends a reminder." },
+      { "wrong": "She doesn't needs a contract.", "right": "She doesn't need a contract." },
+      { "wrong": "Do your partner agree?", "right": "Does your partner agree?" }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "The app ___ a reminder the day before each visit.", "options": ["send", "sends", "sending"], "answer": "sends", "why": "The app is one thing (it), so add -s.", "level": 1 },
+      { "kind": "fix", "wrong": "My business partner don't like long meetings.", "right": "My business partner doesn't like long meetings.", "badPart": "don't", "goodPart": "doesn't", "why": "One partner = he or she, so use doesn't.", "level": 1 },
+      { "kind": "gap", "text": "___ your receptionist answer calls after five?", "options": ["Does", "Do", "Is"], "answer": "Does", "why": "One receptionist = he or she, so the question starts with does.", "level": 2 },
+      { "kind": "gap", "text": "It doesn't ___ if your staff are not technical.", "options": ["matters", "mattered", "matter"], "answer": "matter", "why": "Doesn't already has the -s, so the main verb stays plain.", "level": 2 },
+      { "kind": "fix", "wrong": "The form ask too many questions.", "right": "The form asks too many questions.", "badPart": "ask", "goodPart": "asks", "why": "The form is one thing (it), so say asks.", "level": 1 },
+      { "kind": "order", "sentence": "Does your accountant work on Saturdays?", "why": "Does takes the -s, so work has no -s.", "level": 2 },
+      { "kind": "gap", "text": "Grace ___ the accounts, and her brother runs the kitchen.", "options": ["handle", "handling", "handles"], "answer": "handles", "why": "Grace = she, so the verb takes -s, just like 'runs' in the second half.", "level": 1 },
+      { "kind": "gap", "text": "What ___ this button do?", "options": ["do", "does", "is"], "answer": "does", "why": "This button = it, so use does. The second 'do' is the main verb.", "level": 2 },
+      { "kind": "fix", "wrong": "She doesn't wants to pay for a full year.", "right": "She doesn't want to pay for a full year.", "badPart": "wants", "goodPart": "want", "why": "Doesn't has already used the -s. Keep want plain.", "level": 2 },
+      { "kind": "gap", "text": "The owner and her son ___ every review themselves.", "options": ["answer", "answers", "answering"], "answer": "answer", "why": "Two people = they, so there is no -s on the verb.", "level": 3 },
+      { "kind": "fix", "wrong": "This dashboard show every sale in one place.", "right": "This dashboard shows every sale in one place.", "badPart": "show", "goodPart": "shows", "why": "One dashboard = it, so say shows.", "level": 1 },
+      { "kind": "order", "sentence": "He doesn't need a bigger van.", "why": "He takes doesn't, and then the plain verb need.", "level": 1 }
+    ]
+  },
+  {
+    "id": "g-agree-one-of-every",
+    "group": "agreement",
+    "title": "One of my clients, but every client",
+    "level": 3,
+    "rule": "After 'one of', the group is plural but the verb is for one: one of my clients is a builder. After every and each, talk about just one: every client gets a report.",
+    "hindiSpeakers": "In Hindi, 'मेरे एक क्लाइंट' is one person and 'क्लाइंट' doesn't change, so 'one of my client' feels right. For every, trust your Hindi: 'हर क्लाइंट' is single, and so is 'every client'.",
+    "memoryTrick": "'One of' needs a crowd to choose from: one of my clientS. 'Every' looks at people one by one: every client.",
+    "right": [
+      "One of my clients owns a food truck in Cairns.",
+      "One of the links is broken.",
+      "Every page has a clear button.",
+      "Each support worker gets the same training.",
+      "All our clients get a monthly report."
+    ],
+    "wrongRight": [
+      { "wrong": "One of my client is a dentist.", "right": "One of my clients is a dentist." },
+      { "wrong": "Every clients get a report.", "right": "Every client gets a report." },
+      { "wrong": "One of the ads are not running.", "right": "One of the ads is not running." },
+      { "wrong": "Each reels takes an hour.", "right": "Each reel takes an hour." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "One of our ___ owns three dental clinics.", "options": ["client", "clients", "client's"], "answer": "clients", "why": "You pick one from a group, so the group is plural: clients.", "level": 2 },
+      { "kind": "fix", "wrong": "One of my friend runs a gym in Newcastle.", "right": "One of my friends runs a gym in Newcastle.", "badPart": "friend", "goodPart": "friends", "why": "One of + plural: one of my friends. The verb stays single: runs.", "level": 2 },
+      { "kind": "gap", "text": "Every ___ has its own colour on the roster.", "options": ["shifts", "shift's", "shift"], "answer": "shift", "why": "Every looks at them one by one, so the next word is single.", "level": 2 },
+      { "kind": "gap", "text": "One of the payment links ___ not working.", "options": ["are", "is", "be"], "answer": "is", "why": "The verb matches 'one', not 'links'. One link is not working.", "level": 3 },
+      { "kind": "fix", "wrong": "Every invoices has a due date at the top.", "right": "Every invoice has a due date at the top.", "badPart": "invoices", "goodPart": "invoice", "why": "Every + a single word: every invoice.", "level": 2 },
+      { "kind": "order", "sentence": "One of my clients sells handmade candles.", "why": "The group is plural (clients), but the verb is for one (sells).", "level": 2 },
+      { "kind": "gap", "text": "Each new lead ___ a reply within one hour.", "options": ["gets", "get", "getting"], "answer": "gets", "why": "Each = one at a time, so the verb takes -s.", "level": 2 },
+      { "kind": "fix", "wrong": "One of the biggest mistakes are posting without a plan.", "right": "One of the biggest mistakes is posting without a plan.", "badPart": "are", "goodPart": "is", "why": "Match the verb to 'one'. The word 'mistakes' is close to it, but it doesn't control it.", "level": 3 },
+      { "kind": "gap", "text": "___ our clients see the same live dashboard.", "options": ["Every", "Each", "All"], "answer": "All", "why": "Clients is plural, so use all. Every and each need a single word: every client.", "level": 3 },
+      { "kind": "fix", "wrong": "Everybody have a different password.", "right": "Everybody has a different password.", "badPart": "have", "goodPart": "has", "why": "Everybody and everyone mean many people, but English treats them as one: has.", "level": 2 },
+      { "kind": "gap", "text": "This is one of the best ___ we've filmed this year.", "options": ["reel", "reels", "reel's"], "answer": "reels", "why": "One of the best + plural: reels.", "level": 2 },
+      { "kind": "order", "sentence": "Each of these plans has a limit.", "why": "Each of + plural, and then a verb for one: has.", "level": 3 }
+    ]
+  },
+  {
+    "id": "g-agree-there-team",
+    "group": "agreement",
+    "title": "There is, there are, the team is",
+    "level": 2,
+    "rule": "There is + one thing; there are + two or more. In Australian business writing, a team or company is usually one thing: 'Our team is small.' But people, staff and team members take are.",
+    "hindiSpeakers": "In Hindi, 'है' and 'हैं' sound almost the same when you speak fast. In English, is and are sound very different, so 'there is two problems' is easy to notice.",
+    "memoryTrick": "Before you say 'there', count what comes next. One? There is. More? There are.",
+    "right": [
+      "There are two ways to cut this cost.",
+      "There is a small setup fee.",
+      "Our team is based in Adelaide.",
+      "People are busy, so keep the form short.",
+      "There's one more thing we should check."
+    ],
+    "wrongRight": [
+      { "wrong": "There is many options.", "right": "There are many options." },
+      { "wrong": "There are a problem with the link.", "right": "There is a problem with the link." },
+      { "wrong": "People is asking about the price.", "right": "People are asking about the price." },
+      { "wrong": "The price of both plans are the same.", "right": "The price of both plans is the same." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "There ___ three steps before the site goes live.", "options": ["is", "are", "be"], "answer": "are", "why": "Three steps is more than one, so use there are.", "level": 1 },
+      { "kind": "fix", "wrong": "There is a few questions we need to answer first.", "right": "There are a few questions we need to answer first.", "badPart": "is", "goodPart": "are", "why": "'A few questions' means more than one, so say there are.", "level": 2 },
+      { "kind": "gap", "text": "There ___ one small cost I want to mention now.", "options": ["is", "are", "have"], "answer": "is", "why": "One cost, so there is. English never says 'there have one'.", "level": 1 },
+      { "kind": "gap", "text": "Our team members ___ spread across three cities.", "options": ["is", "was", "are"], "answer": "are", "why": "Members is plural, so use are. With 'our team' alone, use is.", "level": 2 },
+      { "kind": "fix", "wrong": "People is tired of long sign-up forms.", "right": "People are tired of long sign-up forms.", "badPart": "is", "goodPart": "are", "why": "People is the plural of person, so it always takes are.", "level": 1 },
+      { "kind": "order", "sentence": "Are there any hidden costs?", "why": "In a question, are comes before there.", "level": 1 },
+      { "kind": "gap", "text": "How many pages ___ there on your current site?", "options": ["are", "is", "have"], "answer": "are", "why": "How many always asks about a plural, so use are there.", "level": 2 },
+      { "kind": "gap", "text": "The list of missing documents ___ quite long.", "options": ["are", "have", "is"], "answer": "is", "why": "What is long? The list. It is one thing, so use is, even after 'documents'.", "level": 4 },
+      { "kind": "fix", "wrong": "There has been some delays with the new signs.", "right": "There have been some delays with the new signs.", "badPart": "has", "goodPart": "have", "why": "Delays is plural, so say there have been.", "level": 4 },
+      { "kind": "gap", "text": "Our team ___ small, so you always speak to the same person.", "options": ["am", "is", "be"], "answer": "is", "why": "In Australia a team is usually one group: the team is. You may also hear 'the team are', and people will not call it a mistake.", "level": 2 },
+      { "kind": "fix", "wrong": "Is there any seats left in the workshop?", "right": "Are there any seats left in the workshop?", "badPart": "Is", "goodPart": "Are", "why": "Seats is plural, so the question starts with are there.", "level": 2 },
+      { "kind": "order", "sentence": "There isn't much parking near the clinic.", "why": "Parking can't be counted here, so it takes there isn't.", "level": 3 }
+    ]
+  }
+]

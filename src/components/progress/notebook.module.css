@@ -1,0 +1,19 @@
+/* A page from an exercise book: a red margin line, and one entry after another. */
+.page { max-width: 760px; margin: 0 auto; }
+.tools { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
+.lines { position: relative; padding: 8px 0; border: 2px solid var(--line); border-radius: var(--r-l); background: var(--card); overflow: hidden; }
+.lines::before { content: ""; position: absolute; left: 22px; top: 0; bottom: 0; width: 2px; background: color-mix(in srgb, var(--bottlebrush) 42%, var(--card)); }
+.lines li { padding: 16px 16px 10px 36px; }
+.lines li + li { border-top: 2px solid var(--line); }
+.line > div:first-of-type { padding: 0; border: 0; border-radius: 0; background: none; }
+.question { margin-bottom: 6px; font-weight: 600; color: var(--ink-2); }
+.why { margin-top: 6px; line-height: 1.42; }
+.foot { display: flex; align-items: center; gap: 8px; margin-top: 12px; }
+.foot a { min-width: 0; }
+.foot button { margin-left: auto; }
+.when { margin-top: 8px; }
+.gone { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; font-weight: 600; }
+.wait { display: grid; justify-items: center; gap: 18px; padding: 8vh 0; text-align: center; }
+.wait > svg { animation: think 1.8s ease-in-out infinite; }
+@keyframes think { 50% { transform: translateY(-9px) rotate(-3deg); } }
+@media (min-width: 720px) { .lines::before { left: 40px; } .lines li { padding: 22px 26px 14px 64px; } }

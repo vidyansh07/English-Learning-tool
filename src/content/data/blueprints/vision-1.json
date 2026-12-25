@@ -1,0 +1,298 @@
+[
+  {
+    "id": "b-vision-twenty-seconds",
+    "title": "Your vision in 20 seconds",
+    "stage": "vision",
+    "channel": "video",
+    "domain": "general",
+    "level": 3,
+    "seconds": 25,
+    "goal": "Say one big hope, then make it believable with one small, present action.",
+    "when": "Someone asks, \"So what's the big dream?\" or you need the first line of a video about you.",
+    "steps": [
+      { "label": "The big line", "purpose": "Say what you want to change. Use a verb, not a slogan.", "starter": "We want to …" },
+      { "label": "Admit it's big", "purpose": "One honest sentence makes people listen.", "starter": "That's a big dream, so we start small." },
+      { "label": "What you do now", "purpose": "Say who you help today, and where.", "starter": "Right now, we're doing it with … in …" },
+      { "label": "A sign it's working", "purpose": "Finish with one human moment.", "starter": "When someone tells me …, I know we're on the right track." }
+    ],
+    "script": "We want to {vision}. That's a big dream, so we start small. Right now, we're doing it with {audience} here in {city}, one project at a time. And when somebody tells me their week just got easier, I know we're on the right track.",
+    "powerWords": ["a big dream", "start small", "one project at a time", "just got easier", "on the right track"],
+    "swaps": [
+      { "weak": "Our vision is to be the leading company globally, known for excellence and innovation.", "strong": "We want to {vision}.", "why": "\"Leading\" is about you. A good vision is about what changes for other people." },
+      { "weak": "We are passionate about innovation.", "strong": "Right now, we're doing it with {audience}.", "why": "Everybody says \"passionate\". Show it with what you do today." },
+      { "weak": "In future we will be doing many things.", "strong": "We start small, one project at a time.", "why": "\"In future\" means \"from now on\". For later years, say \"in the future\". One clear path beats many things." }
+    ],
+    "keyPoints": [
+      { "label": "The big hope", "cues": ["we want to", "i want to", "our vision", "my dream", "we believe", "one day"] },
+      { "label": "Where you start", "cues": ["start small", "right now", "today", "one project at a time", "we're starting with", "we work with"] },
+      { "label": "A sign that it's working", "cues": ["when somebody tells me", "when someone tells me", "got easier", "right track", "i know we're", "right direction"] }
+    ],
+    "mistakes": [
+      "Using three big words where one plain verb is enough.",
+      "Saying the vision fast and quietly, as if you didn't believe it.",
+      "Forgetting today. A dream with no first step sounds like a wish."
+    ],
+    "prompt": "In about 20 seconds, say what you want to change, admit that it's big, say where you're starting today, and finish with one sign that it's working."
+  },
+  {
+    "id": "b-vision-why-now",
+    "title": "Why now? Three things that changed",
+    "stage": "vision",
+    "channel": "pitch",
+    "domain": "ai",
+    "level": 4,
+    "seconds": 52,
+    "goal": "Show that this idea was too early before and makes sense today.",
+    "when": "A partner or an investor asks, \"Why hasn't somebody done this already?\"",
+    "steps": [
+      { "label": "Say the question", "purpose": "Ask it yourself, before they do.", "starter": "Why now, and not five years ago? Three things have changed." },
+      { "label": "Customers changed", "purpose": "Describe a new habit people can see around them.", "starter": "First, customers. They …" },
+      { "label": "Tools changed", "purpose": "Compare the cost then and now.", "starter": "Second, the tools. This used to need … Now …" },
+      { "label": "Work changed", "purpose": "Say what owners tell you about staff or time.", "starter": "Third, staff. The owners we talk to …" },
+      { "label": "All three together", "purpose": "Explain why this year matters.", "starter": "Any one of these is interesting. Together, they mean …" }
+    ],
+    "script": "Why now, and not five years ago? Three things have changed. First, customers. They send a message at ten at night, and they hope for an answer before breakfast. Second, the tools. Software like this used to need a big team and a big budget. Now {audience} can afford it. Third, staff. The owners we talk to can't find enough people, so every hour counts. Any one of these is interesting. Together, they mean the door is open. It won't stay open forever, because other people can see it too. That's why we're moving this year, and not waiting for a perfect plan.",
+    "powerWords": ["three things have changed", "used to need", "can afford it", "every hour counts", "the door is open", "a perfect plan"],
+    "swaps": [
+      { "weak": "Nowadays AI is booming in the market.", "strong": "Software like this used to need a big budget. Now it doesn't.", "why": "\"Booming\" is noise. Compare then and now, and the listener sees the change." },
+      { "weak": "This is the right time for this only.", "strong": "Three things have changed.", "why": "Don't say it's the right time. Give the reasons, and let them say it." },
+      { "weak": "Customers are not having patience now.", "strong": "Customers hope for an answer before breakfast.", "why": "Use \"don't have\", not \"are not having\". A small picture is stronger still." }
+    ],
+    "keyPoints": [
+      { "label": "Ask the question yourself", "cues": ["why now", "five years ago", "things have changed", "what has changed", "what changed"] },
+      { "label": "Customers have changed", "cues": ["customers", "at night", "before breakfast", "people expect", "they expect", "straight away"] },
+      { "label": "Tools have changed", "cues": ["used to need", "used to cost", "can afford", "cheaper", "the tools", "big budget", "technology"] },
+      { "label": "Work has changed", "cues": ["staff", "can't find", "every hour", "not enough people", "workers", "hard to hire"] },
+      { "label": "Why this year matters", "cues": ["the door is open", "together", "this year", "won't stay", "that's why we're", "the right moment"] }
+    ],
+    "mistakes": [
+      "Quoting a huge market report. Things the listener has seen are easier to believe.",
+      "Giving three reasons that are really the same reason.",
+      "Using \"why now\" to rush the investor. It explains your timing, not theirs."
+    ],
+    "prompt": "An investor asks, \"Why hasn't somebody done this already?\" Name three things that have changed: customers, tools and staff. Then say why this year matters."
+  },
+  {
+    "id": "b-vision-tuesday-in-five-years",
+    "title": "Five years from now, on a normal Tuesday",
+    "stage": "vision",
+    "channel": "pitch",
+    "domain": "ai",
+    "level": 4,
+    "seconds": 58,
+    "goal": "Make the future easy to picture by describing one ordinary morning.",
+    "when": "You want people to feel your five-year picture, not only read it on a slide.",
+    "steps": [
+      { "label": "Day and time", "purpose": "Put the listener inside one exact moment.", "starter": "Let me take you to a Tuesday in five years. It's 7 am." },
+      { "label": "One person's morning", "purpose": "Describe what she sees and does.", "starter": "A clinic owner opens her phone. Overnight, …" },
+      { "label": "The human part", "purpose": "Show what people still do, and have time for.", "starter": "She calls that person herself. She has time to." },
+      { "label": "Name the vision", "purpose": "Connect the story to your one big line.", "starter": "That's the future we're building towards. We want to …" },
+      { "label": "Back to today", "purpose": "Say how the picture helps you decide now.", "starter": "When we have a hard choice, we go back to that Tuesday." }
+    ],
+    "script": "Let me take you to a Tuesday in five years. It's 7 am. A clinic owner in Ballarat opens her phone. Overnight, eleven people asked for an appointment, and all eleven have one. One message is marked for her, because the person sounded upset. She calls that person herself. She has time to. Nobody in that clinic talks about artificial intelligence, just as nobody talks about electricity. It simply works in the background. That's the future we're building towards. We want to {vision}. Today, we're a small team with a long way to go. But when we have a hard choice, we go back to that Tuesday and ask one question. Does this bring it closer?",
+    "powerWords": ["let me take you to", "overnight", "in the background", "building towards", "a long way to go", "bring it closer"],
+    "swaps": [
+      { "weak": "In five years, we will revolutionise the industry.", "strong": "It's 7 am. A clinic owner opens her phone.", "why": "Nobody can see a revolution. Everybody can see a woman with a phone." },
+      { "weak": "AI will do everything for humans.", "strong": "The owner calls a worried patient herself. She has time to.", "why": "Show what people get back. A future with no people in it is scary." },
+      { "weak": "Our five-year plan is having ten points.", "strong": "We go back to that Tuesday and ask one question.", "why": "Say \"has ten points\". But a picture is easier to carry than ten points." }
+    ],
+    "keyPoints": [
+      { "label": "Choose a day in the future", "cues": ["in five years", "five years from now", "a tuesday", "7 am", "seven in the morning", "imagine a"] },
+      { "label": "One person's normal morning", "cues": ["opens her phone", "opens his phone", "overnight", "wakes up", "clinic owner", "a business owner", "starts the day"] },
+      { "label": "What people still do themselves", "cues": ["herself", "himself", "has time", "in person", "talk to people", "calls that person"] },
+      { "label": "Your vision in one line", "cues": ["we want to", "we're building", "the future", "our vision", "building towards"] },
+      { "label": "Bring it back to today", "cues": ["today", "long way to go", "bring it closer", "hard choice", "right now", "the first step"] }
+    ],
+    "mistakes": [
+      "Describing flying cars. Choose a small change that people would really notice.",
+      "Using the future tense in every line. Tell the story in the present, as if you were there.",
+      "Forgetting to come back to today, so it sounds like a film."
+    ],
+    "prompt": "Describe one normal Tuesday in five years. Say what one person sees, what they still do themselves, and how this connects to your vision. Then come back to today."
+  },
+  {
+    "id": "b-vision-investor-minute",
+    "title": "The 60-second investor pitch",
+    "stage": "vision",
+    "channel": "pitch",
+    "domain": "general",
+    "level": 4,
+    "seconds": 60,
+    "goal": "Give the problem, the product, the proof and the money in one minute, then ask for a meeting.",
+    "when": "You meet an investor at an event and hear, \"Tell me what you do. I've got a minute.\"",
+    "steps": [
+      { "label": "Who and for whom", "purpose": "Say your name, your business and your customer.", "starter": "I'm … from … We build … for …" },
+      { "label": "The problem", "purpose": "Say what hurts, and why it stays unsolved.", "starter": "They struggle with …, and most of them …" },
+      { "label": "What you built", "purpose": "Say what it is and what it does.", "starter": "So we built … It …" },
+      { "label": "Proof and money", "purpose": "Give one result and one price.", "starter": "For one client, the result was … It costs …" },
+      { "label": "Small ask", "purpose": "Ask for twenty minutes, not for money.", "starter": "Could I have 20 minutes of your time next week?" }
+    ],
+    "script": "I'm {name} from {business}. We build {service} for {audience}. They struggle with {problem}, and most of them can't hire another person to fix that. So we built {project}. It {solution}. For one client, the result was {result}. It costs {price}. So far, most of our clients have come to us because somebody recommended us. That's a good sign, but it's slow. We'd like to grow faster, without losing the care that got us here, and that means hiring. I won't ask you for money in the first minute. I'd like to ask for your questions. Could I have 20 minutes of your time next week, to show you the real numbers?",
+    "powerWords": ["they struggle with", "the result was", "a good sign", "grow faster", "the care that got us here", "the real numbers"],
+    "swaps": [
+      { "weak": "We are a one-stop solution for all business needs.", "strong": "We build {service} for {audience}.", "why": "\"One-stop\" means everything and nothing. Name the thing and the customer." },
+      { "weak": "We need funding of some amount.", "strong": "Could I have 20 minutes of your time next week?", "why": "A minute can win a meeting. It can't win an investment." },
+      { "weak": "Clients are very much satisfied.", "strong": "For one client, the result was {result}.", "why": "One true number beats any adjective, especially for an investor." }
+    ],
+    "keyPoints": [
+      { "label": "What you build, and for whom", "cues": ["we build", "we help", "we work with", "we make", "we've built a", "our customers"] },
+      { "label": "The problem", "cues": ["struggle with", "the problem", "can't hire", "they lose", "it's hard for them", "they waste"] },
+      { "label": "One result", "cues": ["the result was", "for one client", "in one case", "we saved", "went up", "in our first"] },
+      { "label": "How the money works", "cues": ["it costs", "they pay", "we charge", "a month", "each client pays", "revenue"] },
+      { "label": "Ask for a meeting", "cues": ["20 minutes", "twenty minutes", "next week", "could i show you", "could we meet", "your questions"] }
+    ],
+    "mistakes": [
+      "Spending forty seconds on the problem and five on what you built.",
+      "Saying that recommendations bring most of your clients if that isn't true. Use your real story.",
+      "Finishing with \"so yeah, that's us\" instead of a question."
+    ],
+    "prompt": "An investor gives you one minute. Say what you build and for whom, the problem, one real result and the price. Finish by asking for a 20-minute meeting."
+  },
+  {
+    "id": "b-vision-partner-pitch",
+    "title": "Pitch a partner who shares your clients",
+    "stage": "vision",
+    "channel": "call",
+    "domain": "general",
+    "level": 3,
+    "seconds": 48,
+    "goal": "Show that you serve the same people from two sides, and offer something first.",
+    "when": "You want an accountant, a designer or an IT company to recommend you.",
+    "steps": [
+      { "label": "Same people, two sides", "purpose": "Say what you share, and what is different.", "starter": "We both look after … You do … We build …" },
+      { "label": "A curious question", "purpose": "Ask what they say now when clients need your work.", "starter": "When a client asks you for help with that, what do you tell them?" },
+      { "label": "Both directions", "purpose": "Show how you can help them too.", "starter": "It works in the other direction too. Some of my clients ask me for …" },
+      { "label": "A small start", "purpose": "Suggest a coffee and one name each.", "starter": "Could we start with a coffee, and one name each?" }
+    ],
+    "script": "I think we look after the same people from two different sides. You do the books for {audience}. We build {service}. When a client asks you for help with something like that, what do you tell them? If the answer is, \"I don't know anyone,\" I'd like to be the person you know. And it works in the other direction too. My clients often ask me for a good accountant, and I'd like to have a name I can trust. I'm not asking you to promise anything. Could we start with a coffee, and bring one name each?",
+    "powerWords": ["the same people", "two different sides", "the person you know", "in the other direction", "a name I can trust", "one name each"],
+    "swaps": [
+      { "weak": "Let's do tie-up with each other.", "strong": "Could we start with a coffee, and bring one name each?", "why": "\"Tie-up\" is rarely used here. Say \"work together\", or suggest one small step." },
+      { "weak": "You give us leads, and we will give percentage.", "strong": "My clients often ask me for a good accountant.", "why": "Start with how you can help them. Talk about percentages later, if at all." },
+      { "weak": "It will be a win-win situation for both of us.", "strong": "It works in the other direction too.", "why": "\"Win-win\" is tired. Show their side of the win instead." }
+    ],
+    "keyPoints": [
+      { "label": "You serve the same people", "cues": ["the same people", "same clients", "same customers", "we both", "two different sides", "look after"] },
+      { "label": "Ask what they tell clients now", "cues": ["what do you tell them", "who do you send", "what do you say", "when a client asks", "do your clients ask"] },
+      { "label": "Offer something back", "cues": ["other direction", "my clients", "i can send", "we can introduce", "ask me for", "in return"] },
+      { "label": "Suggest a small start", "cues": ["a coffee", "one name each", "start with", "a quick chat", "start small", "meet up"] }
+    ],
+    "mistakes": [
+      "Sending a partnership document before the first coffee.",
+      "Talking only about what you'll get.",
+      "Promising to send clients every month. Say \"often\" only if it's true."
+    ],
+    "prompt": "You're talking to an accountant whose clients could also be yours. Show what you share, ask one curious question, offer something first, and suggest a small start."
+  },
+  {
+    "id": "b-vision-honest-market-size",
+    "title": "Market size, counted from the bottom up",
+    "stage": "vision",
+    "channel": "pitch",
+    "domain": "web",
+    "level": 5,
+    "seconds": 60,
+    "goal": "Count real customers and multiply, instead of showing one enormous number.",
+    "when": "An investor asks, \"How big is this market?\" and you don't want to sound like everybody else.",
+    "steps": [
+      { "label": "Refuse the big circle", "purpose": "Say that you'll count from the bottom up.", "starter": "I'd rather count from the bottom up." },
+      { "label": "Count who you can reach", "purpose": "Say exactly which customers, and how many.", "starter": "We sell to … In this state, we've counted about …" },
+      { "label": "Cut it down honestly", "purpose": "Remove the ones who don't need you.", "starter": "We think a third of them have this problem badly enough to pay." },
+      { "label": "Multiply", "purpose": "Say the sum out loud: customers times price.", "starter": "That's 500 clinics, at … a year each." },
+      { "label": "Your real target", "purpose": "Say how many you can win, and by when.", "starter": "We won't win them all. If we win one in five …" }
+    ],
+    "script": "I won't show you a slide with a billion-dollar circle on it. I'd rather count from the bottom up. We sell to physio clinics with two to ten staff. In this state, we've counted about 1,500 of them. We think a third have this problem badly enough to pay for help. That's 500 clinics. At $3,600 a year each, that's $1.8 million a year, if we won them all. We won't. If we win one in five over the next three years, that's 100 clinics and $360,000 a year. It's a modest number, but we can write down the name of every clinic in it. And once it works here, we can do the same count in the next state.",
+    "powerWords": ["from the bottom up", "badly enough to pay", "if we won them all", "one in five", "a modest number", "the same count"],
+    "swaps": [
+      { "weak": "The global market is worth $50 billion, and we need only 1%.", "strong": "In this state, we've counted about 1,500 clinics.", "why": "\"Only 1%\" is a famous weak line. Counting real customers shows that you did the work." },
+      { "weak": "Everyone is our customer.", "strong": "We sell to physio clinics with two to ten staff.", "why": "If everyone is your customer, you don't know where to start on Monday." },
+      { "weak": "Market is growing day by day.", "strong": "If we win one in five, that's 100 clinics.", "why": "\"Day by day\" gives no size. A share and a number do." }
+    ],
+    "keyPoints": [
+      { "label": "Say exactly who you sell to", "cues": ["we sell to", "our customers are", "clinics with", "businesses with", "we work with", "in this state"] },
+      { "label": "Count them", "cues": ["we've counted", "we counted", "we made a list", "there are about", "how many"] },
+      { "label": "Multiply by the price", "cues": ["a year each", "each year", "that's 500", "million a year", "multiply", "times the price"] },
+      { "label": "Say what you can really win", "cues": ["one in five", "if we win", "we won't", "ten per cent", "over the next three years", "realistic"] },
+      { "label": "Say where it can grow next", "cues": ["next state", "once it works", "after that", "then we can", "other cities", "the same count"] }
+    ],
+    "mistakes": [
+      "Using the sample numbers as if they were true. Count your own market before you say anything.",
+      "Mixing one-off sales and yearly sales in the same sum.",
+      "Hiding your guess. Say \"we think\" when you think, and \"we've counted\" when you've counted."
+    ],
+    "prompt": "An investor asks, \"How big is your market?\" Count from the bottom up: who you sell to, how many there are, how many need you, the price, and what you can really win."
+  },
+  {
+    "id": "b-vision-the-team",
+    "title": "Introduce the team, and who is missing",
+    "stage": "vision",
+    "channel": "pitch",
+    "domain": "general",
+    "level": 3,
+    "seconds": 50,
+    "goal": "Give each person one reason to be believed, and name the gap yourself.",
+    "when": "You reach the team slide, and the listener wants to know if you can really do this.",
+    "steps": [
+      { "label": "You", "purpose": "Say your role and what you know from experience.", "starter": "I'm …, … I talk to clients all day, so …" },
+      { "label": "Each person, one proof", "purpose": "Give a name, a job and one fact that matters.", "starter": "Mei builds the software. She spent six years in …" },
+      { "label": "What you're strong at", "purpose": "Join the people together in one line.", "starter": "So we're strong on … and on …" },
+      { "label": "The gap", "purpose": "Say who is missing before they ask.", "starter": "We're not strong on … yet." },
+      { "label": "The next hire", "purpose": "Turn the gap into a plan.", "starter": "That's our next hire." }
+    ],
+    "script": "You're probably wondering who's behind this. I'll tell you, and I'll tell you who's missing too. I'm {name}, {role}. I talk to clients all day, so I know what they complain about. Mei builds the software. She spent six years in hospital IT, so she's careful by habit. Dev runs our support. If you call us, you get him, not a machine. So we're strong on building, and on looking after people. We're not strong on sales yet. None of us has run a sales team, and I'd be pretending if I said anything else. That's our next hire, and it's the first thing this money would pay for.",
+    "powerWords": ["who's behind this", "careful by habit", "you get him, not a machine", "strong on", "I'd be pretending", "our next hire"],
+    "swaps": [
+      { "weak": "We have a highly experienced and dedicated team.", "strong": "Mei spent six years in hospital IT.", "why": "Every team slide says \"dedicated\". One fact about one person is stronger." },
+      { "weak": "She is having ten years of experience.", "strong": "She has ten years of experience.", "why": "For something you own or have, say \"has\", not \"is having\"." },
+      { "weak": "Our team can do anything: design, development, sales, finance, support, you name it.", "strong": "We're not strong on sales yet.", "why": "The listener already sees the gap. If you name it first, you look honest." }
+    ],
+    "keyPoints": [
+      { "label": "Say who you are and what you know", "cues": ["i'm the", "my job is", "i talk to", "i look after", "my role", "so i know"] },
+      { "label": "One fact for each person", "cues": ["years in", "spent", "runs our", "builds the", "used to work", "looks after our", "worked in"] },
+      { "label": "Say what the team is strong at", "cues": ["strong on", "good at", "we're strong", "our strength", "we know how to", "best at"] },
+      { "label": "Name what is missing", "cues": ["missing", "not strong", "we don't have", "our next hire", "we still need", "the gap", "looking for someone"] }
+    ],
+    "mistakes": [
+      "Reading out job titles. Say what each person really does.",
+      "Listing six people when three do the work.",
+      "Hiding the gap and hoping nobody asks."
+    ],
+    "prompt": "Introduce your team to an investor. Give each person one job and one fact. Say what you're strong at, name who is missing, and turn that into your next hire."
+  },
+  {
+    "id": "b-vision-the-ask",
+    "title": "The ask: how much, for what, by when",
+    "stage": "vision",
+    "channel": "pitch",
+    "domain": "general",
+    "level": 4,
+    "seconds": 55,
+    "goal": "Say the amount without fear, show where it goes, and ask for the next meeting.",
+    "when": "You have finished your pitch, and the investor says, \"So what do you need?\"",
+    "steps": [
+      { "label": "The amount and the time", "purpose": "Say both in the first two sentences.", "starter": "We're raising … It pays for twelve months of work." },
+      { "label": "Where it goes", "purpose": "Split it into three parts that add up.", "starter": "Most of it, …, goes to … Then … goes into …" },
+      { "label": "What you'll reach", "purpose": "Give targets that the investor can check.", "starter": "We have three targets for next June, and you can check each one: …" },
+      { "label": "The next step", "purpose": "Ask for a meeting, not for a yes.", "starter": "I'm not asking for an answer in this room." }
+    ],
+    "script": "So here's our ask. {business} is raising $250,000, and it pays for twelve months of work. Most of it, $160,000, goes to two people: one in sales and one in support. Then $60,000 goes into the product. The last $30,000 is there for mistakes, because we'll make some. We have three targets for next June, and you can check each one: 100 paying clients, $30,000 a month in recurring revenue, and our first clients in a second state. I'm not asking for an answer in this room. I'm asking for a second meeting, with all our numbers open on the table. Can we choose a day before you leave?",
+    "powerWords": ["here's our ask", "is raising", "because we'll make some", "three targets", "you can check each one", "open on the table"],
+    "swaps": [
+      { "weak": "We are looking for some investment, any amount is okay.", "strong": "We're raising $250,000 for twelve months of work.", "why": "\"Any amount\" tells the investor that you don't have a plan." },
+      { "weak": "Money will be used for marketing, for hiring, for office expenses and all.", "strong": "$160,000 goes to two people: sales and support.", "why": "\"And all\" hides the detail that investors care about. Say where each part goes." },
+      { "weak": "We will become profitable very fast.", "strong": "We have three targets, and you can check each one.", "why": "Call a target a target. Then give a number and a date." }
+    ],
+    "keyPoints": [
+      { "label": "Say the amount and the time", "cues": ["we're raising", "is raising", "we need", "twelve months", "one year", "our ask", "thousand"] },
+      { "label": "Say where the money goes", "cues": ["goes to", "goes into", "most of it", "to hire", "two people", "we'll spend"] },
+      { "label": "Say what you will reach", "cues": ["targets", "by next june", "paying clients", "a month in", "you can check", "our goal is"] },
+      { "label": "Ask for the next step", "cues": ["second meeting", "next meeting", "choose a day", "before you leave", "can we meet", "not asking for an answer"] }
+    ],
+    "mistakes": [
+      "Saying the amount as a question: \"Maybe around two hundred and fifty thousand?\"",
+      "Giving parts that don't add up to the total. Someone will check.",
+      "Calling your targets \"guaranteed growth\"."
+    ],
+    "prompt": "The investor asks, \"So what do you need?\" Say how much, for how long, where it goes, and three targets they can check. Then ask for a second meeting."
+  }
+]

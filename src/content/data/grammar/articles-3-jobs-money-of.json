@@ -1,0 +1,122 @@
+[
+  {
+    "id": "g-articles-jobs-and-roles",
+    "group": "articles",
+    "title": "Jobs: I'm a developer, she's the CEO",
+    "level": 2,
+    "rule": "Say 'a' or 'an' before a job that many people have: I'm a developer. Say 'the' when only one person in the group has that role: She's the CEO of the company.",
+    "hindiSpeakers": "In Hindi you say 'मैं डेवलपर हूँ' with no extra word. In English a job needs 'a' or 'an', so 'I am developer' sounds unfinished in your very first sentence to a client.",
+    "memoryTrick": "One of many? 'A'. The one and only? 'The'. 'I'm a designer. I'm the founder of this studio.'",
+    "right": [
+      "I'm a web developer, and I live in Adelaide.",
+      "My sister is an accountant.",
+      "Nikos is the owner of the café next door.",
+      "She works as a support worker in Newcastle.",
+      "Chloe is the manager of our Perth office."
+    ],
+    "wrongRight": [
+      { "wrong": "Hi, I am developer.", "right": "Hi, I am a developer." },
+      { "wrong": "My brother is engineer.", "right": "My brother is an engineer." },
+      { "wrong": "I worked as graphic designer for two years.", "right": "I worked as a graphic designer for two years." },
+      { "wrong": "Nobody else started this company. She is a founder.", "right": "Nobody else started this company. She is the founder." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "You work in marketing? What a surprise! I'm ___ marketing consultant too.", "options": ["a", "an", "the", "–"], "answer": "a", "why": "Many people do this job, and you are one of them. Use 'a'.", "level": 1 },
+      { "kind": "gap", "text": "Before I started this business, I worked as ___ accountant for six years.", "options": ["a", "an", "–"], "answer": "an", "why": "After 'worked as', a job needs 'a' or 'an'. Accountant starts with a vowel sound, so use 'an'.", "level": 2 },
+      { "kind": "gap", "text": "Nobody else started this company. Grace is ___ founder.", "options": ["a", "an", "the"], "answer": "the", "why": "Only one person started it, so she is the founder, not one of many.", "level": 2 },
+      { "kind": "gap", "text": "We're hiring this month. Do you know ___ good designer who wants part-time work?", "options": ["a", "an", "the", "–"], "answer": "a", "why": "Any good designer is fine. You don't mean one special person, so use 'a'.", "level": 2 },
+      { "kind": "gap", "text": "Every participant can ask for ___ support worker who speaks their language.", "options": ["a", "an", "–"], "answer": "a", "why": "Support worker is a job that many people do, so one of them is a support worker.", "level": 2 },
+      { "kind": "gap", "text": "Only one person coded your booking page. Dev is ___ developer who built it.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "Only one person built it, so your listener knows exactly which developer you mean.", "level": 3 },
+      { "kind": "gap", "text": "My wife is ___ nurse at a big hospital, so I know how long the shifts are.", "options": ["a", "an", "the", "–"], "answer": "a", "why": "A big hospital has many nurses. She is one of them, so use 'a'.", "level": 1 },
+      { "kind": "gap", "text": "Yesterday's caller was ___ electrician with a broken website.", "options": ["a", "an", "–"], "answer": "an", "why": "It is a job, and electrician starts with a vowel sound, so use 'an'.", "level": 2 },
+      { "kind": "gap", "text": "Our design team has one boss. Mei is ___ head of the team.", "options": ["a", "an", "the"], "answer": "the", "why": "A team has one head, so use 'the'.", "level": 3 },
+      { "kind": "gap", "text": "Relax, you don't need to be ___ engineer to use this dashboard.", "options": ["a", "an", "the", "–"], "answer": "an", "why": "It is a job, so it needs 'a' or 'an'. Engineer starts with a vowel sound, so use 'an'.", "level": 2 },
+      { "kind": "fix", "wrong": "I am freelancer, and I build websites for tradies.", "right": "I am a freelancer, and I build websites for tradies.", "badPart": "freelancer", "goodPart": "a freelancer", "why": "When you say what you do, put 'a' or 'an' before the job.", "level": 1 },
+      { "kind": "fix", "wrong": "My business partner is lawyer, so she reads every contract.", "right": "My business partner is a lawyer, so she reads every contract.", "badPart": "lawyer", "goodPart": "a lawyer", "why": "Lawyer is a job that many people have, so say 'a lawyer'.", "level": 2 },
+      { "kind": "fix", "wrong": "Tom is a CEO of our company, so he makes the final decision.", "right": "Tom is the CEO of our company, so he makes the final decision.", "badPart": "a CEO", "goodPart": "the CEO", "why": "A company usually has just one CEO, so use 'the'.", "level": 3 },
+      { "kind": "fix", "wrong": "Is your brother a electrician or a plumber?", "right": "Is your brother an electrician or a plumber?", "badPart": "a electrician", "goodPart": "an electrician", "why": "Electrician starts with a vowel sound, so use 'an'.", "level": 2 },
+      { "kind": "order", "sentence": "My sister is an interior designer.", "why": "Put 'an' before the full job name. Interior starts with a vowel sound.", "level": 2 },
+      { "kind": "order", "sentence": "She wants to become a support worker.", "why": "After 'become', a job still needs 'a' or 'an'.", "level": 2 }
+    ]
+  },
+  {
+    "id": "g-articles-a-for-each",
+    "group": "articles",
+    "title": "$50 a month, twice a week",
+    "level": 2,
+    "rule": "Use 'a' or 'an' to mean 'for each': $50 a month, twice a week, $90 an hour. After 'per', 'every' or 'each', use no article: per month, every week.",
+    "hindiSpeakers": "Hindi says 'हफ़्ते में दो बार' or 'महीने के पचास डॉलर', so you may want to say 'two times in week'. English just puts 'a' or 'an' before the time word.",
+    "memoryTrick": "Swap test: if you can say 'per', you can say 'a'. $50 per month = $50 a month. Never both together.",
+    "right": [
+      "The plan costs $50 a month.",
+      "She charges $90 an hour.",
+      "The bot handles about 40 chats a day.",
+      "We send one report every month.",
+      "Support is $30 per user."
+    ],
+    "wrongRight": [
+      { "wrong": "Hosting is $20 the month.", "right": "Hosting is $20 a month." },
+      { "wrong": "We talk two times in week.", "right": "We talk two times a week." },
+      { "wrong": "He charges $80 a hour.", "right": "He charges $80 an hour." },
+      { "wrong": "The app costs $12 per a month.", "right": "The app costs $12 per month." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "The basic plan is $50 ___ month, and you can stop at any time.", "options": ["a", "an", "the", "–"], "answer": "a", "why": "'A month' here means 'for each month'. So: $50 a month.", "level": 1 },
+      { "kind": "gap", "text": "Our developer charges $95 ___ hour.", "options": ["a", "an", "the", "–"], "answer": "an", "why": "It means 'for each hour'. The h in hour is silent, so use 'an'.", "level": 2 },
+      { "kind": "gap", "text": "We post on Instagram three times ___ week.", "options": ["a", "an", "the", "–"], "answer": "a", "why": "To say how often, use 'a': once a day, three times a week.", "level": 1 },
+      { "kind": "gap", "text": "On average, the bot answers 60 questions ___ day.", "options": ["a", "an", "the", "–"], "answer": "a", "why": "Number + thing + 'a day' means 'in each day'.", "level": 2 },
+      { "kind": "gap", "text": "Phone support costs $30 per ___ month.", "options": ["a", "an", "the", "–"], "answer": "–", "why": "'Per' already means 'for each', so you don't need an article after it.", "level": 2 },
+      { "kind": "gap", "text": "Let's have a short call every ___ Thursday at ten.", "options": ["a", "an", "the", "–"], "answer": "–", "why": "After 'every', use no article: every day, every Thursday.", "level": 2 },
+      { "kind": "gap", "text": "We can charge by ___ hour, or we can give you one fixed price.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "'By the hour' is a fixed phrase. But for the price itself, say $95 an hour.", "level": 4 },
+      { "kind": "gap", "text": "The print shop charges 20 cents ___ page.", "options": ["a", "an", "the", "–"], "answer": "a", "why": "It means 20 cents for each page, so use 'a'. This works for things, not only for time.", "level": 3 },
+      { "kind": "gap", "text": "Delivery is $8 ___ order, anywhere in Victoria.", "options": ["a", "an", "the", "–"], "answer": "an", "why": "It means $8 for each order. Order starts with a vowel sound, so use 'an'.", "level": 3 },
+      { "kind": "gap", "text": "The provider sends out new rosters once ___ fortnight.", "options": ["a", "an", "the", "–"], "answer": "a", "why": "'Once a fortnight' means one time in every two weeks. Australians say this a lot.", "level": 3 },
+      { "kind": "fix", "wrong": "Hosting costs $25 in a month, and small changes are free.", "right": "Hosting costs $25 a month, and small changes are free.", "badPart": "in a month", "goodPart": "a month", "why": "For a regular price, say $25 a month. You don't need 'in'.", "level": 2 },
+      { "kind": "fix", "wrong": "We check your ads two times in week.", "right": "We check your ads two times a week.", "badPart": "in week", "goodPart": "a week", "why": "To say how often, use 'a': two times a week, or twice a week.", "level": 2 },
+      { "kind": "fix", "wrong": "A good cleaner costs our office about $45 a hour.", "right": "A good cleaner costs our office about $45 an hour.", "badPart": "a hour", "goodPart": "an hour", "why": "The h in hour is silent, so say 'an hour'.", "level": 2 },
+      { "kind": "fix", "wrong": "The coaching plan includes two calls per a month.", "right": "The coaching plan includes two calls per month.", "badPart": "per a month", "goodPart": "per month", "why": "'Per' and 'a' do the same job here. Use only one of them.", "level": 3 },
+      { "kind": "order", "sentence": "We send two emails a week.", "why": "Say the number and the thing first, then 'a week'.", "level": 1 },
+      { "kind": "order", "sentence": "The plan costs ninety dollars a month.", "why": "Say the amount first, then 'a month'.", "level": 2 }
+    ]
+  },
+  {
+    "id": "g-articles-the-noun-of",
+    "group": "articles",
+    "title": "The cost of, the end of, the name of",
+    "level": 3,
+    "rule": "When the words after 'of' tell your listener exactly which one, start with 'the': the price of the app, the end of the month. But keep 'a' when it is one of many: a list of ideas, a cup of tea.",
+    "hindiSpeakers": "Hindi turns it around: 'ऐप की कीमत', with no extra word before कीमत. In English the first noun usually needs 'the': the price of the app.",
+    "memoryTrick": "Ask: how many can there be? One end, one name, one total cost: 'the'. Many lists, many cups: 'a'.",
+    "right": [
+      "What's the name of your business?",
+      "We send the invoice at the end of the month.",
+      "The size of the team doesn't matter.",
+      "Send me a list of your services, please.",
+      "The goal of this call is to agree on a date."
+    ],
+    "wrongRight": [
+      { "wrong": "What is name of your shop?", "right": "What is the name of your shop?" },
+      { "wrong": "Please tell me price of the app.", "right": "Please tell me the price of the app." },
+      { "wrong": "We start at end of March.", "right": "We start at the end of March." },
+      { "wrong": "Would you like the cup of tea?", "right": "Would you like a cup of tea?" }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "Nice to meet you! What's ___ name of your business?", "options": ["a", "an", "the", "–"], "answer": "the", "why": "Your business has one name, so ask for the name of it.", "level": 1 },
+      { "kind": "gap", "text": "We send one invoice at ___ end of each month.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "A month has only one end, so use 'the'.", "level": 2 },
+      { "kind": "gap", "text": "Could you send me ___ list of your services? A simple one is fine.", "options": ["a", "an", "the", "–"], "answer": "a", "why": "'A simple one is fine' shows that any list will do. It is one of many possible lists, so use 'a'.", "level": 3 },
+      { "kind": "gap", "text": "Before we spend any money, we need to understand ___ size of the problem.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "The problem has one size, so say 'the size of the problem'.", "level": 2 },
+      { "kind": "gap", "text": "Two ads are running now. ___ rest of the budget is for December.", "options": ["A", "An", "The", "–"], "answer": "The", "why": "'The rest of' means 'all that is left'. It always starts with 'the'.", "level": 3 },
+      { "kind": "gap", "text": "Signing up is easy. It only takes ___ couple of minutes.", "options": ["a", "an", "the", "–"], "answer": "a", "why": "'A couple of' is a fixed phrase. It means two, or not many.", "level": 2 },
+      { "kind": "gap", "text": "Where's the best place for the phone number? At ___ top of the page.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "A page has one top and one bottom, so use 'the'.", "level": 2 },
+      { "kind": "gap", "text": "We tried ___ number of tools, but only two of them were easy to use.", "options": ["a", "an", "the", "–"], "answer": "a", "why": "'A number of tools' means several tools. 'The number of tools' would be one figure, like 12.", "level": 4 },
+      { "kind": "gap", "text": "In this test, ___ number of missed calls fell from 30 a week to 4.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "You are talking about one figure that went down. That is the number of missed calls.", "level": 4 },
+      { "kind": "gap", "text": "How much is it? ___ price of the app depends on two things.", "options": ["A", "An", "The", "–"], "answer": "The", "why": "'Of the app' says exactly which price you mean, so use 'the'.", "level": 2 },
+      { "kind": "fix", "wrong": "What is title of your new video?", "right": "What is the title of your new video?", "badPart": "title", "goodPart": "the title", "why": "'Of your new video' makes it one exact title, so use 'the'.", "level": 2 },
+      { "kind": "fix", "wrong": "We'll look at the results together at end of the trial.", "right": "We'll look at the results together at the end of the trial.", "badPart": "at end", "goodPart": "at the end", "why": "A trial has one end, so say 'at the end of the trial'.", "level": 2 },
+      { "kind": "fix", "wrong": "I can't remember the name of café we visited on Friday.", "right": "I can't remember the name of the café we visited on Friday.", "badPart": "café", "goodPart": "the café", "why": "The second noun often needs 'the' too. 'We visited on Friday' says which café.", "level": 3 },
+      { "kind": "fix", "wrong": "Let's have the cup of coffee and talk about your idea.", "right": "Let's have a cup of coffee and talk about your idea.", "badPart": "the cup", "goodPart": "a cup", "why": "It is just one coffee, not a special cup you both know, so use 'a'.", "level": 2 },
+      { "kind": "order", "sentence": "What is the purpose of the meeting?", "why": "One meeting, one purpose. Both nouns take 'the'.", "level": 2 },
+      { "kind": "order", "sentence": "The start of the video is too slow.", "why": "A video has one start, so begin with 'the start of the video'.", "level": 2 }
+    ]
+  }
+]

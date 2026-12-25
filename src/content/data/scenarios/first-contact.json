@@ -1,0 +1,442 @@
+[
+  {
+    "id": "sc-first-call-plumber",
+    "title": "Five minutes with a busy plumber",
+    "persona": "p-liam-oconnor",
+    "stage": "intro",
+    "domain": "ai",
+    "level": 2,
+    "brief": "Liam runs a plumbing business with four vans. He filled in your website form and wrote 'missing calls'. He is driving to a job and has five minutes. You build phone assistants for small service businesses.",
+    "goal": "Say who you are, show you read his form, and book a longer call.",
+    "turns": [
+      {
+        "client": "Liam speaking. I've got about five minutes before my next job. Who's this again?",
+        "options": [
+          { "text": "Hi Liam, my name is Sam and I am having more than six years of experience in the digital, AI and automation field, and we are providing many services for all types of businesses.", "quality": 1, "why": "It's long, it's about you, and it doesn't touch his problem. Also, say 'I have six years of experience', not 'I am having'.", "reaction": "Okay, lots of services. Which one is this about?" },
+          { "text": "Hi Liam, it's Sam from Brightdesk. You filled in our form about missed calls. I'll keep it to five minutes.", "quality": 2, "why": "Name, business, reason, time. In three short sentences he knows why you rang and that you listened.", "reaction": "Oh yeah, the form. Good timing, actually." },
+          { "text": "Hi Liam, good news! I can offer you our full AI package with twenty per cent off, but only if we sign this week.", "quality": 0, "why": "A rushed discount before he knows who you are sounds like a scam. Start with his problem, not your offer.", "reaction": "Hang on, I haven't even worked out who you are." }
+        ],
+        "keyPoints": [
+          { "label": "Say your name and business", "cues": ["my name is", "i'm", "this is", "calling from", "from"] },
+          { "label": "Say why you are calling", "cues": ["your form", "our form", "missed calls", "missing calls", "you filled in", "you contacted us", "you asked about", "form"] }
+        ]
+      },
+      {
+        "client": "So, the missed calls. When I'm under a sink, I can't pick up, and by the time I ring back, they've found someone else. What can you do about that?",
+        "options": [
+          { "text": "We build a phone assistant that picks up when you can't. It asks what's wrong, takes the address and texts you the details, so you know which job to ring first.", "quality": 2, "why": "He can picture every step: it picks up, it asks, it texts. No technical word is needed.", "reaction": "Huh. So I'd just get a text? That could work." },
+          { "text": "We deploy an omnichannel voice agent on a large language model, with real-time intent classification and API integration.", "quality": 0, "why": "Nearly every word here needs explaining. A confused client usually doesn't ask. He just says he's busy.", "reaction": "Mate, I fix taps. I didn't catch any of that." },
+          { "text": "We have many solutions for this kind of problem. It can be AI, it can be a virtual assistant, it can also be an app. Once we know more about your requirements, we can propose the best one for you.", "quality": 1, "why": "It's true, but he still can't picture anything. Give one clear answer first and the choices later.", "reaction": "Right. I was sort of hoping you'd tell me." }
+        ],
+        "keyPoints": [
+          { "label": "Say what it does in plain words", "cues": ["picks up", "pick up", "answer the phone", "answer your phone", "take the call", "take a message", "answer calls", "talk to the customer", "answer", "receptionist"] },
+          { "label": "Say what Liam gets", "cues": ["texts you", "send you", "the details", "the address", "message to you", "you know which", "you get", "text", "address"] }
+        ]
+      },
+      {
+        "client": "A lot of my customers are older. They'll hang up on a robot, won't they?",
+        "options": [
+          { "text": "No, nobody will know it's a robot. It sounds completely human, it even says 'um' and laughs a little, and we never tell the callers.", "quality": 0, "why": "Hiding the assistant breaks trust, and callers do find out. Say clearly what it is and give them a way to reach a person.", "reaction": "I don't like that. I'm not tricking my own customers." },
+          { "text": "Older people are using technology a lot these days. Even my own grandmother is making video calls, so I think mostly it should be fine.", "quality": 1, "why": "You argue with his worry instead of answering it. Tell him what happens when a caller doesn't like it.", "reaction": "You haven't met Mrs Doyle." },
+          { "text": "Some might. That's why it says straight away that it's an assistant, and anyone can ask for you instead.", "quality": 2, "why": "You agree with the part that's true, then give his customers a way out: they can always ask for a person.", "reaction": "Yeah, okay. If they can still get me, that's fair." }
+        ],
+        "keyPoints": [
+          { "label": "Be honest that some people may not like it", "cues": ["some might", "some people", "you're right", "that can happen", "fair point", "not everyone", "maybe some", "sometimes"] },
+          { "label": "Offer a way to reach a person", "cues": ["ask for you", "talk to you", "speak to you", "a real person", "a person", "call you back", "put them through", "transfer", "a human"] }
+        ]
+      },
+      {
+        "client": "I'm nearly at the job. What do you need to know from me?",
+        "options": [
+          { "text": "Just one thing for now: roughly how many calls do you miss in a normal week?", "quality": 2, "why": "One easy question he can answer while he drives. The bigger questions can wait for a proper call.", "reaction": "Maybe ten. More when it rains." },
+          { "text": "Nothing at all. Give me your card details and we'll have you running by tomorrow.", "quality": 0, "why": "You ask for money before you understand the job, and 'by tomorrow' is a promise you may not keep.", "reaction": "Whoa. Slow down, mate." },
+          { "text": "I need to know about your team, your current software, your budget, your customers and also your competitors, so I can understand everything.", "quality": 1, "why": "They're fair questions, but there are five of them and he is parking a van. Ask the one that matters most.", "reaction": "That's a lot for one minute." }
+        ],
+        "keyPoints": [
+          { "label": "Ask one short question about the missed calls", "cues": ["how many calls", "how many", "how often", "calls do you miss", "a normal week", "in a week", "a day"] }
+        ]
+      },
+      {
+        "client": "Right, I'm here. What happens now?",
+        "options": [
+          { "text": "Before you go, let me quickly explain our three packages. The first one is for small teams, the second one has more features, and the third one is our most popular.", "quality": 0, "why": "He has just told you he's arrived. If you keep selling, you show him you weren't listening.", "reaction": "Can't. The customer's standing at the door." },
+          { "text": "Let's do twenty minutes when you're off the road. Is Wednesday at five better, or Thursday at seven in the morning? I'll text you the link.", "quality": 2, "why": "A clear length, two real times and one small job for you, not for him. He only has to pick one.", "reaction": "Thursday at seven. I'll have a coffee in my hand." },
+          { "text": "Maybe we can connect some time next week if you're free. You can let me know which time is suitable.", "quality": 1, "why": "It's polite, but it leaves the work to a man who is about to crawl under a house. Offer two times.", "reaction": "Yeah, maybe. I'll try to remember." }
+        ],
+        "keyPoints": [
+          { "label": "Offer a clear time", "cues": ["wednesday", "thursday", "monday", "tuesday", "friday", "tomorrow", "at five", "in the morning", "o'clock"] },
+          { "label": "Say what you will send", "cues": ["i'll text", "i'll send", "i will send", "the link", "a message", "an invite", "i'll email", "link", "invite"] }
+        ]
+      }
+    ],
+    "win": "Liam books the longer call. You were quick, plain and honest, and you respected his five minutes.",
+    "lose": "Liam goes back to his pipes and forgets you. Next time, try one clear sentence about what you do, then two times for a call."
+  },
+  {
+    "id": "sc-networking-breakfast",
+    "title": "The coffee queue conversation",
+    "persona": "p-mei-zhao",
+    "stage": "intro",
+    "domain": "general",
+    "level": 2,
+    "brief": "You are in the coffee queue at a business breakfast. Mei is a partner in an accounting firm, and she has met three 'AI people' this morning. You have two minutes. You once wrote a one-page checklist on chasing documents.",
+    "goal": "Have a real conversation and earn a reason to follow up. Don't sell.",
+    "turns": [
+      {
+        "client": "Morning. I'm Mei, I'm an accountant. And you're in, let me guess, AI?",
+        "options": [
+          { "text": "Yes! We're the number one AI agency in Australia. Every accountant who isn't using AI will be out of business in two years, and that's a fact.", "quality": 0, "why": "A claim you can't prove, and then a threat. She deals with facts all day, so she will stop listening here.", "reaction": "Right. That's the third time I've heard that today." },
+          { "text": "Yes, I am doing AI, automation, digital marketing, websites, apps, and also some consulting on the side, so basically I can help with anything you need.", "quality": 1, "why": "Nobody remembers a list of six things. Also, say 'I do' or 'I work in' for your regular job, not 'I am doing'.", "reaction": "That's a lot of hats." },
+          { "text": "Good guess. I'm Sam. I help small businesses answer their enquiries faster. There's some AI in it, but I promise not to give a speech.", "quality": 2, "why": "One clear line about who you help, and a small joke that shows you know she's tired of the topic.", "reaction": "Ha. Thank you. You're the first one today." }
+        ],
+        "keyPoints": [
+          { "label": "Give your name", "cues": ["i'm", "my name is", "name's", "call me"] },
+          { "label": "Say who you help and how", "cues": ["i help", "we help", "small businesses", "i work with", "i build", "answer their", "for small"] }
+        ]
+      },
+      {
+        "client": "Half my clients still give me a shoebox full of receipts. What would AI do for people like that?",
+        "options": [
+          { "text": "AI can do so many things for them. It can read the receipts, make the reports, find the mistakes and save lots of time, so they can focus on growing their business.", "quality": 1, "why": "It may be true, but it sounds like an advert. Ask about her day before you list what's possible.", "reaction": "Mm. That's what the last person said." },
+          { "text": "Maybe less than you'd think. For some of them, a friendly text in June would help more. Where do you lose the most time with them?", "quality": 2, "why": "You're honest about what AI can't fix, and you hand the conversation back with a question about her work.", "reaction": "Huh. That's a refreshingly honest answer." },
+          { "text": "They really need to change. Clients like that are just lazy with technology.", "quality": 0, "why": "Those are her clients, and she likes them. Never insult the people your listener looks after.", "reaction": "They're lovely people, actually." }
+        ],
+        "keyPoints": [
+          { "label": "Give an honest, modest answer", "cues": ["less than", "maybe", "not everything", "honestly", "for some", "it depends", "might not"] },
+          { "label": "Ask about her work", "cues": ["where do you", "what takes", "lose the most time", "how do you", "what's the hardest", "how much time", "which part"] }
+        ]
+      },
+      {
+        "client": "What eats my time is chasing people for documents. In tax season, it's half my week.",
+        "options": [
+          { "text": "Yes, this is very common problem in accounting industry. Many firms are facing the same.", "quality": 1, "why": "You agree, but the chat stops there. Also: 'a very common problem in the accounting industry'.", "reaction": "I suppose so, yes." },
+          { "text": "Half your week? What happens when someone still doesn't send them?", "quality": 2, "why": "You repeat her words and ask one short question. That's enough to show you're listening, and she'll tell you more.", "reaction": "We work late, and everyone gets grumpy. Including me." },
+          { "text": "We've got the perfect product for exactly that. Let me show you a demo on my phone right now.", "quality": 0, "why": "She shared a problem and you jumped to a sale. In a coffee queue, curiosity beats a demo.", "reaction": "In the coffee queue? Maybe not." }
+        ],
+        "keyPoints": [
+          { "label": "Show you heard her", "cues": ["half your week", "that's a lot", "sounds", "that must be", "so you spend", "in tax season"] },
+          { "label": "Ask a follow-up question", "cues": ["what happens", "how do you", "how many", "what do you do", "why do they", "how long"] }
+        ]
+      },
+      {
+        "client": "So what do you actually build, when you're not queuing for coffee?",
+        "options": [
+          { "text": "Basically, we build end-to-end automation solutions which are customised to every client's needs.", "quality": 1, "why": "A thousand companies could say this sentence. One real example would do more work.", "reaction": "Solutions. Right. Everyone here has solutions." },
+          { "text": "It's quite technical, so it might be hard for you to follow.", "quality": 0, "why": "This tells her she isn't clever enough. If something is hard to follow, making it simple is your job.", "reaction": "Try me. I read tax law for a living." },
+          { "text": "Little assistants that do one boring job well. One client is a clinic. When someone writes at night, the assistant answers and offers two booking times. In the morning, the staff just see the booking.", "quality": 2, "why": "One short definition, then one small story. She can see the clinic, the night message and the result.", "reaction": "Now that I can picture. Clever." }
+        ],
+        "keyPoints": [
+          { "label": "Describe it in plain words", "cues": ["assistant", "assistants", "one job", "boring job", "a helper", "a tool that", "software that"] },
+          { "label": "Give one real example", "cues": ["one client", "for example", "a clinic", "a customer of ours", "last month", "for instance", "we built", "example"] }
+        ]
+      },
+      {
+        "client": "That's my coffee. It was nice to meet you.",
+        "options": [
+          { "text": "Same to you. Here is my card. Please do the needful if you require anything.", "quality": 1, "why": "It's friendly, but 'do the needful' sounds odd in Australia. Say 'Give me a call if I can help', and leave her a reason to.", "reaction": "Oh, thanks. I'll pop it in my bag." },
+          { "text": "Wait, before you go, can I put you down for a free strategy session this week? When should I call? And what's the best number for you?", "quality": 0, "why": "She is closing the chat politely. Pushing now makes her regret starting it.", "reaction": "No, thank you. Enjoy the breakfast." },
+          { "text": "You too, Mei. I've got a one-page checklist for chasing documents, and there's no sales pitch in it. Want me to send it to you?", "quality": 2, "why": "You offer something useful, you say it's not a trick, and you ask permission. Now you have a reason to write.", "reaction": "Actually, yes. Here's my card." }
+        ],
+        "keyPoints": [
+          { "label": "Offer something useful", "cues": ["checklist", "send you", "i can send", "share", "one page", "one-page", "article"] },
+          { "label": "Ask permission to follow up", "cues": ["want me to", "would you like", "can i send", "is that okay", "shall i", "may i"] }
+        ]
+      }
+    ],
+    "win": "Mei gives you her card and expects your checklist. You were the one person in the room who asked about her work.",
+    "lose": "Mei takes her coffee and forgets your name. Next time, talk less about AI and ask one more question about her week."
+  },
+  {
+    "id": "sc-instagram-dm-to-call",
+    "title": "From an Instagram DM to a call",
+    "persona": "p-chloe-bennett",
+    "stage": "hook",
+    "domain": "marketing",
+    "level": 2,
+    "brief": "Chloe owns a café and does catering. She has replied to your reel about slow answers to catering enquiries. This is an Instagram chat, so keep each message short. You want a friendly fifteen-minute call, not a sale.",
+    "goal": "Turn a DM into a short call without sounding like a bot.",
+    "turns": [
+      {
+        "client": "Hey! Saw your reel about catering enquiries. Are you spying on my inbox? Haha",
+        "options": [
+          { "text": "Hello Chloe, thank you for reaching out to us. Kindly let me know how may I assist you.", "quality": 1, "why": "It's polite but stiff, like a letter from a bank. Match her tone. And it's 'let me know how I can help'.", "reaction": "Oh, hi. Very formal, haha." },
+          { "text": "Haha, no spying, promise! Which part felt familiar: the slow replies or the lost orders?", "quality": 2, "why": "You match her joke, then ask a question she can answer with two thumbs. That keeps a chat alive.", "reaction": "The slow replies. Ouch." },
+          { "text": "Hi! We help cafés get 10x more orders. Packages start at $990. Tap the link in my bio to buy now.", "quality": 0, "why": "A price and a '10x' claim before you've said a normal hello. She came for a chat and got an advert.", "reaction": "Oh. Okay, so this is an ad." }
+        ],
+        "keyPoints": [
+          { "label": "Match her friendly tone", "cues": ["haha", "no spying", "promise", "good one", "guilty", "caught me"] },
+          { "label": "Ask an easy question", "cues": ["which part", "which one", "was it the", "how do you", "do you get", "slow replies"] }
+        ]
+      },
+      {
+        "client": "For me it's the catering emails. They come in while I'm making coffees, and I end up answering them at like ten at night",
+        "options": [
+          { "text": "I understand. This is happening with many café owners. We can definitely help you with this thing.", "quality": 1, "why": "It's kind, but you could send it to anyone. Use a detail she gave you, like 'ten at night', and ask a question.", "reaction": "Okay cool, good to know I'm not alone I guess" },
+          { "text": "You should reply within five minutes or the customer is gone. You're losing thousands of dollars.", "quality": 0, "why": "You blame her and invent a number. She already knows she's slow. She needs help, not a telling-off.", "reaction": "Wow okay. I'm doing my best over here" },
+          { "text": "Ten at night, after a whole day on your feet? That's rough. Roughly how many do you get in a week?", "quality": 2, "why": "You notice the human part first, and then ask for one number you'll need later.", "reaction": "Maybe eight? More before Christmas" }
+        ],
+        "keyPoints": [
+          { "label": "Show you understand her day", "cues": ["ten at night", "after a whole day", "that's rough", "sounds tiring", "long day", "that sounds", "no wonder", "busy", "tired"] },
+          { "label": "Ask how many enquiries she gets", "cues": ["how many", "how often", "in a week", "a week", "each week", "a day"] }
+        ]
+      },
+      {
+        "client": "So what would you do about it? Is it one of those chatbot things? Because I hate those",
+        "options": [
+          { "text": "No no, it's not a chatbot, it's more like a conversational AI assistant, which understands your customers and talks to them in a natural way.", "quality": 1, "why": "That's a chatbot with a longer name, and she'll notice. Tell her what it does instead.", "reaction": "That sounds like a chatbot haha" },
+          { "text": "It's different, because it uses RAG on your knowledge base, so there's zero hallucination.", "quality": 0, "why": "Three pieces of jargon and one false promise. AI tools can still get things wrong, so never say 'zero'.", "reaction": "I have no idea what you just said lol" },
+          { "text": "Fair, most of them are annoying! This one just sends your menu, asks for the date and the number of people, and says you'll confirm in the morning.", "quality": 2, "why": "You agree with her, then show the exact steps. A small, clear job sounds much safer than 'AI'.", "reaction": "Oh. That's literally the email I write every night" }
+        ],
+        "keyPoints": [
+          { "label": "Accept her feeling about chatbots", "cues": ["fair", "annoying", "i get it", "me too", "same here", "i hate them too", "totally"] },
+          { "label": "Say exactly what it does", "cues": ["send your menu", "ask for the date", "how many people", "number of people", "it replies", "one job", "confirm"] }
+        ]
+      },
+      {
+        "client": "Would it still sound like me though? My customers know me",
+        "options": [
+          { "text": "Honestly, customers don't notice that stuff. I've seen so many cafés worry about it, but people just want a fast reply and a good price.", "quality": 0, "why": "She has just told you what matters most to her, and you said it doesn't matter.", "reaction": "Mine do. That's kind of the whole point of my café" },
+          { "text": "It can. Send me three of your real replies and I'll write it in your style. You check every word before it goes live.", "quality": 2, "why": "A clear yes, how you'll do it, and who has the last word. She stays in control.", "reaction": "Okay, I like that I get to check it" },
+          { "text": "Yes sure, tone of voice can be customised as per your requirement.", "quality": 1, "why": "It's the right answer in cold words. 'As per your requirement' belongs in a contract, not in a DM.", "reaction": "My requirement is: not like that, haha" }
+        ],
+        "keyPoints": [
+          { "label": "Say how you'll copy her style", "cues": ["your real replies", "in your style", "sound like you", "your words", "send me three", "examples", "the way you write"] },
+          { "label": "Say she approves it first", "cues": ["you check", "you approve", "before it goes live", "nothing goes out", "you have the last word", "you can change", "approve"] }
+        ]
+      },
+      {
+        "client": "Okay, I'm a bit curious now. What's next?",
+        "options": [
+          { "text": "Quick call? Tomorrow at three or Friday at ten. Bring the messiest enquiry of the week and we'll fix it together.", "quality": 2, "why": "It's short, it has two times, and she gets something useful even if she never buys.", "reaction": "Friday at ten! I have SUCH a messy one for you" },
+          { "text": "Great! First I'll send you a form with twenty questions, then our company deck, and then we can look at some dates.", "quality": 1, "why": "That's homework. She's making coffees all day. Make the next step smaller than a coffee break.", "reaction": "Twenty questions? Umm, maybe after the weekend" },
+          { "text": "Just send me your email and Instagram passwords and I'll set it all up tonight.", "quality": 0, "why": "Never ask for passwords in a DM. It isn't safe, and it makes you look like a scammer.", "reaction": "Um, no. I'm not sending you that" }
+        ],
+        "keyPoints": [
+          { "label": "Suggest a short call", "cues": ["quick call", "fifteen minutes", "a call", "ten minutes", "a chat", "jump on", "call", "chat"] },
+          { "label": "Offer a time", "cues": ["tomorrow", "friday", "monday", "at three", "at ten", "this week", "thursday", "in the morning"] }
+        ]
+      }
+    ],
+    "win": "Chloe books Friday at ten. You wrote like a person, asked small questions and gave her a reason to turn up.",
+    "lose": "Chloe leaves you on 'seen'. In a DM, short and human wins: match her tone, ask one question, offer two times."
+  },
+  {
+    "id": "sc-referral-call",
+    "title": "Nikos gave me your number",
+    "persona": "p-bec-morrison",
+    "stage": "intro",
+    "domain": "marketing",
+    "level": 3,
+    "brief": "Bec runs a real estate agency. Nikos, a past client of yours, gave her your number. Her last agency let her down. She talks fast and hates small talk. You offer a one-week check of her ad account for $900.",
+    "goal": "Use the referral lightly, handle her bad experience and win a small first job.",
+    "turns": [
+      {
+        "client": "Bec Morrison. Nikos said I should ring you. He also said you don't waste time. So, go.",
+        "options": [
+          { "text": "Thanks for calling, Bec. Nikos is a wonderful client, we did his website, and he's a very nice person, and so is his family. So, how's your week going?", "quality": 1, "why": "It's warm, but she asked you to be quick. One line about Nikos is enough before you ask about her.", "reaction": "Busy. Which is why I said 'go'." },
+          { "text": "Nikos told me your marketing is a mess, so I've already got a few ideas.", "quality": 0, "why": "You repeat private talk and embarrass her in the first ten seconds. Let her describe her own problem.", "reaction": "Did he now? I'll be having a word with Nikos." },
+          { "text": "That was kind of him. We built the website that brings in his quote requests. What made you pick up the phone today?", "quality": 2, "why": "One fact about your work, then straight to her. The question lets her choose what matters.", "reaction": "Good. A question, not a brochure." }
+        ],
+        "keyPoints": [
+          { "label": "Mention what you did for Nikos", "cues": ["his website", "we built", "we worked with", "for nikos", "quote requests", "his showroom", "website"] },
+          { "label": "Ask what she needs", "cues": ["what made you", "what's going on", "how can i help", "what do you need", "what's the problem", "what's not working"] }
+        ]
+      },
+      {
+        "client": "Here's the problem. We spend four thousand a month on ads, and I couldn't tell you what we get for it.",
+        "options": [
+          { "text": "Okay, so we have to check your attribution and see if the conversion tracking is properly configured across the funnel, so that we can see the ROI of each and every campaign.", "quality": 1, "why": "It's the right idea in the wrong words. Say 'we'll find out which ads bring you calls'.", "reaction": "In English?" },
+          { "text": "So four thousand dollars goes out every month, and nobody can tell you what comes back. I'd fix that before I changed a single ad.", "quality": 2, "why": "You repeat her problem with the number in it, and you show an order: measure first, then change.", "reaction": "Exactly. Finally, somebody says it." },
+          { "text": "Four thousand? That's nothing in real estate. You should be spending at least ten.", "quality": 0, "why": "She can't see any return on four, and you ask for ten. It sounds like you're after a bigger fee.", "reaction": "Ten? On something I can't measure? No." }
+        ],
+        "keyPoints": [
+          { "label": "Repeat her problem with the number", "cues": ["four thousand", "$4,000", "4,000", "every month", "what comes back", "what you get"] },
+          { "label": "Say what you would do first", "cues": ["before i", "first", "i'd fix", "find out which", "start by", "measure", "which ads"] }
+        ]
+      },
+      {
+        "client": "The last agency sent me a forty-page report every month. I stopped opening them.",
+        "options": [
+          { "text": "That agency was hopeless. Honestly, most of them are scammers. They take your money, send you a big report and hope that you never read it.", "quality": 0, "why": "Running down other people makes you look small, and she may still know them. Talk about what you'd do.", "reaction": "Careful. You're an agency too." },
+          { "text": "I'd send you one page. Appraisals booked, what each one cost, and what we'll change next month.", "quality": 2, "why": "One page against forty, with three things she can use. It's specific, so she can hold you to it.", "reaction": "One page. I'd read that at the lights." },
+          { "text": "Our reports are also quite detailed, but I can explain them to you on a call every month, so you will understand every single number.", "quality": 1, "why": "She wants less to read, and you offer the same report plus a meeting. Give her the short version.", "reaction": "Another meeting. Lovely." }
+        ],
+        "keyPoints": [
+          { "label": "Promise something short", "cues": ["one page", "a page", "short", "three numbers", "five lines", "simple", "one screen"] },
+          { "label": "Say what will be in it", "cues": ["appraisals", "what each one cost", "how much", "what we'll change", "cost per", "what worked", "results"] }
+        ]
+      },
+      {
+        "client": "And how do I know you're any different? Everyone says they're different.",
+        "options": [
+          { "text": "We are passionate about our work, and client satisfaction is our top priority.", "quality": 1, "why": "Every agency says this, so it proves nothing. Offer something she can check for herself.", "reaction": "That was on the last agency's website, word for word." },
+          { "text": "Because we guarantee to double your appraisals in thirty days or less.", "quality": 0, "why": "You haven't seen her account yet, so you can't know that. A big guarantee is what the last people sold her.", "reaction": "Yeah, I've bought that one before." },
+          { "text": "You don't yet. So start small. For $900, we check the ad account for a week and give you a page of what we found. It's yours, even if you never ring me again.", "quality": 2, "why": "You admit she can't know, then lower the risk. A small job she can judge is better than a big promise.", "reaction": "Nine hundred. I've wasted more than that on signs." }
+        ],
+        "keyPoints": [
+          { "label": "Suggest a small first step", "cues": ["start small", "one week", "a week", "check the", "a small", "a trial", "first look", "$900", "nine hundred", "trial"] },
+          { "label": "Say what she keeps", "cues": ["it's yours", "you keep", "even if", "what we found", "no strings", "you can walk away"] }
+        ]
+      },
+      {
+        "client": "Say I did this. What would you need from me to start?",
+        "options": [
+          { "text": "View-only access to the ad account, and fifteen minutes with whoever answers your phones. I'll email both requests today.", "quality": 2, "why": "Two things, both small, and 'view-only' shows you take only what you need.", "reaction": "Send it. My office manager will sort it out this arvo." },
+          { "text": "Admin access to everything: the ad account, your client database, your website and your email. It's easier for my team if we have it all from the beginning.", "quality": 0, "why": "Asking for more access than you need is a risk for her and her clients. Ask for the least you can work with.", "reaction": "My client database? Absolutely not." },
+          { "text": "I'll need some accesses and some details. My team will coordinate with you shortly.", "quality": 1, "why": "She can't act on 'some details'. Name the two things. And 'access' has no plural: say 'access to two accounts'.", "reaction": "Some what? Just tell me what you want." }
+        ],
+        "keyPoints": [
+          { "label": "Name exactly what you need", "cues": ["view-only", "view only", "access to the ad", "ad account", "fifteen minutes with", "one login", "who answers"] },
+          { "label": "Say when you'll ask for it", "cues": ["today", "i'll email", "i'll send", "this afternoon", "by tomorrow", "right after this"] }
+        ]
+      }
+    ],
+    "win": "Bec says yes to the one-week check. You were short, you were specific, and you let the work prove itself.",
+    "lose": "Bec hangs up and rings the next agency. With busy people, lead with one fact, one plan and one small step."
+  },
+  {
+    "id": "sc-discovery-gym",
+    "title": "He wants ten thousand followers",
+    "persona": "p-sione-tupou",
+    "stage": "discovery",
+    "domain": "marketing",
+    "level": 2,
+    "brief": "Sione owns a gym with 240 members and loves to talk. He has asked you for 'more followers'. Ask questions, follow his answers and find the real problem under that wish.",
+    "goal": "Find the business problem behind 'more followers'.",
+    "turns": [
+      {
+        "client": "Mate, I need ten thousand followers. My friend's gym has ten thousand. Can you do that?",
+        "options": [
+          { "text": "Maybe, but help me understand first. If you had ten thousand followers tomorrow, what would change at the gym?", "quality": 2, "why": "You don't say yes or no. You ask what the wish is for, and that's where the real problem lives.", "reaction": "Huh. Nobody's ever asked me that." },
+          { "text": "Followers are only a vanity metric. What really matters is engagement, conversion and lifetime value, so we shouldn't focus on followers.", "quality": 1, "why": "There's some truth in it, but you tell him his idea is silly. Ask what he hopes the followers will bring.", "reaction": "A what metric? I just want people to know us." },
+          { "text": "Easy. We can get you ten thousand in two weeks. We've got a special method for that, and everybody will be impressed when they see the number.", "quality": 0, "why": "Followers that arrive that fast are usually fake, and fake people don't buy memberships.", "reaction": "Really? My friend's took four years." }
+        ],
+        "keyPoints": [
+          { "label": "Ask what he hopes will change", "cues": ["what would change", "what would that", "why ten thousand", "what do you want", "what are you hoping", "what happens if", "help me understand"] }
+        ]
+      },
+      {
+        "client": "I guess what I really want is more people through the door. Mornings are packed, but after lunch, it's dead in here.",
+        "options": [
+          { "text": "Okay. And what is your age group, your location, your monthly revenue and your current marketing budget? And who are your main competitors in this area?", "quality": 1, "why": "Fair questions, but it feels like filling in a form. Follow the thing he just gave you: the quiet afternoon.", "reaction": "Um. That's a lot of questions, mate." },
+          { "text": "Then you need a full rebrand: a new logo, a new website and a content plan for six months.", "quality": 0, "why": "You sell a big answer before you understand the question. A new logo won't fill the gym at two o'clock.", "reaction": "Whoa. I only just painted the old logo on the wall." },
+          { "text": "So mornings are fine, and the gap is after lunch. Who could come at two in the afternoon, if they knew about you?", "quality": 2, "why": "You repeat the problem in fewer words, then ask a question that helps him think.", "reaction": "Ooh. Good question. Let me think." }
+        ],
+        "keyPoints": [
+          { "label": "Repeat the real problem", "cues": ["after lunch", "afternoon", "afternoons", "mornings are", "the gap", "quiet time", "so the problem"] },
+          { "label": "Ask who could fill the gap", "cues": ["who could", "who comes", "who would", "which people", "what kind of people", "who trains"] }
+        ]
+      },
+      {
+        "client": "Probably shift workers, and mums and dads before school pick-up. We had a few last year, but they dropped off after a month or so.",
+        "options": [
+          { "text": "People like that never stay. Let's focus on young professionals instead.", "quality": 0, "why": "You judge people you've never met, and you close the door on his best clue.", "reaction": "Hey, some of them were my favourites." },
+          { "text": "That's interesting. What did they say when they left?", "quality": 2, "why": "A short, open question. His answer is worth more than any guess you could make.", "reaction": "Actually, a few of them did tell me." },
+          { "text": "So they were not consistent. This is normal in fitness industry.", "quality": 1, "why": "You guess the reason and close the topic. Ask why they left. Also: 'normal in the fitness industry'.", "reaction": "Yeah, nah, I don't think it was that." }
+        ],
+        "keyPoints": [
+          { "label": "Ask why they left", "cues": ["what did they say", "why did they", "when they left", "did they tell you", "what happened", "do you know why", "the reason", "reason", "feedback"] }
+        ]
+      },
+      {
+        "client": "They said nobody knew their name. The morning crew is like a family, but the arvo people just came and went.",
+        "options": [
+          { "text": "So the problem isn't followers. New afternoon members don't feel at home in the first month, and then they leave. Have I got that right?", "quality": 2, "why": "You put his whole story into two sentences and check it. Now you're both looking at the same problem.", "reaction": "Mate. Yes. That's exactly it." },
+          { "text": "Okay, noted. Community is important. We'll make some posts about community.", "quality": 1, "why": "You heard the word but missed the problem. A post won't learn anybody's name.", "reaction": "Posts? I suppose, yeah." },
+          { "text": "That's a staff problem, not a marketing problem. You need to train your coaches first, and then come back to me when it's fixed. I can't really help with that part.", "quality": 0, "why": "You may be right about the cause, but you shut the door. Keeping members is worth money to him.", "reaction": "Oh. I thought we were getting somewhere." }
+        ],
+        "keyPoints": [
+          { "label": "Sum up the real problem", "cues": ["so the problem", "don't feel", "at home", "the first month", "new members", "they leave", "nobody knows", "welcome", "belong"] },
+          { "label": "Check that you're right", "cues": ["have i got that right", "is that right", "did i get that right", "am i right", "does that sound right", "correct me"] }
+        ]
+      },
+      {
+        "client": "So if it was your gym, where would you start?",
+        "options": [
+          { "text": "We can start with a strategy phase, and after that we'll see how it goes.", "quality": 1, "why": "He asked for a first step and got a cloud. Say what will happen, to whom, and for how long.", "reaction": "Strategy phase. Okay. What's that, though?" },
+          { "text": "Let's sign the twelve-month package first, and then we'll work out the plan.", "quality": 0, "why": "You ask him to pay for a year without a plan. Show him the plan, and then talk about the package.", "reaction": "A whole year? For what, exactly?" },
+          { "text": "Small. For one month, we message every new afternoon member by name in week one and week three, and invite them to a class. Then we count who's still training.", "quality": 2, "why": "It's small, it fits his real problem, and it ends with a number you can both check.", "reaction": "By name. I love that. When do we start?" }
+        ],
+        "keyPoints": [
+          { "label": "Suggest a small first step", "cues": ["small", "one month", "for a month", "new members", "message every", "by name", "first step", "start with"] },
+          { "label": "Say how you'll check it", "cues": ["we count", "who's still", "measure", "how many stay", "we check", "after a month", "at the end"] }
+        ]
+      }
+    ],
+    "win": "Sione came for followers and left with a plan to keep his members. Your questions did that.",
+    "lose": "Sione goes off to buy followers somewhere else. Next time, stay with his last answer and ask one more 'why'."
+  },
+  {
+    "id": "sc-discovery-clinic",
+    "title": "A busy front desk",
+    "persona": "p-grace-tran",
+    "stage": "discovery",
+    "domain": "ai",
+    "level": 1,
+    "brief": "Grace manages a physio clinic with two locations. Her front desk is too busy. This is your first video call. Ask short questions, listen, and repeat back what you hear.",
+    "goal": "Understand the problem before you talk about any solution.",
+    "turns": [
+      {
+        "client": "Hi! Thanks for making time today. Where would you like to start?",
+        "options": [
+          { "text": "Thanks. So please tell me about your business, what you are doing and what you want from us.", "quality": 1, "why": "It's too wide, so she doesn't know where to begin. Also, say 'what you do' for someone's regular work.", "reaction": "Oh, um, where do I start? We're a clinic." },
+          { "text": "Thanks, Grace. Could you walk me through a normal Monday at the front desk?", "quality": 2, "why": "One day, one place. It's easy to answer, and you'll hear the real problems.", "reaction": "Oh, Mondays! Where do I begin?" },
+          { "text": "Let me share my screen. I have forty slides about our company, our team, our awards and our technology.", "quality": 0, "why": "She asked where to start, and you started with yourself. First calls are for listening.", "reaction": "Forty? Okay. I have another meeting at eleven." }
+        ],
+        "keyPoints": [
+          { "label": "Ask about a normal day", "cues": ["a normal", "walk me through", "busy morning", "a typical", "what happens on", "front desk", "your day", "routine", "typical"] }
+        ]
+      },
+      {
+        "client": "Mondays are crazy. The phone rings all morning, and there's always a line of patients at the desk.",
+        "options": [
+          { "text": "That sounds stressful. What are most of the calls about?", "quality": 2, "why": "First you care, then you ask. The question helps you find the biggest part of the problem.", "reaction": "It is! Let me think about the calls." },
+          { "text": "You need AI. I can install it by next Monday.", "quality": 0, "why": "You offer an answer before you know the problem, and you promise a date you can't be sure of.", "reaction": "Next Monday? But you haven't seen our clinic yet." },
+          { "text": "Okay. And what about Tuesdays?", "quality": 1, "why": "It's a question, but it jumps over what she said. Stay with the busy phone.", "reaction": "Tuesdays are fine. It's really the Mondays." }
+        ],
+        "keyPoints": [
+          { "label": "Show you care", "cues": ["that sounds", "stressful", "busy", "that's a lot", "hard", "i can imagine", "sorry to hear"] },
+          { "label": "Ask what the calls are about", "cues": ["what are most", "calls about", "why do they call", "what do they ask", "what do people want", "why do people"] }
+        ]
+      },
+      {
+        "client": "Most callers want to change a booking. Each call is short, but there are about forty a day.",
+        "options": [
+          { "text": "Forty is not so many. We work with other clinics that get two hundred calls, and they manage it fine.", "quality": 0, "why": "Her problem is real for her. When you compare it with bigger ones, she stops sharing.", "reaction": "Well, it feels like a lot to us." },
+          { "text": "Oh, that is too much calls!", "quality": 1, "why": "It's kind, but you can count calls, so say 'That's a lot of calls.' Then check that you understood.", "reaction": "Yes, it really is." },
+          { "text": "So, about forty short calls a day, mostly to change a booking. Is that right?", "quality": 2, "why": "You repeat her number and her words, and then you check. She knows you listened.", "reaction": "That's right. Most of them come before ten." }
+        ],
+        "keyPoints": [
+          { "label": "Repeat the number", "cues": ["forty", "40", "four zero", "calls a day"] },
+          { "label": "Repeat the reason for the calls", "cues": ["change a booking", "bookings", "booking", "change their appointment", "move an appointment", "change the time"] }
+        ]
+      },
+      {
+        "client": "I just don't want our patients to feel like a number. Some of them are in pain when they call.",
+        "options": [
+          { "text": "No problem, it's not a big issue. Our system is very friendly, and patients like to use it because it's so easy.", "quality": 1, "why": "You make her worry smaller. Repeat it first, and then say what you'd do about it.", "reaction": "Mm. It is a big issue for me." },
+          { "text": "I understand. So anyone in pain should reach a person quickly. I'm writing that down as rule number one.", "quality": 2, "why": "You turn her worry into a clear rule. Now she can trust that it won't be forgotten.", "reaction": "Thank you. That means a lot." },
+          { "text": "Patients will get used to it. Everyone is using AI now.", "quality": 0, "why": "She is protecting people in pain, and you tell her they'll get used to it. That sounds cold.", "reaction": "I'm not sure I want them to get used to it." }
+        ],
+        "keyPoints": [
+          { "label": "Show you understand", "cues": ["i understand", "that makes sense", "of course", "good point", "i hear you", "you're right", "understand"] },
+          { "label": "Say a person will help people in pain", "cues": ["in pain", "a person", "a real person", "your team", "someone quickly", "straight to", "speak to someone", "human", "person"] }
+        ]
+      },
+      {
+        "client": "We're nearly out of time. What happens next?",
+        "options": [
+          { "text": "I will revert back to you with the details soon.", "quality": 1, "why": "In Australia, say 'I'll get back to you'. And 'soon' isn't a day, so give her one.", "reaction": "Okay. Do you know roughly when?" },
+          { "text": "I'll send you one page on Thursday: the problem, a simple plan and a price. Can we talk about it on Friday?", "quality": 2, "why": "She knows what she'll get, when, and what comes after. Clear next steps build trust.", "reaction": "Friday works. I'll bring my boss along." },
+          { "text": "Next, you pay the deposit, so I can hold your place. There's only one place left this month, and two other clinics are asking for it.", "quality": 0, "why": "Fake pressure in a first call breaks the trust you just built. She hasn't seen a plan or a price.", "reaction": "Oh. I don't think we're there yet." }
+        ],
+        "keyPoints": [
+          { "label": "Say what you'll send", "cues": ["i'll send", "one page", "a plan", "a simple plan", "the price", "a price", "a summary", "an email", "proposal", "summary"] },
+          { "label": "Give a day", "cues": ["thursday", "friday", "monday", "tuesday", "wednesday", "tomorrow", "next week"] }
+        ]
+      }
+    ],
+    "win": "Grace feels heard and books Friday. You asked, listened, repeated and gave a clear next step.",
+    "lose": "Grace thanks you politely and keeps looking. In a first call, ask short questions and repeat what you hear."
+  }
+]

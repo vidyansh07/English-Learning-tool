@@ -1,0 +1,410 @@
+[
+  {
+    "id": "j-api",
+    "term": "API",
+    "category": "web",
+    "level": 3,
+    "hindi": "वह रास्ता जिससे एक ऐप दूसरे ऐप से काम ले सके",
+    "plain": "An agreed way for one app to ask another app for records, or to use its features.",
+    "analogy": "Like a power point in the wall. Any appliance with the right plug can use it, without knowing how the electricity is made.",
+    "clientLine": "Your booking app and your accounting app can share details directly, so nobody types the same thing twice.",
+    "confusing": "It exposes RESTful endpoints for CRUD operations on your resources, so you authenticate with a bearer token and parse the JSON response.",
+    "taboo": ["connect", "software", "interface", "data"],
+    "wrongMeanings": [
+      "The page where your customers enter their email and password to see their account.",
+      "A program that looks for viruses on your computer every night and removes the ones it finds.",
+      "The fee you pay each year to keep the name of your website."
+    ]
+  },
+  {
+    "id": "j-frontend",
+    "term": "Frontend",
+    "category": "web",
+    "level": 2,
+    "hindi": "वेबसाइट या ऐप का वह हिस्सा जो ग्राहक को दिखता है",
+    "plain": "The part of a site or an app that people look at, tap and type into.",
+    "analogy": "Like the front of a café: the counter, the menu and the tables. The kitchen is somewhere else.",
+    "clientLine": "This week, we're working on the part your customers will see and touch: the buttons, the forms and the colours.",
+    "confusing": "The client-side presentation layer, implemented as a component-based single-page application with SSR.",
+    "taboo": ["screen", "website", "user", "page"],
+    "wrongMeanings": [
+      "The part of a system that saves the records and does the calculations.",
+      "The first result that comes up when you search for a business.",
+      "The person in your team who welcomes new clients at the door."
+    ]
+  },
+  {
+    "id": "j-backend",
+    "term": "Backend",
+    "category": "web",
+    "level": 2,
+    "hindi": "ऐप का वह हिस्सा जो पीछे काम करता है, दिखता नहीं",
+    "plain": "The part of an app that customers never look at. It applies the rules and saves the records.",
+    "analogy": "Like the kitchen in a restaurant. You only order and eat, but that's where the meal is made.",
+    "clientLine": "The page looks finished, but we're still building the part that saves the bookings and takes the payments.",
+    "confusing": "Server-side microservices encapsulating business logic, persistence and message queues.",
+    "taboo": ["server", "behind", "hidden", "database"],
+    "wrongMeanings": [
+      "The last page of a website, where you put your phone number, your address and a small map.",
+      "The help you get from a developer in the first few months after a project is finished.",
+      "An old version of an app that still opens but that nobody is allowed to use any more."
+    ]
+  },
+  {
+    "id": "j-database",
+    "term": "Database",
+    "category": "web",
+    "level": 1,
+    "hindi": "ग्राहक, बुकिंग जैसे रिकॉर्ड रखने की व्यवस्थित जगह",
+    "plain": "An organised place where an app keeps its records, such as customers, bookings and payments.",
+    "analogy": "Like a filing cabinet with a very fast helper. Ask for any customer, and the folder is in your hand.",
+    "clientLine": "All your customers will be in one place, so you can find anyone's history in a few seconds.",
+    "confusing": "We're on a normalised relational schema with ACID guarantees, indexed query paths and a read replica for the reporting workload.",
+    "taboo": ["data", "store", "information", "table"],
+    "wrongMeanings": [
+      "A large building where an internet company looks after thousands of computers day and night.",
+      "A monthly summary that shows the owner how well the business is going.",
+      "The amount of internet you can use on your phone plan each month before you have to pay more."
+    ]
+  },
+  {
+    "id": "j-hosting",
+    "term": "Hosting",
+    "category": "web",
+    "level": 2,
+    "hindi": "साइट को किसी कंपनी के कंप्यूटर पर चालू रखना",
+    "plain": "Paying a company to keep your site on its computers, so people can open it at any time.",
+    "analogy": "Your site is the shop, and this is the land it stands on. Stop paying for the land, and the doors close.",
+    "clientLine": "It's a small regular cost that keeps your site running day and night. We can set it up in your own name.",
+    "confusing": "We provision elastic compute and edge delivery for your static and dynamic assets behind a managed load balancer.",
+    "taboo": ["server", "website", "online", "internet"],
+    "wrongMeanings": [
+      "Buying the name that people type when they want to find your business on the web.",
+      "Paying a designer to choose the colours, the photos and the layout of each page on your site.",
+      "Running a live event on Instagram with a guest and answering questions."
+    ]
+  },
+  {
+    "id": "j-deployment",
+    "term": "Deployment",
+    "category": "web",
+    "level": 3,
+    "hindi": "नया काम असली साइट या ऐप पर डालना",
+    "plain": "Moving new work from the builder's computer to the real site or app that customers use.",
+    "analogy": "Like moving a new dish from the test kitchen onto the menu. Now real customers can order it.",
+    "clientLine": "We'll put the new version up on Tuesday night, when your site is quiet, and watch it for an hour.",
+    "confusing": "Once the tests are green, we promote the build artefact through the CI/CD pipeline to production, behind a feature flag with a canary rollout.",
+    "taboo": ["launch", "live", "release", "publish"],
+    "wrongMeanings": [
+      "Deciding with the client which features an app should have and writing them all in a list.",
+      "Closing an old website for good and deleting all of its pages.",
+      "Hiring two or three extra developers because a project is running late."
+    ]
+  },
+  {
+    "id": "j-responsive-design",
+    "term": "Responsive design",
+    "category": "web",
+    "level": 2,
+    "hindi": "ऐसा डिज़ाइन जो हर डिवाइस पर ठीक से फ़िट हो जाए",
+    "plain": "Building a page so its layout changes to fit any device, from a small handset to a wide monitor.",
+    "analogy": "Like water. Pour it into a cup or a bowl, and it takes the right shape.",
+    "clientLine": "The same page rearranges itself to fit any device. Many of your customers will open it on the train, so it has to work well in one hand.",
+    "confusing": "We use fluid grids and media-query breakpoints, so your content reflows across viewport dimensions, container widths and pixel densities.",
+    "taboo": ["mobile", "phone", "screen", "size"],
+    "wrongMeanings": [
+      "Building a page that answers each visitor's question in a small chat box in the corner.",
+      "Working with a designer who replies to every email on the same day and never misses a deadline.",
+      "Making a page load as fast as possible by removing all of the large photos."
+    ]
+  },
+  {
+    "id": "j-saas",
+    "term": "SaaS (software as a service)",
+    "category": "web",
+    "level": 2,
+    "hindi": "इंटरनेट पर चलने वाला ऐप, जिसका पैसा हर महीने या साल दें",
+    "plain": "A program you use over the internet and pay for monthly or yearly, instead of buying a copy to install.",
+    "analogy": "Like a gym membership. You don't buy the machines or fix them. You pay, turn up and use them.",
+    "clientLine": "There's nothing to install. Your team logs in from anywhere, and updates are part of the price.",
+    "confusing": "It's a multi-tenant, cloud-delivered application, monetised through recurring per-seat licence entitlements.",
+    "taboo": ["software", "subscription", "cloud", "online"],
+    "wrongMeanings": [
+      "A technician who comes to your office once a month to update your computers and fix any problems.",
+      "A program you pay for once, keep on a disc and install on one computer in your office.",
+      "The free help you get for a year when you buy a new laptop from a shop, either by phone or by chat."
+    ]
+  },
+  {
+    "id": "j-mvp",
+    "term": "MVP (minimum viable product)",
+    "category": "web",
+    "level": 2,
+    "hindi": "सबसे छोटा काम का प्रोडक्ट, जिसे असली ग्राहक चला सकें",
+    "plain": "The smallest thing you can build that real customers can use, so you learn before you spend more.",
+    "analogy": "Before you open a restaurant, run a food stall. You find out what people order without paying for the whole kitchen.",
+    "clientLine": "Let's build only the booking part for now. If customers use it for a month, we'll add payments.",
+    "confusing": "A hypothesis-validation increment that maximises validated learning per unit of engineering effort.",
+    "taboo": ["basic", "first", "simple", "version"],
+    "wrongMeanings": [
+      "The most expensive plan on your price page, with every feature and a phone number for urgent help.",
+      "A set of drawings that shows how an app will look, before anybody has started to build it.",
+      "The customer who spends the most money with you each year and gets special prices."
+    ]
+  },
+  {
+    "id": "j-staging-site",
+    "term": "Staging site",
+    "category": "web",
+    "level": 3,
+    "hindi": "साइट की अभ्यास वाली कॉपी, जो ग्राहकों को नहीं दिखती",
+    "plain": "A practice version of your site where you try changes before customers can see them.",
+    "analogy": "Like a dress rehearsal. Same stage, same costumes, no audience.",
+    "clientLine": "Here's a link for you and me only. Click on everything, and tell me what feels wrong before customers get it.",
+    "confusing": "It's a pre-production environment that mirrors prod config for UAT, smoke tests and regression verification.",
+    "taboo": ["test", "copy", "live", "private"],
+    "wrongMeanings": [
+      "A page that tells visitors your site is closed for repairs and will be back soon.",
+      "A website that sells tickets for concerts, plays and other shows in your city.",
+      "A plan that breaks a big project into stages, with a date and a price for each one."
+    ]
+  },
+  {
+    "id": "j-version-control",
+    "term": "Version control",
+    "category": "web",
+    "level": 4,
+    "hindi": "हर बदलाव का रिकॉर्ड, ताकि पुराने रूप पर लौट सकें",
+    "plain": "A record of every edit to a project, so a team can see who did what and go back if something breaks.",
+    "analogy": "Like checkpoints in a video game. If it goes badly, you return to the last good one.",
+    "clientLine": "If an update causes trouble, we can go back to yesterday's working copy within minutes.",
+    "confusing": "It's a distributed commit graph with branching, merging and atomic rollback semantics built in.",
+    "taboo": ["changes", "history", "save", "undo"],
+    "wrongMeanings": [
+      "A rule that only one person may open a project at a time, so the others have to wait for their turn.",
+      "A lock on your website that stops other people from copying your words and your photos.",
+      "Making sure that each of your customers has the newest model of phone before they download the app."
+    ]
+  },
+  {
+    "id": "j-authentication",
+    "term": "Authentication",
+    "category": "web",
+    "level": 4,
+    "hindi": "अंदर आने से पहले पहचान की जाँच",
+    "plain": "Checking that a person really is who they say they are before letting them in.",
+    "analogy": "Like picking up a parcel. They look at your licence before they hand it over.",
+    "clientLine": "Staff will also enter a code from their phone, so a stolen password isn't enough to open your records.",
+    "confusing": "It's federated identity via OpenID Connect, so the IdP issues a signed token once the MFA challenge-response flow completes.",
+    "taboo": ["login", "password", "identity", "access"],
+    "wrongMeanings": [
+      "Deciding which pages each member of staff is allowed to open once they are inside.",
+      "Mixing up the letters in a message so that nobody else can read it on the way to you.",
+      "Asking each new customer how they first heard about your business."
+    ]
+  },
+  {
+    "id": "j-encryption",
+    "term": "Encryption",
+    "category": "web",
+    "level": 4,
+    "hindi": "जानकारी को ऐसे उलझाना कि सिर्फ़ चाबी वाला पढ़ सके",
+    "plain": "Scrambling information so that only someone with the right key can read it.",
+    "analogy": "Like a diary in a language that only you and your sister know. Anyone can pick it up, but it makes no sense to them.",
+    "clientLine": "If someone steals the file, all they'll see is nonsense. Only your system can turn it back into names and numbers.",
+    "confusing": "AES-256 at rest, TLS 1.3 in transit, customer-managed keys.",
+    "taboo": ["secret", "code", "lock", "secure"],
+    "wrongMeanings": [
+      "Making a second copy of your files and keeping it in a different building.",
+      "Deleting old files completely so that nobody can bring them back.",
+      "Making a large file smaller so that it is quicker to send by email."
+    ]
+  },
+  {
+    "id": "j-cache",
+    "term": "Cache",
+    "category": "web",
+    "level": 4,
+    "hindi": "बार-बार काम आने वाली चीज़ें पास रखना, ताकि जल्दी मिलें",
+    "plain": "A place that keeps things people often need close by, so a page doesn't have to fetch them again.",
+    "analogy": "Like the milk in your fridge. You don't drive to the shop for every cup of tea.",
+    "clientLine": "If you can't see the new photo yet, your browser is still showing the old one. Refresh the page, and it should change.",
+    "confusing": "An in-memory key-value layer with TTL-based invalidation that reduces origin load.",
+    "taboo": ["copy", "store", "fast", "memory"],
+    "wrongMeanings": [
+      "A small box of coins and notes that a business keeps in the office to pay for things like milk and stamps.",
+      "A list of every website that you and your staff have visited in the last week.",
+      "A program that hides all of the ads and pop-ups on a page so that it looks cleaner and is easier to read."
+    ]
+  },
+  {
+    "id": "j-integration",
+    "term": "Integration",
+    "category": "web",
+    "level": 2,
+    "hindi": "दो ऐप्स को जोड़ना, ताकि जानकारी खुद पहुँच जाए",
+    "plain": "Joining two apps so that details move between them without anyone retyping them.",
+    "analogy": "Like a doorway between the kitchen and the dining room. Before, every plate had to go around the outside of the house.",
+    "clientLine": "When a customer pays online, the invoice will appear in your accounting app on its own.",
+    "confusing": "Bi-directional interoperability between platforms via middleware connectors.",
+    "taboo": ["connect", "link", "together", "api"],
+    "wrongMeanings": [
+      "Closing all your small apps and moving everything into one very big program.",
+      "Teaching your staff how to use a new app in a short course at work.",
+      "Comparing two apps that do the same job and choosing the one you like best."
+    ]
+  },
+  {
+    "id": "j-scalability",
+    "term": "Scalability",
+    "category": "web",
+    "level": 3,
+    "hindi": "ज़्यादा लोग आने पर भी सिस्टम का ठीक से चलना",
+    "plain": "How well a system copes when many times more customers start using it.",
+    "analogy": "Cooking for four is easy. The question is whether the same kitchen can feed four hundred.",
+    "clientLine": "It works for your one clinic today, and it's built so you can add five more without starting again.",
+    "confusing": "You get horizontal elasticity through stateless services, sharded persistence and autoscaling policies tied to CPU and queue depth.",
+    "taboo": ["grow", "bigger", "users", "scale"],
+    "wrongMeanings": [
+      "How easily a new customer can understand an app the first time they open it.",
+      "How exactly an app can measure the size and the weight of a parcel.",
+      "How much the price of an app goes down when you pay for a full year."
+    ]
+  },
+  {
+    "id": "j-technical-debt",
+    "term": "Technical debt",
+    "category": "web",
+    "level": 4,
+    "hindi": "जल्दबाज़ी में बनाई चीज़ का बाद में बढ़ा हुआ काम",
+    "plain": "The extra work you create for yourself when you build in a hurry and don't tidy up.",
+    "analogy": "Like never washing the pans. Tonight, you save ten minutes. By Friday, you can't cook.",
+    "clientLine": "We can meet Friday's deadline, but part of it will be rough. Let's set aside two days next month to tidy it up.",
+    "confusing": "Accumulated architectural entropy in the codebase.",
+    "taboo": ["shortcut", "quick", "later", "code"],
+    "wrongMeanings": [
+      "The money you still owe to the company that built your website or your app last year.",
+      "The cost of buying new laptops and phones for everyone in the office.",
+      "The bill you get when your team uses more internet than your plan allows."
+    ]
+  },
+  {
+    "id": "j-domain-name",
+    "term": "Domain name",
+    "category": "web",
+    "level": 1,
+    "hindi": "वह नाम जो लोग साइट खोलने के लिए टाइप करते हैं",
+    "plain": "The name people type to reach your site. You register it and renew it every year or so.",
+    "analogy": "Like a street number. The house can change completely, but people still find you at the same place.",
+    "clientLine": "It's what people type to find you online. Keep it registered in your own name, not your agency's. It should belong to your business.",
+    "confusing": "It's a human-readable DNS label, resolved to an IP address by your authoritative name servers once the old record's TTL expires.",
+    "taboo": ["website", "address", "url", "internet"],
+    "wrongMeanings": [
+      "The legal name of your company, which you write on contracts, invoices and tax forms.",
+      "The title in large letters at the top of each page or blog post that you publish.",
+      "The name you choose for yourself when you open an account and log in."
+    ]
+  },
+  {
+    "id": "j-cms",
+    "term": "CMS (content management system)",
+    "category": "web",
+    "level": 2,
+    "hindi": "वह टूल जिससे आप खुद साइट के शब्द और फ़ोटो बदल सकें",
+    "plain": "A tool that lets you change the words and photos on your site yourself, without a developer.",
+    "analogy": "Like a café's chalkboard. The staff can write up today's special without calling a sign writer.",
+    "clientLine": "You can update your own prices and photos. You won't need to call us for every small change.",
+    "confusing": "It's a headless repository that decouples authoring from presentation through a content delivery API your editors publish to.",
+    "taboo": ["content", "manage", "website", "edit"],
+    "wrongMeanings": [
+      "A tool that sends the same message to all your customers by SMS or email, at a time you choose.",
+      "A person who plans, writes and checks all of the posts and articles for your business.",
+      "A camera system that counts how many people walk into your shop each day."
+    ]
+  },
+  {
+    "id": "j-uptime",
+    "term": "Uptime",
+    "category": "web",
+    "level": 3,
+    "hindi": "साइट या सिस्टम कितने समय तक चालू रहता है",
+    "plain": "How much of the month your site or system is running and people can use it.",
+    "analogy": "Like a shop's opening hours. If the sign says 24/7 but the door is locked every Tuesday, customers stop coming.",
+    "clientLine": "99.9 per cent sounds perfect, but your site could still be down for about 43 minutes a month. Let's plan for that.",
+    "confusing": "Availability expressed as nines against an SLA, net of scheduled maintenance windows.",
+    "taboo": ["available", "working", "online", "percent"],
+    "wrongMeanings": [
+      "The hour of the day when the largest number of people visit your site.",
+      "How long a visitor stays on one page before they leave or click on something else.",
+      "How many minutes it takes to install an update on all of your computers."
+    ]
+  },
+  {
+    "id": "j-open-source",
+    "term": "Open source",
+    "category": "web",
+    "level": 3,
+    "hindi": "ऐसा सॉफ़्टवेयर जिसे कोई भी देख, बदल और बाँट सके",
+    "plain": "Software that anyone may look inside, change and pass on, as long as they follow its licence.",
+    "analogy": "Like a recipe printed on the packet. You can cook it, change it and give your version to a friend.",
+    "clientLine": "There's no licence fee for this part, but someone still has to set it up and look after it. That's our job.",
+    "confusing": "Copyleft or permissively licensed repositories with community-governed contribution models.",
+    "taboo": ["free", "code", "public", "share"],
+    "wrongMeanings": [
+      "Software with a mistake in it that lets strangers open your private files from anywhere in the world.",
+      "Software that costs nothing for the first month and then charges your card every month.",
+      "Software that only the company that made it is allowed to look at or change."
+    ]
+  },
+  {
+    "id": "j-wireframe",
+    "term": "Wireframe",
+    "category": "web",
+    "level": 2,
+    "hindi": "पेज का कच्चा नक्शा, रंग और फ़ोटो से पहले",
+    "plain": "A rough plan that shows where things will go, before anyone adds colours or photos.",
+    "analogy": "Like the floor plan of a house. You can see where the kitchen goes, but not the colour of the tiles.",
+    "clientLine": "It looks plain on purpose. Right now, I only need to know if everything is in the right place.",
+    "confusing": "A low-fidelity schematic of your information architecture and interaction hierarchy, annotated for the dev handover.",
+    "taboo": ["design", "sketch", "layout", "drawing"],
+    "wrongMeanings": [
+      "A finished website that is ready to show to customers but has no words on it yet.",
+      "The cables in the walls that bring the internet to each desk in an office.",
+      "A small moving circle that tells people a page is still loading."
+    ]
+  },
+  {
+    "id": "j-scope-creep",
+    "term": "Scope creep",
+    "category": "web",
+    "level": 3,
+    "hindi": "छोटी-छोटी माँगों से काम बढ़ना, दाम वही रहना",
+    "plain": "When a job slowly gets bigger through small new requests, but the price and the deadline stay the same.",
+    "analogy": "Like asking a painter to do one wall, then 'just the door', then 'just the ceiling', for the same money.",
+    "clientLine": "It's when small requests slowly make a job bigger. We're happy to build them, but we'll send you the cost and the new date first.",
+    "confusing": "It's the uncontrolled expansion of deliverables beyond the baselined statement of work, without a formal variation.",
+    "taboo": ["project", "extra", "add", "change"],
+    "wrongMeanings": [
+      "When a client slowly stops answering your emails, and you don't know if they still want the work.",
+      "When another company quietly copies your idea and starts to sell it at a lower price than you do.",
+      "When a team finishes a job earlier than planned and uses the free days to rest or to start the next one."
+    ]
+  },
+  {
+    "id": "j-data-migration",
+    "term": "Data migration",
+    "category": "web",
+    "level": 3,
+    "hindi": "पुराने सिस्टम के सारे रिकॉर्ड नए सिस्टम में लाना",
+    "plain": "Taking all your records out of an old app and putting them safely into a new one.",
+    "analogy": "Like packing up a house. You label the boxes, throw out the junk and check that nothing broke on the way.",
+    "clientLine": "We'll bring across five years of bookings, check them with you, and keep the old app running until you're happy.",
+    "confusing": "It's an ETL cutover with field mapping, delta sync and reconciliation across your legacy schemas, and then we decommission the old instance.",
+    "taboo": ["move", "transfer", "shift", "switch"],
+    "wrongMeanings": [
+      "Making a copy of all your files every night and keeping both copies in the same place.",
+      "Deleting every customer record that is more than seven years old.",
+      "Letting your staff work from another city or from home for part of the year."
+    ]
+  }
+]

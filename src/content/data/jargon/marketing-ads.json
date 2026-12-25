@@ -1,0 +1,223 @@
+[
+  {
+    "id": "j-conversion-rate",
+    "term": "Conversion rate",
+    "category": "marketing",
+    "level": 2,
+    "hindi": "पेज पर आए लोगों में से कितनों ने बुकिंग या ऑर्डर किया",
+    "plain": "The share of people who do what you hoped, such as booking or ordering, after they reach your page.",
+    "analogy": "Like a shop where fifty people walk in and five leave with a bag. That's one in ten.",
+    "clientLine": "Out of every hundred people who open the page, three now book a call. In May, it was one.",
+    "confusing": "That's the ratio of goal completions to unique sessions, segmented by your acquisition channels.",
+    "taboo": ["percentage", "percent", "visitors", "purchase"],
+    "wrongMeanings": [
+      "The average time it takes your team to write back to a new customer who has sent you a message.",
+      "The number of dollars you get when you change money from another country at the bank or the airport.",
+      "The number of times your ad appears on someone's phone in one week."
+    ]
+  },
+  {
+    "id": "j-ctr",
+    "term": "CTR (click-through rate)",
+    "category": "marketing",
+    "level": 3,
+    "hindi": "जिन्हें विज्ञापन दिखा, उनमें से कितनों ने उसे टैप किया",
+    "plain": "Out of all the times your ad was shown, how often someone tapped it.",
+    "analogy": "You hold up a sign at the station, and a thousand people pass. How many stop and follow the arrow?",
+    "clientLine": "This ad gets two taps for every hundred times it's shown. The old one got fewer than one, so the new photo looks promising.",
+    "confusing": "That's clicks divided by impressions, benchmarked against vertical-specific auction averages for the same objective, device and placement.",
+    "taboo": ["click", "percentage", "link", "press"],
+    "wrongMeanings": [
+      "Out of all the people who saw your ad, how many paid for something in the end.",
+      "How much money you pay the platform each time your ad is shown.",
+      "How many seconds of your video people watch before they scroll past it."
+    ]
+  },
+  {
+    "id": "j-cpc",
+    "term": "CPC (cost per click)",
+    "category": "marketing",
+    "level": 2,
+    "hindi": "विज्ञापन पर हर टैप का औसत खर्च",
+    "plain": "What you pay, on average, each time someone taps your ad.",
+    "analogy": "Like paying a street promoter for each person who walks into your shop. Walking in is one thing. Buying is another.",
+    "clientLine": "Each visit from this ad comes to about $1.80. What matters now is how many of those visits turn into bookings.",
+    "confusing": "Blended auction-clearing price per link interaction across placements.",
+    "taboo": ["click", "cost", "price", "spend"],
+    "wrongMeanings": [
+      "What you pay, on average, to win one new paying customer.",
+      "What you pay a designer to make one new ad for your page.",
+      "What you pay each month to keep your page open."
+    ]
+  },
+  {
+    "id": "j-cpa",
+    "term": "CPA (cost per acquisition)",
+    "category": "marketing",
+    "level": 3,
+    "hindi": "एक खरीदार या साइन-अप पाने में विज्ञापन का औसत खर्च",
+    "plain": "How much ad money it takes, on average, to get one person to buy or sign up.",
+    "analogy": "Like a fishing trip. Add up the bait, the fuel and the boat, then divide by the fish you took home.",
+    "clientLine": "We spent $900 and got 30 bookings, so each one came to $30. You make $85 on a booking, so that's healthy.",
+    "confusing": "It's fully loaded media spend over attributed conversions in a seven-day click, one-day view window, so view-through flatters the number a bit.",
+    "taboo": ["customer", "cost", "acquire", "sale"],
+    "wrongMeanings": [
+      "How much you pay each time one person taps your ad, even if they leave again after a second.",
+      "How much one person spends with you over all the years they stay with you.",
+      "How much an accountant charges to do your tax return at the end of the year."
+    ]
+  },
+  {
+    "id": "j-roas",
+    "term": "ROAS (return on ad spend)",
+    "category": "marketing",
+    "level": 4,
+    "hindi": "विज्ञापन के हर डॉलर पर कितने डॉलर की बिक्री हुई",
+    "plain": "For each dollar you put into ads, how many dollars of sales come back.",
+    "analogy": "One bag of seed gives you four bags of grain. That sounds great, but you still have to pay for the water and the farm.",
+    "clientLine": "You put in $2,000, and those ads brought in $7,000 of sales. Before we celebrate, let's take out the cost of the stock.",
+    "confusing": "Attributed gross revenue over media investment, exclusive of COGS and agency fees.",
+    "taboo": ["return", "profit", "revenue", "spend"],
+    "wrongMeanings": [
+      "For each dollar you earn, how many cents you keep after every bill has been paid.",
+      "The part of your money that an ad platform gives back if an ad fails.",
+      "How many of your old customers come back and buy from you again."
+    ]
+  },
+  {
+    "id": "j-impressions",
+    "term": "Impressions",
+    "category": "marketing",
+    "level": 2,
+    "hindi": "विज्ञापन कुल कितनी बार स्क्रीन पर आया",
+    "plain": "A count of every appearance of your ad on a screen, even when it's the same person twice.",
+    "analogy": "Like cars passing a billboard. If Tom drives past every weekday morning, he adds five to the count each week.",
+    "clientLine": "The ad came up 50,000 times for about 10,000 people. So on average, it came up five times for each person.",
+    "confusing": "That's the total of served creative instances across the placement mix, irrespective of unique reach, frequency or viewability.",
+    "taboo": ["views", "shown", "times", "seen"],
+    "wrongMeanings": [
+      "A count of the different people who got your ad, where each person is counted only once.",
+      "What customers think and feel about your business after their first visit.",
+      "A score that a platform gives your ad for its photo, its colours and its words."
+    ]
+  },
+  {
+    "id": "j-retargeting",
+    "term": "Retargeting",
+    "category": "marketing",
+    "level": 3,
+    "hindi": "जो देखकर चले गए, उन्हें फिर से विज्ञापन दिखाना",
+    "plain": "Showing your ad to people who already looked at your page but left without buying.",
+    "analogy": "Like a friendly shop owner who spots you outside the next day and says, 'That blue jacket is still here.'",
+    "clientLine": "We show this ad only to people who looked and left. They already know you, so we just need to answer the question that stopped them.",
+    "confusing": "It's pixel-based audience re-engagement, with frequency capping and sequential creative for each membership window.",
+    "taboo": ["again", "visited", "follow", "remind"],
+    "wrongMeanings": [
+      "Choosing a new sales goal in the middle of the year because the old one was too high.",
+      "Showing your ad only to people who have never heard of your business and live in another city.",
+      "Calling your best customers to thank them for their last order."
+    ]
+  },
+  {
+    "id": "j-lookalike-audience",
+    "term": "Lookalike audience",
+    "category": "marketing",
+    "level": 4,
+    "hindi": "आपके अच्छे ग्राहकों से मिलते-जुलते नए लोग",
+    "plain": "A new group of people that an ad platform finds because they resemble your best buyers.",
+    "analogy": "You tell a friend, 'I really got on with these three people.' At the next party, she introduces you to others of the same kind.",
+    "clientLine": "We give the platform a list of customers who agreed to it, and it finds new people with habits like theirs.",
+    "confusing": "It's a modelled prospecting segment, seeded from your first-party conversions at one per cent similarity, with exclusions layered on top.",
+    "taboo": ["similar", "customers", "target", "same"],
+    "wrongMeanings": [
+      "A group of people who opened your page last week but left before they bought anything.",
+      "Fake followers that somebody buys to make a page seem more popular.",
+      "Another business whose logo and name are so close to yours that people often confuse the two."
+    ]
+  },
+  {
+    "id": "j-ab-test",
+    "term": "A/B test",
+    "category": "marketing",
+    "level": 2,
+    "hindi": "आधे लोगों को एक, आधों को दूसरा दिखाकर नतीजा देखना",
+    "plain": "Showing one option to half your audience and another to the other half, to see which one wins.",
+    "analogy": "Like putting lemon cake on one table and carrot cake on the other, then counting the empty plates.",
+    "clientLine": "Let's not argue about the headline. We'll run both for two weeks and let your customers decide.",
+    "confusing": "A randomised controlled split with a pre-registered primary metric and significance threshold.",
+    "taboo": ["split", "versions", "compare", "better"],
+    "wrongMeanings": [
+      "Changing the photo, the price and the headline of an ad on the same day and hoping that sales go up.",
+      "Asking a few friends and family members which of your logos they like most.",
+      "Giving each new customer a grade from their answers on a form, so that your sales team knows who to call first."
+    ]
+  },
+  {
+    "id": "j-landing-page",
+    "term": "Landing page",
+    "category": "marketing",
+    "level": 2,
+    "hindi": "एक ही ऑफ़र के लिए बना अलग वेब पेज",
+    "plain": "A single web page built for one offer, where people arrive and are asked to do one thing.",
+    "analogy": "Like a market stall that sells only mangoes. There's just one thing to look at and one thing to say yes to.",
+    "clientLine": "We won't send these people to your home page. They'll get one offer, one photo and one button.",
+    "confusing": "It's a conversion-optimised destination URL with message match and minimal navigational leakage.",
+    "taboo": ["website", "click", "campaign", "visitors"],
+    "wrongMeanings": [
+      "A page that shows customers where their parcel is now and when it will arrive at their door.",
+      "The page that says thank you after somebody has paid for an order.",
+      "A page with a photo and a few friendly lines about each person who works in your team."
+    ]
+  },
+  {
+    "id": "j-cta",
+    "term": "CTA (call to action)",
+    "category": "marketing",
+    "level": 1,
+    "hindi": "वे शब्द जो बताएँ कि अब क्या करना है",
+    "plain": "The words that invite people to take one step, such as 'Book a free call'.",
+    "analogy": "Like a waiter who says, 'Can I get you a coffee?' Without the question, many people just stand up and leave.",
+    "clientLine": "Your reel is strong, but it ends without an invitation. Let's finish with, 'Send me a message, and I'll show you how.'",
+    "confusing": "A directive microcopy element engineered to elicit a measurable user response.",
+    "taboo": ["button", "click", "next", "tell"],
+    "wrongMeanings": [
+      "A phone call that your sales team makes to a person who has just filled in your form.",
+      "The first line of a video, which makes people stop and watch.",
+      "A meeting where the whole team agrees on a plan and decides who does what this month."
+    ]
+  },
+  {
+    "id": "j-attribution",
+    "term": "Attribution",
+    "category": "marketing",
+    "level": 5,
+    "hindi": "यह पता लगाना कि बिक्री किस विज्ञापन या पोस्ट से आई",
+    "plain": "Working out which ad, post or email deserves the thanks for a sale.",
+    "analogy": "Like a goal in soccer. One player kicked it in, but three others passed the ball first. Who gets the praise?",
+    "clientLine": "She saw your reel, then your ad, and then she asked a friend. We can't give all the points to the last one.",
+    "confusing": "It's the algorithmic distribution of conversion value across touchpoints in a lookback window, so your platforms won't reconcile.",
+    "taboo": ["credit", "source", "channel", "track"],
+    "wrongMeanings": [
+      "Setting a different price for each group of customers.",
+      "Choosing which person in your team will answer each new enquiry.",
+      "Deciding how much money to put into ads for the next three months."
+    ]
+  },
+  {
+    "id": "j-seo",
+    "term": "SEO (search engine optimisation)",
+    "category": "marketing",
+    "level": 2,
+    "hindi": "साइट को ऐसा बनाना कि खोजने पर लोगों को मिले",
+    "plain": "Improving your site so that more people find it when they look online for what you sell.",
+    "analogy": "Like putting your shop on the main street with a clear sign, instead of down a dark lane.",
+    "clientLine": "When someone nearby types 'emergency plumber', we want your page to come up. It usually takes months, not days.",
+    "confusing": "On-page, off-page and technical signals that improve SERP visibility and crawl efficiency.",
+    "taboo": ["google", "search", "rank", "keywords"],
+    "wrongMeanings": [
+      "Paying to put your ad at the top of the page for people who look online for what you sell.",
+      "Writing five-star reviews for your own business from different accounts, so that it looks popular.",
+      "Sending an email to every person who has ever opened your site."
+    ]
+  }
+]

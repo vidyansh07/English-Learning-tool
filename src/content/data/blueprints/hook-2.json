@@ -1,0 +1,184 @@
+[
+  {
+    "id": "b-hook-myth-busting",
+    "title": "Bust a myth: \"The bot has to sound human\"",
+    "stage": "hook",
+    "channel": "video",
+    "domain": "ai",
+    "level": 3,
+    "seconds": 42,
+    "goal": "Name a common belief, turn it around, and show exactly what to do instead.",
+    "when": "You keep hearing the same wrong idea from clients, and you'd like to answer it once on video.",
+    "steps": [
+      { "label": "The myth", "purpose": "Say the wrong idea in one short line.", "starter": "Myth: … It doesn't, and it shouldn't." },
+      { "label": "The better way", "purpose": "Give words they can copy.", "starter": "Say it in the first line: \"Hi, I'm …\"" },
+      { "label": "Why it works", "purpose": "Explain the reason with people, not technology.", "starter": "Nobody feels tricked, and …" },
+      { "label": "The new belief", "purpose": "Put the truth in a line they can repeat.", "starter": "People don't hate … They hate …" },
+      { "label": "Test yourself", "purpose": "Ask one question about their own business.", "starter": "Does yours …?" }
+    ],
+    "script": "Myth: an AI assistant has to pretend to be human. It doesn't, and it shouldn't. Tell people in the first line. \"Hi, I'm the clinic's assistant. I'm not a person, but I can book you in, or find you someone who is.\" Now nobody feels tricked, and anyone who wants a human can ask for one straight away. You also stop worrying that somebody will notice. So here's the truth. People don't hate bots. They hate bots that lie, and bots that won't let them leave. Go and check yours. Does the first line say what it is?",
+    "powerWords": ["pretend to be human", "in the first line", "feels tricked", "straight away", "bots that lie", "go and check yours"],
+    "swaps": [
+      { "weak": "There are so many misconceptions regarding AI.", "strong": "Myth: an AI assistant has to pretend to be human.", "why": "Pick one myth and say it. \"So many\" means the viewer has to wait." },
+      { "weak": "Our bot is just like a real human being.", "strong": "I'm not a person, but I can book you in.", "why": "If people find out later, they feel tricked. Tell them now, in one friendly line." },
+      { "weak": "Transparency is the key to building long-term trust and credibility with your audience.", "strong": "People hate bots that lie.", "why": "\"Transparency\" is an abstract word. Everybody understands \"lie\"." }
+    ],
+    "keyPoints": [
+      { "label": "Name the myth", "cues": ["myth", "people think", "many people believe", "you've heard that", "it's not true", "has to pretend"] },
+      { "label": "Show what to do instead", "cues": ["first line", "tell people", "say it", "i'm not a person", "instead", "be honest"] },
+      { "label": "Give a human reason", "cues": ["tricked", "ask for one", "wants a human", "feel safe", "trust", "real person"] },
+      { "label": "Leave one line to remember", "cues": ["don't hate bots", "hate bots", "here's the truth", "the truth is", "bots that lie"] },
+      { "label": "Ask viewers to check their own", "cues": ["check yours", "does yours", "does the first line", "look at yours", "try yours"] }
+    ],
+    "mistakes": [
+      "Repeating the myth so many times that people remember the myth.",
+      "Laughing at people who believe it. Last year, that may have been you.",
+      "Busting a myth that nobody really believes."
+    ],
+    "prompt": "Choose one wrong idea your clients often have. Say the myth, turn it around, show exactly what to do instead, and finish with a question viewers can check today."
+  },
+  {
+    "id": "b-hook-client-story-social",
+    "title": "A client story with one small, human ending",
+    "stage": "hook",
+    "channel": "video",
+    "domain": "general",
+    "level": 3,
+    "seconds": 52,
+    "goal": "Tell a true before-and-after, and end on a detail that no report would show.",
+    "when": "A client has agreed that you can share their story on Instagram or LinkedIn.",
+    "steps": [
+      { "label": "Permission first", "purpose": "Say that the client is happy for you to tell it.", "starter": "… said I could share this, so here it is." },
+      { "label": "Before", "purpose": "Name the headache in one line.", "starter": "When we met, the big headache was …" },
+      { "label": "What you noticed", "purpose": "Show that you watched before you built.", "starter": "We spent one normal day just watching." },
+      { "label": "After", "purpose": "Say what you built, what it does and the result.", "starter": "Then we built … It … The result was …" },
+      { "label": "The small ending", "purpose": "Finish with one human detail.", "starter": "But that's not my favourite part." }
+    ],
+    "script": "{client} said I could share this, so here it is. When we met, the big headache was {problem}. We didn't start with a plan. We spent one normal day just watching, and we made a mark on a piece of paper every time somebody sighed. By lunch, the page was full. Then we built {project}. It {solution}. The result was {result}. But that's not my favourite part. My favourite part is a photo {client} sent me on a Friday at five o'clock: the office lights were off, and everybody had gone home. No report will ever show you that.",
+    "powerWords": ["said I could share this", "the big headache", "just watching", "by lunch", "my favourite part", "no report will ever show you that"],
+    "swaps": [
+      { "weak": "Our client was facing many challenges.", "strong": "The big headache was {problem}.", "why": "\"Many challenges\" could be any business. One headache is a story." },
+      { "weak": "We analysed their requirements in depth.", "strong": "We spent one normal day just watching.", "why": "Show the action. People can see a day of watching. They can't see \"in depth\"." },
+      { "weak": "The client is very happy with our services.", "strong": "The office lights were off, and everybody had gone home.", "why": "Let the detail show the happiness. Then you don't have to say it." }
+    ],
+    "keyPoints": [
+      { "label": "Say you have permission", "cues": ["said i could share", "with permission", "is happy for me to", "asked me to share", "agreed to", "let me share"] },
+      { "label": "What it was like before", "cues": ["when we met", "headache", "before", "used to", "the problem was", "at first"] },
+      { "label": "What you did", "cues": ["we built", "we spent", "watching", "then we", "we made", "so we"] },
+      { "label": "The result with a number", "cues": ["the result was", "went up", "went down", "saved", "more than"] },
+      { "label": "One small human detail", "cues": ["favourite part", "a photo", "went home", "gone home", "lights were off", "what i love"] }
+    ],
+    "mistakes": [
+      "Inventing the human detail. Ask your client, \"What's different on a Friday now?\" and use the real answer.",
+      "Making yourself the hero. The client did the hard part.",
+      "Using a participant's or a patient's story without clear permission."
+    ],
+    "prompt": "Tell one true client story in under a minute: permission, the headache, what you did, the result with a number, and one small human detail at the end."
+  },
+  {
+    "id": "b-hook-reply-to-doubt",
+    "title": "Reply to a doubtful comment in public",
+    "stage": "hook",
+    "channel": "whatsapp",
+    "domain": "ai",
+    "level": 3,
+    "seconds": 22,
+    "goal": "Agree with the true part, answer in one line, and invite a test.",
+    "when": "Someone writes under your post, \"So it's just another chatbot with a fancy name.\"",
+    "steps": [
+      { "label": "Agree with the true part", "purpose": "Everyone else is reading, so stay relaxed.", "starter": "Fair point. Plenty of them are." },
+      { "label": "One difference", "purpose": "Give one fact, not a list.", "starter": "The difference with this one is small but useful: …" },
+      { "label": "Invite a test", "purpose": "Let the doubter try it in front of everybody.", "starter": "Send me your hardest question, and I'll …" }
+    ],
+    "script": "Fair point, Tom. Plenty of them are. The difference with this one is small but useful: when it doesn't know the answer, it says so and passes you to a person.\n\nWant to test it? Write your hardest question here, and I'll post the assistant's answer tomorrow, good or bad.",
+    "powerWords": ["fair point", "small but useful", "says so", "passes you to a person", "good or bad"],
+    "swaps": [
+      { "weak": "You don't know anything about AI, bro.", "strong": "Fair point. Plenty of them are.", "why": "You aren't writing only to Tom. A hundred quiet people are watching your manners." },
+      { "weak": "Please check our website for details.", "strong": "When it doesn't know the answer, it says so.", "why": "Answer where the question was asked. Few people will click away to find it." },
+      { "weak": "Our product is 100% unique, nobody else in the market has it.", "strong": "The difference with this one is small but useful.", "why": "A modest claim is hard to attack. A huge one is an invitation." }
+    ],
+    "keyPoints": [
+      { "label": "Agree with something", "cues": ["fair point", "you're right", "that's true", "good question", "i understand", "plenty of them"] },
+      { "label": "Give one clear difference", "cues": ["the difference", "this one", "when it doesn't know", "to a person", "it says so", "unlike"] },
+      { "label": "Invite them to test it", "cues": ["test it", "try it", "hardest question", "send me", "see for yourself", "i'll post"] }
+    ],
+    "mistakes": [
+      "Deleting the comment. A calm answer makes you look better than no comment at all.",
+      "Writing four paragraphs. A long answer looks nervous.",
+      "Promising to post the answer and then forgetting."
+    ],
+    "prompt": "Someone comments, \"It's just another chatbot with a fancy name.\" Write a short public reply: agree with the true part, give one difference, and invite them to test it."
+  },
+  {
+    "id": "b-hook-reply-to-how-much",
+    "title": "Answer a \"How much?\" DM",
+    "stage": "hook",
+    "channel": "whatsapp",
+    "domain": "web",
+    "level": 2,
+    "seconds": 25,
+    "goal": "Give a real price first, then ask one question that starts a conversation.",
+    "when": "Someone sees your post and sends you only two words: \"How much?\"",
+    "steps": [
+      { "label": "Say hello, then the price", "purpose": "They asked one thing. Answer it first.", "starter": "Hi …, thanks for asking. It usually costs …" },
+      { "label": "What can change it", "purpose": "Name the one thing that moves the price.", "starter": "The price changes most with …" },
+      { "label": "One question", "purpose": "Ask something they can answer in a few words.", "starter": "So I don't give you a wrong number: is this for …?" },
+      { "label": "No sales call", "purpose": "Offer an easy next step inside the chat.", "starter": "If it's easier, I can send you a short voice message." }
+    ],
+    "script": "Hi {client}, thanks for asking. It usually costs {price}. The price changes most with the size of the job.\n\nSo I don't give you a wrong number: is this for one location, or a few?\n\nIf it's easier, I can send you a short voice message that explains what's included. No sales call needed.",
+    "powerWords": ["it usually costs", "the size of the job", "a wrong number", "one location", "no sales call needed"],
+    "swaps": [
+      { "weak": "Please share your number, our team will call you.", "strong": "It usually costs {price}.", "why": "They asked for a price, not a phone call. Answer the question they asked." },
+      { "weak": "Price depends on requirement, dear.", "strong": "The price depends on how many locations you have.", "why": "Say what it depends on. And don't call a client \"dear\" in Australia." },
+      { "weak": "Check price in DM / inbox.", "strong": "Thanks for asking. It usually costs {price}.", "why": "Hiding the price makes people think that it's too high." }
+    ],
+    "keyPoints": [
+      { "label": "Give a real price or a range", "cues": ["it usually costs", "it costs", "starts at", "starts from", "between", "the price is", "most people pay"] },
+      { "label": "Say what changes the price", "cues": ["changes most", "depends on", "how many", "the size of", "if you need", "it changes"] },
+      { "label": "Ask one easy question", "cues": ["is this for", "is it for", "do you need", "how big", "what kind of", "which one"] },
+      { "label": "Offer an easy next step", "cues": ["voice message", "send you", "no sales call", "if it's easier", "quick chat", "an example"] }
+    ],
+    "mistakes": [
+      "Replying with six questions before you say any number.",
+      "Sending the same long, copied message to everybody.",
+      "Saying a low price to keep them talking, and changing it later."
+    ],
+    "prompt": "Someone sends you a DM with two words: \"How much?\" Give a real price or range, say what changes it, ask one easy question, and offer a simple next step."
+  },
+  {
+    "id": "b-hook-story-poll",
+    "title": "An Instagram story poll people want to tap",
+    "stage": "hook",
+    "channel": "video",
+    "domain": "marketing",
+    "level": 2,
+    "seconds": 28,
+    "goal": "Turn a quiet audience into voters with one real situation and two honest choices.",
+    "when": "You have three story frames, and you'd like people to answer, not only watch.",
+    "steps": [
+      { "label": "Call one group", "purpose": "Say who the question is for.", "starter": "Quick one for business owners." },
+      { "label": "One situation", "purpose": "Give a time and a place, so people see themselves.", "starter": "A customer messages you at nine on a Sunday night." },
+      { "label": "Two fair choices", "purpose": "Make sure that no answer is the stupid one.", "starter": "Tap left if … Tap right if …" },
+      { "label": "Give and promise", "purpose": "Share your own answer, and say when you'll post the result.", "starter": "I tapped left, and … I'll share the result tomorrow." }
+    ],
+    "script": "Quick one for business owners. A customer messages you at nine on a Sunday night. Do you answer, or does it wait until Monday? Tap left if you answer. Tap right if it waits. There's no wrong answer. I tapped left, and my family noticed. I'll share the result tomorrow, with one small trick that helps both sides.",
+    "powerWords": ["quick one for", "tap left", "there's no wrong answer", "my family noticed", "share the result", "one small trick"],
+    "swaps": [
+      { "weak": "Do you like our new service? Yes / Yes", "strong": "Do you answer, or does it wait until Monday?", "why": "Two \"yes\" buttons are an advertisement. People tap when both answers are real." },
+      { "weak": "Please vote in the poll, guys.", "strong": "Quick one for business owners.", "why": "Don't beg for a vote. Say who it's for, and those people will stop." },
+      { "weak": "What are the biggest challenges you are facing in customer handling these days?", "strong": "A customer messages you at nine on a Sunday night.", "why": "Nobody answers an essay question on a phone. Give them one moment." }
+    ],
+    "keyPoints": [
+      { "label": "Say who it's for", "cues": ["quick one for", "business owners", "if you run", "question for", "for anyone who", "who here"] },
+      { "label": "Give one real situation", "cues": ["sunday night", "messages you", "a customer", "imagine", "at nine", "it's late"] },
+      { "label": "Give two clear choices", "cues": ["tap left", "tap right", "yes or no", "or does it", "option one", "vote"] },
+      { "label": "Say what happens next", "cues": ["result tomorrow", "share the result", "i'll show you", "tomorrow", "one small trick", "come back"] }
+    ],
+    "mistakes": [
+      "Making one answer look silly. Then people skip it, or lie.",
+      "Never sharing the result. People remember, and they don't vote next time.",
+      "Using a poll to sell in the same frame."
+    ],
+    "prompt": "Make a story poll for business owners. Give one real situation with a time, two fair choices, your own honest answer, and say when you'll share the result."
+  }
+]

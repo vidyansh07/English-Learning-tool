@@ -1,0 +1,219 @@
+[
+  {
+    "id": "b-features-benefit-proof",
+    "title": "One feature, one benefit, one proof",
+    "stage": "features",
+    "channel": "call",
+    "domain": "marketing",
+    "level": 3,
+    "seconds": 45,
+    "goal": "Present a single feature so well that the client asks to see it.",
+    "when": "When you are tempted to read out all twelve features on your list.",
+    "steps": [
+      { "label": "Feature", "purpose": "Say what it does in one plain sentence.", "starter": "When you miss a call, the system sends …" },
+      { "label": "Benefit", "purpose": "Say what the customer feels or does because of it.", "starter": "The benefit is simple: they know …" },
+      { "label": "Proof", "purpose": "Give a place, a time and real numbers.", "starter": "We switched it on for …, and in the first month, …" },
+      { "label": "Honest edge", "purpose": "Say you can't promise the same, then offer the evidence.", "starter": "I can't promise the same number, but I can …" },
+      { "label": "Their number", "purpose": "Ask a question that connects the feature to them.", "starter": "How many calls did you miss last month?" }
+    ],
+    "script": "I'll show you just one feature today. When you miss a call, the system sends that person a text straight away. The benefit is simple: they know you've seen them, so they're less likely to ring the next plumber on the list. And here's the proof. We switched it on for a plumbing business in Geelong. In the first month, they missed sixty-two calls, and nineteen of those people booked after the text. I can't promise the same number for you, but I can show you the report. How many calls did you miss last month?",
+    "powerWords": ["just one feature", "straight away", "The benefit is simple", "less likely to", "here's the proof", "I can show you the report"],
+    "swaps": [
+      { "weak": "We have missed-call text-back functionality.", "strong": "When you miss a call, the system sends that person a text straight away.", "why": "'Functionality' is a label. 'When …, it …' shows the feature working." },
+      { "weak": "It increases customer engagement and improves the overall brand experience.", "strong": "They're less likely to ring the next plumber on the list.", "why": "'Engagement' is hard to picture. A lost customer is easy to picture." },
+      { "weak": "This feature is very much successful, and all our customers are loving it.", "strong": "Nineteen of those people booked after the text.", "why": "'Very much successful' isn't natural English. Real numbers don't need an adjective." }
+    ],
+    "keyPoints": [
+      { "label": "Say what the feature does", "cues": ["when you miss", "the system sends", "it sends", "sends a text", "sends that person", "this feature"] },
+      { "label": "Say the benefit", "cues": ["the benefit", "so they", "which means", "less likely", "they know", "that way"] },
+      { "label": "Give the proof", "cues": ["the proof", "in the first month", "for one", "nineteen", "booked", "we switched it on"] },
+      { "label": "Stay honest", "cues": ["can't promise", "no guarantee", "may be different", "show you the report", "not the same for"] },
+      { "label": "Ask for their number", "cues": ["how many calls", "how many do you", "last month", "how often do you", "do you miss"] }
+    ],
+    "mistakes": [
+      "Listing five features with no proof. One full example beats five labels.",
+      "Mixing up 'lose' and 'loose'. You lose a customer, but a shirt that is too big is loose."
+    ],
+    "prompt": "A plumber says, 'So what does your system actually do?' Choose one feature. Give the feature, the benefit and the proof, then ask for their number."
+  },
+  {
+    "id": "b-features-how-built",
+    "title": "How I built it, in plain words",
+    "stage": "features",
+    "channel": "video",
+    "domain": "general",
+    "level": 3,
+    "seconds": 50,
+    "goal": "Tell the building story in order, with people in it, not only tools.",
+    "when": "When someone asks, 'Wow, how did you make that?', on a call or in a reel.",
+    "steps": [
+      { "label": "Watch", "purpose": "Start with the hours you spent watching the real work.", "starter": "First, we sat with the team and …" },
+      { "label": "Build small", "purpose": "Describe the smallest version and the tools you used.", "starter": "Then we built the smallest version that …" },
+      { "label": "Test with people", "purpose": "Say who tried it and what they told you.", "starter": "Next, five people tried it, and they …" },
+      { "label": "Add last", "purpose": "Show that the extras came at the end.", "starter": "Only then did we add …" },
+      { "label": "The point", "purpose": "Close with what mattered most.", "starter": "The tools matter, but …" }
+    ],
+    "script": "People often ask me how we made {project}. It sounds technical, but the order was simple. First, we sat with the team for a morning and wrote down every step they took. Then we built the smallest version that could work. For that, we used {stack}. Next, five people tried it for a week, and they told us what was confusing. Most of our time went into that part. Only then did we add the extras. Today, it {solution}. The tools matter, but the listening mattered more.",
+    "powerWords": ["the order was simple", "wrote down every step", "the smallest version that could work", "what was confusing", "Only then did we add", "the listening mattered more"],
+    "swaps": [
+      { "weak": "We followed the full software development life cycle.", "strong": "First, we sat with the team for a morning and wrote down every step.", "why": "A process name is forgettable. A morning beside the team is a story." },
+      { "weak": "I have made it by using of many tools.", "strong": "For that, we used {stack}.", "why": "Say 'by using', without 'of'. Better still, name the tools." },
+      { "weak": "After completing the development, testing was done.", "strong": "Five people tried it for a week, and they told us what was confusing.", "why": "'Testing was done' has no people in it. Say who did it and what they said." }
+    ],
+    "keyPoints": [
+      { "label": "Start by watching the real work", "cues": ["we sat with", "watched", "wrote down", "first we", "asked the team", "every step"] },
+      { "label": "Build a small version", "cues": ["smallest version", "small version", "first version", "simple version", "a basic version"] },
+      { "label": "Name what you used", "cues": ["we used", "i used", "made with", "built with", "built it with"] },
+      { "label": "Test it with real people", "cues": ["tried it", "tested it", "told us", "feedback", "for a week", "confusing"] },
+      { "label": "Say what mattered most", "cues": ["mattered", "most important", "the hard part", "the biggest lesson", "i learned"] }
+    ],
+    "mistakes": [
+      "Jumping between steps. Use 'first', 'then', 'next' and 'today' so people can follow.",
+      "Saying 'feedbacks'. 'Feedback' has no plural. Say 'five people gave us feedback'."
+    ],
+    "prompt": "Someone sees your best project and asks, 'How did you even make that?' Tell the story in order, in words a customer would understand."
+  },
+  {
+    "id": "b-features-stack-one-line",
+    "title": "Your whole stack in one breath",
+    "stage": "features",
+    "channel": "call",
+    "domain": "web",
+    "level": 2,
+    "seconds": 15,
+    "goal": "Answer 'What is it built with?' in fifteen seconds without losing anyone.",
+    "when": "When a mixed group is on the call and only one person cares about the tools.",
+    "steps": [
+      { "label": "Promise short", "purpose": "Tell the others that this won't take long.", "starter": "The short version: we used {stack}." },
+      { "label": "One job each", "purpose": "Explain that every part has one job and can be changed.", "starter": "Each part does one job, so …" },
+      { "label": "Take it offline", "purpose": "Offer the deep talk to the person who wants it.", "starter": "I'm happy to go deeper with …" }
+    ],
+    "script": "The short version: we used {stack}. Each part does one job, so we can change one later without starting again. I'm happy to go deeper with your IT person.",
+    "powerWords": ["The short version", "Each part does one job", "without starting again", "go deeper"],
+    "swaps": [
+      { "weak": "It is built on a scalable, robust, serverless microservices architecture with event-driven pipelines.", "strong": "Each part does one job, so we can change one later without starting again.", "why": "Most people in the room hear only noise. Tell them what the design means for them." },
+      { "weak": "It's too technical, you won't get it. Just trust me that everything is working fine at the back.", "strong": "I'm happy to go deeper with your IT person.", "why": "Never make a listener feel small. Offer a better place for the details." },
+      { "weak": "We are using latest technologies, so you will never have to think about the technical side.", "strong": "We used {stack}.", "why": "'Latest' says nothing, and it needs 'the': 'the latest technology'. Name the parts." }
+    ],
+    "keyPoints": [
+      { "label": "Name the parts", "cues": ["we used", "we use", "it's built with", "made of", "short version", "runs on"] },
+      { "label": "Say what the design means for them", "cues": ["one job", "swap", "without starting again", "easy to change", "replace", "not locked in", "you can change"] },
+      { "label": "Offer the details later", "cues": ["go deeper", "your it person", "after the call", "more detail", "happy to explain", "send you the details"] }
+    ],
+    "mistakes": [
+      "Watching only the technical person. The person who pays may be the one who looks lost.",
+      "Reading out version numbers. Save them for an email."
+    ],
+    "prompt": "Six people are on the call. One of them asks, 'What's it built with?' Answer in 15 seconds so that nobody gets bored."
+  },
+  {
+    "id": "b-features-integrations",
+    "title": "'Will it work with what we already have?'",
+    "stage": "features",
+    "channel": "call",
+    "domain": "web",
+    "level": 3,
+    "seconds": 50,
+    "goal": "Explain connections with their own tools, including the one that doesn't connect yet.",
+    "when": "When a client is afraid of starting again with everything new.",
+    "steps": [
+      { "label": "Calm first", "purpose": "Say what they can keep.", "starter": "You won't need to throw anything away." },
+      { "label": "Name the three", "purpose": "Use the names of their tools, not the word 'integration'.", "starter": "It talks to three things you already use: …" },
+      { "label": "One event, three results", "purpose": "Show what happens after a single booking.", "starter": "When someone books, your calendar …" },
+      { "label": "The gap", "purpose": "Say what isn't connected, and what to do for now.", "starter": "One thing isn't connected yet, and that's …" },
+      { "label": "Look for surprises", "purpose": "Ask about tools they forgot to mention.", "starter": "Is there anything else you open every day …" }
+    ],
+    "script": "You won't need to throw anything away. The new system talks to three things you already use: your calendar, your accounting software and your email list. When someone books, your calendar fills itself and the invoice is created. If they've said yes to emails, they join your list too. The information only moves one way, so nothing from your accounts shows on the booking page. One thing isn't connected yet, and that's your old phone system. For now, you'd still add phone bookings by hand. Is there anything else you open every day that I should know about?",
+    "powerWords": ["throw anything away", "talks to three things", "your calendar fills itself", "only moves one way", "isn't connected yet", "For now"],
+    "swaps": [
+      { "weak": "We have seamless API integrations with all platforms.", "strong": "It talks to three things you already use: your calendar, your accounting software and your email list.", "why": "'All platforms' is never true. Three names they know are enough." },
+      { "weak": "The phone system is not possible.", "strong": "Your old phone system isn't connected yet. For now, you'd add phone bookings by hand.", "why": "After the bad news, say what they can do today." },
+      { "weak": "The data will sync bi-directionally.", "strong": "The information only moves one way.", "why": "'One way' and 'both ways' are clear to everyone. 'Bi-directionally' isn't." }
+    ],
+    "keyPoints": [
+      { "label": "Say what they can keep", "cues": ["throw anything away", "you can keep", "keep using", "don't need to change", "already use"] },
+      { "label": "Name the connected tools", "cues": ["talks to", "connects to", "works with", "your calendar", "accounting", "email list"] },
+      { "label": "Show one example", "cues": ["when someone books", "when a customer", "fills itself", "invoice is created", "for example"] },
+      { "label": "Admit what isn't connected", "cues": ["isn't connected", "not connected", "doesn't connect", "by hand", "for now", "not yet"] },
+      { "label": "Ask what else they use", "cues": ["anything else you", "what else do you", "open every day", "should know about", "other tools"] }
+    ],
+    "mistakes": [
+      "Saying 'Yes, it connects with everything' and checking later. Check first, or say you'll check.",
+      "Saying 'It is having integration of your calendar'. Say 'It works with your calendar'."
+    ],
+    "prompt": "The client asks, 'Will it work with what we already have?' Name what connects, admit what doesn't and ask what else they use."
+  },
+  {
+    "id": "b-features-two-options",
+    "title": "Help a client choose between two options",
+    "stage": "features",
+    "channel": "call",
+    "domain": "web",
+    "level": 4,
+    "seconds": 50,
+    "goal": "Compare two options on the same points, then recommend one with a reason.",
+    "when": "When there is a quick, ready-made way and a slower, custom way.",
+    "steps": [
+      { "label": "Two, not five", "purpose": "Tell them there are only two choices.", "starter": "I can see two ways to do this." },
+      { "label": "Same three points", "purpose": "Compare time, price and fit for each option, in the same order.", "starter": "Option A is a ready-made tool. It's live in …" },
+      { "label": "If this, then that", "purpose": "Say which client each option suits.", "starter": "If you need something soon, I'd go with …" },
+      { "label": "Take a side", "purpose": "Recommend one, using something they told you.", "starter": "From what you've told me, I'd start with …" }
+    ],
+    "script": "I can see two ways to do this. Option A is a ready-made tool. It's live in a week and it's the cheaper one, but you have to work the way the tool works. Option B is built for you. It takes about six weeks and it costs {price}, but it fits the way you already work. If you need something before Christmas, I'd go with A. If your team will use it every day for years, I'd go with B. From what you've told me, I'd start with A and look at it again in March. How does that sound to you?",
+    "powerWords": ["two ways to do this", "a ready-made tool", "it fits the way you already work", "I'd go with", "From what you've told me", "How does that sound"],
+    "swaps": [
+      { "weak": "Both are good. Each one has its own pros and cons, so it is totally up to you.", "strong": "From what you've told me, I'd start with A.", "why": "They came to you for advice. Take a side and give the reason." },
+      { "weak": "Option B is more better.", "strong": "Option B fits the way you already work.", "why": "'Better' already means 'more good', so never add 'more'. Then say why it's better." },
+      { "weak": "Option A has some disadvantages.", "strong": "With option A, you have to work the way the tool works.", "why": "Name the real cost of the choice, so they can decide if they mind." }
+    ],
+    "keyPoints": [
+      { "label": "Say there are two options", "cues": ["two ways", "two options", "option a", "first option", "one way is"] },
+      { "label": "Compare time", "cues": ["in a week", "six weeks", "takes about", "faster", "how long", "it's live"] },
+      { "label": "Compare cost and fit", "cues": ["cheaper", "costs", "it fits", "ready-made", "built for you", "the way you work"] },
+      { "label": "Recommend one", "cues": ["i'd go with", "i'd start with", "i recommend", "i'd choose", "my advice", "i would go"] },
+      { "label": "Ask what they think", "cues": ["how does that sound", "what do you think", "does that make sense", "how do you feel", "which one feels"] }
+    ],
+    "mistakes": [
+      "Comparing the speed of A with the price of B. Use the same points for both.",
+      "Always recommending the expensive one. If the cheaper one is right, say so. They'll come back."
+    ],
+    "prompt": "A client can buy a ready-made tool or let you build a custom one. Compare both on time, price and fit. Then recommend one."
+  },
+  {
+    "id": "b-features-roadmap",
+    "title": "Now, next, later: your roadmap",
+    "stage": "features",
+    "channel": "pitch",
+    "domain": "general",
+    "level": 4,
+    "seconds": 50,
+    "goal": "Show where the product is going without promising dates you don't have.",
+    "when": "When an investor, a partner or a big client asks, 'What's coming next?'",
+    "steps": [
+      { "label": "Three boxes", "purpose": "Give the structure first, so it's easy to follow.", "starter": "I split our roadmap into three parts: …" },
+      { "label": "Now", "purpose": "Say what you're working on this month, and why.", "starter": "Now means this month. We're making …" },
+      { "label": "Next", "purpose": "Say what you plan and what must happen first.", "starter": "Next means this quarter. We plan to …, once …" },
+      { "label": "Later", "purpose": "Share your vision and admit it isn't exact.", "starter": "Later is where I'm less sure. Long term, …" },
+      { "label": "Let them vote", "purpose": "Ask what matters most to them.", "starter": "If you could move one thing forward, …" }
+    ],
+    "script": "I split our roadmap into three parts: now, next and later. Now means this month. We're making the setup shorter, because that's where new people get stuck. Next means this quarter. We plan to add a phone version, once ten customers have tested it. Later is where I'm less sure. Long term, we want to {vision}. I can give you dates for 'now' and 'next'. For 'later', I can only give you a direction, and I'd rather say that than make up a date. If you could move one thing forward, what would it be?",
+    "powerWords": ["now, next and later", "where new people get stuck", "once ten customers have tested it", "Long term", "I can only give you a direction", "move one thing forward"],
+    "swaps": [
+      { "weak": "Many exciting features are coming very soon, so do stay connected with us.", "strong": "Next means this quarter. We plan to add a phone version.", "why": "'Exciting' and 'soon' are fog. A time and a thing are a plan." },
+      { "weak": "By next year, we will definitely have everything.", "strong": "For 'later', I can only give you a direction.", "why": "An investor will remember 'definitely'. Promise only what you control." },
+      { "weak": "We will do whatever feature you want.", "strong": "If you could move one thing forward, what would it be?", "why": "Ask what matters to them, but keep control of your own plan." }
+    ],
+    "keyPoints": [
+      { "label": "Give the three parts", "cues": ["now, next", "three parts", "now next and later", "in three stages", "roadmap"] },
+      { "label": "Say what you're doing now", "cues": ["this month", "right now", "at the moment", "we're making", "we're working on"] },
+      { "label": "Say what comes next", "cues": ["this quarter", "next we", "we plan to", "after that", "once ten", "phone version"] },
+      { "label": "Share the long-term vision", "cues": ["long term", "in five years", "we want to", "one day", "the big goal", "in the long run"] },
+      { "label": "Be honest about dates", "cues": ["less sure", "a direction", "make up a date", "can't promise", "not certain", "don't have a date"] }
+    ],
+    "mistakes": [
+      "Reading out twenty features. Three boxes with one or two items each are enough.",
+      "Mixing up 'by' and 'until'. 'We'll finish by Friday' means on Friday or earlier. 'We'll test until Friday' means testing stops on Friday."
+    ],
+    "prompt": "A partner asks, 'What's coming next?' Explain your roadmap as now, next and later. Be clear about which parts are not certain."
+  }
+]

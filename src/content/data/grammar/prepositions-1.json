@@ -1,0 +1,180 @@
+[
+  {
+    "id": "g-prep-no-preposition",
+    "group": "prepositions",
+    "title": "Discuss the plan, not discuss about the plan",
+    "level": 2,
+    "rule": "Some verbs go straight to the thing or the person: discuss the plan, contact the client, mention the price, answer the question. Don't put about, to or with after them.",
+    "hindiSpeakers": "Hindi puts a small word before the verb: 'प्लान के बारे में चर्चा करना', 'क्लाइंट से संपर्क करना'. So 'discuss about' and 'contact to' feel complete. English needs nothing there.",
+    "memoryTrick": "Discuss already means 'talk about'. If you say 'discuss about', you have said 'about' twice.",
+    "right": [
+      "Let's discuss the budget before we choose a design.",
+      "I'll contact the clinic this afternoon.",
+      "She mentioned the delay in her last email.",
+      "Liam joined the call ten minutes late.",
+      "Please call me if anything changes."
+    ],
+    "wrongRight": [
+      { "wrong": "We discussed about the new booking page.", "right": "We discussed the new booking page." },
+      { "wrong": "I contacted to the supplier yesterday.", "right": "I contacted the supplier yesterday." },
+      { "wrong": "He mentioned about a small discount.", "right": "He mentioned a small discount." },
+      { "wrong": "Please call to me after lunch.", "right": "Please call me after lunch." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "Can we ___ the ad budget before Friday?", "options": ["discuss about", "discuss", "discuss on"], "answer": "discuss", "why": "Discuss goes straight to the topic. It already means 'talk about'.", "level": 2 },
+      { "kind": "fix", "wrong": "Aisha mentioned about the missing invoice on our call.", "right": "Aisha mentioned the missing invoice on our call.", "badPart": "about", "goodPart": "", "why": "You mention a thing. No 'about' is needed.", "level": 2 },
+      { "kind": "gap", "text": "I'll ___ you as soon as the chatbot is live.", "options": ["call", "call to", "call with"], "answer": "call", "why": "On the phone you call a person, with no 'to' in between.", "level": 1 },
+      { "kind": "order", "sentence": "We need to discuss the payment terms.", "why": "The topic comes straight after discuss.", "level": 2 },
+      { "kind": "fix", "wrong": "Please contact to our support team if the payment page is slow.", "right": "Please contact our support team if the payment page is slow.", "badPart": "to", "goodPart": "", "why": "As a verb, contact goes straight to the person or team: contact us, contact the bank.", "level": 2 },
+      { "kind": "gap", "text": "A client asked about refunds, and I couldn't ___ her question.", "options": ["answer to", "answer for", "answer"], "answer": "answer", "why": "You answer a question, with no 'to'. Use 'to' only when answer is a thing: 'the answer to her question'.", "level": 3 },
+      { "kind": "gap", "text": "After three calls, we finally ___ the right person at the council.", "options": ["reached to", "reached", "reached at"], "answer": "reached", "why": "You reach a person or a place, with no 'to' or 'at'.", "level": 3 },
+      { "kind": "fix", "wrong": "Tom will join with the meeting at ten.", "right": "Tom will join the meeting at ten.", "badPart": "with", "goodPart": "", "why": "You join a meeting, a call or a team. No 'with' is needed.", "level": 2 },
+      { "kind": "gap", "text": "Let's ___ the delay with the whole team.", "options": ["talk", "speak", "discuss"], "answer": "discuss", "why": "Discuss goes straight to the topic. With talk and speak, you need 'about': talk about the delay.", "level": 3 },
+      { "kind": "order", "sentence": "She didn't mention the extra cost.", "why": "Mention is followed directly by the thing: the extra cost.", "level": 2 },
+      { "kind": "fix", "wrong": "More than forty parents attended to our open day.", "right": "More than forty parents attended our open day.", "badPart": "to", "goodPart": "", "why": "You attend an event. 'Attend to' means 'take care of', which is a different idea.", "level": 3 }
+    ]
+  },
+  {
+    "id": "g-prep-verb-noun-partners",
+    "group": "prepositions",
+    "title": "Depends on, reason for, impact on",
+    "level": 3,
+    "rule": "Many words have one fixed partner: depend on, wait for, pay for, reason for, impact on, increase in. Learn the two words together, as if they were one word.",
+    "hindiSpeakers": "In Hindi, 'देरी का कारण' and 'क्लाइंट का इंतज़ार' both use 'का', so 'reason of' and 'wait the client' feel natural. English uses 'for' in both: the reason for the delay, wait for the client.",
+    "memoryTrick": "Say each pair in one breath, like a first name and a surname: depend-on, wait-for, reason-for, impact-on.",
+    "right": [
+      "The price depends on the number of pages.",
+      "What was the reason for the delay?",
+      "The new menu had a big impact on online orders.",
+      "We saw a rise in enquiries after the first reel.",
+      "Who pays for the software each month?"
+    ],
+    "wrongRight": [
+      { "wrong": "It depends of your budget.", "right": "It depends on your budget." },
+      { "wrong": "What is the reason of this change?", "right": "What is the reason for this change?" },
+      { "wrong": "The strike had an impact to our deliveries.", "right": "The strike had an impact on our deliveries." },
+      { "wrong": "I am waiting your reply.", "right": "I am waiting for your reply." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "The final price depends ___ how many staff need a login.", "options": ["of", "from", "on"], "answer": "on", "why": "The partner of depend is on: it depends on the number of staff.", "level": 2 },
+      { "kind": "fix", "wrong": "The main reason of the low sales was the slow checkout page.", "right": "The main reason for the low sales was the slow checkout page.", "badPart": "of", "goodPart": "for", "why": "It's the reason for something, but the cause of something.", "level": 3 },
+      { "kind": "gap", "text": "Faster replies had a clear impact ___ our reviews.", "options": ["on", "to", "at"], "answer": "on", "why": "Something has an impact on a person or a thing.", "level": 3 },
+      { "kind": "gap", "text": "We're still waiting ___ the logo files from your designer.", "options": ["to", "for", "at"], "answer": "for", "why": "You wait for a thing or a person.", "level": 1 },
+      { "kind": "order", "sentence": "It depends on your monthly budget.", "why": "Depends and on stay together.", "level": 1 },
+      { "kind": "fix", "wrong": "There was a 12% increase of bookings after we changed the form.", "right": "There was a 12% increase in bookings after we changed the form.", "badPart": "of", "goodPart": "in", "why": "Use in for the thing that grew: an increase in bookings. Use of only for the size: an increase of 12%.", "level": 4 },
+      { "kind": "gap", "text": "Who will ___ the ads, you or head office?", "options": ["pay", "pay on", "pay for"], "answer": "pay for", "why": "You pay a person or a bill, but you pay for the thing you get.", "level": 3 },
+      { "kind": "fix", "wrong": "The solution of this problem is simpler than you think.", "right": "The solution to this problem is simpler than you think.", "badPart": "of", "goodPart": "to", "why": "It's a solution to a problem, just like an answer to a question.", "level": 4 },
+      { "kind": "gap", "text": "There's growing demand ___ short videos that explain one thing well.", "options": ["of", "for", "to"], "answer": "for", "why": "Demand goes with for: demand for videos, demand for staff.", "level": 4 },
+      { "kind": "order", "sentence": "Nobody asked for a longer contact form.", "why": "Ask for means 'request', and the two words stay together.", "level": 3 },
+      { "kind": "fix", "wrong": "Most owners spend too much time in paperwork.", "right": "Most owners spend too much time on paperwork.", "badPart": "in", "goodPart": "on", "why": "You spend time on a task and money on a thing.", "level": 3 },
+      { "kind": "gap", "text": "I agree ___ you about the headline, but not about the photo.", "options": ["with", "to", "on"], "answer": "with", "why": "You agree with a person. You agree to a plan or a request.", "level": 2 }
+    ]
+  },
+  {
+    "id": "g-prep-adjective-partners",
+    "group": "prepositions",
+    "title": "Good at, married to, angry with",
+    "level": 2,
+    "rule": "After a describing word (an adjective), the small word is fixed: good at sales, interested in AI, married to a nurse, angry with me, familiar with Excel, responsible for the roster.",
+    "hindiSpeakers": "Hindi says 'सेल्स में अच्छा' and 'डॉक्टर से शादी', so 'good in sales' and 'married with a doctor' feel right. In English it is good at sales and married to a doctor.",
+    "memoryTrick": "You are good AT hitting a target, interested IN what is inside the box, and married TO one person.",
+    "right": [
+      "Mei is good at explaining numbers.",
+      "Dev is married to a nurse from Geelong.",
+      "We're responsible for hosting and updates.",
+      "Are you familiar with online rosters?",
+      "The owner was angry with us, and he was right."
+    ],
+    "wrongRight": [
+      { "wrong": "I am good in sales.", "right": "I am good at sales." },
+      { "wrong": "My sister is married with an accountant.", "right": "My sister is married to an accountant." },
+      { "wrong": "Are you interested for a demo?", "right": "Are you interested in a demo?" },
+      { "wrong": "He was angry on me for the delay.", "right": "He was angry with me for the delay." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "Our designer is really good ___ turning messy ideas into clean pages.", "options": ["in", "at", "on"], "answer": "at", "why": "For a skill, say good at: good at design, good at turning ideas into pages.", "level": 2 },
+      { "kind": "fix", "wrong": "Nikos is married with a real estate agent.", "right": "Nikos is married to a real estate agent.", "badPart": "with", "goodPart": "to", "why": "In English you are married to a person.", "level": 2 },
+      { "kind": "gap", "text": "Are you interested ___ a short demo next week?", "options": ["in", "for", "about"], "answer": "in", "why": "Before a thing, interested takes in: interested in a demo, interested in AI.", "level": 1 },
+      { "kind": "gap", "text": "The café owner was angry ___ me because the website went down.", "options": ["on", "to", "with"], "answer": "with", "why": "You are angry with a person. 'Angry on' is a direct copy of Hindi 'पर'.", "level": 2 },
+      { "kind": "fix", "wrong": "Chloe is responsible of the Instagram account.", "right": "Chloe is responsible for the Instagram account.", "badPart": "of", "goodPart": "for", "why": "You are responsible for a job, a person or an account.", "level": 2 },
+      { "kind": "order", "sentence": "Are you happy with the new homepage?", "why": "Happy with is the pair to use for a thing or a result.", "level": 1 },
+      { "kind": "gap", "text": "Most of our clients are not familiar ___ the word 'API'.", "options": ["of", "with", "to"], "answer": "with", "why": "People are familiar with a thing. The other way round, a thing is familiar to people.", "level": 3 },
+      { "kind": "fix", "wrong": "This chatbot is capable to answer simple questions.", "right": "This chatbot is capable of answering simple questions.", "badPart": "to answer", "goodPart": "of answering", "why": "Say capable of + -ing. Or use the easier 'can answer'.", "level": 4 },
+      { "kind": "gap", "text": "This plan is suitable ___ small teams with one location.", "options": ["for", "of", "with"], "answer": "for", "why": "Something is suitable for a person or a group.", "level": 3 },
+      { "kind": "fix", "wrong": "Liam is worried for the monthly cost.", "right": "Liam is worried about the monthly cost.", "badPart": "for", "goodPart": "about", "why": "You worry about a problem or a cost. 'Worried for' is only for a person who may be in trouble.", "level": 3 },
+      { "kind": "order", "sentence": "Priya is excellent at calming upset customers.", "why": "Excellent works like good: excellent at + -ing.", "level": 3 },
+      { "kind": "gap", "text": "Your new site looks different ___ the one you showed us in May.", "options": ["of", "with", "from"], "answer": "from", "why": "Say different from. You will also hear 'different to' in Australia, and that is fine too.", "level": 3 }
+    ]
+  },
+  {
+    "id": "g-prep-time-at-on-in",
+    "group": "prepositions",
+    "title": "At 5 pm, on Monday, in March",
+    "level": 1,
+    "rule": "Use at for a clock time, on for a day or date, and in for a month, season or year: at 5 pm, on Monday, on 14 March, in March. Use nothing before next, last, this and every.",
+    "hindiSpeakers": "Hindi says 'पाँच बजे', 'सोमवार को' and 'मार्च में'. These don't match at, on and in one by one, so 'in Monday' or 'on 5 pm' can slip out when you speak fast.",
+    "memoryTrick": "Zoom in on a map: IN the big area (March), ON the street (Monday), AT the exact door (5 pm).",
+    "right": [
+      "The workshop starts at 9 am.",
+      "Can we meet on Tuesday?",
+      "We launched the app in October.",
+      "I'll send the invoice next week.",
+      "Your plan renews on 1 July."
+    ],
+    "wrongRight": [
+      { "wrong": "The call is on 3 pm.", "right": "The call is at 3 pm." },
+      { "wrong": "We open in Monday.", "right": "We open on Monday." },
+      { "wrong": "The event is on March.", "right": "The event is in March." },
+      { "wrong": "I'll call you on next Thursday.", "right": "I'll call you next Thursday." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "The ad campaign starts ___ Monday.", "options": ["on", "in", "at"], "answer": "on", "why": "Days take on.", "level": 1 },
+      { "kind": "gap", "text": "Our busiest month for bookings is always ___ summer.", "options": ["at", "in", "on"], "answer": "in", "why": "Seasons, months and years take in.", "level": 1 },
+      { "kind": "fix", "wrong": "The demo starts on 4 pm, so please join a few minutes early.", "right": "The demo starts at 4 pm, so please join a few minutes early.", "badPart": "on", "goodPart": "at", "why": "A clock time takes at.", "level": 1 },
+      { "kind": "gap", "text": "We signed the contract ___ 14 March.", "options": ["in", "at", "on"], "answer": "on", "why": "March alone takes in, but an exact date takes on.", "level": 2 },
+      { "kind": "fix", "wrong": "I'll send you the new quote on next Friday.", "right": "I'll send you the new quote next Friday.", "badPart": "on", "goodPart": "", "why": "Use nothing before next, last, this or every.", "level": 2 },
+      { "kind": "gap", "text": "The receptionist usually calls people back ___ the morning.", "options": ["on", "in", "at"], "answer": "in", "why": "Say in the morning, in the afternoon, in the evening, but at night.", "level": 2 },
+      { "kind": "order", "sentence": "Let's meet at half past two.", "why": "Half past two is a clock time, so it takes at.", "level": 1 },
+      { "kind": "gap", "text": "Our lease ends ___ 2028, so we have time to plan.", "options": ["in", "on", "at"], "answer": "in", "why": "Years take in.", "level": 1 },
+      { "kind": "fix", "wrong": "Can we talk in Wednesday about the new roster?", "right": "Can we talk on Wednesday about the new roster?", "badPart": "in", "goodPart": "on", "why": "Wednesday is a day, so use on.", "level": 1 },
+      { "kind": "gap", "text": "The support line closes ___ midnight.", "options": ["on", "in", "at"], "answer": "at", "why": "Midnight and noon are exact times on the clock, so they take at.", "level": 2 },
+      { "kind": "gap", "text": "Grace is free ___ Thursday afternoon, after her training.", "options": ["on", "in", "at"], "answer": "on", "why": "Alone it is 'in the afternoon'. When you add the day, the day wins: on Thursday afternoon.", "level": 3 },
+      { "kind": "fix", "wrong": "The program started at July with eight participants.", "right": "The program started in July with eight participants.", "badPart": "at", "goodPart": "in", "why": "A month takes in.", "level": 1 }
+    ]
+  },
+  {
+    "id": "g-prep-since-for-by-until",
+    "group": "prepositions",
+    "title": "Since or for? By or until?",
+    "level": 3,
+    "rule": "Since + the starting point (since March). For + the length (for two years). By + the deadline (by Friday = on Friday or before). Until + the end of something that keeps going (open until 6).",
+    "hindiSpeakers": "Hindi uses 'से' for both 'since Monday' and 'for two years', and 'तक' for both 'by Friday' and 'until Friday'. One Hindi word becomes two English words, so you have to choose.",
+    "memoryTrick": "One dot on the calendar? Since. A length you can count? For. A deadline? By. Keep going, then stop? Until.",
+    "right": [
+      "We've worked with this clinic since 2021.",
+      "We've worked with this clinic for years.",
+      "I'll send the draft by Thursday.",
+      "The offer is open until 30 June."
+    ],
+    "wrongRight": [
+      { "wrong": "I have known her since three years.", "right": "I have known her for three years." },
+      { "wrong": "We have used this tool for March.", "right": "We have used this tool since March." },
+      { "wrong": "I will finish the page until Friday.", "right": "I will finish the page by Friday." },
+      { "wrong": "The shop stays open by 9 pm.", "right": "The shop stays open until 9 pm." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "Our team has managed their ads ___ three years.", "options": ["since", "from", "for"], "answer": "for", "why": "Three years is a length of time, so use for.", "level": 2 },
+      { "kind": "gap", "text": "Mei has been our accountant ___ 2019.", "options": ["since", "for", "from"], "answer": "since", "why": "2019 is the starting point, so use since.", "level": 2 },
+      { "kind": "fix", "wrong": "Please send me the photos until Friday so I can build the page on Saturday.", "right": "Please send me the photos by Friday so I can build the page on Saturday.", "badPart": "until", "goodPart": "by", "why": "Friday is a deadline here: on Friday or before. Use by.", "level": 3 },
+      { "kind": "gap", "text": "The free trial runs ___ the end of June, and then you choose a plan.", "options": ["by", "until", "since"], "answer": "until", "why": "The trial keeps going and then stops, so use until.", "level": 3 },
+      { "kind": "fix", "wrong": "I've lived in Brisbane since ten years.", "right": "I've lived in Brisbane for ten years.", "badPart": "since", "goodPart": "for", "why": "Ten years is a length you can count, so use for. Since needs a starting point, like since 2016.", "level": 2 },
+      { "kind": "order", "sentence": "We're closed until Monday morning.", "why": "Being closed continues and then stops on Monday, so use until.", "level": 1 },
+      { "kind": "gap", "text": "The clinic needs the new forms ___ 1 July at the latest.", "options": ["until", "since", "by"], "answer": "by", "why": "'At the latest' shows that this is a deadline, so use by.", "level": 3 },
+      { "kind": "gap", "text": "Can you wait ___ Tuesday for the final numbers?", "options": ["until", "by", "since"], "answer": "until", "why": "The waiting goes on and stops on Tuesday, so use until.", "level": 2 },
+      { "kind": "fix", "wrong": "The booking page has been down for yesterday morning.", "right": "The booking page has been down since yesterday morning.", "badPart": "for", "goodPart": "since", "why": "Yesterday morning is when the problem started, so use since.", "level": 2 },
+      { "kind": "gap", "text": "We've had the same phone number ___ we opened.", "options": ["for", "since", "by"], "answer": "since", "why": "A starting point can also be a small sentence: since we opened, since I joined.", "level": 4 },
+      { "kind": "fix", "wrong": "Please stay on the line by the payment goes through.", "right": "Please stay on the line until the payment goes through.", "badPart": "by", "goodPart": "until", "why": "Staying continues and stops when the payment goes through, so use until.", "level": 4 },
+      { "kind": "order", "sentence": "How long have you been in business?", "why": "This is the question that since and for answer: since 2020, for six years.", "level": 2 }
+    ]
+  }
+]

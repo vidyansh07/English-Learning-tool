@@ -1,0 +1,294 @@
+[
+  {
+    "id": "b-conclusion-three-points",
+    "title": "Pull it together in three points",
+    "stage": "conclusion",
+    "channel": "call",
+    "domain": "general",
+    "level": 2,
+    "seconds": 45,
+    "goal": "Finish a long explanation with three short points the client can write down.",
+    "when": "You have talked for twenty minutes, and the client has heard more than they can remember.",
+    "steps": [
+      { "label": "Signal the end", "purpose": "Tell people the summary is coming, so they listen again.", "starter": "Let me pull this together in three points." },
+      { "label": "Problem", "purpose": "Say the problem in the client's words.", "starter": "First, the problem: …" },
+      { "label": "Plan", "purpose": "Say what you will do, in one breath.", "starter": "Second, the plan: we start small, …" },
+      { "label": "Cost", "purpose": "Say the price again, calmly.", "starter": "Third, the cost: it's …" },
+      { "label": "Check", "purpose": "Ask what is missing from your list.", "starter": "Did I miss anything that matters to you?" }
+    ],
+    "script": "Let me pull this together in three points. First, the problem. You're losing time because of {problem}, and it's getting harder to ignore. Second, the plan. We start small, in one part of the business, and we measure it for a month before we do anything bigger. Third, the cost. It's {price}, and that includes the training. If only one of those three stays with you, make it the plan: start small, measure it, then decide. Did I miss anything that matters to you?",
+    "powerWords": ["pull this together", "harder to ignore", "start small", "before we do anything bigger", "stays with you", "matters to you"],
+    "swaps": [
+      { "weak": "So yeah, basically that's all from my side, I think I have covered more or less everything.", "strong": "Let me pull this together in three points.", "why": "\"That's all from my side\" ends the talk. A summary makes it useful." },
+      { "weak": "I have explained you everything.", "strong": "Did I miss anything that matters to you?", "why": "In English, you explain something to someone. And a question is a better ending." },
+      { "weak": "Firstly … also … and one more thing …", "strong": "First, the problem. Second, the plan. Third, the cost.", "why": "Numbers and labels help people take notes. \"One more thing\" never ends." }
+    ],
+    "keyPoints": [
+      { "label": "Say that a summary is coming", "cues": ["three points", "three things", "pull this together", "to sum up", "in short", "let me summarise", "to finish"] },
+      { "label": "The problem", "cues": ["the problem", "losing time", "you told me", "struggle", "the main issue", "because of"] },
+      { "label": "The plan", "cues": ["the plan", "start small", "we start", "we'll start", "we will build", "measure it"] },
+      { "label": "The cost", "cues": ["the cost", "the price", "it costs", "that includes", "in total"] },
+      { "label": "Ask if anything is missing", "cues": ["did i miss", "anything else", "anything that matters", "does that cover", "have i missed", "what else"] }
+    ],
+    "mistakes": [
+      "Adding a new idea in the summary. If it's new, it belongs earlier.",
+      "Saying \"three points\" and then giving five.",
+      "Speaking faster at the end because you are nearly finished."
+    ],
+    "prompt": "You've explained your whole offer. Now finish it in three points: the problem, the plan and the cost. Then ask if you missed anything."
+  },
+  {
+    "id": "b-conclusion-one-line",
+    "title": "The one-line conclusion",
+    "stage": "conclusion",
+    "channel": "pitch",
+    "domain": "general",
+    "level": 3,
+    "seconds": 22,
+    "goal": "Leave the room with one sentence that people can repeat to a friend.",
+    "when": "You have twenty seconds left at a networking event, a meet-up or the end of a pitch.",
+    "steps": [
+      { "label": "Announce it", "purpose": "Warn people that one line is coming, then slow down.", "starter": "So, in one line: …" },
+      { "label": "Say the line", "purpose": "Say who you help, and with which problem.", "starter": "… helps … with one problem: …" },
+      { "label": "Make it stick", "purpose": "Tell them to forget the rest.", "starter": "You can forget everything else I said." },
+      { "label": "Give it a job", "purpose": "Ask them to think of one person.", "starter": "If that sounds like someone you know, …" }
+    ],
+    "script": "So, in one line: {business} helps {audience} with one problem: {problem}. That's it. You can forget everything else I said tonight, but please keep that sentence. And if it sounds like someone you know, I'd love an introduction.",
+    "powerWords": ["in one line", "that's it", "keep that sentence", "sounds like someone you know", "an introduction"],
+    "swaps": [
+      { "weak": "We are providing end-to-end 360-degree solutions.", "strong": "We help clinics that struggle with missed calls.", "why": "Nobody can repeat the first line. Anybody can repeat the second one." },
+      { "weak": "So, yeah, I think that's pretty much it.", "strong": "That's it. Please keep that sentence.", "why": "\"I think\" and \"pretty much\" make a strong ending weak." },
+      { "weak": "If any requirement is there, let me know.", "strong": "If it sounds like someone you know, I'd love an introduction.", "why": "People don't think in \"requirements\". They think of a person." }
+    ],
+    "keyPoints": [
+      { "label": "Signal one line", "cues": ["in one line", "one sentence", "in short", "to put it simply", "one thing", "in a few words"] },
+      { "label": "Who you help", "cues": ["helps", "we help", "is for", "we work with", "for people who", "with one problem"] },
+      { "label": "Ask for one person", "cues": ["someone you know", "introduction", "introduce", "know anyone", "send them", "tell them"] }
+    ],
+    "mistakes": [
+      "Using \"and\" three times, so your one line becomes a paragraph.",
+      "Saying the line quickly. Slow down for this sentence more than for any other.",
+      "Talking about your tools in the one line. Talk about the people you help."
+    ],
+    "prompt": "You have twenty seconds left. Finish with one sentence that says who you help and with what. Then ask for one introduction."
+  },
+  {
+    "id": "b-conclusion-recap-decisions",
+    "title": "Read back the decisions before you hang up",
+    "stage": "conclusion",
+    "channel": "call",
+    "domain": "care",
+    "level": 3,
+    "seconds": 48,
+    "goal": "Make sure everybody leaves with the same decisions, names and days.",
+    "when": "Three or four people are on the call, and everyone is about to say goodbye.",
+    "steps": [
+      { "label": "Stop the goodbye", "purpose": "Ask for one more minute, with a good reason.", "starter": "Before we go, let me read back what we decided." },
+      { "label": "Decisions", "purpose": "Say what you chose and what you dropped.", "starter": "We're starting with … We dropped …" },
+      { "label": "Who and when", "purpose": "Give one name and one day for each job.", "starter": "Aisha will send … by Wednesday. I'll set up … by Friday." },
+      { "label": "Still open", "purpose": "Name the question you have not answered yet.", "starter": "One thing is still open: …" },
+      { "label": "Check", "purpose": "Invite people to correct you now.", "starter": "Did anyone hear it differently?" }
+    ],
+    "script": "Before we go, let me read back what we decided, so nobody has to guess later. We're starting with the Geelong team, not all three. We chose text reminders, not emails. And we dropped the family portal for now. Here's who does what. Aisha will send us the shift list by Wednesday. I'll set up a test roster by Friday. Tom will check it on Monday. One thing is still open: who answers support workers on the weekend? We'll settle that on Monday's call. Have I got that right, or did anyone hear it differently?",
+    "powerWords": ["read back", "so nobody has to guess", "for now", "who does what", "still open", "settle that", "hear it differently"],
+    "swaps": [
+      { "weak": "Okay, so we will discuss about it later.", "strong": "One thing is still open. We'll settle it on Monday.", "why": "You \"discuss\" something, with no \"about\". And \"later\" needs a day." },
+      { "weak": "The team is aware of it, so it will be done.", "strong": "Tom will check it on Monday.", "why": "If \"the team\" owns a job, nobody owns it. Say one name." },
+      { "weak": "I hope everything is clear to all.", "strong": "Did anyone hear it differently?", "why": "People stay silent after \"is it clear?\" The new question makes it easy to speak." }
+    ],
+    "keyPoints": [
+      { "label": "Read back what was decided", "cues": ["we decided", "we agreed", "we chose", "we're starting with", "read back", "to recap", "quick recap"] },
+      { "label": "Give each job a name and a day", "cues": ["by wednesday", "by friday", "on monday", "by the end of", "who does what", "sends us", "will send"] },
+      { "label": "Name what is still open", "cues": ["still open", "still need to decide", "haven't decided", "not decided", "one question left", "we'll settle"] },
+      { "label": "Check that everyone agrees", "cues": ["got that right", "is that right", "hear it differently", "does everyone agree", "did i miss", "anything to add"] }
+    ],
+    "mistakes": [
+      "Reading back the whole conversation. Only decisions, names and days belong here.",
+      "Forgetting the things you decided not to do.",
+      "Saying \"ASAP\". Say a day."
+    ],
+    "prompt": "The project call is ending. Read back the decisions, say who does what and by when, name one open question, and check that everyone heard the same thing."
+  },
+  {
+    "id": "b-conclusion-recap-risks",
+    "title": "Finish with the risks, not only the good news",
+    "stage": "conclusion",
+    "channel": "pitch",
+    "domain": "ai",
+    "level": 4,
+    "seconds": 52,
+    "goal": "Name two real risks and one simple action for each, so the client trusts the rest.",
+    "when": "You have shown all the benefits, and a careful client is waiting for the catch.",
+    "steps": [
+      { "label": "Turn the page", "purpose": "Say openly that you will talk about risks.", "starter": "I've shown you the good side, so let me finish with the risks." },
+      { "label": "Risk one and its action", "purpose": "Say the risk plainly, then what you do about it.", "starter": "The first is that … So we'll …" },
+      { "label": "Risk two and its action", "purpose": "Use the same pattern again.", "starter": "The second is … In the first month, …" },
+      { "label": "The way back", "purpose": "Explain how they can stop.", "starter": "If you're unhappy, we turn it off, and you go back to …" },
+      { "label": "Ask for theirs", "purpose": "Let them add the risk you missed.", "starter": "Is there a risk I haven't mentioned?" }
+    ],
+    "script": "I've shown you the good side, so let me finish with the risks. There are two I take seriously. The first is that your staff might not use it. That would waste your money. So we'll train two people properly before we open it to everyone. The second is wrong answers. In the first month, a person will check every reply before it goes out. And there's a way back. If you're unhappy, we turn it off the same day, and you go back to the way you work now. I'd rather you worry about these today, with me, than next month on your own. Is there a risk I haven't mentioned?",
+    "powerWords": ["the good side", "I take seriously", "train two people properly", "before it goes out", "there's a way back", "on your own"],
+    "swaps": [
+      { "weak": "There is no risk at all in this.", "strong": "There are two risks I take seriously.", "why": "A careful client doesn't believe \"no risk\". Two honest risks build trust." },
+      { "weak": "Some issues may come at the start, but we will manage.", "strong": "Dev will check every reply in the first month.", "why": "\"We will manage\" is a hope. A named person and a time limit make it a plan." },
+      { "weak": "Any doubts?", "strong": "Is there a risk I haven't mentioned?", "why": "In Australia, \"doubt\" means you don't believe something. For questions, say \"questions\"." }
+    ],
+    "keyPoints": [
+      { "label": "Say openly that there are risks", "cues": ["risks", "what could go wrong", "the hard part", "be honest about", "take seriously"] },
+      { "label": "First risk and what you do about it", "cues": ["so we'll", "we train", "train two", "not use it", "to avoid that", "the first is", "the first risk"] },
+      { "label": "Second risk and what you do about it", "cues": ["wrong answers", "check every", "the second is", "the second risk", "a person will check", "mistakes"] },
+      { "label": "How they can stop or go back", "cues": ["turn it off", "way back", "go back to", "you can stop", "switch it off", "same day"] },
+      { "label": "Ask for their worries", "cues": ["haven't mentioned", "what worries you", "anything else", "another risk", "did i miss", "what else"] }
+    ],
+    "mistakes": [
+      "Choosing a fake risk, like \"you may get too many customers\". It sounds like a trick.",
+      "Naming a risk without an action. It leaves the client with only fear.",
+      "Listing eight risks. Choose the two that really matter."
+    ],
+    "prompt": "You've finished the good news. Now name two real risks of your project and one action for each. Tell the client how they can stop, and ask what worries them."
+  },
+  {
+    "id": "b-conclusion-end-a-demo",
+    "title": "End a demo: close the screen, open Monday",
+    "stage": "conclusion",
+    "channel": "call",
+    "domain": "web",
+    "level": 3,
+    "seconds": 42,
+    "goal": "Move the client's attention from the buttons to their own working week.",
+    "when": "You have clicked through everything, and the call is about to end with \"So, any questions?\"",
+    "steps": [
+      { "label": "Stop sharing", "purpose": "Close the screen, so they look at you again.", "starter": "Let me close the screen for a moment." },
+      { "label": "One-line reminder", "purpose": "Say what they saw in one sentence, not ten.", "starter": "You've just seen … It …" },
+      { "label": "Picture Monday", "purpose": "Describe their next working day with the problem gone.", "starter": "Now picture next Monday morning." },
+      { "label": "First use", "purpose": "Ask where they would start, not whether they liked it.", "starter": "What's the first thing your team would use this for?" }
+    ],
+    "script": "Let me close the screen for a moment, because the screen isn't the point. You've just seen {project}. It {solution}. Now picture next Monday morning. It's the same team, the same desks and the same coffee. The only thing missing is the job that nobody wanted to do. That's the difference I'd like you to remember, not the buttons. So let me ask you something. What's the first thing your team would use this for?",
+    "powerWords": ["isn't the point", "you've just seen", "picture next Monday", "the only thing missing", "nobody wanted to do", "the first thing"],
+    "swaps": [
+      { "weak": "So this is the demo, how was it?", "strong": "What's the first thing your team would use this for?", "why": "\"How was it?\" gets \"nice\". The new question gets a real answer." },
+      { "weak": "There are many more features also, so let me quickly show you the settings and all the other screens.", "strong": "You've just seen the part that matters.", "why": "More features make the client tired. End while they are still interested." },
+      { "weak": "Your work will become very easy.", "strong": "The only thing missing is the job nobody wanted to do.", "why": "Give a small picture. \"Very easy\" is a promise everybody makes." }
+    ],
+    "keyPoints": [
+      { "label": "Leave the screen", "cues": ["close the screen", "stop sharing", "the screen isn't", "away from the screen", "not the buttons"] },
+      { "label": "Say what they saw in one line", "cues": ["you've just seen", "you have just seen", "you just saw", "what you saw", "what we looked at"] },
+      { "label": "Picture their normal day", "cues": ["picture", "imagine", "monday morning", "next week", "an ordinary day", "a normal day"] },
+      { "label": "Ask where they would start", "cues": ["the first thing", "where would you start", "use this for", "use it for", "who would use", "how would you use"] }
+    ],
+    "mistakes": [
+      "Asking \"Any questions?\" and then waiting in silence.",
+      "Showing one more feature after your ending.",
+      "Describing your product's future instead of the client's Monday."
+    ],
+    "prompt": "Your demo is finished. Close the screen, say in one line what they saw, help them picture a normal Monday with it, and ask where they would start."
+  },
+  {
+    "id": "b-conclusion-end-a-presentation",
+    "title": "End a talk where it began",
+    "stage": "conclusion",
+    "channel": "pitch",
+    "domain": "general",
+    "level": 4,
+    "seconds": 48,
+    "goal": "Return to your opening story, show what changed, and invite people to talk to you.",
+    "when": "You opened a talk with a person's problem, and now you need a strong last minute.",
+    "steps": [
+      { "label": "Go back", "purpose": "Repeat one picture from your opening.", "starter": "I started this talk with …, who …" },
+      { "label": "Show the change", "purpose": "Say what is the same and what is different now.", "starter": "The … still … The difference is that …" },
+      { "label": "Say what it's for", "purpose": "Give the meaning in one line.", "starter": "That's what … is for." },
+      { "label": "Invite, then stop", "purpose": "Ask for one small action and say thank you.", "starter": "So if you know someone who …, come and find me." }
+    ],
+    "script": "I started this talk with Sione, a plumber who answered enquiries at midnight from his kitchen table. Let me tell you where he is now. People still write to him at midnight. The difference is that Sione is asleep. The system replies, asks two questions and puts the job in his calendar. That's what {business} is for. It isn't technology for its own sake. It's an ordinary evening at home. So if you know someone who's still sitting at that kitchen table, come and find me in the break. I'd love to hear about them. Thank you.",
+    "powerWords": ["where he is now", "the difference is", "for its own sake", "an ordinary evening", "come and find me", "I'd love to hear"],
+    "swaps": [
+      { "weak": "That's all, thank you, any questions?", "strong": "I started this talk with Sione. Let me tell you where he is now.", "why": "The last lines are the ones people remember. Don't give them to \"that's all\"." },
+      { "weak": "In conclusion, I would like to conclude that …", "strong": "That's what {business} is for.", "why": "You don't have to announce a conclusion twice. Say the point." },
+      { "weak": "If anybody is interested, they can contact.", "strong": "Come and find me in the break.", "why": "Tell people exactly where and when to talk to you." }
+    ],
+    "keyPoints": [
+      { "label": "Return to the opening story", "cues": ["i started this talk", "at the beginning", "remember", "i told you about", "at the start", "earlier"] },
+      { "label": "Show what is different now", "cues": ["the difference is", "where he is now", "where she is now", "today", "now he", "now she", "these days"] },
+      { "label": "Say what it means", "cues": ["that's what", "is for", "that's why", "it isn't technology", "it's about", "the point is"] },
+      { "label": "Invite people to talk", "cues": ["come and find me", "come and talk", "in the break", "love to hear", "say hello", "let's talk"] }
+    ],
+    "mistakes": [
+      "Inventing a customer for the story. Use a real person with their permission, or say \"imagine\".",
+      "Finishing on the question time. Answer questions first, then give your ending.",
+      "Adding \"oh, and one more thing\" after \"thank you\"."
+    ],
+    "prompt": "End your talk by returning to the person you described at the start. Say what has changed for them, what that means, and invite people to come and talk to you."
+  },
+  {
+    "id": "b-conclusion-end-a-video",
+    "title": "End a video with one small job",
+    "stage": "conclusion",
+    "channel": "video",
+    "domain": "marketing",
+    "level": 2,
+    "seconds": 25,
+    "goal": "Give viewers one tiny action they can finish today, and one easy comment to write.",
+    "when": "Your video taught something useful, and the ending is usually \"like, share and subscribe\".",
+    "steps": [
+      { "label": "One job", "purpose": "Choose something they can do in five minutes.", "starter": "So here's one thing to do today." },
+      { "label": "Make it smaller", "purpose": "Tell them what they don't need to do yet.", "starter": "Don't fix anything yet. Just look." },
+      { "label": "One comment", "purpose": "Ask for a short, specific answer.", "starter": "Then write your … in the comments, and I'll …" },
+      { "label": "Go first", "purpose": "Share your own answer, so nobody feels silly.", "starter": "Mine used to be …" }
+    ],
+    "script": "So here's one thing to do today. Open your last five enquiries, and check how long each person waited for a reply. Don't fix anything yet. Just look. Then write your slowest time in the comments, and I'll tell you what I'd change first. No judgement. Mine used to be two days.",
+    "powerWords": ["one thing to do today", "just look", "in the comments", "what I'd change first", "no judgement", "used to be"],
+    "swaps": [
+      { "weak": "Like, share, comment, subscribe and follow.", "strong": "Write your slowest time in the comments.", "why": "Five requests get no action. One clear request gets a few real ones." },
+      { "weak": "I hope this video was helpful to you.", "strong": "So here's one thing to do today.", "why": "Don't hope that it helped. Give people a way to use it." },
+      { "weak": "Tell me your thoughts in the comment box.", "strong": "Write your slowest time, and I'll tell you what I'd change first.", "why": "\"Your thoughts\" is too wide. Say what they get when they answer." }
+    ],
+    "keyPoints": [
+      { "label": "Give one small job", "cues": ["one thing to do", "today", "try this", "open your", "check how", "do this"] },
+      { "label": "Keep it easy", "cues": ["just look", "don't fix", "five minutes", "that's all", "only takes", "nothing else"] },
+      { "label": "Ask for one specific comment", "cues": ["in the comments", "comment", "write your", "tell me your", "send me your"] },
+      { "label": "Share your own answer", "cues": ["mine used to be", "mine is", "mine was", "i was", "for me it", "no judgement"] }
+    ],
+    "mistakes": [
+      "Asking for a follow, a like, a share and a comment in one breath.",
+      "Giving a job that takes a whole weekend.",
+      "Promising to answer every comment and then not answering."
+    ],
+    "prompt": "Your video is finished. Close it with one small job viewers can do today, ask for one specific comment, and share your own honest answer."
+  },
+  {
+    "id": "b-conclusion-wandering-call",
+    "title": "Bring a wandering call back",
+    "stage": "conclusion",
+    "channel": "call",
+    "domain": "care",
+    "level": 3,
+    "seconds": 34,
+    "goal": "Interrupt politely, save the new idea, and return to the one decision you need.",
+    "when": "There are ten minutes left, and the client is excited about a completely different idea.",
+    "steps": [
+      { "label": "Jump in kindly", "purpose": "Use their name and say something true and warm.", "starter": "Can I jump in? I'm enjoying this, and …" },
+      { "label": "Mention the clock", "purpose": "Let the time interrupt them, not you.", "starter": "We've got ten minutes left, and we still need …" },
+      { "label": "Park the idea", "purpose": "Show that you wrote it down.", "starter": "I've written that down, and it deserves its own call." },
+      { "label": "Return to the question", "purpose": "Repeat the exact decision, with two choices.", "starter": "For today, the question is: do we … or …?" }
+    ],
+    "script": "{client}, can I jump in for a second? I'm enjoying this, and I also want to respect your time. We've got ten minutes left, and we still need one decision. An app for families is an interesting idea. I've written it down, and it deserves its own call. For today, let's come back to the rosters. The question is: do we start with one team, or with all four? What's your gut feeling?",
+    "powerWords": ["can I jump in", "respect your time", "written it down", "deserves its own call", "come back to", "your gut feeling"],
+    "swaps": [
+      { "weak": "Sir, please come to the point.", "strong": "Can I jump in for a second?", "why": "The first line sounds rude in Australia, even with \"please\"." },
+      { "weak": "We are going out of topic.", "strong": "Let's come back to the rosters.", "why": "In English you go \"off topic\". Better still, name the topic you want." },
+      { "weak": "We will see that later on.", "strong": "I've written it down, and it deserves its own call.", "why": "\"Later\" sounds like \"never\". Show that the idea is safe." }
+    ],
+    "keyPoints": [
+      { "label": "Interrupt politely", "cues": ["can i jump in", "jump in", "sorry to interrupt", "can i stop you", "enjoying this", "just a second"] },
+      { "label": "Mention the time", "cues": ["minutes left", "respect your time", "running out of time", "before we finish", "short on time", "the time"] },
+      { "label": "Keep the new idea safe", "cues": ["written it down", "write that down", "its own call", "another call", "come back to that", "park that", "note of it"] },
+      { "label": "Return to one decision", "cues": ["the question is", "one decision", "for today", "come back to", "we need to decide", "do we start with"] }
+    ],
+    "mistakes": [
+      "Waiting for a pause that never comes. Use their name and jump in.",
+      "Killing the idea with \"that's not in scope\".",
+      "Coming back without a clear question. The call will wander again."
+    ],
+    "prompt": "Ten minutes are left, and your client is talking about a new idea. Interrupt kindly, keep the idea safe for later, and bring the call back to one decision."
+  }
+]

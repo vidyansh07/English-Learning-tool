@@ -1,0 +1,157 @@
+[
+  {
+    "id": "x-3-first-year-cost",
+    "part": 3,
+    "prompt": "Your assistant costs $4,800 to set up and $390 a month. A clinic owner asks, 'What will I pay in the first year?' Give the total, show how you got there, and say what the monthly fee covers.",
+    "prepSeconds": 30,
+    "talkSeconds": 40,
+    "level": 3,
+    "keyPoints": [
+      { "label": "Give the total for the first year", "cues": ["$9,480", "9,480", "nine thousand four hundred", "under ten thousand", "nine and a half"] },
+      { "label": "Show the two parts", "cues": ["$4,800", "4,800", "set-up", "set up", "$390", "390 a month", "twelve months", "$4,680"] },
+      { "label": "Say what the monthly fee covers", "cues": ["cover", "phone line", "support", "checking", "updates", "changes", "the ai", "keep it running"] }
+    ],
+    "modelAnswer": "In the first year, you'll pay $9,480 plus GST. Here's how that works. Setting it up costs $4,800, and you pay that once. Then it's $390 a month, which comes to $4,680 over twelve months. Put those together, and you get $9,480. The monthly part covers the phone line, the AI and our time. We check the calls every week, and we make small changes when your hours or prices change. In the second year, there's no set-up, so you'd only pay the monthly fee."
+  },
+  {
+    "id": "x-3-ad-report-in-plain-words",
+    "part": 3,
+    "prompt": "Last month, your client spent $1,200 on ads. The ads brought 40 enquiries, and 8 of them became customers. Explain these numbers to her in plain words. Say what one enquiry and one customer cost, and what you'd look at next.",
+    "prepSeconds": 30,
+    "talkSeconds": 40,
+    "level": 3,
+    "keyPoints": [
+      { "label": "Say what one enquiry cost", "cues": ["$30", "thirty dollars", "each enquiry", "per enquiry", "for one enquiry"] },
+      { "label": "Say what one customer cost", "cues": ["$150", "a hundred and fifty", "each customer", "one new customer", "per customer"] },
+      { "label": "Say what to look at next", "cues": ["the other 32", "32", "thirty-two", "next", "the reason", "how fast", "didn't buy", "look at"] }
+    ],
+    "modelAnswer": "You spent $1,200 on ads last month, and 40 people got in touch. So each enquiry cost you $30. Eight of those people became customers. That means one new customer cost you $150. Is that good? It depends on what a customer is worth to you. If somebody spends $900 a year with you, then I'd be happy with $150. What interests me is the other 32 people. They asked, but they didn't buy. Before we spend more on ads, I'd like to look at how fast we answered them, and what we said."
+  },
+  {
+    "id": "x-3-revenue-is-not-profit",
+    "part": 3,
+    "prompt": "Your friend says, 'We made $38,000 last month!' The costs were $29,000. Explain the difference between revenue and profit in simple words. Use these numbers, and one everyday comparison.",
+    "prepSeconds": 30,
+    "talkSeconds": 40,
+    "level": 2,
+    "keyPoints": [
+      { "label": "Explain revenue", "cues": ["revenue", "all the money", "comes in", "what you sell", "sales", "money in", "came in"] },
+      { "label": "Explain profit", "cues": ["profit", "what's left", "you keep", "after the costs", "$9,000", "nine thousand", "9,000"] },
+      { "label": "Use an everyday comparison", "cues": ["like", "a bucket", "your pay", "salary", "a cake", "imagine", "think of", "a tap"] }
+    ],
+    "modelAnswer": "That's a strong month, well done! But let's be careful with the word 'made'. Revenue is all the money that comes in. For you, that was $38,000. Then you paid for wages, rent, software and ads, and that came to $29,000. Profit is what's left at the end, so $9,000. Think of a bucket under a tap. Revenue is the water that runs in. Costs are the holes in the bucket. Profit is the water that's still there in the morning. A bigger tap helps, but sometimes it's cheaper to fix a hole."
+  },
+  {
+    "id": "x-3-when-does-it-pay-back",
+    "part": 3,
+    "prompt": "A system costs $6,000. It saves a small accounting firm $750 a month after your fee. The owner asks, 'When do I get my money back?' Give the answer, show the sum, and say what could make it slower.",
+    "prepSeconds": 25,
+    "talkSeconds": 40,
+    "level": 3,
+    "keyPoints": [
+      { "label": "Give the time", "cues": ["eight months", "in the eighth month", "less than a year", "under a year"] },
+      { "label": "Show the sum", "cues": ["$6,000", "six thousand", "$750", "divided", "every month", "a month", "750"] },
+      { "label": "Say what could slow it down", "cues": ["slower", "longer", "if your team", "don't use it", "it depends", "ten months", "only works if", "could take"] }
+    ],
+    "modelAnswer": "Eight months. You pay $6,000 at the start, and you save $750 a month. Six thousand divided by seven hundred and fifty is eight. After that, the $750 stays with you. But let me be careful. That number only works if your team really uses it from the first week. If half of them keep doing things the old way, you'd save less, and it could take a year or more. So I'd check the savings with you after sixty days. If we're behind, we'll know early."
+  },
+  {
+    "id": "x-3-price-goes-up",
+    "part": 3,
+    "prompt": "Your monthly price goes from $800 to $920 on 1 July. Tell a client you've worked with for two years. Say the new price, give the real reason, tell her when it starts, and give her a choice.",
+    "prepSeconds": 30,
+    "talkSeconds": 45,
+    "level": 4,
+    "keyPoints": [
+      { "label": "Say the new price clearly", "cues": ["$920", "920", "nine hundred and twenty", "$120 more", "going up", "from $800"] },
+      { "label": "Give the real reason", "cues": ["because", "the reason", "our costs", "more work", "went up", "we've added", "two years", "hasn't changed"] },
+      { "label": "Say when it starts", "cues": ["july", "1 july", "first of july", "from the first", "next month", "until then"] },
+      { "label": "Give her a choice", "cues": ["you can", "if you'd like", "smaller", "option", "choose", "stay at", "or we", "up to you"] }
+    ],
+    "modelAnswer": "I want to tell you this myself, not in an email. From 1 July, our monthly price is going up from $800 to $920. We haven't changed it for two years. In that time, our software costs went up, and we now do the weekly report, which wasn't part of the job at the start. I know $120 more a month isn't nothing. So you've got a choice. You can keep everything as it is for $920. Or you can stay at $800, and we go back to one report a month. Have a think, and tell me what suits you. There's no rush. Any time before June is fine."
+  },
+  {
+    "id": "x-3-two-packages",
+    "part": 3,
+    "prompt": "You offer two packages. Small: $1,500 a month, ads and one report. Big: $2,600 a month, ads, eight videos and a weekly call. A dentist with one clinic asks which one is right. Compare them and recommend one.",
+    "prepSeconds": 30,
+    "talkSeconds": 45,
+    "level": 3,
+    "keyPoints": [
+      { "label": "Explain the difference in price", "cues": ["$1,500", "$2,600", "$1,100", "1,100", "eleven hundred", "difference", "more a month"] },
+      { "label": "Explain the difference in work", "cues": ["eight videos", "videos", "weekly call", "a call every week", "one report", "the ads"] },
+      { "label": "Recommend one with a reason", "cues": ["i'd start with", "i'd choose", "i recommend", "my advice", "for one clinic", "the small one", "in your place", "because"] }
+    ],
+    "modelAnswer": "Both packages include the ads. The small one is $1,500 a month, and you get one clear report. The big one is $2,600. For that extra $1,100, you get eight videos a month and a call every week. The videos are useful if you've got something new to show, or if you're opening a second clinic. You've got one clinic, and you told me your Mondays are already full. So I'd start with the small one. If the ads work and you want more after three months, you can move up. I'd rather you grew into the big one than paid for videos you don't need yet."
+  },
+  {
+    "id": "x-3-enquiries-dropped",
+    "part": 3,
+    "prompt": "Enquiries fell from 120 in March to 84 in April. That's 30 per cent. The client is worried. Explain the drop calmly. Two reasons: Easter closed the office for a week, and one ad stopped by mistake. Say what you've done.",
+    "prepSeconds": 30,
+    "talkSeconds": 55,
+    "level": 4,
+    "keyPoints": [
+      { "label": "Say the drop clearly", "cues": ["120", "84", "30 per cent", "thirty per cent", "dropped", "fell", "went down", "36 fewer"] },
+      { "label": "Give the reasons", "cues": ["easter", "closed", "one ad", "stopped", "two reasons", "by mistake", "our mistake", "holiday"] },
+      { "label": "Say what you've done", "cues": ["running again", "back on", "we've fixed", "we check", "up and running", "every monday", "from now on", "alert"] }
+    ],
+    "modelAnswer": "Let's look at April together. In March, you had 120 enquiries. In April, you had 84, so that's a drop of 30 per cent. There were two reasons. The first one is Easter. Your office was closed for a week, and people don't usually ring a closed office. The second one is on us. One of your ads stopped on the ninth, and we didn't notice for six days. That was our mistake, and I'm sorry. The ad is running again, and it has been since the fifteenth. We've also set up an alert, so if an ad stops now, we'll know within an hour. In the last two weeks of April, you were back to about 27 enquiries a week, the same as in March. So I'm watching May closely, but I'm not worried."
+  },
+  {
+    "id": "x-3-how-you-make-money",
+    "part": 3,
+    "prompt": "At an investor breakfast, somebody asks, 'So how does your company make money?' You have 60 customers who each pay $250 a month. Running costs are about $90 per customer. Explain your business model in simple words.",
+    "prepSeconds": 30,
+    "talkSeconds": 45,
+    "level": 4,
+    "keyPoints": [
+      { "label": "Say who pays and how much", "cues": ["$250", "60 customers", "each pay", "every month", "monthly", "two hundred and fifty", "subscription"] },
+      { "label": "Give the monthly total", "cues": ["$15,000", "15,000", "fifteen thousand", "a month in", "in total"] },
+      { "label": "Say what you keep", "cues": ["$160", "one hundred and sixty", "we keep", "$90", "after costs", "$9,600", "left"] }
+    ],
+    "modelAnswer": "It's quite simple. Small businesses pay us $250 a month for an assistant that answers their phone. We've got 60 of them, so that's $15,000 a month coming in. Each customer costs us about $90 a month to look after. That's mostly phone lines and the AI. So we keep around $160 from each one, and that pays for our team and our marketing. We don't charge a big fee at the start, because owners like to try things first. That means we only do well if they stay. So the number I look at every morning isn't new customers. It's how many people left."
+  },
+  {
+    "id": "x-3-missed-the-target",
+    "part": 3,
+    "prompt": "Your target was 50 new bookings for a client this month. You got 38. Tell her the result, explain why without excuses, and say what you'll change next month.",
+    "prepSeconds": 25,
+    "talkSeconds": 55,
+    "level": 3,
+    "keyPoints": [
+      { "label": "Say the result first", "cues": ["38", "thirty-eight", "we missed", "twelve short", "12 short", "below", "out of 50", "didn't reach"] },
+      { "label": "Explain why", "cues": ["the reason", "because", "here's why", "started late", "the new page", "we expected", "too slow", "fewer people"] },
+      { "label": "Say what you'll change", "cues": ["next month", "we'll change", "we'll move", "we're going to", "this time", "instead", "the plan"] }
+    ],
+    "modelAnswer": "I'll start with the number. We got 38 bookings, and we were aiming for 50. So we missed it by twelve. Here's why. The first two weeks were slow, because our new page asked people for too much. It had nine questions. Many people opened it, and then they left. We cut it down to four questions on the sixteenth, and bookings nearly doubled after that. We should have tested the page before the month started, so that one is on us. For next month, the plan is simple. We keep the short page, and we move some of the budget to weekday evenings, when most people book. I'd keep the target at 50. I think it's fair, and I'd like to earn it."
+  },
+  {
+    "id": "x-3-three-payments",
+    "part": 3,
+    "prompt": "A new website costs $12,000 plus GST. You take 40 per cent at the start, 30 per cent when the design is approved, and 30 per cent when it goes live. Explain the payments to a client who has never bought a website.",
+    "prepSeconds": 25,
+    "talkSeconds": 50,
+    "level": 3,
+    "keyPoints": [
+      { "label": "Give the total", "cues": ["$12,000", "12,000", "twelve thousand", "plus gst", "in total", "altogether"] },
+      { "label": "Give the three amounts", "cues": ["$4,800", "4,800", "$3,600", "3,600", "forty per cent", "40 per cent", "three payments", "three parts"] },
+      { "label": "Say what happens before each payment", "cues": ["you approve", "goes live", "go live", "when you're happy", "at the start", "the design", "before you pay", "you've seen", "approve"] }
+    ],
+    "modelAnswer": "The website costs $12,000 plus GST, and you pay it in three parts. That way, you always see something before you pay for the next step. The first part is $4,800, and that's when we start. It covers the planning and the first designs. Then you look at the design. You can ask for changes, and we only move on when you're happy with it. At that point, the second part is due, and that's $3,600. After that, we build and test everything. The last $3,600 is due on the day the site goes live. So there are no surprises. If you ever want something extra, I'll give you a price first, and you can say no."
+  },
+  {
+    "id": "x-3-extra-hours-on-the-bill",
+    "part": 3,
+    "prompt": "Your client's plan includes ten hours of changes a month. This month, he used fourteen. Extra hours cost $130 each. Explain the extra $520 on his bill, and suggest a way to avoid it next month.",
+    "prepSeconds": 25,
+    "talkSeconds": 40,
+    "level": 2,
+    "keyPoints": [
+      { "label": "Say how many hours he used", "cues": ["fourteen", "14 hours", "14", "four extra", "four more", "ten hours", "4 extra"] },
+      { "label": "Explain the $520", "cues": ["$520", "520", "$130", "five hundred and twenty", "times", "an hour", "each"] },
+      { "label": "Suggest how to avoid it", "cues": ["next month", "avoid", "i'll tell you", "before we", "at eight hours", "one list", "let you know", "warn you"] }
+    ],
+    "modelAnswer": "I'm ringing before the bill arrives, so it doesn't surprise you. Your plan includes ten hours of changes a month. This month, we used fourteen, mostly on the new price list and the holiday page. That's four extra hours at $130 each, so there's an extra $520 on the bill. I can send you the list of what we did. I should have told you when we got to ten, and I didn't. So from next month, you'll get a message from me at eight hours. Then you can decide: stop, or keep going."
+  }
+]

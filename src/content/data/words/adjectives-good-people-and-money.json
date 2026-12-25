@@ -1,0 +1,256 @@
+[
+  {
+    "id": "w-reliable", "word": "reliable", "pos": "adjective", "level": 2,
+    "hindi": "भरोसेमंद",
+    "meaning": "always working or behaving the way you expect",
+    "replaces": ["good", "strong"],
+    "synonyms": [
+      { "word": "dependable", "nuance": "warm; for people you can count on" },
+      { "word": "consistent", "nuance": "the same quality every single time" },
+      { "word": "trusted", "nuance": "many people already rely on it" }
+    ],
+    "antonyms": ["unreliable", "unpredictable"],
+    "ladder": ["temperamental", "reliable", "bulletproof"],
+    "collocations": ["a reliable supplier", "reliable data", "a reliable backup", "highly reliable"],
+    "examples": [
+      { "context": "client", "text": "You need a **reliable** backup, so one broken laptop never stops your bookings." },
+      { "context": "social", "text": "Fancy tools don't keep customers. A **reliable** reply within one hour does." },
+      { "context": "writing", "text": "Sione is our most **reliable** courier. He has missed only one delivery in two years." },
+      { "context": "pitch", "text": "The system is **reliable** because every message is saved in two places." }
+    ],
+    "distractors": ["gradual", "vacant", "refundable", "recyclable"]
+  },
+  {
+    "id": "w-trustworthy", "word": "trustworthy", "pos": "adjective", "level": 3,
+    "hindi": "विश्वसनीय",
+    "meaning": "honest, so people feel safe giving you their money, data or secrets",
+    "replaces": ["good", "honest", "safe"],
+    "synonyms": [
+      { "word": "ethical", "nuance": "does the right thing even when nobody checks" },
+      { "word": "dependable", "nuance": "does what they promised, on time" },
+      { "word": "principled", "nuance": "formal; has strong beliefs about right and wrong" }
+    ],
+    "antonyms": ["dishonest", "untrustworthy", "shady"],
+    "collocations": ["a trustworthy adviser", "trustworthy advice", "look trustworthy", "a trustworthy brand"],
+    "examples": [
+      { "context": "client", "text": "Real staff photos make a clinic look more **trustworthy** than stock images." },
+      { "context": "social", "text": "Want to look **trustworthy** online? Show your face, your prices and your phone number." },
+      { "context": "writing", "text": "We are looking for a **trustworthy** bookkeeper to work with private client records." },
+      { "context": "pitch", "text": "Families only share health details with a company that feels **trustworthy**." }
+    ],
+    "distractors": ["recyclable", "printable", "frozen", "negligible"]
+  },
+  {
+    "id": "w-credible", "word": "credible", "pos": "adjective", "level": 4,
+    "hindi": "यकीन करने लायक",
+    "meaning": "easy to believe, because there is proof or experience behind it",
+    "replaces": ["good", "real", "strong"],
+    "synonyms": [
+      { "word": "believable", "nuance": "simple everyday word, a little weaker" },
+      { "word": "convincing", "nuance": "makes doubtful people agree with you" },
+      { "word": "authoritative", "nuance": "formal; comes from someone with expert knowledge" }
+    ],
+    "antonyms": ["far-fetched", "doubtful"],
+    "collocations": ["a credible source", "a credible claim", "sound credible", "credible evidence"],
+    "examples": [
+      { "context": "client", "text": "A named customer and a real number make this claim much more **credible**." },
+      { "context": "social", "text": "'Best in Australia' isn't **credible**. 'Fixing roofs in Ballarat since 2009' is." },
+      { "context": "writing", "text": "Please add a **credible** source next to the figure on page three." },
+      { "context": "pitch", "text": "We have a **credible** path to break-even: 60 paying clinics at today's price." }
+    ],
+    "watchOut": "Do not mix it up with incredible. 'An incredible claim' can mean one that nobody believes.",
+    "distractors": ["furnished", "wireless", "overwhelmed", "edible"]
+  },
+  {
+    "id": "w-transparent", "word": "transparent", "pos": "adjective", "level": 3,
+    "hindi": "पारदर्शी",
+    "meaning": "open about facts, prices and problems, with nothing hidden",
+    "replaces": ["honest", "clear"],
+    "synonyms": [
+      { "word": "open", "nuance": "simple and warm; ready to share information" },
+      { "word": "upfront", "nuance": "tells people early, before they ask" },
+      { "word": "candid", "nuance": "honest even when it is uncomfortable" }
+    ],
+    "antonyms": ["secretive", "misleading"],
+    "collocations": ["transparent pricing", "be transparent about costs", "a transparent process", "fully transparent"],
+    "examples": [
+      { "context": "client", "text": "I want to be **transparent** with you: the AI will not answer every question correctly." },
+      { "context": "social", "text": "We told customers about our mistake the same day. Being **transparent** was uncomfortable, and it was right." },
+      { "context": "writing", "text": "Our pricing is **transparent**: one setup cost, one monthly fee and no lock-in contract." },
+      { "context": "pitch", "text": "Every decision the agent makes is logged, so the process is **transparent** to the client." }
+    ],
+    "watchOut": "You are transparent about a topic and transparent with a person.",
+    "distractors": ["washable", "furnished", "gradual", "rechargeable"]
+  },
+  {
+    "id": "w-reputable", "word": "reputable", "pos": "adjective", "level": 4,
+    "hindi": "प्रतिष्ठित",
+    "meaning": "known for being honest and doing good work",
+    "replaces": ["good", "well-known"],
+    "synonyms": [
+      { "word": "respected", "nuance": "people admire the work or the person" },
+      { "word": "well-regarded", "nuance": "people in the industry speak highly of it" },
+      { "word": "established", "nuance": "has been in business for a long time" }
+    ],
+    "antonyms": ["dodgy", "disreputable"],
+    "ladder": ["unknown", "reputable", "world-renowned"],
+    "collocations": ["a reputable supplier", "a reputable company", "a reputable agency", "a reputable source"],
+    "examples": [
+      { "context": "client", "text": "Buy your domain from a **reputable** company, because moving it later is painful." },
+      { "context": "social", "text": "Is that agency **reputable**? Ask for two past clients you can call." },
+      { "context": "writing", "text": "We only recommend **reputable** builders who are licensed and insured." }
+    ],
+    "watchOut": "The everyday Australian opposite is dodgy: 'That invoice looks dodgy.'",
+    "distractors": ["laminated", "overdue", "detachable", "negligible"]
+  },
+  {
+    "id": "w-skilled", "word": "skilled", "pos": "adjective", "level": 2,
+    "hindi": "कुशल",
+    "meaning": "having the training and practice to do a job well",
+    "replaces": ["good", "good at", "clever"],
+    "synonyms": [
+      { "word": "talented", "nuance": "natural ability, more than training" },
+      { "word": "capable", "nuance": "able to do the job well enough" },
+      { "word": "proficient", "nuance": "formal; for languages, tools and software" }
+    ],
+    "antonyms": ["unskilled", "untrained"],
+    "collocations": ["a skilled team", "highly skilled", "skilled workers", "skilled at writing"],
+    "examples": [
+      { "context": "client", "text": "Grace is highly **skilled** at turning a messy idea into a simple page." },
+      { "context": "social", "text": "You don't need to be a **skilled** speaker to start posting. Posting is the training." },
+      { "context": "writing", "text": "This job needs a **skilled** editor, not only someone with an expensive camera." },
+      { "context": "pitch", "text": "**Skilled** tradies lose hours every week to paperwork. We want to give those hours back." }
+    ],
+    "watchOut": "Say 'skilled at' a task and 'skilled in' an area: skilled at selling, skilled in design.",
+    "distractors": ["negligible", "furnished", "prepaid", "waterproof"]
+  },
+  {
+    "id": "w-experienced", "word": "experienced", "pos": "adjective", "level": 2,
+    "hindi": "अनुभवी",
+    "meaning": "having done something many times, so you know what to expect",
+    "replaces": ["good", "senior"],
+    "synonyms": [
+      { "word": "seasoned", "nuance": "many years of work; sounds confident" },
+      { "word": "veteran", "nuance": "a very long career in one field" },
+      { "word": "practised", "nuance": "smooth because of lots of repetition" }
+    ],
+    "antonyms": ["inexperienced", "new"],
+    "ladder": ["new", "experienced", "veteran"],
+    "collocations": ["an experienced team", "experienced in health software", "an experienced developer", "highly experienced"],
+    "examples": [
+      { "context": "client", "text": "You'll have one **experienced** project manager from the first call to launch day." },
+      { "context": "social", "text": "Even **experienced** founders forget this question: what happens after the free trial?" },
+      { "context": "writing", "text": "We need an **experienced** support worker for two evening shifts each week." },
+      { "context": "pitch", "text": "Our lead engineer is **experienced** in health software, so we planned for privacy from day one." }
+    ],
+    "watchOut": "Say 'I am experienced in sales' or 'I have experience in sales'. Not 'I am experience in sales'.",
+    "distractors": ["recyclable", "detachable", "printable", "seamless"]
+  },
+  {
+    "id": "w-proactive", "word": "proactive", "pos": "adjective", "level": 3,
+    "hindi": "पहल करने वाला",
+    "meaning": "acting early, before a problem grows or someone asks",
+    "replaces": ["good", "active", "helpful"],
+    "synonyms": [
+      { "word": "forward-thinking", "nuance": "plans for the future, not only for today" },
+      { "word": "enterprising", "nuance": "finds new chances and tries them" },
+      { "word": "self-starting", "nuance": "begins work without being told" }
+    ],
+    "antonyms": ["passive", "reactive"],
+    "ladder": ["passive", "responsive", "proactive"],
+    "collocations": ["a proactive approach", "be proactive about", "a proactive team", "proactive support"],
+    "examples": [
+      { "context": "client", "text": "Our support is **proactive**: if the bot fails twice, we call you before you notice." },
+      { "context": "social", "text": "Be **proactive** with bad news. Customers forgive a delay faster than a surprise." },
+      { "context": "writing", "text": "Thanks for being **proactive** and sending the missing photos early." },
+      { "context": "pitch", "text": "Most tools wait for a complaint. Ours is **proactive**: it flags a late invoice on day one." }
+    ],
+    "watchOut": "A responsive team answers quickly when you ask. A proactive team acts before you ask.",
+    "distractors": ["homemade", "underground", "eye-catching", "washable"]
+  },
+  {
+    "id": "w-dedicated", "word": "dedicated", "pos": "adjective", "level": 3,
+    "hindi": "समर्पित",
+    "meaning": "giving a lot of time and energy because you care; also, kept for one purpose only",
+    "replaces": ["good", "hard-working", "serious"],
+    "synonyms": [
+      { "word": "committed", "nuance": "has promised to do it and keeps going" },
+      { "word": "devoted", "nuance": "stronger and more emotional" },
+      { "word": "single-minded", "nuance": "thinks about one goal only" }
+    ],
+    "antonyms": ["half-hearted", "uncommitted"],
+    "collocations": ["a dedicated team", "dedicated to helping families", "a dedicated phone line", "a dedicated account manager"],
+    "examples": [
+      { "context": "client", "text": "You'll get a **dedicated** phone line, so your customers never wait behind ours." },
+      { "context": "social", "text": "Meet Aisha. She is so **dedicated** that she tests every checkout page on five phones." },
+      { "context": "writing", "text": "Thank you to our **dedicated** volunteers, who packed 300 orders on Saturday." },
+      { "context": "pitch", "text": "We have a small, **dedicated** team of four, and nobody is working on a side project." }
+    ],
+    "watchOut": "After 'dedicated to', use the -ing form: 'dedicated to helping families', not 'dedicated to help'.",
+    "distractors": ["gradual", "recyclable", "washable", "overdue"]
+  },
+  {
+    "id": "w-profitable", "word": "profitable", "pos": "adjective", "level": 2,
+    "hindi": "मुनाफ़े वाला",
+    "meaning": "earning more money than it costs",
+    "replaces": ["good", "strong"],
+    "synonyms": [
+      { "word": "money-making", "nuance": "informal; for ideas and projects" },
+      { "word": "high-margin", "nuance": "a large part of each sale is profit" },
+      { "word": "lucrative", "nuance": "makes a lot of profit; stronger" }
+    ],
+    "antonyms": ["unprofitable", "loss-making"],
+    "ladder": ["loss-making", "break-even", "profitable"],
+    "collocations": ["a profitable business", "highly profitable", "become profitable", "a profitable product"],
+    "examples": [
+      { "context": "client", "text": "Catering is more **profitable** than your lunch trade, so let's promote catering first." },
+      { "context": "social", "text": "Busy is not the same as **profitable**. I learnt that after 70 orders and no money left." },
+      { "context": "writing", "text": "The repair service was **profitable** in March for the first time." },
+      { "context": "pitch", "text": "At 200 subscribers, the business becomes **profitable**. We have 140 today." }
+    ],
+    "watchOut": "Revenue is all the money that comes in. A business is profitable only if money is left after costs.",
+    "distractors": ["grateful", "laminated", "underground", "soundproof"]
+  },
+  {
+    "id": "w-lucrative", "word": "lucrative", "pos": "adjective", "level": 4,
+    "hindi": "मोटी कमाई वाला",
+    "meaning": "making a lot of money",
+    "replaces": ["good", "big"],
+    "synonyms": [
+      { "word": "well-paid", "nuance": "for jobs and work, not for markets" },
+      { "word": "profitable", "nuance": "makes some profit, large or small" },
+      { "word": "money-spinning", "nuance": "informal, used in Australia and Britain" }
+    ],
+    "antonyms": ["unprofitable", "low-paid"],
+    "ladder": ["low-paid", "well-paid", "lucrative"],
+    "collocations": ["a lucrative contract", "a lucrative market", "a lucrative deal", "highly lucrative"],
+    "examples": [
+      { "context": "client", "text": "Weddings are your most **lucrative** bookings, so the website should show them first." },
+      { "context": "social", "text": "The most **lucrative** service I ever sold was also the simplest one." },
+      { "context": "writing", "text": "The council contract is **lucrative**, but we wait 60 days for each payment." },
+      { "context": "pitch", "text": "It is a **lucrative** market, but a crowded one, so we start with one group: physios." }
+    ],
+    "distractors": ["furnished", "polite", "anxious", "waterproof"]
+  },
+  {
+    "id": "w-persuasive", "word": "persuasive", "pos": "adjective", "level": 3,
+    "hindi": "राज़ी कर लेने वाला",
+    "meaning": "able to make people agree or take action",
+    "replaces": ["good", "strong"],
+    "synonyms": [
+      { "word": "convincing", "nuance": "makes people believe that something is true" },
+      { "word": "compelling", "nuance": "so strong that it is hard to ignore" },
+      { "word": "influential", "nuance": "changes what many people think over time" }
+    ],
+    "antonyms": ["unconvincing", "weak"],
+    "ladder": ["weak", "persuasive", "irresistible"],
+    "collocations": ["persuasive copy", "a persuasive argument", "a persuasive speaker", "highly persuasive"],
+    "examples": [
+      { "context": "client", "text": "The most **persuasive** line on this page is your refund promise, so let's move it up." },
+      { "context": "social", "text": "Want more **persuasive** captions? Write about the reader's day, not your product." },
+      { "context": "writing", "text": "Your case study would be more **persuasive** with one real number in the first line." },
+      { "context": "pitch", "text": "Tom is a **persuasive** speaker, but our customers' own words sell the product better." }
+    ],
+    "distractors": ["eligible", "allergic", "electric", "washable"]
+  }
+]

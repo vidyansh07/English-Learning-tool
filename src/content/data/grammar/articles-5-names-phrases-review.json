@@ -1,0 +1,122 @@
+[
+  {
+    "id": "g-articles-names-and-places",
+    "group": "articles",
+    "title": "Australia, the US, Instagram, the App Store",
+    "level": 3,
+    "rule": "Most names take no article: Australia, Sydney, Google, Instagram. Many names built from an ordinary word take 'the': the United States, the App Store, the Gold Coast, the National Disability Insurance Scheme (the NDIS).",
+    "hindiSpeakers": "Hindi puts no small word before a name, so 'in US' and 'about NDIS' slip out easily. Then, after learning 'the', many people add it everywhere and say 'the Instagram'.",
+    "memoryTrick": "Look for a normal word hiding inside: States, Kingdom, Store, Coast, Scheme. If you find one, try 'the'.",
+    "right": [
+      "We're based in Australia, and we have two clients in the US.",
+      "You can download it from the App Store.",
+      "She explains the NDIS in plain English.",
+      "Most of our enquiries come from Instagram.",
+      "Their office is in the CBD, but they live near Bondi."
+    ],
+    "wrongRight": [
+      { "wrong": "I saw your ad on the Instagram.", "right": "I saw your ad on Instagram." },
+      { "wrong": "Our app is on App Store.", "right": "Our app is on the App Store." },
+      { "wrong": "He moved to US last year.", "right": "He moved to the US last year." },
+      { "wrong": "We live in the Melbourne.", "right": "We live in Melbourne." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "We sell online to many countries, but our whole team is in ___ Australia.", "options": ["a", "an", "the", "–"], "answer": "–", "why": "Most countries take no article: Australia, India, New Zealand.", "level": 1 },
+      { "kind": "gap", "text": "Half of our users live in ___ US, so we offer support at night.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "The US is short for the United States. The name has a normal word in it, states, so it takes 'the'.", "level": 2 },
+      { "kind": "gap", "text": "Three new customers this week found us on ___ Instagram.", "options": ["a", "an", "the", "–"], "answer": "–", "why": "Apps and websites with a brand name take no article: Instagram, LinkedIn, YouTube.", "level": 1 },
+      { "kind": "gap", "text": "The new version of our app is now in ___ App Store.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "Store is a normal word, and there is one App Store, so it takes 'the'.", "level": 2 },
+      { "kind": "gap", "text": "Our coordinator can explain how ___ NDIS works in plain English.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "The S stands for Scheme, a normal word. There is one scheme, so say 'the NDIS'.", "level": 2 },
+      { "kind": "gap", "text": "I'm new to all this. What does ___ NDIS plan look like?", "options": ["a", "an", "–"], "answer": "an", "why": "Here the main word is plan, and there are many plans. So: the NDIS, but an NDIS plan.", "level": 4 },
+      { "kind": "gap", "text": "Their second clinic is near the beach on ___ Gold Coast.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "Coast is a normal word, so the name takes 'the'. Most other cities don't: Sydney, Perth, Cairns.", "level": 3 },
+      { "kind": "gap", "text": "Which city are you in? We're in ___ Brisbane, close to the river.", "options": ["a", "an", "the", "–"], "answer": "–", "why": "Most city names take no article. Names of rivers do: the Brisbane River.", "level": 1 },
+      { "kind": "gap", "text": "The meeting is in ___ CBD, two minutes from the station.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "CBD means central business district. A city has one, so say 'the CBD'.", "level": 3 },
+      { "kind": "gap", "text": "Hello, I'm calling from ___ Brightdesk, a small software studio in Perth.", "options": ["a", "an", "the", "–"], "answer": "–", "why": "A company name works like a person's name, so it takes no article.", "level": 2 },
+      { "kind": "fix", "wrong": "We post on the LinkedIn twice a week.", "right": "We post on LinkedIn twice a week.", "badPart": "the LinkedIn", "goodPart": "LinkedIn", "why": "LinkedIn is a brand name, so it takes no article.", "level": 1 },
+      { "kind": "fix", "wrong": "Our app is not in Google Play Store yet.", "right": "Our app is not in the Google Play Store yet.", "badPart": "in Google", "goodPart": "in the Google", "why": "Google alone has no article. But this name ends in store, a normal word, so it needs 'the'.", "level": 3 },
+      { "kind": "fix", "wrong": "My brother runs a café in the New Zealand.", "right": "My brother runs a café in New Zealand.", "badPart": "the New", "goodPart": "New", "why": "New Zealand is a normal country name, so no article.", "level": 2 },
+      { "kind": "fix", "wrong": "The company has a support team in Philippines.", "right": "The company has a support team in the Philippines.", "badPart": "Philippines", "goodPart": "the Philippines", "why": "Country names that are plural take 'the': the Philippines, the Netherlands.", "level": 4 },
+      { "kind": "order", "sentence": "Our clients find us on Instagram.", "why": "Instagram is a brand name, so there is no article before it.", "level": 1 },
+      { "kind": "order", "sentence": "The app is popular in the UK.", "why": "The UK is the United Kingdom. Kingdom is a normal word, so it takes 'the'.", "level": 2 }
+    ]
+  },
+  {
+    "id": "g-articles-phrases-with-a-or-the",
+    "group": "articles",
+    "title": "In the end, as a result, in a hurry",
+    "level": 3,
+    "rule": "Some phrases always carry an article, and it never changes: at the moment, in the end, on the other hand, as a result, in a hurry. Learn the phrase with its article inside.",
+    "hindiSpeakers": "In Hindi these are one or two words with nothing extra, like 'फ़िलहाल' or 'जल्दी में'. So the small word in the middle often disappears in English: 'at moment', 'in hurry'.",
+    "memoryTrick": "Say it as one long word: atthemoment, asaresult, inahurry. If a piece is missing, your ear will notice.",
+    "right": [
+      "We're fully booked at the moment.",
+      "We cut the form to three fields. As a result, more people finished it.",
+      "I can't talk now. I'm in a hurry.",
+      "For the time being, please use the old link.",
+      "It took longer, but in the end the client was happy."
+    ],
+    "wrongRight": [
+      { "wrong": "We have no free spots at moment.", "right": "We have no free spots at the moment." },
+      { "wrong": "As result, more people called.", "right": "As a result, more people called." },
+      { "wrong": "Sorry, I am in hurry.", "right": "Sorry, I am in a hurry." },
+      { "wrong": "Video is popular. On other hand, it takes longer.", "right": "Video is popular. On the other hand, it takes longer." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "We're fully booked at ___ moment, but we have space in June.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "'At the moment' is a fixed phrase. It means 'now'.", "level": 1 },
+      { "kind": "gap", "text": "We answered every enquiry within ten minutes. As ___ result, more people booked.", "options": ["a", "an", "the", "–"], "answer": "a", "why": "'As a result' is a fixed phrase. It means 'because of this'.", "level": 2 },
+      { "kind": "gap", "text": "I'm in ___ hurry right now. Can I call you back at three?", "options": ["a", "an", "the", "–"], "answer": "a", "why": "'In a hurry' is a fixed phrase. It means you have no time.", "level": 1 },
+      { "kind": "gap", "text": "Reels are quick to make. On ___ other hand, a blog post can bring visitors for years.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "'On the other hand' is a fixed phrase. Use it to show the other side.", "level": 3 },
+      { "kind": "gap", "text": "The new logo isn't ready yet. For ___ time being, please use the old one.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "'For the time being' means 'for now, until something changes'.", "level": 3 },
+      { "kind": "gap", "text": "We looked at five tools. It took a week, but in ___ end we chose the simplest one.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "'In the end' means 'finally, after everything'. It always has 'the'.", "level": 2 },
+      { "kind": "gap", "text": "Could you have ___ look at this draft before lunch?", "options": ["a", "an", "the", "–"], "answer": "a", "why": "'Have a look' is a fixed phrase. It is a friendly way to say 'check this'.", "level": 2 },
+      { "kind": "gap", "text": "The designer is fixing the images. In ___ meantime, I'll write the text.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "'In the meantime' means 'while we wait'. It always has 'the'.", "level": 3 },
+      { "kind": "gap", "text": "Let me keep it short. In ___ nutshell, we help clinics answer the phone.", "options": ["a", "an", "the", "–"], "answer": "a", "why": "'In a nutshell' means 'in very few words'. The article is always 'a'.", "level": 4 },
+      { "kind": "gap", "text": "I've booked us in for Tuesday. By ___ way, your new photos look fantastic.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "'By the way' is a fixed phrase. Use it to add something extra.", "level": 2 },
+      { "kind": "gap", "text": "Paid ads bring quick clicks, but in ___ long run, helpful articles cost you less.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "'In the long run' means 'over a long time'. It always has 'the'.", "level": 3 },
+      { "kind": "fix", "wrong": "Please wait one second. I'm on phone with a supplier.", "right": "Please wait one second. I'm on the phone with a supplier.", "badPart": "on phone", "goodPart": "on the phone", "why": "'On the phone' means you are talking on it right now. It needs 'the'.", "level": 2 },
+      { "kind": "fix", "wrong": "We tested the form on ten phones. As the result, we found two bugs.", "right": "We tested the form on ten phones. As a result, we found two bugs.", "badPart": "As the", "goodPart": "As a", "why": "The phrase is always 'as a result', never 'as the result'.", "level": 3 },
+      { "kind": "fix", "wrong": "Please give me call when the files are ready.", "right": "Please give me a call when the files are ready.", "badPart": "me call", "goodPart": "me a call", "why": "'Give someone a call' is a fixed phrase. It means 'phone someone'.", "level": 3 },
+      { "kind": "order", "sentence": "Can I ask you a quick question?", "why": "'Ask a question' always has the article. Quick goes between 'a' and question.", "level": 1 },
+      { "kind": "order", "sentence": "It worked well in the end.", "why": "'In the end' is a fixed phrase, and it often comes last.", "level": 2 }
+    ]
+  },
+  {
+    "id": "g-articles-client-email-check",
+    "group": "articles",
+    "title": "The client-email check: mixed review",
+    "level": 3,
+    "rule": "Before you press send, stop at every noun. We both know which one? 'The'. One thing, and it's new? 'A' or 'an'. Plural in general, or a noun you can't count? No article.",
+    "hindiSpeakers": "In a quick email you may think in Hindi and type in English, so the small words disappear: 'Please find invoice attached'. One slow read, looking only at the nouns, catches most of them.",
+    "memoryTrick": "Known? 'The'. New and single? 'A' or 'an'. General, or can't be counted? Nothing.",
+    "right": [
+      "I've attached the invoice for the March campaign.",
+      "Could we book a short call on Thursday?",
+      "Thanks for the feedback on our first draft.",
+      "We can add an online form to the contact page.",
+      "We don't charge extra for small changes."
+    ],
+    "wrongRight": [
+      { "wrong": "Please find invoice attached.", "right": "Please find the invoice attached." },
+      { "wrong": "Can we have call tomorrow?", "right": "Can we have a call tomorrow?" },
+      { "wrong": "Thanks for a call today. It helped a lot.", "right": "Thanks for the call today. It helped a lot." },
+      { "wrong": "I will send you an information tonight.", "right": "I will send you the information tonight." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "Hi Aisha, thanks for ___ call this morning. It was great to meet you.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "You were both on that call, so you both know which one. Use 'the'.", "level": 2 },
+      { "kind": "gap", "text": "As promised, I've attached ___ quote we talked about on Monday.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "'We talked about on Monday' says exactly which quote, so use 'the'.", "level": 2 },
+      { "kind": "gap", "text": "Would you like ___ short demo next week? Any day suits me.", "options": ["a", "an", "the", "–"], "answer": "a", "why": "It is one new demo that you are offering for the first time, so use 'a'.", "level": 2 },
+      { "kind": "gap", "text": "If you have ___ questions, just reply to this email.", "options": ["a", "an", "the", "–"], "answer": "–", "why": "You mean any questions, not special ones. Plural and not known = no article.", "level": 2 },
+      { "kind": "gap", "text": "You won't need to buy anything. The system works without ___ extra equipment.", "options": ["a", "an", "the", "–"], "answer": "–", "why": "You can't count equipment, and you don't mean any special equipment. No article.", "level": 4 },
+      { "kind": "gap", "text": "You may not know this yet: we're planning ___ online event for care providers.", "options": ["a", "an", "the", "–"], "answer": "an", "why": "The event is news, so it needs 'a' or 'an'. Online starts with a vowel sound, so use 'an'.", "level": 3 },
+      { "kind": "gap", "text": "Could you send us ___ photo of your team? Any recent one is fine.", "options": ["a", "an", "the", "–"], "answer": "a", "why": "'Any recent one is fine' shows you don't mean one known photo, so use 'a'.", "level": 2 },
+      { "kind": "gap", "text": "Which headline do you prefer: ___ first or the second?", "options": ["a", "an", "the", "–"], "answer": "the", "why": "First and second point to one exact headline, so both need 'the'.", "level": 2 },
+      { "kind": "gap", "text": "Support is $120 ___ month, and you can stop whenever you like.", "options": ["a", "an", "the", "–"], "answer": "a", "why": "It means $120 for each month, so use 'a'.", "level": 2 },
+      { "kind": "gap", "text": "I'm sorry for ___ delay. You'll find your logo files below.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "Your client has been waiting, so you both know which delay. Say 'sorry for the delay'.", "level": 3 },
+      { "kind": "fix", "wrong": "Hi Tom, I've attached report you asked for.", "right": "Hi Tom, I've attached the report you asked for.", "badPart": "report", "goodPart": "the report", "why": "'You asked for' says exactly which report, so use 'the'.", "level": 2 },
+      { "kind": "fix", "wrong": "Can we have quick chat on Wednesday about your ads?", "right": "Can we have a quick chat on Wednesday about your ads?", "badPart": "quick", "goodPart": "a quick", "why": "It is one new chat that you are asking for, so use 'a'.", "level": 2 },
+      { "kind": "fix", "wrong": "Sorry I missed your call. I was in meeting.", "right": "Sorry I missed your call. I was in a meeting.", "badPart": "in meeting", "goodPart": "in a meeting", "why": "Your client doesn't know which meeting, so use 'a'. Don't mix it up with 'in business' or 'in person'.", "level": 3 },
+      { "kind": "fix", "wrong": "The form is live, and we already have a three new bookings.", "right": "The form is live, and we already have three new bookings.", "badPart": "a three", "goodPart": "three", "why": "'A' means one, so it can't go with three bookings.", "level": 3 },
+      { "kind": "order", "sentence": "Thank you for the quick reply.", "why": "You both know which reply: the one that just arrived. Use 'the'.", "level": 1 },
+      { "kind": "order", "sentence": "I have an update on the project.", "why": "The update is new, so it takes 'an'. You both know the project, so it takes 'the'.", "level": 2 }
+    ]
+  }
+]

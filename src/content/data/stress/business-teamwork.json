@@ -1,0 +1,19 @@
+[
+  { "id": "st-agenda", "word": "agenda", "syllables": ["a", "gen", "da"], "stress": 1, "sentence": "There are three items on the agenda today.", "level": 2 },
+  { "id": "st-administration", "word": "administration", "syllables": ["ad", "min", "is", "tra", "tion"], "stress": 3, "sentence": "Our tool cuts the time you spend on administration.", "level": 3 },
+  { "id": "st-calendar", "word": "calendar", "syllables": ["cal", "en", "dar"], "stress": 0, "sentence": "I'll send you a calendar invite now.", "note": "Not ca-LEN-dar. Say KAL-un-duh.", "level": 1 },
+  { "id": "st-committee", "word": "committee", "syllables": ["com", "mit", "tee"], "stress": 1, "sentence": "The school committee meets once a month.", "note": "Not COM-mit-tee. The beat is on \"mit\".", "level": 3 },
+  { "id": "st-compliance", "word": "compliance", "syllables": ["com", "pli", "ance"], "stress": 1, "sentence": "The dashboard keeps all your compliance records in one place.", "level": 4 },
+  { "id": "st-confidential", "word": "confidential", "syllables": ["con", "fi", "den", "tial"], "stress": 2, "sentence": "Your customer list stays confidential.", "level": 3 },
+  { "id": "st-consultant", "word": "consultant", "syllables": ["con", "sul", "tant"], "stress": 1, "sentence": "They hired a consultant to review the rosters.", "level": 2 },
+  { "id": "st-control", "word": "control", "syllables": ["con", "trol"], "stress": 1, "sentence": "You control who sees each file.", "note": "Not CON-trol. The first beat is a quiet \"kun\".", "level": 1 },
+  { "id": "st-detail", "word": "detail", "syllables": ["de", "tail"], "stress": 0, "sentence": "Could you explain that part in more detail?", "note": "Australians say DEE-tail. Many Americans say de-TAIL.", "level": 1 },
+  { "id": "st-determine", "word": "determine", "syllables": ["de", "ter", "mine"], "stress": 1, "sentence": "The first call helps us determine the right plan.", "note": "The end is weak: duh-TUR-mun. It doesn't rhyme with \"mine\".", "level": 3 },
+  { "id": "st-employee", "word": "employer", "syllables": ["em", "ploy", "er"], "stress": 1, "sentence": "The employer pays super on top of the wage.", "note": "An employee works for an employer. Both em-PLOY-ee and em-ploy-EE are fine, but it is always em-PLOY-er.", "level": 2 },
+  { "id": "st-event", "word": "event", "syllables": ["e", "vent"], "stress": 1, "sentence": "The event sold out in two days.", "note": "Not EE-vent. The first beat is quick and light.", "level": 1 },
+  { "id": "st-executive", "word": "executive", "syllables": ["ex", "ec", "u", "tive"], "stress": 1, "sentence": "The executive team wants a one-page summary.", "note": "Not ex-e-CU-tive. Say eg-ZEK-yuh-tiv.", "level": 3 },
+  { "id": "st-hotel", "word": "hotel", "syllables": ["ho", "tel"], "stress": 1, "sentence": "The hotel gets most of its bookings by phone.", "note": "Not HO-tel. The beat is on the end.", "level": 1 },
+  { "id": "st-immediately", "word": "immediately", "syllables": ["im", "me", "di", "ate", "ly"], "stress": 1, "sentence": "The bot replies immediately, even at midnight.", "level": 2 },
+  { "id": "st-industry", "word": "industry", "syllables": ["in", "dus", "try"], "stress": 0, "sentence": "Which industry do most of your clients work in?", "note": "Not in-DUS-try. The beat is right at the start.", "level": 2 },
+  { "id": "st-initiative", "word": "initiative", "syllables": ["i", "ni", "tia", "tive"], "stress": 1, "sentence": "The recycling initiative came from the warehouse staff.", "note": "Say i-NISH-uh-tiv. The \"tia\" sounds like \"sha\".", "level": 4 }
+]

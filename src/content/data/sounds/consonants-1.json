@@ -1,0 +1,254 @@
+[
+  {
+    "id": "a-v-and-w",
+    "title": "v and w: two sounds, not one",
+    "group": "consonant",
+    "symbol": "/v/ and /w/",
+    "level": 2,
+    "why": "Hindi uses one letter, व, for both sounds, so \"vest\" and \"west\" can come out the same. Australians hear two different words, and a client may miss \"invoice\" or \"we've\".",
+    "mouth": [
+      "v: top teeth rest lightly on your bottom lip. w: no teeth, just a small, tight circle of the lips.",
+      "For v, turn your voice on and let the air buzz. Your lip should tickle a little.",
+      "For w, open the circle quickly into the next vowel: w-est."
+    ],
+    "words": ["video", "value", "vendor", "invoice", "service", "review", "website", "workflow", "weekly", "quote", "wait", "always"],
+    "sentences": [
+      "We value every review on your website.",
+      "The invoice went out on Wednesday.",
+      "We've worked with seven vendors this year.",
+      "Would you like a quick video of the workflow?",
+      "The service works well on weekends.",
+      "Wendy wants to view the weekly overview."
+    ],
+    "pairs": [
+      { "a": "vest", "b": "west" },
+      { "a": "vine", "b": "wine" },
+      { "a": "vet", "b": "wet" },
+      { "a": "veil", "b": "whale" },
+      { "a": "vent", "b": "went" },
+      { "a": "viper", "b": "wiper" },
+      { "a": "verse", "b": "worse" },
+      { "a": "vary", "b": "wary" },
+      { "a": "vow", "b": "wow" },
+      { "a": "vile", "b": "while" }
+    ]
+  },
+  {
+    "id": "a-th-in-think",
+    "title": "The quiet th: think, three, month",
+    "group": "consonant",
+    "symbol": "/θ/",
+    "level": 3,
+    "why": "Many Hindi speakers use थ here, so \"think\" sounds close to \"tink\" and \"three\" close to \"tree\". You say \"thanks\" and \"month\" to clients every day, so this sound is worth the work.",
+    "mouth": [
+      "Put the tip of your tongue just between your teeth.",
+      "Blow air over it softly and keep it going: thhhh. The air must not stop.",
+      "Keep your voice off. Put a hand on your throat: you should feel no buzz.",
+      "Check in a mirror. You should see a little bit of tongue."
+    ],
+    "aussieNote": "Some Australians say \"fink\" for \"think\" in casual talk. You will hear it, but don't copy it with clients.",
+    "words": ["think", "thanks", "three", "thousand", "Thursday", "month", "growth", "both", "health", "method", "worth", "anything"],
+    "sentences": [
+      "Thanks for thinking it through.",
+      "Growth was three per cent last month.",
+      "I think both options are worth a look.",
+      "The health clinic opens on Thursday.",
+      "We saved about three thousand dollars this month.",
+      "Is there anything you'd like me to go through again?",
+      "Ruth thinks the monthly plan is worth it."
+    ],
+    "pairs": [
+      { "a": "thank", "b": "tank" },
+      { "a": "three", "b": "tree" },
+      { "a": "thin", "b": "tin" },
+      { "a": "thick", "b": "tick" },
+      { "a": "theme", "b": "team" },
+      { "a": "thought", "b": "taught" },
+      { "a": "through", "b": "true" },
+      { "a": "thread", "b": "tread" },
+      { "a": "both", "b": "boat" },
+      { "a": "faith", "b": "fate" },
+      { "a": "tenth", "b": "tent" },
+      { "a": "fourth", "b": "fort" }
+    ]
+  },
+  {
+    "id": "a-th-in-this",
+    "title": "The buzzing th: this, they, other",
+    "group": "consonant",
+    "symbol": "/ð/",
+    "level": 3,
+    "why": "Hindi द stops the air, so \"they\" can sound like \"day\". Small words like the, this, that and they come up in nearly every sentence, so this one sound helps you all day long.",
+    "mouth": [
+      "Put your tongue tip lightly between your teeth, the same place as in \"think\".",
+      "This time turn your voice on. Feel the buzz on your tongue.",
+      "Don't stop the air. Stretch it: thhhhis.",
+      "In fast speech, just brush the teeth gently and move on."
+    ],
+    "words": ["this", "that", "these", "there", "they", "then", "other", "another", "together", "rather", "whether", "smooth"],
+    "sentences": [
+      "This is the one that they liked.",
+      "Let's go through the other features together.",
+      "Would you rather meet there or online?",
+      "Tell me whether this sounds clear.",
+      "These reports are shorter than the other ones.",
+      "They asked about the weather, then the price."
+    ],
+    "pairs": [
+      { "a": "they", "b": "day" },
+      { "a": "then", "b": "den" },
+      { "a": "there", "b": "dare" },
+      { "a": "those", "b": "doze" },
+      { "a": "though", "b": "dough" },
+      { "a": "other", "b": "udder" },
+      { "a": "worthy", "b": "wordy" },
+      { "a": "breathe", "b": "breed" },
+      { "a": "loathe", "b": "load" },
+      { "a": "soothe", "b": "sued" }
+    ]
+  },
+  {
+    "id": "a-t-and-d-forward",
+    "title": "t and d: keep the tongue forward",
+    "group": "consonant",
+    "symbol": "/t/ and /d/",
+    "level": 3,
+    "why": "For Hindi ट and ड the tongue curls back. English t and d are made further forward. This one small move makes your speech clearer, because t and d are everywhere.",
+    "mouth": [
+      "t and d share one spot: the bumpy ridge just behind your top teeth. t has a small puff of air, d has your voice.",
+      "Touch the ridge with the tip of your tongue. Don't curl the tongue back.",
+      "Don't touch the teeth either. That gives you Hindi त and द, which are too far forward.",
+      "At the end of a word, hold the vowel a bit longer before d: \"bet\", \"bed\"; \"seat\", \"seed\"."
+    ],
+    "words": ["tell", "team", "total", "today", "detail", "deadline", "update", "product", "budget", "trend", "draft", "download"],
+    "sentences": [
+      "Today I'll take you through the demo.",
+      "Tell me the total budget.",
+      "The deadline is Tuesday at two.",
+      "Dev needs to add a date to the draft.",
+      "Our team tested it in ten days.",
+      "Don't worry about the tech details."
+    ],
+    "pairs": [
+      { "a": "ten", "b": "den" },
+      { "a": "town", "b": "down" },
+      { "a": "tie", "b": "die" },
+      { "a": "try", "b": "dry" },
+      { "a": "train", "b": "drain" },
+      { "a": "two", "b": "do" },
+      { "a": "write", "b": "ride" },
+      { "a": "bet", "b": "bed" },
+      { "a": "seat", "b": "seed" },
+      { "a": "cart", "b": "card" },
+      { "a": "sent", "b": "send" },
+      { "a": "hurt", "b": "heard" }
+    ]
+  },
+  {
+    "id": "a-puff-of-air",
+    "title": "The puff of air: p, t and k",
+    "group": "consonant",
+    "symbol": "/p/ /t/ /k/",
+    "level": 2,
+    "why": "Hindi has pairs like क and ख: one without a puff of air, one with it. At the start of a strong beat, English p, t and k need the puff. Without it, an Australian may hear \"back\" when you say \"pack\".",
+    "mouth": [
+      "At the start of a strong beat, p, t and k let out a puff of air. b, d and g don't.",
+      "Hold a thin piece of paper in front of your lips. Say \"pay\": it should jump. Say \"bay\": it should hardly move.",
+      "For t in \"time\" and k in \"call\", hold your palm there instead and feel the warm air.",
+      "After s there is no puff: speak, stay, school."
+    ],
+    "words": ["pay", "people", "package", "policy", "power", "time", "table", "tool", "call", "cost", "keep", "customer"],
+    "sentences": [
+      "The package covers ten client calls.",
+      "Can we pick a time to talk about pricing?",
+      "People pay for peace of mind.",
+      "Keep the campaign plan to two pages.",
+      "Kate took the call at ten past two.",
+      "Our pilot took two weeks to complete."
+    ],
+    "pairs": [
+      { "a": "pack", "b": "back" },
+      { "a": "pie", "b": "buy" },
+      { "a": "pill", "b": "bill" },
+      { "a": "pest", "b": "best" },
+      { "a": "park", "b": "bark" },
+      { "a": "tip", "b": "dip" },
+      { "a": "tuck", "b": "duck" },
+      { "a": "coat", "b": "goat" },
+      { "a": "cold", "b": "gold" },
+      { "a": "card", "b": "guard" },
+      { "a": "came", "b": "game" },
+      { "a": "class", "b": "glass" }
+    ]
+  },
+  {
+    "id": "a-s-and-sh",
+    "title": "s and sh: sign or shine?",
+    "group": "consonant",
+    "symbol": "/s/ and /ʃ/",
+    "level": 2,
+    "why": "In some parts of India स and श mix, above all when one word has both sounds, like \"social\" or \"session\". For your client, \"sort\" and \"short\" are two different words.",
+    "mouth": [
+      "s: lips a little wide, tongue close behind the top teeth. sh: lips pushed forward, tongue pulled back a little.",
+      "Keep your teeth almost closed for both. sh is the sound you make to tell someone \"shhh\".",
+      "Slide from one to the other: ssss, shhhh. Feel your lips move forward."
+    ],
+    "words": ["sales", "support", "setup", "social", "session", "solution", "subscription", "share", "short", "show", "shift", "publish"],
+    "sentences": [
+      "She shared six short social posts.",
+      "Send a short message after each session.",
+      "The shift summary fits on one sheet.",
+      "Sales picked up after the trade show.",
+      "This solution saves the support staff time.",
+      "Sasha publishes the story on Sunday."
+    ],
+    "pairs": [
+      { "a": "sea", "b": "she" },
+      { "a": "sell", "b": "shell" },
+      { "a": "sign", "b": "shine" },
+      { "a": "sort", "b": "short" },
+      { "a": "self", "b": "shelf" },
+      { "a": "sip", "b": "ship" },
+      { "a": "save", "b": "shave" },
+      { "a": "seat", "b": "sheet" },
+      { "a": "sock", "b": "shock" },
+      { "a": "sew", "b": "show" },
+      { "a": "lease", "b": "leash" },
+      { "a": "mess", "b": "mesh" }
+    ]
+  },
+  {
+    "id": "a-z-not-j",
+    "title": "z is not j: zero, easy, design",
+    "group": "consonant",
+    "symbol": "/z/ and /dʒ/",
+    "level": 2,
+    "why": "In everyday Hindi, ज and ज़ often mix, so \"zero\" can come out as \"jero\" and \"zone\" as \"jone\". A clear z matters for numbers and for plain words like \"easy\", \"busy\" and \"design\".",
+    "mouth": [
+      "z is a buzz you can hold: zzzz. For j, the tongue blocks the air first, then lets go, as in \"job\".",
+      "To find z, start with a long ssss. Keep your mouth still and turn your voice on, like a bee.",
+      "For z, the tongue comes close to the ridge behind your teeth but never blocks the air."
+    ],
+    "words": ["zero", "zone", "zoom", "size", "easy", "busy", "design", "result", "reason", "visit", "organise", "customise"],
+    "sentences": [
+      "The setup fee is zero.",
+      "It's easy to organise your busy days.",
+      "The design comes in two sizes.",
+      "Zoom in so we can see the results.",
+      "Please open the zip file, not the image.",
+      "Jason's job is to organise the visits."
+    ],
+    "pairs": [
+      { "a": "zest", "b": "jest" },
+      { "a": "zealous", "b": "jealous" },
+      { "a": "buzz", "b": "budge" },
+      { "a": "fuzz", "b": "fudge" },
+      { "a": "raise", "b": "rage" },
+      { "a": "pays", "b": "page" },
+      { "a": "stays", "b": "stage" },
+      { "a": "weighs", "b": "wage" },
+      { "a": "bars", "b": "barge" },
+      { "a": "sees", "b": "siege" }
+    ]
+  }
+]

@@ -1,0 +1,328 @@
+[
+  {
+    "id": "b-explain-three-sentences",
+    "title": "Your project in three sentences",
+    "stage": "explain",
+    "channel": "call",
+    "domain": "general",
+    "level": 2,
+    "seconds": 30,
+    "goal": "Explain the whole project with one sentence each for people, thing and difference.",
+    "when": "When someone new joins the call and asks, 'What is this project about?'",
+    "steps": [
+      { "label": "Count for them", "purpose": "Say 'three sentences', so they relax and listen.", "starter": "Here's the whole project in three sentences." },
+      { "label": "First, the people", "purpose": "Say who it is for and what is hard for them.", "starter": "First, the people: we made it for {audience}, because …" },
+      { "label": "Second, the thing", "purpose": "Say what you built and what it does.", "starter": "Second, the thing: we built {project}, and it …" },
+      { "label": "Third, the difference", "purpose": "Say what changed, with a number.", "starter": "Third, the difference: for one client, …" }
+    ],
+    "script": "{client}, here's the whole project in three sentences. First, the people: we made it for {audience}, because many of them struggle with {problem}. Second, the thing: we built {project}, and it {solution}. Third, the difference: for one client, the result was {result}. That's it. Which part would you like to hear more about?",
+    "powerWords": ["the whole project in three sentences", "First, the people", "Second, the thing", "Third, the difference", "for one client"],
+    "swaps": [
+      { "weak": "It's a little bit complicated to explain on a call like this.", "strong": "Here's the whole project in three sentences.", "why": "If you say it's complicated, they stop listening. A number gives them hope." },
+      { "weak": "It is having many features, like this, like that.", "strong": "Second, the thing: we built {project}, and it {solution}.", "why": "Choose the one thing it does best. Also say 'has', not 'is having'." },
+      { "weak": "And so on and so forth, etcetera.", "strong": "That's it. Which part would you like to hear more about?", "why": "Stop on purpose. A clear end sounds confident." }
+    ],
+    "keyPoints": [
+      { "label": "Say how short it will be", "cues": ["three sentences", "in short", "quick version", "short version", "the whole project"] },
+      { "label": "Say who it is for", "cues": ["it's for", "it is for", "the people", "we made it for", "it helps", "we help"] },
+      { "label": "Say what you built", "cues": ["we built", "we made", "we created", "the thing", "i built"] },
+      { "label": "Say what changed", "cues": ["the difference", "the result", "now they", "as a result", "since then"] }
+    ],
+    "mistakes": [
+      "Making one of the three sentences forty words long. If you run out of air, cut it.",
+      "Starting with the technology. People first, then the thing, then the difference."
+    ],
+    "prompt": "{client} has just joined the call and asks, 'So what's this project about?' Answer in exactly three sentences, then ask which part they want."
+  },
+  {
+    "id": "b-explain-before-after-bridge",
+    "title": "Before, after, bridge",
+    "stage": "explain",
+    "channel": "video",
+    "domain": "web",
+    "level": 3,
+    "seconds": 40,
+    "goal": "Let people see the old day and the new day, then show what joined them.",
+    "when": "In a short video or a presentation, when you want people to feel the change.",
+    "steps": [
+      { "label": "Before", "purpose": "Paint one messy moment with a person, a place and a time.", "starter": "Picture a bakery on a Friday afternoon." },
+      { "label": "After", "purpose": "Show the same moment today. Keep the day the same.", "starter": "Now picture the same Friday today." },
+      { "label": "Bridge", "purpose": "Only now, say what you built.", "starter": "The bridge between those two Fridays was …" }
+    ],
+    "script": "Picture a bakery on a Friday afternoon. Mei has flour on her hands and eleven cake orders in her Instagram messages. Two of them have no pick-up date, and she's just found one she never answered. That was last year. Now picture the same Friday today. Every order sits in one list, with a name, a date and a deposit. Mei checks it at four and goes home at five. The bridge between those two Fridays was one simple order form, linked to her calendar. It took us nine days to build.",
+    "powerWords": ["Picture a bakery", "flour on her hands", "Now picture the same Friday", "sits in one list", "The bridge between", "linked to her calendar"],
+    "swaps": [
+      { "weak": "Earlier, the order process was not good.", "strong": "Mei has flour on her hands and eleven cake orders in her Instagram messages.", "why": "'Not good' is invisible. Details make a picture." },
+      { "weak": "Now everything is smooth and perfect, with no problems at all.", "strong": "Mei checks it at four and goes home at five.", "why": "'Smooth' is an opinion. Going home at five is a fact people can feel." },
+      { "weak": "We developed a customised order management solution as per the client's requirements.", "strong": "The bridge was one simple order form, linked to her calendar.", "why": "Say what it is in words a baker would use." }
+    ],
+    "keyPoints": [
+      { "label": "Paint the old day", "cues": ["picture", "imagine", "friday", "last year", "used to", "back then"] },
+      { "label": "Give a small detail", "cues": ["flour", "eleven", "messages", "on her hands", "in her inbox", "no pick-up date"] },
+      { "label": "Paint the new day", "cues": ["now picture", "same friday", "today", "these days", "goes home"] },
+      { "label": "Say what made the change", "cues": ["the bridge", "what changed was", "we built", "order form", "linked to", "it took us"] }
+    ],
+    "mistakes": [
+      "Putting your product in the first sentence. Keep it for the bridge.",
+      "Changing two things at once. Use the same person and the same time in both pictures.",
+      "Mixing up 'used to' and 'is used to'. 'She used to miss orders' is in the past. 'She is used to it' means it's normal for her."
+    ],
+    "prompt": "Describe one client's messy day before your project and the same day after it. Then say, in one line, what you built between them."
+  },
+  {
+    "id": "b-explain-problem-solution-result",
+    "title": "Problem, cause, solution, result",
+    "stage": "explain",
+    "channel": "pitch",
+    "domain": "general",
+    "level": 3,
+    "seconds": 45,
+    "goal": "Explain why the problem happens before you show the solution.",
+    "when": "In a pitch or a proposal meeting, when people ask, 'Why did you build it like this?'",
+    "steps": [
+      { "label": "Problem", "purpose": "Name it in one line, without drama.", "starter": "Let me start with the problem, because …" },
+      { "label": "Cause", "purpose": "Explain why good people still have this problem.", "starter": "It isn't because they don't care. It's because …" },
+      { "label": "Solution", "purpose": "Show the smallest thing that fixes the cause.", "starter": "We looked for the smallest thing that …" },
+      { "label": "Result", "purpose": "Give the number and say where it comes from.", "starter": "In that project, the result was {result}." },
+      { "label": "Lesson", "purpose": "Leave them with one idea they can use.", "starter": "The number won't be the same for everyone, but …" }
+    ],
+    "script": "Let me start with the problem, because everything else depends on it. {audience} often struggle with {problem}. It isn't because they don't care. It's because everyone is busy with today's work, so nobody has time to fix the cause. We looked for the smallest thing that would really help, and we built {project}. It {solution}. The team didn't have to change their whole day. In that project, the result was {result}. The number won't be the same for everyone, but the lesson is. Fix the first step, and the rest gets easier.",
+    "powerWords": ["everything else depends on it", "It isn't because", "busy with today's work", "nobody has time to fix the cause", "the smallest thing", "won't be the same for everyone", "the rest gets easier"],
+    "swaps": [
+      { "weak": "The problem is due to lack of proper management.", "strong": "It isn't because they don't care. It's because everyone is busy with today's work.", "why": "The first line blames people. The second explains the cause with kindness." },
+      { "weak": "We have given a complete 360-degree solution covering people, process and technology.", "strong": "We looked for the smallest thing that would really help.", "why": "Small and useful is easier to believe than 'complete'." },
+      { "weak": "The results were amazing.", "strong": "In that project, the result was {result}.", "why": "Let the number do the work. The listener will say 'amazing' for you." }
+    ],
+    "keyPoints": [
+      { "label": "Name the problem", "cues": ["the problem", "struggle", "find it hard", "the issue", "was losing"] },
+      { "label": "Explain the cause", "cues": ["it's because", "that's because", "the reason", "that happens when", "busy with", "no time", "the cause"] },
+      { "label": "Describe the solution", "cues": ["so we", "we built", "smallest thing", "our solution", "we made"] },
+      { "label": "Give the result", "cues": ["the result", "went up", "in that project", "it went from", "we saw"] },
+      { "label": "Be honest that results change", "cues": ["won't be the same", "not the same for everyone", "every business", "can't promise", "different for"] }
+    ],
+    "mistakes": [
+      "Jumping from the problem to the solution. Without the cause, the solution feels like luck.",
+      "Saying 'the reason is because'. Choose one: 'the reason is that …' or 'it's because …'."
+    ],
+    "prompt": "Pitch your best project in 45 seconds. Give the problem, the real cause, the solution and the result, in that order."
+  },
+  {
+    "id": "b-explain-analogy",
+    "title": "Borrow a picture from their world",
+    "stage": "explain",
+    "channel": "call",
+    "domain": "ai",
+    "level": 4,
+    "seconds": 50,
+    "goal": "Explain a new idea through something the listener does every day.",
+    "when": "When you see a confused face and more technical words won't help.",
+    "steps": [
+      { "label": "Enter their world", "purpose": "Choose a picture from the client's own job.", "starter": "You run a kitchen, so let me put it this way." },
+      { "label": "Match two parts", "purpose": "Connect the new thing and its parts to the picture.", "starter": "The AI is a new cook. Your documents are …" },
+      { "label": "Use it to explain the request", "purpose": "Show what the picture means for them this week.", "starter": "That's why I'm asking for …" },
+      { "label": "Say where it breaks", "purpose": "No picture is perfect. Saying so protects the client.", "starter": "The picture isn't perfect, though. A cook can …" }
+    ],
+    "script": "Nikos, you run a kitchen, so let me put it this way. The AI is a new cook. It's quick, and it has read a lot of cookbooks, but it has never seen your menu. The documents you give us are the recipe cards. With clear cards, it can make the dish your way. With messy cards, it guesses. That's why I'm asking for two hours of your time this week, to check the documents with me. The picture isn't perfect, though. A cook can taste the soup, but the AI can't. So one of your people still needs to check its answers before customers see them.",
+    "powerWords": ["let me put it this way", "it has never seen your menu", "the recipe cards", "That's why I'm asking for", "The picture isn't perfect"],
+    "swaps": [
+      { "weak": "The model needs context from your knowledge base.", "strong": "The documents you give us are the recipe cards.", "why": "He knows recipe cards. He doesn't know 'knowledge base'." },
+      { "weak": "Did you understood?", "strong": "Does that picture make sense, or should I try another one?", "why": "After 'did', use 'understand'. The new question also takes the pressure off the listener." },
+      { "weak": "AI is like the human brain. It thinks and learns everything on its own.", "strong": "The AI is a new cook that has never seen your menu.", "why": "The brain picture is big and not true. A new cook shows both the skill and the limit." }
+    ],
+    "keyPoints": [
+      { "label": "Start from their job", "cues": ["you run a", "let me put it this way", "think of it", "imagine", "it's like", "in your kitchen"] },
+      { "label": "Match the AI to the picture", "cues": ["new cook", "recipe", "the ai is", "is like a", "works like"] },
+      { "label": "Say what you need from them", "cues": ["asking for", "i need", "two hours", "check the documents", "that's why"] },
+      { "label": "Say where the picture stops", "cues": ["isn't perfect", "not perfect", "can't taste", "the ai can't", "the difference is", "unlike a"] }
+    ],
+    "mistakes": [
+      "Using a cricket picture for someone who has never watched cricket. Use their world, not yours.",
+      "Mixing three pictures. A cook, a car and a library in one minute is noise."
+    ],
+    "prompt": "Nikos runs a restaurant and doesn't understand why the AI needs his documents. Explain it with a picture from his kitchen."
+  },
+  {
+    "id": "b-explain-so-what",
+    "title": "Answering 'So what?'",
+    "stage": "explain",
+    "channel": "pitch",
+    "domain": "general",
+    "level": 4,
+    "seconds": 40,
+    "goal": "Turn a feature into time, money or peace of mind without getting defensive.",
+    "when": "When you describe your work and the listener says, 'Okay, but so what?'",
+    "steps": [
+      { "label": "Thank the question", "purpose": "Stay calm. It's a real question, not an attack.", "starter": "Fair question." },
+      { "label": "Admit the gap", "purpose": "Agree that a feature means nothing alone.", "starter": "On its own, that's just a feature." },
+      { "label": "First 'which means'", "purpose": "Say what stops or starts for the team.", "starter": "What it means is that your team …" },
+      { "label": "Second 'which means'", "purpose": "Go one step further, to customers or money.", "starter": "And that gives them time for …" },
+      { "label": "Return the question", "purpose": "Let the client finish the thought.", "starter": "So what would your team do with …" }
+    ],
+    "script": "Fair question. We built {project}, and it {solution}. On its own, that's just a feature. What it means is that your team stops doing the same small job again and again. And that gives them time for the people who need them most. For one client, the result was {result}. So let me ask you something. What would your team do with a few extra hours every week?",
+    "powerWords": ["Fair question", "On its own", "What it means is", "again and again", "the people who need them most", "a few extra hours"],
+    "swaps": [
+      { "weak": "No no, you are not getting my point.", "strong": "Fair question.", "why": "Two words show that you are not angry. Then you can explain." },
+      { "weak": "It is very useful for you.", "strong": "What it means is that your team stops doing the same small job again and again.", "why": "'Useful' is a claim. Show what will change on a normal day." },
+      { "weak": "Everyone is using this technology nowadays, so you should also not be left behind.", "strong": "That gives your team more time for the people who need them most.", "why": "'Everyone' is not a reason. More time for people is a real one." }
+    ],
+    "keyPoints": [
+      { "label": "Accept the question calmly", "cues": ["fair question", "good question", "that's fair", "i get that", "glad you asked"] },
+      { "label": "Say what it means for the team", "cues": ["what it means", "which means", "that means", "your team stops", "so your team"] },
+      { "label": "Go on to customers or money", "cues": ["gives them time", "more time", "ready to buy", "more sales", "more customers", "save time", "save money"] },
+      { "label": "Give a real result", "cues": ["the result was", "for one client", "last year", "in one project", "we saw"] },
+      { "label": "Ask them a question back", "cues": ["what would your team", "let me ask", "what would you do", "extra hours", "how would that"] }
+    ],
+    "mistakes": [
+      "Repeating the feature in a louder voice. Move to the meaning instead.",
+      "Using 'which means' five times. Two steps are enough to reach something they care about."
+    ],
+    "prompt": "You describe your best project. The client leans back and says, 'Okay, but so what?' Stay calm and answer in 40 seconds."
+  },
+  {
+    "id": "b-explain-delay",
+    "title": "Explain a delay before they ask",
+    "stage": "explain",
+    "channel": "call",
+    "domain": "web",
+    "level": 3,
+    "seconds": 45,
+    "goal": "Give the new date first, own the cause and protect the client's other plans.",
+    "when": "As soon as you know that a date will move, not on the day itself.",
+    "steps": [
+      { "label": "News first", "purpose": "Say that the date has changed in the first ten seconds.", "starter": "I've got some news about the launch, and I'd rather …" },
+      { "label": "The new date", "purpose": "Give one exact day, not 'a few more days'.", "starter": "We won't be ready on … The new date is …" },
+      { "label": "The honest cause", "purpose": "One reason, and your own part in it.", "starter": "The cause was on our side. I should have …" },
+      { "label": "What stays safe", "purpose": "Tell them what the delay doesn't touch.", "starter": "Your ads aren't affected, because …" },
+      { "label": "Updates and trouble", "purpose": "Promise a rhythm and ask how it hurts them.", "starter": "Does the new date cause any trouble …" }
+    ],
+    "script": "{client}, I've got some news about the launch, and I'd rather you hear it from me today. We won't be ready on Friday. The new date is Wednesday the nineteenth. The payment page failed one of our tests, and I don't want your customers to find that problem for us. The cause was on our side. I should have started that test a week earlier. Your ads aren't affected, because they don't begin until the twenty-fourth. I'll send you a short update every afternoon until we're live. Does the new date cause any trouble at your end?",
+    "powerWords": ["I'd rather you hear it from me", "The new date is", "The cause was on our side", "I should have", "aren't affected", "a short update every afternoon"],
+    "swaps": [
+      { "weak": "There is a small delay due to some technical issues.", "strong": "We won't be ready on Friday. The new date is Wednesday the nineteenth.", "why": "'Some issues' makes people imagine the worst. A new date gives them something to plan with." },
+      { "weak": "It was not my mistake, the developer didn't told me.", "strong": "The cause was on our side. I should have started that test a week earlier.", "why": "Clients don't care who in your team did it. Also, it's 'didn't tell', not 'didn't told'." },
+      { "weak": "Kindly bear with us.", "strong": "I'll send you a short update every afternoon until we're live.", "why": "Don't only ask for patience. Give them something that makes waiting easier." }
+    ],
+    "keyPoints": [
+      { "label": "Give the news early", "cues": ["some news", "hear it from me", "bad news", "need to tell you", "not going to make", "won't be ready"] },
+      { "label": "Give the new date", "cues": ["new date", "nineteenth", "instead of friday", "we'll be ready", "wednesday"] },
+      { "label": "Own the cause", "cues": ["on our side", "i should have", "our fault", "my mistake", "our mistake", "we missed"] },
+      { "label": "Say what isn't affected", "cues": ["aren't affected", "isn't affected", "stays the same", "won't change", "still on track", "your ads"] },
+      { "label": "Ask what trouble it causes", "cues": ["cause any trouble", "does that affect", "at your end", "a problem for you", "how does that"] }
+    ],
+    "mistakes": [
+      "Giving a hopeful date and moving it again. One late date is forgiven. Two are remembered.",
+      "Hiding the news at the bottom of a long email. Pick up the phone."
+    ],
+    "prompt": "The website won't be ready on Friday because one test failed. Call {client}. Give the news, the new date and the honest reason."
+  },
+  {
+    "id": "b-explain-change",
+    "title": "Explain a change so nobody panics",
+    "stage": "explain",
+    "channel": "whatsapp",
+    "domain": "marketing",
+    "level": 2,
+    "seconds": 30,
+    "goal": "Say what changes, what stays, why, and what they need to do.",
+    "when": "When you improve something the client already uses and they may worry about it.",
+    "steps": [
+      { "label": "Heads-up", "purpose": "Say in one line which thing is changing.", "starter": "Quick heads-up about a change to …" },
+      { "label": "What changes, what stays", "purpose": "The second part calms people more than the first.", "starter": "What's staying the same: your price, …" },
+      { "label": "Why", "purpose": "One reason from real use, not from your wish list.", "starter": "Why: in last month's test, …" },
+      { "label": "What they do", "purpose": "Often this is 'nothing'. Say it clearly.", "starter": "What you need to do: nothing." }
+    ],
+    "script": "Hi {client}, quick heads-up about a change to your appointment reminders.\n\nWhat's changing: from Monday, they'll go out by text instead of email.\n\nWhat's staying the same: your price, your login and the words in the message.\n\nWhy: in last month's test, twice as many people confirmed when we sent a text.\n\nWhat you need to do: nothing. If some customers prefer email, tell me by Friday and I'll leave them as they are.\n\nHappy to talk it through if that's easier.",
+    "powerWords": ["quick heads-up", "from Monday", "What's staying the same", "in last month's test", "What you need to do", "leave them as they are"],
+    "swaps": [
+      { "weak": "We are pleased to inform you that we have upgraded our system for better user experience.", "strong": "From Monday, reminders will go out by text instead of email.", "why": "'Upgraded' and 'experience' hide the news. Say exactly what will be different." },
+      { "weak": "Please note that there will be some changes.", "strong": "What's staying the same: your price, your login and the words in the message.", "why": "People worry about price first. Answer that before they ask." },
+      { "weak": "For any query, feel free to contact the undersigned.", "strong": "Happy to talk it through if that's easier.", "why": "'The undersigned' is for legal letters. On WhatsApp, talk like a person." }
+    ],
+    "keyPoints": [
+      { "label": "Say what is changing and when", "cues": ["what's changing", "from monday", "instead of", "will change", "a change to", "starting"] },
+      { "label": "Say what stays the same", "cues": ["staying the same", "stays the same", "won't change", "same price", "isn't changing", "your price"] },
+      { "label": "Give the reason", "cues": ["because", "why:", "the reason", "in last month", "twice as many", "we found"] },
+      { "label": "Say what they need to do", "cues": ["need to do", "nothing", "you don't have to", "no action", "tell me by"] }
+    ],
+    "mistakes": [
+      "Sending it on Sunday night for a Monday change. Give people a few working days.",
+      "Writing 'the informations'. 'Information' never takes an 's'."
+    ],
+    "prompt": "From Monday, {client}'s reminders will go out by text, not email. Write a WhatsApp message that keeps them calm and answers their first questions."
+  },
+  {
+    "id": "b-explain-demo-narration",
+    "title": "Talk while you click: a live demo",
+    "stage": "explain",
+    "channel": "video",
+    "domain": "web",
+    "level": 3,
+    "seconds": 60,
+    "goal": "Say what you will do, do it, then point to what matters.",
+    "when": "On a screen share, when you show a tool to someone for the first time.",
+    "steps": [
+      { "label": "Set the scene", "purpose": "Say where you are and that the data isn't real.", "starter": "I'm on the … page of a demo account, so …" },
+      { "label": "Say, then click", "purpose": "Tell them before you move the mouse, so they look at the right place.", "starter": "First, I'll open …" },
+      { "label": "Cover the wait", "purpose": "Say something small while the page loads.", "starter": "Give it a second to load." },
+      { "label": "Point to one thing", "purpose": "Use 'notice' to guide their eyes.", "starter": "Notice that it uses …" },
+      { "label": "Count and hand over", "purpose": "Say how short it was, then let them drive.", "starter": "That's the whole job in … Would you like to try?" }
+    ],
+    "script": "Can everyone see my screen? Great. I'm on the invoices page of a demo account, so none of these names are real. First, I'll open this unpaid invoice from March. It's twelve days late. Now I'm clicking 'Remind'. Give it a second to load. And there's the message. Notice that it uses the customer's first name and the exact amount. I can change any word before it goes out. I'm happy with it, so I'll press 'Send'. Now look at the left side of the screen. The invoice has moved from 'late' to 'waiting', so nobody sends the same reminder twice. That's the whole job in three clicks. Would you like to try it yourself?",
+    "powerWords": ["Can everyone see my screen", "First, I'll open", "Give it a second to load", "Notice that", "Now look at the left side", "the whole job in three clicks"],
+    "swaps": [
+      { "weak": "Here you can see there is a dashboard with many options.", "strong": "Now look at the left side of the screen.", "why": "Send their eyes to one place. 'Many options' makes people feel lost." },
+      { "weak": "Sorry, it's a bit slow today, I don't know why.", "strong": "Give it a second to load.", "why": "Three seconds of waiting is normal. A nervous apology makes it look broken." },
+      { "weak": "Then I will do like this and it will come like that.", "strong": "I'll press 'Send'. The invoice has moved from 'late' to 'waiting'.", "why": "Name the button and name what changed. 'Like this' means nothing on a recording." }
+    ],
+    "keyPoints": [
+      { "label": "Set the scene", "cues": ["see my screen", "demo account", "i'm on the", "this is the", "none of these"] },
+      { "label": "Say each action before you do it", "cues": ["first, i'll", "first i'll", "i'll open", "i'm clicking", "now i'm", "i'll press", "i'm going to"] },
+      { "label": "Point to one important detail", "cues": ["notice", "look at", "you can see", "on the left", "see how"] },
+      { "label": "Say how easy it was", "cues": ["three clicks", "the whole job", "that's all", "that's it", "that simple"] },
+      { "label": "Offer them a turn", "cues": ["try it yourself", "would you like to try", "want to have a go", "your turn", "have a try"] }
+    ],
+    "mistakes": [
+      "Showing real customer names on the screen. Always use a demo account.",
+      "Showing every menu. A demo is one job from start to finish.",
+      "Moving the mouse in circles while you talk. Stop it, point once and speak."
+    ],
+    "prompt": "Share your screen and show how to remind a customer about a late invoice. Say each step before you click, and point to one thing that matters."
+  },
+  {
+    "id": "b-explain-wont-do",
+    "title": "Tell them what it will NOT do",
+    "stage": "explain",
+    "channel": "call",
+    "domain": "general",
+    "level": 4,
+    "seconds": 45,
+    "goal": "Win trust by naming three limits before the client signs.",
+    "when": "Just before the client says yes, when it feels easier to stay quiet about the limits.",
+    "steps": [
+      { "label": "Say it's on purpose", "purpose": "Tell them you want them to know the limits now.", "starter": "Before we go further, I want to be clear about …" },
+      { "label": "Limit one: the offer", "purpose": "Say what no tool can fix.", "starter": "It won't fix a weak offer." },
+      { "label": "Limit two: their time", "purpose": "Say what you still need from their team.", "starter": "It won't run without you." },
+      { "label": "Limit three: speed", "purpose": "Say when the numbers will start to mean something.", "starter": "And it won't show much on day one." },
+      { "label": "The open door", "purpose": "Ask if they still want it, knowing all this.", "starter": "If that still sounds okay, …" }
+    ],
+    "script": "Before we go further, I want to be clear about what this won't do. We build {service}, and that work can save time and bring in enquiries. But it won't fix a weak offer. If people don't want the product, we'd only be telling them about it faster. It won't run without you. Someone on your team needs to check it for about twenty minutes a week. And it won't show much on day one. I'd wait six weeks before we judge the numbers. If all of that still sounds okay, I think we'll work well together.",
+    "powerWords": ["Before we go further", "it won't fix a weak offer", "It won't run without you", "on day one", "before we judge the numbers", "If all of that still sounds okay"],
+    "swaps": [
+      { "weak": "Results are 100% guaranteed.", "strong": "I'd wait six weeks before we judge the numbers.", "why": "Nobody can honestly guarantee results. A fair waiting time sounds professional." },
+      { "weak": "You don't have to do anything, just relax.", "strong": "Someone on your team needs to check it for about twenty minutes a week.", "why": "If you hide their part, they'll be angry in week two." },
+      { "weak": "There are some terms and conditions, but they are only a formality, so you can ignore them for now.", "strong": "I want to be clear about what this won't do.", "why": "'Terms and conditions' sounds like a trap. Plain limits sound honest." }
+    ],
+    "keyPoints": [
+      { "label": "Say you will talk about limits", "cues": ["what this won't do", "it won't", "be clear about", "the limits", "before we go further", "what it can't"] },
+      { "label": "Say what it can't fix", "cues": ["weak offer", "won't fix", "can't fix", "doesn't solve", "not magic"] },
+      { "label": "Say what you need from them", "cues": ["without you", "your team needs", "twenty minutes", "someone on your team", "need your help"] },
+      { "label": "Say how long it takes", "cues": ["six weeks", "day one", "takes time", "few weeks", "a couple of months", "be patient"] },
+      { "label": "Check they still want it", "cues": ["still sounds okay", "if that's okay", "are you still", "happy to go ahead", "work well together"] }
+    ],
+    "mistakes": [
+      "Listing ten limits in a sad voice. Three are enough, and you can smile.",
+      "Putting the limits only in the contract. Say them out loud as well."
+    ],
+    "prompt": "The client is ready to sign. Before they do, tell them three things your work will not do. Stay warm and confident."
+  }
+]

@@ -1,0 +1,141 @@
+[
+  {
+    "id": "g-connect-one-link",
+    "group": "connecting",
+    "title": "Although or but? One link is enough",
+    "level": 3,
+    "rule": "Two ideas need only one joining word. Use although or but, not both: 'Although it's small, it's fast.' Use because or so, not both: 'It was slow, so we fixed it.'",
+    "hindiSpeakers": "Hindi joins ideas in pairs: 'हालाँकि ... लेकिन', 'क्योंकि ... इसलिए'. So 'although ... but' and 'because ... so' feel balanced to you. English uses only one word of the pair.",
+    "memoryTrick": "One river needs one bridge. If you started with although or because, the bridge is already there.",
+    "right": [
+      "Although the budget was small, the campaign worked.",
+      "The budget was small, but the campaign worked.",
+      "Because the form was long, people left.",
+      "The form was long, so people left."
+    ],
+    "wrongRight": [
+      { "wrong": "Although it's cheap, but it's strong.", "right": "Although it's cheap, it's strong." },
+      { "wrong": "Because we were late, so we gave a discount.", "right": "Because we were late, we gave a discount." },
+      { "wrong": "Even though he was busy, but he replied.", "right": "Even though he was busy, he replied." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "Although the price is higher, ___ much better.", "options": ["but the support is", "the support is", "so the support is"], "answer": "the support is", "why": "Although has already joined the two ideas, so don't add but.", "level": 2 },
+      { "kind": "gap", "text": "Because the photos were late, ___ the launch by a day.", "options": ["so we moved", "but we moved", "we moved"], "answer": "we moved", "why": "Because has already joined the ideas, so don't add so.", "level": 2 },
+      { "kind": "fix", "wrong": "Despite the heavy rain, but forty people came to the open day.", "right": "Despite the heavy rain, forty people came to the open day.", "badPart": "but", "goodPart": "", "why": "Despite does the same job as but. Keep only one of them.", "level": 3 },
+      { "kind": "order", "sentence": "The train stopped, so I rang Priya.", "why": "One link is enough: so joins the reason to the result.", "level": 1 },
+      { "kind": "fix", "wrong": "Because of the public holiday, so the office is closed.", "right": "Because of the public holiday, the office is closed.", "badPart": "so", "goodPart": "", "why": "Because of already gives the reason. Take out so.", "level": 3 },
+      { "kind": "gap", "text": "The first version was basic, ___ our clients loved it.", "options": ["but", "although but", "despite"], "answer": "but", "why": "But joins two ideas that don't seem to match. Despite can't go before a full sentence.", "level": 2 },
+      { "kind": "gap", "text": "___ we had a tiny budget, the reel reached 20,000 people.", "options": ["Despite", "But", "Although"], "answer": "Although", "why": "Although goes before a full sentence (we had...). Despite goes before a thing: despite a tiny budget.", "level": 3 },
+      { "kind": "fix", "wrong": "Although the heavy traffic, the courier arrived on time.", "right": "Despite the heavy traffic, the courier arrived on time.", "badPart": "Although", "goodPart": "Despite", "why": "'The heavy traffic' is only a thing, with no verb, so use despite. Although needs a full sentence after it.", "level": 4 },
+      { "kind": "gap", "text": "We ran out of stock, ___ we turned the ads off.", "options": ["so", "despite", "because of"], "answer": "so", "why": "So shows the result: no stock, so no ads.", "level": 1 },
+      { "kind": "gap", "text": "___ far away, so we met online.", "options": ["Because the venue was", "The venue was", "Although the venue was"], "answer": "The venue was", "why": "The sentence already has so, so the first half needs no joining word.", "level": 3 },
+      { "kind": "fix", "wrong": "The café was full, because we sat outside.", "right": "The café was full, so we sat outside.", "badPart": "because", "goodPart": "so", "why": "Sitting outside is the result, not the reason. Because gives the reason, and so gives the result.", "level": 2 },
+      { "kind": "gap", "text": "Even though the client was upset, ___ calm.", "options": ["Tom stayed", "but Tom stayed", "so Tom stayed"], "answer": "Tom stayed", "why": "Even though is a strong although. It doesn't need but.", "level": 2 }
+    ]
+  },
+  {
+    "id": "g-connect-if-offers",
+    "group": "connecting",
+    "title": "If we launch in May, you will be ready",
+    "level": 3,
+    "rule": "For a real offer, use if + present, then will: 'If you sign this week, we'll start on Monday.' Don't put will after if. To imagine something, use if + past, then would: 'If I were you, I'd wait.'",
+    "hindiSpeakers": "Hindi uses the future in both halves: 'अगर आप साइन करेंगे, तो हम शुरू करेंगे'. So 'If you will sign, we will start' feels right. English keeps will for the second half only.",
+    "memoryTrick": "If and will don't share a room. The if half takes the present, and the promise half takes will.",
+    "right": [
+      "If we launch in May, you will be ready for winter.",
+      "We'll refund the deposit if you cancel before Friday.",
+      "If you don't like the draft, we'll change it.",
+      "If I were you, I'd test it on ten customers first."
+    ],
+    "wrongRight": [
+      { "wrong": "If it will rain on Saturday, we will film inside.", "right": "If it rains on Saturday, we will film inside." },
+      { "wrong": "If the page will be slow, people will leave.", "right": "If the page is slow, people will leave." },
+      { "wrong": "If I would be you, I would wait.", "right": "If I were you, I would wait." },
+      { "wrong": "Unless you don't pay the deposit, we can't start.", "right": "Unless you pay the deposit, we can't start." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "If the wind ___ by noon, we'll film the tour outside.", "options": ["will stop", "would stop", "stops"], "answer": "stops", "why": "After if, use the present, even when you talk about the future.", "level": 2 },
+      { "kind": "fix", "wrong": "If the photos will arrive today, we'll finish on Thursday.", "right": "If the photos arrive today, we'll finish on Thursday.", "badPart": "will arrive", "goodPart": "arrive", "why": "Keep will for the second half: we'll finish.", "level": 2 },
+      { "kind": "gap", "text": "If the test doesn't work, we ___ the ads and talk.", "options": ["will pause", "would paused", "will pausing"], "answer": "will pause", "why": "The promise half takes will + the plain verb.", "level": 2 },
+      { "kind": "order", "sentence": "What happens if we miss the deadline?", "why": "After if, use the present: we miss.", "level": 2 },
+      { "kind": "gap", "text": "If I ___ you, I'd start with one service, not five.", "options": ["am", "were", "will be"], "answer": "were", "why": "'If I were you' is a fixed phrase for giving advice in a friendly way.", "level": 3 },
+      { "kind": "fix", "wrong": "If we would have a bigger budget, we would hire a writer.", "right": "If we had a bigger budget, we would hire a writer.", "badPart": "would have", "goodPart": "had", "why": "When you imagine something, use the past after if. Would goes in the other half.", "level": 4 },
+      { "kind": "gap", "text": "We can't start ___ you approve the quote.", "options": ["without", "despite", "unless"], "answer": "unless", "why": "Unless means 'if not': we can't start if you don't approve it.", "level": 3 },
+      { "kind": "gap", "text": "If a customer asks for a refund, the chatbot always ___ the request to a person.", "options": ["pass", "passes", "passing"], "answer": "passes", "why": "For something that happens every time, use the present in both halves. The chatbot = it, so add -es.", "level": 2 },
+      { "kind": "fix", "wrong": "We'll send a reminder if the payment will not arrive by Friday.", "right": "We'll send a reminder if the payment does not arrive by Friday.", "badPart": "will not", "goodPart": "does not", "why": "The rule is the same when if comes in the middle: no will after it.", "level": 3 },
+      { "kind": "order", "sentence": "What would you do if you were me?", "why": "Imagining: would in one half, the past (were) after if.", "level": 3 },
+      { "kind": "gap", "text": "If sales ___ last month, we would have seen it in the report.", "options": ["had dropped", "would drop", "have dropped"], "answer": "had dropped", "why": "To imagine a different past, use if + had + verb, then would have.", "level": 5 },
+      { "kind": "fix", "wrong": "If Grace has time today, she will calls you back.", "right": "If Grace has time today, she will call you back.", "badPart": "will calls", "goodPart": "will call", "why": "The if half takes the present, with -s for Grace: has. After will, the verb stays plain: call.", "level": 2 }
+    ]
+  },
+  {
+    "id": "g-connect-comparing",
+    "group": "connecting",
+    "title": "Faster than, not more faster from",
+    "level": 2,
+    "rule": "Short words take -er: faster, cheaper. Long words take more: more useful. Never use both. Then use than: 'faster than our old site'. Good becomes better, and bad becomes worse.",
+    "hindiSpeakers": "Hindi adds 'ज़्यादा' and 'से': 'पुरानी साइट से ज़्यादा अच्छी'. A direct copy gives 'more better from the old site'. English says 'better than the old site'.",
+    "memoryTrick": "One hat is enough: -er or more. 'More better' is wearing two hats.",
+    "right": [
+      "The new page is faster than the old one.",
+      "This plan is more useful for a small team.",
+      "Email is better than SMS for long messages.",
+      "It's the cheapest option on the list.",
+      "Last month was worse than we expected."
+    ],
+    "wrongRight": [
+      { "wrong": "This version is more better.", "right": "This version is better." },
+      { "wrong": "It is more cheaper than printing.", "right": "It is cheaper than printing." },
+      { "wrong": "Our price is lower from theirs.", "right": "Our price is lower than theirs." },
+      { "wrong": "This is the most easiest way.", "right": "This is the easiest way." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "Paying by card is ___ than paying by cheque.", "options": ["more faster", "faster", "more fast"], "answer": "faster", "why": "Fast is a short word, so add -er and don't use more.", "level": 1 },
+      { "kind": "fix", "wrong": "Short videos work more better than long ones for this café.", "right": "Short videos work better than long ones for this café.", "badPart": "more", "goodPart": "", "why": "Better already means 'more good'. Take out more.", "level": 1 },
+      { "kind": "gap", "text": "This dashboard is ___ than a spreadsheet.", "options": ["usefuller", "most useful", "more useful"], "answer": "more useful", "why": "Useful is a longer word, so use more in front of it.", "level": 2 },
+      { "kind": "gap", "text": "Our second ad was cheaper ___ the first one.", "options": ["than", "from", "then"], "answer": "than", "why": "Compare with than. 'Then' is about time, and 'from' is a copy of Hindi 'से'.", "level": 1 },
+      { "kind": "fix", "wrong": "The sound here is more bad than in the first video.", "right": "The sound here is worse than in the first video.", "badPart": "more bad", "goodPart": "worse", "why": "Bad has its own special form: bad, worse, worst.", "level": 2 },
+      { "kind": "order", "sentence": "It's easier than you think.", "why": "Easy changes to easier, and than comes next.", "level": 1 },
+      { "kind": "gap", "text": "This is the ___ way to book a visit.", "options": ["easiest", "most easiest", "most easier"], "answer": "easiest", "why": "Use the + -est for number one in a group. Don't add most.", "level": 2 },
+      { "kind": "fix", "wrong": "Which of these three logos is the more popular?", "right": "Which of these three logos is the most popular?", "badPart": "more", "goodPart": "most", "why": "More compares two things. For three or more, use the most.", "level": 3 },
+      { "kind": "gap", "text": "Good phone support is ___ important as the app itself.", "options": ["more", "just as", "than"], "answer": "just as", "why": "As ... as means the two are equal. Just makes it a little stronger.", "level": 3 },
+      { "kind": "fix", "wrong": "Their quote is lower from ours by $400.", "right": "Their quote is lower than ours by $400.", "badPart": "from", "goodPart": "than", "why": "After lower, higher or better, use than.", "level": 2 },
+      { "kind": "gap", "text": "The ___ the form, the more people finish it.", "options": ["short", "shorter", "more short"], "answer": "shorter", "why": "The shorter ..., the more ... shows that two things change together.", "level": 4 },
+      { "kind": "order", "sentence": "This option costs less than the others.", "why": "Less is the opposite of more, and it also takes than.", "level": 2 }
+    ]
+  },
+  {
+    "id": "g-connect-which-means",
+    "group": "connecting",
+    "title": "Which means, so, that's why",
+    "level": 3,
+    "rule": "To join a fact to its result, use 'which means' or 'so' after a comma: 'It replies at night, which means you don't miss enquiries.' In a new sentence, use 'This means' or 'That's why'.",
+    "hindiSpeakers": "In Hindi you join ideas with 'मतलब' or 'यानी', so 'It is automatic, means you save time' comes out easily. In English, means needs which or this in front of it.",
+    "memoryTrick": "Feature + which means + benefit. 'It's automatic, which means you finish on time.' Use it every time you explain a feature.",
+    "right": [
+      "The form is shorter, which means more people finish it.",
+      "We test every link. This means you get fewer complaints.",
+      "The old system was slow. That's why we replaced it.",
+      "Bookings are online, so nobody has to wait on hold."
+    ],
+    "wrongRight": [
+      { "wrong": "It is automatic, means you save time.", "right": "It is automatic, which means you save time." },
+      { "wrong": "Our old office was too small. That's because we moved.", "right": "Our old office was too small. That's why we moved." },
+      { "wrong": "Because the update, the app is faster.", "right": "Because of the update, the app is faster." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "The form fills in the address for you, ___ people finish it faster.", "options": ["means", "which means", "what means"], "answer": "which means", "why": "Means can't join two ideas alone. Put which in front of it.", "level": 2 },
+      { "kind": "fix", "wrong": "Everything is in one app, means your staff don't need paper forms.", "right": "Everything is in one app, which means your staff don't need paper forms.", "badPart": "means", "goodPart": "which means", "why": "Which points back to the first idea: 'everything is in one app'.", "level": 2 },
+      { "kind": "gap", "text": "My train was cancelled. ___ I joined the call from my phone.", "options": ["That's because", "Because of", "That's why"], "answer": "That's why", "why": "Joining by phone was the result. That's why gives a result, and that's because gives a reason.", "level": 3 },
+      { "kind": "order", "sentence": "That's why we test every link.", "why": "That's why + a normal sentence gives the result.", "level": 2 },
+      { "kind": "gap", "text": "___ the new reminders, fewer people forget their visits.", "options": ["Because", "Because of", "So"], "answer": "Because of", "why": "Use because of before a thing. Use because before a full sentence with a verb.", "level": 3 },
+      { "kind": "fix", "wrong": "The bot sorts your emails, which mean you start the day with a clear list.", "right": "The bot sorts your emails, which means you start the day with a clear list.", "badPart": "mean", "goodPart": "means", "why": "Which stands for the whole idea, and one idea = it, so say means.", "level": 3 },
+      { "kind": "gap", "text": "We share one live calendar, ___ double bookings are rare now.", "options": ["so", "because of", "that's"], "answer": "so", "why": "So is the shortest way to give a result.", "level": 2 },
+      { "kind": "fix", "wrong": "My old laptop was too slow for video. That's because I bought a new one.", "right": "My old laptop was too slow for video. That's why I bought a new one.", "badPart": "because", "goodPart": "why", "why": "Buying a new laptop is the result, not the reason, so use that's why.", "level": 3 },
+      { "kind": "gap", "text": "The setup takes only two days. ___ you can start this week.", "options": ["Means", "This means", "Which it means"], "answer": "This means", "why": "In a new sentence, start with this means.", "level": 2 },
+      { "kind": "order", "sentence": "This means your data stays private.", "why": "This means + a normal sentence: your data stays private.", "level": 2 },
+      { "kind": "fix", "wrong": "Because of the screen is small, we use big buttons.", "right": "Because the screen is small, we use big buttons.", "badPart": "of", "goodPart": "", "why": "'The screen is small' is a full sentence with a verb, so use because alone.", "level": 3 },
+      { "kind": "gap", "text": "Reminders go out by text, which means ___ their visits.", "options": ["to forget fewer people", "forgetting less people", "fewer people forget"], "answer": "fewer people forget", "why": "After which means, use a normal sentence with a person and a verb.", "level": 3 }
+    ]
+  }
+]

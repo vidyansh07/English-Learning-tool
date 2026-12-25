@@ -1,0 +1,371 @@
+[
+  {
+    "id": "sc-scope-creep",
+    "title": "Just one tiny thing",
+    "persona": "p-sione-tupou",
+    "stage": "followup",
+    "domain": "web",
+    "level": 3,
+    "brief": "You are building a class booking page for Sione's gym for $3,200. It goes live on Friday. He is friendly and keeps adding 'one tiny thing'. An online shop would be about $1,800 and two more weeks. Bigger logo: easy. New colours: not in the quote.",
+    "goal": "Stay warm, protect the Friday date and put a price on extra work.",
+    "turns": [
+      {
+        "client": "It's looking unreal, mate! One tiny thing. Can we add a shop for the T-shirts?",
+        "options": [
+          { "text": "Love the shirts! A shop isn't in this quote, though. It's about $1,800 and two more weeks. Do you want it now, or after Friday?", "quality": 2, "why": "You share his excitement, then give the price, the time and a choice. He decides with open eyes.", "reaction": "Oh! Okay. I didn't know it was a big thing." },
+          { "text": "Hmm, it is not there in the scope. You should have told me this before, because now everything is already planned from our side.", "quality": 1, "why": "He hears a telling-off. You can say 'that's outside the quote' and still sound happy about his idea.", "reaction": "Ah, sorry, mate. I only thought of it last night." },
+          { "text": "Yeah, no worries, we'll squeeze it in. It's only a few T-shirts, so we won't even charge you for it. And Friday is still fine, of course.", "quality": 0, "why": "You've just promised two weeks of free work, and Friday isn't possible anymore. Next week, there'll be another tiny thing.", "reaction": "Legend! And maybe some caps, too." }
+        ],
+        "keyPoints": [
+          { "label": "Say it's outside the quote", "cues": ["isn't in this quote", "not in the quote", "isn't in the quote", "outside", "extra", "not included", "a separate"] },
+          { "label": "Give the price or the time", "cues": ["$1,800", "1,800", "eighteen hundred", "two more weeks", "two weeks", "after friday", "weeks", "cost"] }
+        ]
+      },
+      {
+        "client": "I thought a shop would be, like, one more button.",
+        "options": [
+          { "text": "That's what every client thinks.", "quality": 0, "why": "It's a small joke that makes him feel stupid. He asked an honest question, so give him a real answer.", "reaction": "Oh. Right. Sorry for being every client." },
+          { "text": "No, there is lot of backend work in that, which you can't see from the front side, so it always takes much more time than people think.", "quality": 1, "why": "It's true, but 'backend' explains nothing. Name what's behind the button. Also: 'a lot of work'.", "reaction": "Fair enough. I'll take your word for it." },
+          { "text": "It looks like one button. Behind it, there's payment, sizes, stock and postage, and each one has to work every time.", "quality": 2, "why": "You agree with what he sees, then open the door behind it. Four plain words do the job.", "reaction": "Oh yeah. If someone orders an XL and gets a small, I'm in trouble." }
+        ],
+        "keyPoints": [
+          { "label": "Explain the hidden work", "cues": ["behind it", "payment", "payments", "sizes", "stock", "postage", "delivery", "behind the button"] }
+        ]
+      },
+      {
+        "client": "Oh, and my cousin reckons the logo should be bigger. And maybe blue. And can it move?",
+        "options": [
+          { "text": "Everybody has a different opinion. We can't do changes for each and every person's feedback, otherwise the project will never finish.", "quality": 1, "why": "You're right, but it sounds annoyed. Say yes to the easy part and park the rest. Also: 'make changes'.", "reaction": "Ha, yeah, he does have a lot of opinions." },
+          { "text": "Bigger is easy. I'll do that today. Blue and moving would change the design you approved, so let's put those on a list for later.", "quality": 2, "why": "One quick yes, one kind 'not now'. The list shows his ideas aren't lost.", "reaction": "Sweet. The list. I like the list." },
+          { "text": "Your cousin isn't a designer, is he?", "quality": 0, "why": "Laughing at his family won't protect your time. It just makes the room colder.", "reaction": "No. He's my cousin, though." }
+        ],
+        "keyPoints": [
+          { "label": "Say yes to the easy part", "cues": ["bigger is easy", "that's easy", "i'll do that", "the size", "bigger", "today"] },
+          { "label": "Park the rest", "cues": ["on a list", "a list", "for later", "round two", "phase two", "after friday", "you approved", "later"] }
+        ]
+      },
+      {
+        "client": "You're not annoyed, are you? I just get excited.",
+        "options": [
+          { "text": "Not at all. I love that you care. I just want to finish what we promised first.", "quality": 2, "why": "Warm and firm in three short lines. He keeps his energy, and you keep your Friday.", "reaction": "Good man. Yeah, let's finish it first." },
+          { "text": "A little bit, to be honest. This project has become hard work for everyone on my team.", "quality": 0, "why": "Now your happiest client feels like a problem. If something must change, ask for that one thing instead.", "reaction": "Oh, man. I didn't mean to be a pain." },
+          { "text": "No, no, it's okay. But next time, please try to give all the points in one go, because it is creating confusion for my team.", "quality": 1, "why": "One list of ideas is a good system, but here it sounds like a school rule. Offer to keep the list for him.", "reaction": "Okay, boss. One go. Got it." }
+        ],
+        "keyPoints": [
+          { "label": "Be warm", "cues": ["not at all", "i love", "of course not", "no way", "your energy", "that you care", "great ideas", "happy", "love"] },
+          { "label": "Bring it back to the plan", "cues": ["finish", "first", "what we promised", "friday", "the booking page", "one thing at a time"] }
+        ]
+      },
+      {
+        "client": "So what's the plan from here?",
+        "options": [
+          { "text": "We'll do all of it, the shop and everything, by Friday.", "quality": 0, "why": "You know it can't be done. On Friday, he'll be let down, and it'll be your fault, not his.", "reaction": "All of it? By Friday? You're a machine!" },
+          { "text": "We will complete the pending things, and we'll keep you updated about the progress. After that, we can think about the new points which you have shared.", "quality": 1, "why": "Which things? By when? A plan needs a day in it, especially with someone who has new ideas every hour.", "reaction": "Cool, cool. So when's it live?" },
+          { "text": "The booking page goes live on Friday, with the bigger logo. On Monday, I'll send you a proper quote for the shop, and you can decide then.", "quality": 2, "why": "Two days, two jobs. The promise is safe, and the new work has its own place.", "reaction": "Friday. I'm telling everyone at the six a.m. class!" }
+        ],
+        "keyPoints": [
+          { "label": "Say what happens on Friday", "cues": ["friday", "goes live", "go live", "booking page", "live on", "ready on", "launch"] },
+          { "label": "Say when you'll talk about extras", "cues": ["monday", "next week", "quote for the shop", "you can decide", "after that", "then we"] }
+        ]
+      }
+    ],
+    "win": "The booking page goes live on Friday, and Sione pays for the shop later. You said yes to him and no to free work.",
+    "lose": "Friday slips, and the list of tiny things keeps growing. Next time, answer each new idea with a price, a date or a list."
+  },
+  {
+    "id": "sc-bad-news-delay",
+    "title": "It won't be ready on Monday",
+    "persona": "p-dev-malhotra",
+    "stage": "followup",
+    "domain": "web",
+    "level": 4,
+    "brief": "It is Thursday. You promised Dev's team a new billing page for Monday. This morning, a payment test failed: when a card is declined, the customer still sees 'payment successful'. You need until next Thursday. Dev has already told his customers.",
+    "goal": "Give the bad news early, own it and bring a plan he can trust.",
+    "turns": [
+      {
+        "client": "Hey. Your message said it was urgent. What's up?",
+        "options": [
+          { "text": "So, there are some small issues which we are facing in the project. The team is working very hard on it, but it may get a little bit delayed.", "quality": 1, "why": "'Some', 'small', 'a little bit': three soft words, one hidden problem. Say what's late and the new date.", "reaction": "Delayed. Until when?" },
+          { "text": "The billing page won't be ready on Monday. A payment test failed this morning. The new date is next Thursday, and I've got a plan to show you.", "quality": 2, "why": "The bad news is in the first sentence. Then the cause, the new date and a plan. No detective work for him.", "reaction": "Ugh. Okay. Thanks for not hiding it." },
+          { "text": "Everything's going well! The team is doing a great job, and we're nearly there. I just wanted to check in, say hi and see how your week is going.", "quality": 0, "why": "You lost your nerve. He'll find out on Monday, and then he'll remember this call.", "reaction": "You marked it urgent to say hi?" }
+        ],
+        "keyPoints": [
+          { "label": "Say it will be late", "cues": ["won't be ready", "not be ready", "will be late", "delay", "won't make monday", "can't deliver"] },
+          { "label": "Give the new date", "cues": ["thursday", "next thursday", "the new date", "next week", "three days"] }
+        ]
+      },
+      {
+        "client": "I can see a failed payment test in the log. I've told four hundred customers to expect this on Monday. How long have you known?",
+        "options": [
+          { "text": "Since nine this morning. I took two hours to find the cause, so I could bring you a date and not a guess. I'm sorry. I know you made a promise, too.", "quality": 2, "why": "An exact time, an honest reason for the gap, and a sorry that names his problem, not yours.", "reaction": "Two hours is fair. I'd have done the same." },
+          { "text": "You shouldn't have told them before it was finished. That's a basic rule in software.", "quality": 0, "why": "He trusted the date you gave him. Blaming him for that makes one problem into two.", "reaction": "I told them because you told me Monday." },
+          { "text": "Today only. I was just going to tell you about it, but then you saw it before I could call you.", "quality": 1, "why": "It sounds like an excuse. Say 'only this morning', give the time and say sorry for his side of it.", "reaction": "Right. You were 'just going to'." }
+        ],
+        "keyPoints": [
+          { "label": "Say when you found out", "cues": ["this morning", "since nine", "at nine", "today", "two hours", "a few hours ago"] },
+          { "label": "Say sorry for his problem", "cues": ["i'm sorry", "sorry", "you made a promise", "your customers", "i know you told", "puts you in"] }
+        ]
+      },
+      {
+        "client": "What exactly is broken?",
+        "options": [
+          { "text": "There is an issue in the payment gateway integration in some of the edge cases, which our developers and the testing team are currently looking into on high priority.", "quality": 1, "why": "Dev knows these words, so he also knows they say nothing. Tell him what a customer sees.", "reaction": "Which edge cases? Give me one." },
+          { "text": "It's quite minor, really. We could go live on Monday and fix it later.", "quality": 0, "why": "People would think they've paid when they haven't. It's his money, so that isn't minor, and he needs to know.", "reaction": "I've just read the log. That is not minor." },
+          { "text": "When a card is declined, the customer still sees 'payment successful'. The rest works. But if we put that live, you'd be the one chasing the money.", "quality": 2, "why": "One clear sentence about the fault, then what it would cost him. Now the delay makes sense.", "reaction": "Yeah, no. We can't ship that." }
+        ],
+        "keyPoints": [
+          { "label": "Describe the fault simply", "cues": ["card is declined", "declined", "payment successful", "still see", "says it's paid", "say it's paid", "wrong message"] },
+          { "label": "Say why it matters", "cues": ["chasing the money", "not get paid", "lose money", "won't put", "can't put that live", "your customers would", "unpaid"] }
+        ]
+      },
+      {
+        "client": "Your project board now says next Thursday. Why should I believe that, when Monday didn't happen?",
+        "options": [
+          { "text": "Fair. Friday and Monday to fix it, Tuesday to test it with your team, Wednesday spare. You'll get an update at four every day, good or bad.", "quality": 2, "why": "He can count the days, and one of them is spare. The daily update means he never has to wonder again.", "reaction": "A spare day. That's the bit I was going to ask for." },
+          { "text": "Because now we have understood everything properly, so Thursday is a hundred per cent confirmed from our side.", "quality": 1, "why": "Strong words, no evidence. Show him the days between now and Thursday.", "reaction": "You were a hundred per cent on Monday, too." },
+          { "text": "Software is always late. You know how it is.", "quality": 0, "why": "He does know, and he expects you to be better than that. A joke here says you don't care.", "reaction": "I do know. That's why I'm asking." }
+        ],
+        "keyPoints": [
+          { "label": "Show the plan day by day", "cues": ["friday", "tuesday", "wednesday", "to fix it", "to test", "spare", "each day"] },
+          { "label": "Promise regular updates", "cues": ["an update", "every day", "daily", "at four", "good or bad", "i'll message you", "keep you posted"] }
+        ]
+      },
+      {
+        "client": "Okay. So what do I tell my customers?",
+        "options": [
+          { "text": "You can say that there is some technical issue from the vendor side, and that the team is working on it and will resolve it as soon as possible.", "quality": 1, "why": "It's half true and it helps nobody. Customers want the new date and one clear reason.", "reaction": "They'll just ask me what 'technical issue' means." },
+          { "text": "The truth, in two lines: it moves to Thursday, because testing found a payment fault and you want it right. I'll draft it for you now.", "quality": 2, "why": "Short, true and useful. You caused the extra work, so you offer to do some of it.", "reaction": "Send me the draft. I'll post it before lunch." },
+          { "text": "That's up to you. Personally, I'd say nothing and hope that nobody notices.", "quality": 0, "why": "Four hundred people are waiting for Monday. They'll notice, and he'll look worse than if he'd told them.", "reaction": "Four hundred of them? They'll notice." }
+        ],
+        "keyPoints": [
+          { "label": "Give him the words to use", "cues": ["the truth", "it moves to", "tell them", "two lines", "a payment fault", "want it right", "the new date", "truth", "apologise"] },
+          { "label": "Offer to help write it", "cues": ["i'll draft", "i'll write", "i can write", "send you a draft", "help you", "draft it", "draft"] }
+        ]
+      }
+    ],
+    "win": "Dev isn't happy, but he still trusts you. You told him early, showed him the days and took part of the load.",
+    "lose": "Dev loses three days and his trust in you. Bad news gets worse with age: say it first, with a date and a plan."
+  },
+  {
+    "id": "sc-ad-overspend",
+    "title": "Your ads spent too much",
+    "persona": "p-bec-morrison",
+    "stage": "followup",
+    "domain": "marketing",
+    "level": 4,
+    "brief": "Your team set Bec's daily ad budget to $400 instead of $40, and it ran for two days. That's $720 too much. You found it this morning and fixed it. The ads brought eleven extra enquiries. You'll pay back the $720. Tell her before she finds it.",
+    "goal": "Own the mistake in one breath and make it right.",
+    "turns": [
+      {
+        "client": "Make it quick. I'm walking into an auction. What's happened?",
+        "options": [
+          { "text": "Bec, I'm so, so sorry. I feel terrible, I've been worrying the whole morning, and I really don't know how to tell you this...", "quality": 1, "why": "You're honest about your feelings, but she still doesn't know what happened. Facts first, then one sorry.", "reaction": "You're scaring me. Just say it." },
+          { "text": "Nothing serious. There was some fluctuation in the ad spend, which is normal in this industry. I'll email you the details later.", "quality": 0, "why": "'Fluctuation' hides your mistake. When she sees the number, she'll be angry about the word, not the money.", "reaction": "Fluctuation? What does that mean in dollars?" },
+          { "text": "We made a mistake. Your ads spent $720 more than they should have. It's fixed, and we'll pay it back.", "quality": 2, "why": "Whose fault, how much, fixed, refunded. She has the whole story before she reaches the door.", "reaction": "Seven hundred and twenty. Right. Okay. Keep going." }
+        ],
+        "keyPoints": [
+          { "label": "Say it was your mistake", "cues": ["we made a mistake", "our mistake", "our fault", "my mistake", "we got it wrong", "that's on us", "mistake", "error"] },
+          { "label": "Say how much", "cues": ["$720", "720", "seven hundred and twenty", "seven twenty"] }
+        ]
+      },
+      {
+        "client": "My office manager just messaged me. $720 over, in two days. How does that even happen?",
+        "options": [
+          { "text": "The ad platform must have changed something. It happens to everyone.", "quality": 0, "why": "It isn't true. If she finds out later, you lose more than $720.", "reaction": "Funny. It never happened to me before." },
+          { "text": "Someone typed $400 a day instead of $40, and nobody checked it. From today, a second person checks every budget before it goes live.", "quality": 2, "why": "One plain cause and one new rule. You say 'nobody checked it', which is the real problem.", "reaction": "One zero. Unbelievable. But fine, I get it." },
+          { "text": "It was a human error by one of our junior. He is new in the team, and we have already given him a proper warning about it, so please don't worry.", "quality": 1, "why": "Say 'one of our juniors', or better, say 'us'. She doesn't want someone punished. She wants it not to happen again.", "reaction": "I don't care who it was. Is it going to happen again?" }
+        ],
+        "keyPoints": [
+          { "label": "Explain the cause simply", "cues": ["typed", "$400", "instead of", "an extra zero", "wrong number", "nobody checked", "four hundred"] },
+          { "label": "Say how you'll stop it next time", "cues": ["a second person", "check every", "from today", "from now on", "double-check", "before it goes live", "won't happen"] }
+        ]
+      },
+      {
+        "client": "Did we at least get anything out of it?",
+        "options": [
+          { "text": "Eleven extra enquiries. But I haven't checked how good they are, so I won't call it a win. I'll know tomorrow.", "quality": 2, "why": "You give the number and refuse to dress it up. After a mistake, careful words rebuild trust.", "reaction": "Eleven. Okay. Tell me if any of them are real." },
+          { "text": "Yes, it was actually a great result! Maybe we should think about keeping the budget at $400 a day.", "quality": 0, "why": "You're trying to turn your mistake into a sale. She'll hear it that way, too.", "reaction": "Did you just try to upsell me?" },
+          { "text": "Yes, we got very good reach and impressions from it, so from the branding point of view, it was beneficial for you.", "quality": 1, "why": "Reach doesn't sell houses. She wants to know how many people got in touch.", "reaction": "Did anyone ring us? Yes or no?" }
+        ],
+        "keyPoints": [
+          { "label": "Give the real number", "cues": ["eleven", "11", "extra enquiries", "enquiries", "people contacted"] },
+          { "label": "Say what you don't know yet", "cues": ["haven't checked", "don't know yet", "i'll know", "won't call it", "how good they are", "tomorrow", "not sure yet"] }
+        ]
+      },
+      {
+        "client": "And my money?",
+        "options": [
+          { "text": "Let's split it, since you did get some extra enquiries out of it.", "quality": 0, "why": "She didn't choose to spend it. You did, by accident. Bargaining now undoes your apology.", "reaction": "Split it? I didn't order it." },
+          { "text": "Don't worry about that. We will adjust it somehow in the coming months, once we have closed the accounts for this quarter.", "quality": 1, "why": "'Somehow' and 'coming months' are not a refund. Say the full amount and the day.", "reaction": "Somehow. Lovely. When, exactly?" },
+          { "text": "All $720 comes off this month's invoice. If you'd rather have it back in your account, it'll be there by Friday.", "quality": 2, "why": "The full amount, two ways to get it, one clear date. She doesn't have to fight for it.", "reaction": "Off the invoice is fine." }
+        ],
+        "keyPoints": [
+          { "label": "Say she gets all of it back", "cues": ["all $720", "the full", "all of it", "every dollar", "$720", "the whole amount", "seven hundred and twenty", "full"] },
+          { "label": "Say how and when", "cues": ["this month's invoice", "off the invoice", "off your invoice", "by friday", "in your account", "today", "refund"] }
+        ]
+      },
+      {
+        "client": "Fine. Anything else I should know?",
+        "options": [
+          { "text": "No, that's all from my side. All the best for the auction!", "quality": 1, "why": "Friendly, but she must be wondering about her other ads. Answer that before she has to ask.", "reaction": "Hm. I hope that's all." },
+          { "text": "Only that we'd appreciate it if you didn't mention this to Nikos.", "quality": 0, "why": "Now it sounds like you're more worried about your name than about her money.", "reaction": "Oh, now I'm definitely telling Nikos." },
+          { "text": "Yes. I checked your other campaigns, and those budgets are right. You'll have it all on one page by five. Good luck in there.", "quality": 2, "why": "You answer her next worry before she says it, promise one page and let her go.", "reaction": "One page by five. Good. Right, I've got a house to sell." }
+        ],
+        "keyPoints": [
+          { "label": "Say you checked the rest", "cues": ["checked your other", "other campaigns", "other ads", "everything else", "those budgets", "the rest is", "checked"] },
+          { "label": "Promise it in writing", "cues": ["one page", "by five", "in writing", "i'll email", "i'll send", "a summary", "this afternoon", "summary", "report"] }
+        ]
+      }
+    ],
+    "win": "Bec tells Nikos about it, and she tells him you handled it well. You were faster than the bad news.",
+    "lose": "Bec can forgive $720, but not a foggy answer. Next time: whose mistake, how much, how it's fixed. Then stop talking."
+  },
+  {
+    "id": "sc-mixed-results-review",
+    "title": "Did the ads work?",
+    "persona": "p-chloe-bennett",
+    "stage": "proof",
+    "domain": "marketing",
+    "level": 3,
+    "brief": "Chloe's first month of ads: $500 on ads plus your $300 fee. 190 people visited the page and 4 ordered, for $1,240 in total. The photo ad brought all four orders. The video ad ($200 of the $500) brought none. It never said she delivers.",
+    "goal": "Report mixed results honestly and choose one change.",
+    "turns": [
+      {
+        "client": "Okay, I'm nervous. Did it work?",
+        "options": [
+          { "text": "Partly. You got four orders, worth $1,240 in total. One ad did all of that, and the other one did nothing. Let me show you both.", "quality": 2, "why": "One honest word, then the good and the bad. She knows where she stands in ten seconds.", "reaction": "Four! Okay. And one did nothing. Ouch, but okay." },
+          { "text": "So, the click-through rate was 2.1 per cent, the reach was around twelve thousand, and the CPM was also quite good compared to the benchmark.", "quality": 1, "why": "She asked a yes-or-no question and got a report. Start with the orders. The rest can wait.", "reaction": "Is that a yes?" },
+          { "text": "It was amazing! The video got so many views, everyone loved it, and your page had its best month ever. I think we should make even more videos.", "quality": 0, "why": "The video sold nothing. If you hide that now, she'll spend more money on it next month.", "reaction": "Yay! So how many orders came from it?" }
+        ],
+        "keyPoints": [
+          { "label": "Give an honest one-word answer", "cues": ["partly", "yes and no", "sort of", "a bit", "half", "some of it", "mixed"] },
+          { "label": "Say how many orders", "cues": ["four orders", "four sales", "$1,240", "1,240", "twelve hundred"] }
+        ]
+      },
+      {
+        "client": "So did I make money or lose money?",
+        "options": [
+          { "text": "You made $1,240! That's a great profit for the first month.", "quality": 0, "why": "$1,240 is what she sold, not what she kept. Mixing up sales and profit can sink a small business.", "reaction": "Wait, but I paid for the food. And the driver." },
+          { "text": "In the first month, it's more about the learning, not about making the money. Every business has to go through this phase.", "quality": 1, "why": "There's some truth in it, but you skipped her question. Say it straight: probably a small loss.", "reaction": "So, that's a no, isn't it?" },
+          { "text": "You spent $800 and sold $1,240. After food and wages, you probably lost a little. That can happen with a first test, but I want you to know it.", "quality": 2, "why": "Cost, sales, then the honest answer. She trusts you more because you said 'lost'.", "reaction": "Okay. Thanks for just saying it." }
+        ],
+        "keyPoints": [
+          { "label": "Compare cost and sales", "cues": ["$800", "eight hundred", "you spent", "$1,240", "you sold", "sales"] },
+          { "label": "Say it honestly", "cues": ["lost a little", "a small loss", "lost some", "didn't make", "not yet", "after food", "after your costs", "loss"] }
+        ]
+      },
+      {
+        "client": "The report says my video brought no orders. What went wrong? I loved that video.",
+        "options": [
+          { "text": "It looked a bit too amateur. I did tell you that at the time.", "quality": 0, "why": "'I told you so' helps nobody, and it's her face in the video. Talk about what was missing.", "reaction": "Oh. I spent my whole Sunday on it." },
+          { "text": "I liked it, too. But it never said that you deliver to offices, so people smiled and kept scrolling. We should have caught that.", "quality": 2, "why": "You're kind about her work, clear about the one missing thing, and you share the blame.", "reaction": "Oh my gosh. We never said 'delivery'. You're right." },
+          { "text": "The video was not performing, because the hook rate and the retention was low, and the CTA was not clear enough for the audience.", "quality": 1, "why": "Say it in her words: 'It didn't tell people what to do.' Also: 'the hook rate and retention were low'.", "reaction": "I got 'not clear'. The rest went over my head." }
+        ],
+        "keyPoints": [
+          { "label": "Be kind about her video", "cues": ["i liked it", "i loved it", "it was fun", "a lovely video", "people smiled", "great energy", "good video", "loved", "funny"] },
+          { "label": "Name the one thing missing", "cues": ["never said", "didn't say", "deliver", "delivery", "to offices", "no clear", "what to do next"] }
+        ]
+      },
+      {
+        "client": "So what do we do this month?",
+        "options": [
+          { "text": "We'll optimise the campaign based on the learnings, refresh the creatives and try out some new things in the targeting.", "quality": 1, "why": "'Some new things' could mean anything. She needs one change that she can picture.", "reaction": "Cool. Which things, though?" },
+          { "text": "Stop the video. All $500 goes behind the lunch photo, with the words 'delivered to your office' on it.", "quality": 2, "why": "Stop one, back one, change one line. With only one change, you'll both know what made the difference.", "reaction": "Simple. I can take a new photo on Tuesday." },
+          { "text": "Let's triple the budget and see what happens. You have to spend money to make money, and bigger budgets always perform better.", "quality": 0, "why": "She lost money at $500. Tripling it before you fix the ad just makes a bigger loss.", "reaction": "Triple? I just told my dad it was a small test." }
+        ],
+        "keyPoints": [
+          { "label": "Say what stops and what stays", "cues": ["stop the video", "stop", "the lunch photo", "the photo", "keep the", "all $500", "put the money"] },
+          { "label": "Name the one change", "cues": ["deliver to your office", "deliver", "delivery", "the words", "one change", "write on"] }
+        ]
+      },
+      {
+        "client": "And when would you tell me to give up on ads?",
+        "options": [
+          { "text": "Never give up! Marketing always pays off in the end.", "quality": 0, "why": "It doesn't always pay off. A good adviser knows when to stop spending somebody else's money.", "reaction": "Always? My gym membership says no." },
+          { "text": "Let's not think about giving up. We have only started, and I'm sure the second month will be much better than this.", "quality": 1, "why": "You're being positive, but she asked for a clear limit. Give her a number and a month.", "reaction": "I hope so. I'd still like to know, though." },
+          { "text": "Right now, each order costs you $125 in ads. If we can't get that under $80 by month three, I'd stop.", "quality": 2, "why": "One number today, one target, one date. $500 divided by four orders is $125, so she can check it.", "reaction": "Under eighty by month three. I'm writing that on the fridge." }
+        ],
+        "keyPoints": [
+          { "label": "Give a clear target", "cues": ["$125", "$80", "under eighty", "each order costs", "cost per order", "a hundred and twenty-five", "target"] },
+          { "label": "Say when you'd stop", "cues": ["i'd stop", "month three", "three months", "by then", "stop if", "if we can't", "stop"] }
+        ]
+      }
+    ],
+    "win": "Chloe stays for month two, and she can explain the numbers herself. You told her 'partly', and she believed the rest.",
+    "lose": "Chloe feels lost in the numbers and stops the ads. In a review, start with 'yes', 'no' or 'partly', and then show why."
+  },
+  {
+    "id": "sc-late-invoice",
+    "title": "The invoice is nineteen days late",
+    "persona": "p-nikos-pappas",
+    "stage": "followup",
+    "domain": "general",
+    "level": 3,
+    "brief": "Invoice 214, for $2,880, was due nineteen days ago. Nikos hasn't answered two emails. The website is live, and support is included. You like him, and you want to keep working with him. Be friendly and clear, and leave with a date.",
+    "goal": "Ask for the money without sounding sorry or angry.",
+    "turns": [
+      {
+        "client": "Hey, long time! How are you? What can I do for you?",
+        "options": [
+          { "text": "You know exactly why I'm calling, Nikos.", "quality": 0, "why": "It starts a fight in the first line. Maybe he forgot. Give him the facts and an easy way to be polite.", "reaction": "Whoa. Good morning to you, too." },
+          { "text": "Good, thanks. I'm ringing about invoice 214. It's $2,880, and it was due nineteen days ago. Is there a problem with it?", "quality": 2, "why": "Number, amount, date, then an open question. It's friendly, and there's nothing to misunderstand.", "reaction": "Ah. That one. Yes." },
+          { "text": "I'm fine. Actually, sorry to disturb you, it's just a small thing, only if you have time, about some payment which is maybe pending from your side.", "quality": 1, "why": "You did the work, so don't say sorry for asking. Say the invoice number and the amount.", "reaction": "Payment? Which one? I pay a lot of people." }
+        ],
+        "keyPoints": [
+          { "label": "Say which invoice and how much", "cues": ["invoice 214", "invoice", "$2,880", "2,880", "two thousand eight hundred"] },
+          { "label": "Say it's late", "cues": ["nineteen days", "19 days", "was due", "overdue", "late", "past the date"] }
+        ]
+      },
+      {
+        "client": "Ah, the invoice. My accountant's been away. You know how it is.",
+        "options": [
+          { "text": "I do. Who can approve it while they're away? I can send it to that person now, so it's off your plate.", "quality": 2, "why": "You believe him and solve the problem in one step. Now the accountant can't be the reason.", "reaction": "Hm. My wife can do it, actually." },
+          { "text": "That's what people say when they don't want to pay.", "quality": 0, "why": "You're calling him a liar. Even if you're right, he now has a reason to be angry with you.", "reaction": "Excuse me? Are you calling me a liar?" },
+          { "text": "Oh, no problem at all. Then when will the accountant come back? We can wait till that time, and then we can see how to proceed.", "quality": 1, "why": "It's polite, but the money now depends on somebody's holiday. Ask who else can pay it.", "reaction": "Two weeks? Three? They're in Greece." }
+        ],
+        "keyPoints": [
+          { "label": "Stay friendly", "cues": ["i do", "i understand", "no problem", "of course", "it happens", "fair enough", "sure"] },
+          { "label": "Ask who can pay it now", "cues": ["who can", "who else", "someone else", "approve it", "while they're away", "send it to", "can you pay"] }
+        ]
+      },
+      {
+        "client": "Also, to be fair, the form on the website's been playing up.",
+        "options": [
+          { "text": "But you never told us about this issue before. Nobody has raised any ticket from your side.", "quality": 1, "why": "It may be true, but it turns the call into a court case. Offer to fix it, and then come back to the invoice.", "reaction": "A ticket? I'm telling you now." },
+          { "text": "Once you pay, we'll have a look at it.", "quality": 0, "why": "Support is already included, and a broken form costs him customers. Don't hold his business hostage.", "reaction": "So it's broken until I pay? Nice." },
+          { "text": "Thanks for telling me. I'll have someone look at it today. That's part of your support, so let's keep it separate from the invoice.", "quality": 2, "why": "You take the fault seriously, then gently untie the two topics. He can't swap one for the other.", "reaction": "Okay, okay. Separate. Fair." }
+        ],
+        "keyPoints": [
+          { "label": "Offer to fix the form", "cues": ["look at it", "fix it", "today", "someone will", "thanks for telling", "check the form", "sort it out"] },
+          { "label": "Keep the two topics apart", "cues": ["separate", "part of your support", "two things", "different from", "back to the invoice", "the invoice is"] }
+        ]
+      },
+      {
+        "client": "Look, things are a bit tight this month. Can I pay half?",
+        "options": [
+          { "text": "OK, no issues, you can pay whenever you are comfortable. We have a good relationship.", "quality": 1, "why": "You're being kind, but 'whenever' means 'never' on a busy day. Agree on two dates.", "reaction": "You're a good friend. Whenever. Beautiful." },
+          { "text": "Thanks for being straight with me. Let's do $1,440 this Friday and $1,440 on the thirtieth. I'll put both dates in an email. Does that work?", "quality": 2, "why": "You thank him for the truth, then make a plan with two amounts and two dates. Kind and firm.", "reaction": "Friday and the thirtieth. Yes. I can do that." },
+          { "text": "If I don't have all of it by five o'clock, the website goes offline.", "quality": 0, "why": "A threat may bring the money, but it ends the relationship. You also haven't checked what your contract allows.", "reaction": "You'd do that? After everything?" }
+        ],
+        "keyPoints": [
+          { "label": "Agree on two amounts", "cues": ["$1,440", "1,440", "half now", "half this", "two payments", "in two parts", "the other half", "half", "split"] },
+          { "label": "Agree on dates", "cues": ["friday", "the thirtieth", "the 30th", "end of the month", "both dates", "this week"] }
+        ]
+      },
+      {
+        "client": "All right, I'll pay half this Friday. We're still good, you and me?",
+        "options": [
+          { "text": "We're good. Thanks for sorting it out. I'll call you when the form's fixed.", "quality": 2, "why": "Short and warm. The money talk is over, so you go back to being the person who helps him.", "reaction": "Good. Come by the showroom. I'll make you a proper coffee." },
+          { "text": "Yes, yes, we are good, but please make sure that from next time you pay on time, because it creates problems for us.", "quality": 1, "why": "He has already agreed. A lecture at the end is the part he'll remember. Put the date in the email instead.", "reaction": "Yes, yes. I heard you." },
+          { "text": "We'll see on Friday.", "quality": 0, "why": "He offers you his hand, and you leave it in the air. Being firm doesn't mean being cold.", "reaction": "Hm. Okay. Like that, then." }
+        ],
+        "keyPoints": [
+          { "label": "Be warm", "cues": ["we're good", "of course", "always", "no hard feelings", "all good", "thanks for"] },
+          { "label": "Move on to helping him", "cues": ["the form", "i'll call you", "fix", "let you know", "see you", "next step"] }
+        ]
+      }
+    ],
+    "win": "The first half arrives on Friday, and Nikos still likes you. You were clear about the money and kind about the man.",
+    "lose": "You leave without a date, or without a friend. Say the number and the due date, and agree on when it will be paid."
+  }
+]

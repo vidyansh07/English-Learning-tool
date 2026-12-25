@@ -1,0 +1,164 @@
+[
+  {
+    "id": "x-2-clinic-booking-assistant",
+    "part": 2,
+    "prompt": "Explain a booking assistant that you built for a clinic. The listener is another clinic manager who isn't technical. Cover the problem, what you built, how it works on a normal day, and what changed.",
+    "prepSeconds": 40,
+    "talkSeconds": 75,
+    "level": 3,
+    "keyPoints": [
+      { "label": "Start with the problem", "cues": ["the problem", "missed calls", "the phone", "too many calls", "front desk", "couldn't keep up", "waiting", "on hold"] },
+      { "label": "Say what you built", "cues": ["we built", "an assistant", "a booking", "i built", "we made", "a tool", "on their website", "assistant"] },
+      { "label": "Show how it works", "cues": ["first", "then", "a patient", "check", "the calendar", "offer", "step", "asks"] },
+      { "label": "Say what changed", "cues": ["these days", "fewer calls", "the result", "per cent", "less", "went from", "went down", "after two months"] }
+    ],
+    "modelAnswer": "Last year, a physio clinic asked us for help. Their problem was simple: the phone. They got about forty calls a day, and most people only wanted to move a booking. While the receptionist was talking, patients were waiting at the desk. So we built a booking assistant for their website. Here's how it works. A patient types, 'I can't come on Tuesday.' The assistant checks the calendar and offers two other times. The patient picks one, and it changes the booking. If the message is about pain or anything medical, it doesn't try to answer. It tells the front desk, and a person rings back. We started with one location for a month and read every chat. In the first week, it got a few things wrong, so we fixed those before we went further. After two months, calls about bookings went from forty a day to around fifteen. The receptionist told me the best part was lunch. She gets one now."
+  },
+  {
+    "id": "x-2-showroom-website-rebuild",
+    "part": 2,
+    "prompt": "Explain how you rebuilt a website for a tile and bathroom showroom. Your listener is a shop owner who is thinking about a new site. Say what was wrong, what you did step by step, and what you'd do differently.",
+    "prepSeconds": 40,
+    "talkSeconds": 75,
+    "level": 3,
+    "keyPoints": [
+      { "label": "Say what was wrong", "cues": ["hard to read", "their old", "on a phone", "slow", "nobody", "the problem", "couldn't find", "no enquiries"] },
+      { "label": "Explain the steps", "cues": ["first", "then", "after that", "we asked", "we took", "photos", "next", "finally"] },
+      { "label": "Give the result", "cues": ["quote requests", "requests a month", "enquiries", "the result", "these days", "more", "went from", "each month"] },
+      { "label": "Say what you'd do differently", "cues": ["differently", "next time", "i'd change", "looking back", "we should have", "one thing", "earlier"] }
+    ],
+    "modelAnswer": "This was a family showroom that sells tiles and bathrooms. Their old website was beautiful on a big screen, but most visitors came on a phone, and they couldn't find the quote form. So we did it in three steps. First, we stood in the showroom for a morning and wrote down every question that customers asked. Then we built the new pages around those questions, like 'How much does a small bathroom cost?' After that, we added a short form where people give their room size and their budget. Before, the owner got three or four requests a month from the site. In the third month after the launch, he got nineteen. That was one good month, so I don't want to promise the same to you. Looking back, I'd do one thing differently. We took the photos last, and we should have taken them first. Everything waited for those photos, and we finished two weeks late. Now photos are always step one."
+  },
+  {
+    "id": "x-2-local-ad-campaign",
+    "part": 2,
+    "prompt": "Describe an ad campaign you ran for a local business. Explain the goal, who you wanted to reach, what you tested, and what you learned. Use simple words, not marketing terms.",
+    "prepSeconds": 40,
+    "talkSeconds": 60,
+    "level": 3,
+    "keyPoints": [
+      { "label": "Say the goal", "cues": ["the goal", "wanted", "she needed", "more orders", "more customers", "bookings", "the aim", "fill"] },
+      { "label": "Say who you wanted to reach", "cues": ["people who", "offices", "near", "kilometres", "parents", "locals", "office managers", "we showed"] },
+      { "label": "Explain the test", "cues": ["we tested", "two ads", "one ad", "the other", "compared", "tried", "a photo", "a video"] },
+      { "label": "Say what you learned", "cues": ["we learned", "the lesson", "surprised", "it turned out", "so now", "the winner", "taught us"] }
+    ],
+    "modelAnswer": "A café owner wanted more office lunch orders. She had five hundred dollars a month, so we had to be careful. We only showed the ads to people who worked within five kilometres of the café, and only on weekday mornings, when they're thinking about lunch. We tested two ads. One was a funny video of her making sandwiches. The other was a plain photo of a lunch box with the words 'delivered to your office by twelve'. Everybody loved the video, but nobody ordered from it. The plain photo brought all four orders in the first month. We learned something simple: funny gets a smile, but clear gets an order. So now the first thing we write is what the customer gets, where, and when. We add the jokes later, if there's room."
+  },
+  {
+    "id": "x-2-shift-notes-by-voice",
+    "part": 2,
+    "prompt": "Explain a tool that turns support workers' voice notes into draft shift notes. The listener is the director of a care provider. Say why you built it, how it works, and how you protect participants' privacy.",
+    "prepSeconds": 40,
+    "talkSeconds": 75,
+    "level": 4,
+    "keyPoints": [
+      { "label": "Say why it's needed", "cues": ["paperwork", "after the shift", "typing", "take time", "tired", "at home", "unpaid", "late at night"] },
+      { "label": "Explain the steps", "cues": ["talk into", "speak", "the phone", "a draft", "check", "then", "read it", "save"] },
+      { "label": "Explain how privacy is protected", "cues": ["privacy", "delete", "24 hours", "stored", "in australia", "own system", "private", "who can see"] },
+      { "label": "Mention people's choice", "cues": ["says no", "say no", "permission", "ask them", "agree", "the participant", "their choice", "consent", "explain it to"] }
+    ],
+    "modelAnswer": "Support workers told us the same thing again and again: 'I love the work, but I hate the typing.' Many of them write their notes at home, tired, two hours after the shift. So we built something small. When the shift ends, the worker talks into the phone for about a minute. The tool turns that into a clear draft, and the worker reads it, fixes it and saves it. Nothing is saved until a person has checked it. Now, privacy, because I know that's your first question. The recording is stored in Sydney, and it's deleted within 24 hours. The finished note stays in your own system, not in ours. We also helped the provider write a short page that explains all this to participants and families, in plain English. If a participant says no, the worker simply types the note, like before. In our first test, with eight workers, notes took about four minutes, not twelve. It's a small group, so I'd test it with your team before you believe me."
+  },
+  {
+    "id": "x-2-project-that-failed",
+    "part": 2,
+    "prompt": "A client asks, 'Tell me about a project that didn't work.' Describe it honestly: what you tried, what went wrong, what you did about it, and what you do differently now. Don't blame anyone.",
+    "prepSeconds": 40,
+    "talkSeconds": 60,
+    "level": 4,
+    "keyPoints": [
+      { "label": "Say what you tried", "cues": ["we built", "we tried", "we wanted", "the idea", "an app", "the plan", "a client", "we made", "app"] },
+      { "label": "Say what went wrong", "cues": ["nobody used", "went wrong", "it failed", "the problem", "we didn't ask", "too complicated", "mistake", "stopped"] },
+      { "label": "Take responsibility", "cues": ["our mistake", "my mistake", "that was on us", "we should have", "our fault", "i was wrong", "we gave", "mistake", "fault"] },
+      { "label": "Say what you do now", "cues": ["now we", "since then", "these days", "differently", "always", "before we build", "every project", "first we"] }
+    ],
+    "modelAnswer": "Two years ago, we built an app for a gym. Members could book classes, track their training and chat with a coach. It looked lovely, and almost nobody used it. After six weeks, we had nineteen active members out of three hundred. That was our mistake. We had talked to the owner for hours, but we never asked the members. When we finally did, they said, 'We just want a text when a class has a free spot.' So we built that in four days, and they still use it. We also gave the owner back part of the money, because he'd paid for our lesson. Since then, we have one rule. Before we build anything, I talk to five people who will use it. It's a slow week, but it's much cheaper than a beautiful app that nobody opens."
+  },
+  {
+    "id": "x-2-how-we-built-it",
+    "part": 2,
+    "prompt": "A client says, 'I like the assistant, but what's behind it?' Explain how you built it to someone with no technical background. Talk about the parts and what each one does. Don't use words like API or database.",
+    "prepSeconds": 45,
+    "talkSeconds": 60,
+    "level": 4,
+    "keyPoints": [
+      { "label": "Say how many parts there are", "cues": ["three parts", "four parts", "a few parts", "two parts", "three pieces", "parts", "pieces"] },
+      { "label": "Explain each part with a comparison", "cues": ["like a", "the brain", "notebook", "folder", "the ears", "read", "think of", "recipe", "library"] },
+      { "label": "Say what happens when it isn't sure", "cues": ["isn't sure", "not sure", "doesn't know", "ask a person", "pass it", "your team", "a human", "send it to", "unsure", "human"] }
+    ],
+    "modelAnswer": "There are three parts, and none of them is magic. The first part is a folder. We put your prices, your opening hours and your common questions in there, and you can change them any time. The second part is the reader. When a customer writes something, it looks in that folder and finds the page that fits best. The third part is the writer. That's the AI. It takes the page and turns it into a friendly answer, in your style. So it isn't making things up from the internet. It's reading from your folder. What if the answer isn't in there? We tell it to say, 'I'm not sure,' and pass the question to your team. It can still slip up, so we read the chats in the first month. Every time it gets stuck, we add one more page to the folder."
+  },
+  {
+    "id": "x-2-walk-through-a-dashboard",
+    "part": 2,
+    "prompt": "Walk a busy owner through a simple weekly report page you made for her. Say what each part shows, which number to look at first, and what to do if it goes red.",
+    "prepSeconds": 30,
+    "talkSeconds": 60,
+    "level": 3,
+    "keyPoints": [
+      { "label": "Say what to look at first", "cues": ["look at", "first", "at the top", "the big number", "start with", "one number", "start here"] },
+      { "label": "Explain the other parts", "cues": ["below", "under", "on the left", "on the right", "next to", "this shows", "the line", "the list"] },
+      { "label": "Say what to do when it's red", "cues": ["see red", "if it goes", "call me", "ring me", "check", "don't panic", "slower", "do this"] }
+    ],
+    "modelAnswer": "I made this page for Monday mornings, so you can read it in one minute. Start at the top. The big number is new enquiries this week. That's the one that matters. Below it, you can see two smaller numbers: how fast we answered, and how many of those people booked. On the right, there's a list of anyone who's still waiting for a reply, with the oldest at the top. Now, the colours. Green means it's a normal week. Red means we took more than an hour to answer. If you see red, don't panic. Look at the list on the right first, because it's often one busy afternoon. If it's red two weeks in a row, ring me, and we'll find out why. And if everything's green, close the page and go and enjoy your coffee."
+  },
+  {
+    "id": "x-2-half-finished-project",
+    "part": 2,
+    "prompt": "A new manager has joined your client's team. Your project is half finished. Bring her up to date: what it's for, what's done, what isn't, and what you need from her.",
+    "prepSeconds": 30,
+    "talkSeconds": 60,
+    "level": 3,
+    "keyPoints": [
+      { "label": "Say what the project is for", "cues": ["the goal", "it's for", "so that", "the idea", "we're building", "the point", "help", "the aim"] },
+      { "label": "Say what's done", "cues": ["done", "finished", "ready", "already", "works", "live", "completed", "so far"] },
+      { "label": "Say what isn't done yet", "cues": ["not yet", "still", "isn't", "left", "missing", "to do", "remaining", "hasn't"] },
+      { "label": "Ask for what you need", "cues": ["from you", "i need", "could you", "a decision", "by friday", "one thing", "help with", "this week", "decision"] }
+    ],
+    "modelAnswer": "Welcome! Let me bring you up to date in a minute. We're building a new page where renters can book an inspection by themselves, so that your team spends less time on the phone. Here's where we are. The design is finished, and your boss approved it in March. The booking part works, and we've tested it with ten real properties. Two things are still missing. The reminder texts aren't ready yet, and the page doesn't show public holidays. Both should be done in two weeks. There's one thing I need from you. When a renter doesn't turn up, what should happen? We can send a message, or we can free the time for someone else. It's your team, so I'd like you to choose. If you can tell me by Friday, we'll stay on time. What questions have you got?"
+  },
+  {
+    "id": "x-2-weekly-reels-system",
+    "part": 2,
+    "prompt": "Explain how you help a busy owner make three short videos a week without spending all day on her phone. Describe the system step by step, and say honestly what it can't do.",
+    "prepSeconds": 30,
+    "talkSeconds": 60,
+    "level": 3,
+    "keyPoints": [
+      { "label": "Start with collecting ideas", "cues": ["ideas", "questions", "customers ask", "write down", "a list", "topics", "collect", "every day"] },
+      { "label": "Explain filming and editing", "cues": ["film", "record", "one hour", "we edit", "we cut", "captions", "her phone", "in one go"] },
+      { "label": "Say what it can't do", "cues": ["can't", "won't", "doesn't", "no promise", "not magic", "don't expect", "take time", "months"] }
+    ],
+    "modelAnswer": "Most owners don't run out of time. They run out of ideas. So that's where we start. Every day, she writes down one question that a customer asked. By Friday, there are five questions, and three of them are good. On Monday morning, she films all three answers in one go. It takes about forty minutes, on her own phone, near a window. She sends them to us, and we do the rest. We cut out the pauses, add captions and write the first line. She checks each video before it goes out, because it's her face and her name. What can't it do? It can't make a slow business busy in two weeks. For the first two or three months, the numbers are often small. But new customers start to say, 'I feel like I know you already,' and that's worth a lot in a first meeting."
+  },
+  {
+    "id": "x-2-invoice-reminders",
+    "part": 2,
+    "prompt": "Explain a small automation that sends polite payment reminders. Use a before and an after: what the owner did by hand, what happens now, and what still needs a person.",
+    "prepSeconds": 30,
+    "talkSeconds": 60,
+    "level": 2,
+    "keyPoints": [
+      { "label": "Describe the time before", "cues": ["before", "by hand", "every friday", "used to", "forgot", "a spreadsheet", "chasing", "on sunday"] },
+      { "label": "Describe what happens now", "cues": ["now it's", "automatic", "automatically", "a reminder", "send", "three days", "a message", "by itself"] },
+      { "label": "Say what a person still does", "cues": ["a person", "she rings", "ring that person", "calls them", "a phone call", "she decides", "by phone", "human part", "herself"] }
+    ],
+    "modelAnswer": "This one is small, but I love it. An electrician called Nadia used to spend every Friday night on her invoices. She opened a spreadsheet, looked for late payments and wrote to each customer by hand. She hated it, so she often forgot, and some people paid two months late. Now it's different. Three days before an invoice is due, the customer gets a short, friendly message with a link to pay. If it's a week late, they get one more. Nadia wrote both messages herself, so they sound like her. After the second message, the system stops. It doesn't send ten angry emails. It puts the name on a list, and Nadia rings that person herself, because sometimes there's a real problem behind a late payment. So the computer does the boring part, and she does the human part. Her Friday nights are free again."
+  },
+  {
+    "id": "x-2-product-for-an-investor",
+    "part": 2,
+    "prompt": "An investor asks you to explain your product. She has ninety seconds. Tell her who has the problem, what they do today, what your product does, what proof you have, and what you're building next.",
+    "prepSeconds": 45,
+    "talkSeconds": 90,
+    "level": 5,
+    "keyPoints": [
+      { "label": "Describe the person with the problem", "cues": ["tradies", "a plumber", "small clinics", "owners", "picture", "imagine", "they can't", "small businesses"] },
+      { "label": "Say what they do today", "cues": ["today", "voicemail", "right now", "ring back", "by hand", "at the moment", "in the evening", "they use"] },
+      { "label": "Say what the product does", "cues": ["our assistant", "answer", "our product", "pick up", "book", "take the details", "we built", "send"] },
+      { "label": "Give proof", "cues": ["customers", "a month", "42", "paying", "per cent", "we tested", "stayed", "signed"] },
+      { "label": "Say what comes next", "cues": ["next", "we're building", "this year", "the next step", "we want to", "soon", "coming"] }
+    ],
+    "modelAnswer": "Picture a plumber under a sink. The phone rings, and he can't pick up. The caller doesn't leave a message. She just rings the next plumber on the list. That happens to small businesses every day, and today they fix it with voicemail and a tired evening of ringing people back. Our assistant answers when they can't. It asks what's wrong, takes the address, and sends the owner a clear message. For simple jobs, it books a time. It always says that it's an assistant, and a caller can ask for a person. We have 42 paying customers, mostly tradies and small clinics, at $350 a month. Six months ago, we had 25. Three have left, and I can tell you why each of them did. The next step is set-up. Right now, it takes us a week to prepare the assistant for a new business. We're building a way for owners to do most of it themselves, in one afternoon. If that works, we can grow without hiring a person for every ten customers. That's the part I'd love your eyes on."
+  }
+]

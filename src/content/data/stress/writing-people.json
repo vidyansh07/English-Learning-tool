@@ -1,0 +1,18 @@
+[
+  { "id": "st-subscribe", "word": "subscribe", "syllables": ["sub", "scribe"], "stress": 1, "sentence": "People subscribe when the first email helps them.", "level": 2 },
+  { "id": "st-survey", "word": "survey", "syllables": ["sur", "vey"], "stress": 0, "sentence": "The survey has only four questions.", "note": "SUR-vey is the thing. As an action, many people say sur-VEY.", "level": 2 },
+  { "id": "st-testimonial", "word": "testimonial", "syllables": ["tes", "ti", "mo", "ni", "al"], "stress": 2, "sentence": "Ask a real client for a short testimonial.", "level": 4 },
+  { "id": "st-vocabulary", "word": "vocabulary", "syllables": ["vo", "cab", "u", "lar", "y"], "stress": 1, "sentence": "Match the vocabulary your customers already use.", "note": "The first beat is weak: vuh-KAB-yuh-luh-ree.", "level": 3 },
+  { "id": "st-authentic", "word": "authentic", "syllables": ["au", "then", "tic"], "stress": 1, "sentence": "Shaky phone video can feel more authentic than a film crew.", "level": 3 },
+  { "id": "st-colleague", "word": "colleague", "syllables": ["col", "league"], "stress": 0, "sentence": "My colleague Nikos will join the call.", "note": "Not col-LEAGUE. Say KOL-eeg.", "level": 2 },
+  { "id": "st-comfortable", "word": "comfortable", "syllables": ["com", "fort", "a", "ble"], "stress": 0, "sentence": "Are you comfortable with that budget?", "note": "Most people say only three beats: KUMF-tuh-bul.", "level": 2 },
+  { "id": "st-interesting", "word": "interesting", "syllables": ["in", "ter", "est", "ing"], "stress": 0, "sentence": "The most interesting number is on page three.", "note": "Often three beats: IN-truh-sting. Not in-ter-EST-ing.", "level": 1 },
+  { "id": "st-presentation", "word": "presentation", "syllables": ["pres", "en", "ta", "tion"], "stress": 2, "sentence": "The presentation takes twelve minutes, plus questions.", "level": 2 },
+  { "id": "st-recommend", "word": "recommend", "syllables": ["rec", "om", "mend"], "stress": 2, "sentence": "I'd recommend starting with one location.", "note": "Not re-COM-mend. Start light and finish strong.", "level": 2 },
+  { "id": "st-recommendation", "word": "recommendation", "syllables": ["rec", "om", "men", "da", "tion"], "stress": 3, "sentence": "My recommendation is to fix the contact page first.", "level": 3 },
+  { "id": "st-engineer", "word": "engineer", "syllables": ["en", "gi", "neer"], "stress": 2, "sentence": "Our engineer can explain the setup in five minutes.", "note": "Words ending in -eer are strong at the end.", "level": 2 },
+  { "id": "st-entrepreneur", "word": "entrepreneur", "syllables": ["en", "tre", "pre", "neur"], "stress": 3, "sentence": "She's an entrepreneur with two cafés and a food truck.", "note": "Say on-truh-pruh-NUR. The last beat is the strong one.", "level": 4 },
+  { "id": "st-career", "word": "career", "syllables": ["ca", "reer"], "stress": 1, "sentence": "Dev started his career in a call centre.", "note": "Not CA-reer, which is close to \"carrier\". Say kuh-REER.", "level": 2 },
+  { "id": "st-australian", "word": "Australian", "syllables": ["aus", "tral", "ian"], "stress": 1, "sentence": "We write in Australian English, so it's \"colour\" with a u.", "level": 1 },
+  { "id": "st-appreciate", "word": "appreciate", "syllables": ["ap", "pre", "ci", "ate"], "stress": 1, "sentence": "I appreciate your honest feedback.", "level": 2 }
+]

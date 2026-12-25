@@ -1,0 +1,73 @@
+[
+  {
+    "id": "g-noun-uncountable",
+    "group": "nouns",
+    "title": "Advice, software, feedback: no -s",
+    "level": 2,
+    "rule": "English doesn't count some things: advice, software, feedback, information, equipment, work, research, news. So no -s and no a/an. Say 'some advice', 'a lot of feedback', 'two software tools'.",
+    "hindiSpeakers": "In Hindi you can count these: 'दो सॉफ़्टवेयर', 'एक सलाह'. 'Softwares' and 'feedbacks' are also common in Indian offices, so they sound normal. In Australia, leave the -s off.",
+    "memoryTrick": "Treat them like rice. You don't say 'three rices'. You say some rice, a lot of rice. So: some feedback, a lot of advice.",
+    "right": [
+      "Thanks for your feedback. It was useful.",
+      "Can I give you some advice?",
+      "We tested three software tools.",
+      "The equipment arrives on Tuesday.",
+      "How much information do you need?"
+    ],
+    "wrongRight": [
+      { "wrong": "She gave me many advices.", "right": "She gave me a lot of advice." },
+      { "wrong": "Please send your feedbacks.", "right": "Please send your feedback." },
+      { "wrong": "The equipments are new.", "right": "The equipment is new." },
+      { "wrong": "I need an information.", "right": "I need some information." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "Thanks for all the ___ on our first draft.", "options": ["feedbacks", "feedback", "feedback's"], "answer": "feedback", "why": "Feedback never takes -s, even when ten people send it.", "level": 1 },
+      { "kind": "fix", "wrong": "Our accountant gave us two useful advices.", "right": "Our accountant gave us two useful pieces of advice.", "badPart": "advices", "goodPart": "pieces of advice", "why": "Advice can't be counted. To give a number, say pieces of advice.", "level": 3 },
+      { "kind": "gap", "text": "How ___ information do you need from us?", "options": ["many", "few", "much"], "answer": "much", "why": "Use much for things you can't count and many for things you can.", "level": 2 },
+      { "kind": "fix", "wrong": "We replaced three old softwares with one simple app.", "right": "We replaced three old software tools with one simple app.", "badPart": "softwares", "goodPart": "software tools", "why": "Software has no -s. Count the tools, programs or systems instead.", "level": 3 },
+      { "kind": "gap", "text": "The gym's new ___ arriving on Monday.", "options": ["equipment is", "equipments are", "equipment are"], "answer": "equipment is", "why": "Equipment has no -s and takes is, even when it means many machines.", "level": 2 },
+      { "kind": "order", "sentence": "Can you give me some advice?", "why": "Some advice, not an advice or advices.", "level": 1 },
+      { "kind": "gap", "text": "We did ___ research before we chose the name.", "options": ["many", "a lot of", "a"], "answer": "a lot of", "why": "Research can't be counted, so 'many' and 'a' don't work. 'A lot of' works with everything.", "level": 2 },
+      { "kind": "fix", "wrong": "I have a good news about the launch date.", "right": "I have good news about the launch date.", "badPart": "a good", "goodPart": "good", "why": "News ends in -s but can't be counted, so there is no a. You can also say 'some good news'.", "level": 2 },
+      { "kind": "gap", "text": "The training ___ two hours and is free for all staff.", "options": ["take", "are taking", "takes"], "answer": "takes", "why": "Training can't be counted, so treat it as one thing (it): the training takes.", "level": 3 },
+      { "kind": "gap", "text": "We have ___ work to finish before the launch.", "options": ["too much", "too many", "too few"], "answer": "too much", "why": "Work (what you have to do) can't be counted, so use much.", "level": 2 },
+      { "kind": "fix", "wrong": "All the informations on your website must be up to date.", "right": "All the information on your website must be up to date.", "badPart": "informations", "goodPart": "information", "why": "Information never takes -s.", "level": 1 },
+      { "kind": "order", "sentence": "How much traffic does your website get?", "why": "Traffic can't be counted, so ask how much. For visitors, ask how many.", "level": 2 }
+    ]
+  },
+  {
+    "id": "g-noun-owner-type",
+    "group": "nouns",
+    "title": "The client's budget, a client meeting, a ten-page site",
+    "level": 3,
+    "rule": "For the owner, add 's: the client's budget. For the type of thing, put the type first with no s: a client meeting. Do the same when a number describes the thing: a ten-page website (but 'it has ten pages').",
+    "hindiSpeakers": "Hindi uses 'का / के / की' for all of these: 'क्लाइंट का बजट', 'दस पेज की वेबसाइट'. English has separate patterns, so a direct copy gives 'my client budget' or 'a ten pages website'.",
+    "memoryTrick": "Who owns it? Add 's. What kind is it? No s, even with a number: a client call, a 20-minute call.",
+    "right": [
+      "The client's budget is fixed.",
+      "We run a customer survey every year.",
+      "It's a 30-minute call.",
+      "Our clients' details stay private.",
+      "Mei's team built the booking system."
+    ],
+    "wrongRight": [
+      { "wrong": "My client budget is small.", "right": "My client's budget is small." },
+      { "wrong": "We built a five pages website.", "right": "We built a five-page website." },
+      { "wrong": "She works in customers service.", "right": "She works in customer service." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "We need ___ signature before we print anything.", "options": ["Priya's", "Priya", "Priyas"], "answer": "Priya's", "why": "The signature belongs to Priya, so add 's.", "level": 1 },
+      { "kind": "fix", "wrong": "We're designing a six pages brochure for the gym.", "right": "We're designing a six-page brochure for the gym.", "badPart": "six pages", "goodPart": "six-page", "why": "When number + noun describes another thing, the noun stays single: a six-page brochure.", "level": 2 },
+      { "kind": "gap", "text": "Let's book a ___ call to go through the plan.", "options": ["20-minutes", "20-minute's", "20-minute"], "answer": "20-minute", "why": "The number and minute describe the call, so there is no s: a 20-minute call.", "level": 2 },
+      { "kind": "gap", "text": "Good ___ service means people don't have to ask twice.", "options": ["customers", "customer", "customers's"], "answer": "customer", "why": "Customer tells you what type of service it is, so it stays single.", "level": 2 },
+      { "kind": "fix", "wrong": "My boss name is Nikos, and he looks after new accounts.", "right": "My boss's name is Nikos, and he looks after new accounts.", "badPart": "boss", "goodPart": "boss's", "why": "The name belongs to your boss, so add 's: my boss's name.", "level": 2 },
+      { "kind": "order", "sentence": "The client's logo is out of date.", "why": "Owner + 's + thing: the client's logo.", "level": 2 },
+      { "kind": "gap", "text": "All thirty ___ details are stored in one safe place.", "options": ["client's", "clients'", "clients's"], "answer": "clients'", "why": "There are many owners. When the plural already ends in s, only add the apostrophe: clients'.", "level": 4 },
+      { "kind": "fix", "wrong": "The Tom's proposal was clear and short.", "right": "Tom's proposal was clear and short.", "badPart": "The Tom's", "goodPart": "Tom's", "why": "A person's name doesn't take the, with or without 's.", "level": 2 },
+      { "kind": "gap", "text": "She has a ___ contract with the provider.", "options": ["two-year", "two-years", "two years"], "answer": "two-year", "why": "Two-year describes the contract, so year has no s.", "level": 2 },
+      { "kind": "order", "sentence": "We sent a three-page proposal.", "why": "Three-page works as one describing word, so page has no s.", "level": 2 },
+      { "kind": "fix", "wrong": "We need two week's notice to cancel a booking.", "right": "We need two weeks' notice to cancel a booking.", "badPart": "week's", "goodPart": "weeks'", "why": "Notice takes the owner form of the time: one week's notice, two weeks' notice. Weeks is plural, so the apostrophe goes after the s.", "level": 4 },
+      { "kind": "gap", "text": "Do you have a ___ for people who come back?", "options": ["card loyalty", "loyalty card", "loyalty's card"], "answer": "loyalty card", "why": "The type goes first and the thing goes last. It is a card, so card is the last word.", "level": 2 }
+    ]
+  }
+]

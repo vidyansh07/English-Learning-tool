@@ -1,0 +1,176 @@
+[
+  {
+    "id": "g-tense-state-verbs",
+    "group": "tenses",
+    "title": "I know, I need, I have: no -ing",
+    "level": 2,
+    "rule": "Verbs for thoughts, feelings and owning don't normally take -ing: know, want, need, like, understand, agree, belong, have (= own). Say 'I need a quote', not 'I am needing a quote'.",
+    "hindiSpeakers": "Hindi uses 'रहा हूँ / रही हूँ' for these too: 'मैं समझ रहा हूँ'. So 'I am understanding' sounds normal to you. English keeps -ing for actions that are happening.",
+    "memoryTrick": "Can you film it? Typing, calling, having lunch: -ing is fine. Knowing, wanting and owning can't be filmed: no -ing.",
+    "right": [
+      "I understand your concern about privacy.",
+      "We have two support workers on this shift.",
+      "She doesn't know the password.",
+      "The owner wants a simpler form.",
+      "We're having a quick meeting at noon."
+    ],
+    "wrongRight": [
+      { "wrong": "I am having a question.", "right": "I have a question." },
+      { "wrong": "We are needing more photos.", "right": "We need more photos." },
+      { "wrong": "I am not understanding this chart.", "right": "I don't understand this chart." },
+      { "wrong": "They are wanting a refund.", "right": "They want a refund." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "I ___ five years of experience in marketing.", "options": ["am having", "having", "have"], "answer": "have", "why": "Experience is something you own, not something you do now, so no -ing.", "level": 1 },
+      { "kind": "fix", "wrong": "We are needing your logo before we start the design.", "right": "We need your logo before we start the design.", "badPart": "are needing", "goodPart": "need", "why": "Need is not an action you can film, so use the simple form.", "level": 2 },
+      { "kind": "gap", "text": "Sorry, I ___ what 'conversion' means. Can you explain it?", "options": ["don't know", "am not knowing", "not know"], "answer": "don't know", "why": "Know never takes -ing here. For the negative, use don't + know.", "level": 1 },
+      { "kind": "gap", "text": "The team can't talk right now. They ___ a meeting with the supplier.", "options": ["has", "are having", "having"], "answer": "are having", "why": "Here 'have a meeting' is an activity that is happening now, so -ing is right.", "level": 3 },
+      { "kind": "fix", "wrong": "Every client is wanting a website that loads fast.", "right": "Every client wants a website that loads fast.", "badPart": "is wanting", "goodPart": "wants", "why": "Want is a feeling, so use the simple form. 'Every client' is one, so add -s.", "level": 2 },
+      { "kind": "order", "sentence": "Do you understand the monthly report?", "why": "Understand uses do, not are ...-ing.", "level": 1 },
+      { "kind": "gap", "text": "This package ___ two landing pages and a contact form.", "options": ["is including", "include", "includes"], "answer": "includes", "why": "Include describes a fact about the package, not an action happening now.", "level": 2 },
+      { "kind": "fix", "wrong": "I am agreeing with you about the headline.", "right": "I agree with you about the headline.", "badPart": "am agreeing", "goodPart": "agree", "why": "Agree is what you think, so just say 'I agree'.", "level": 2 },
+      { "kind": "gap", "text": "You can't see it yet because the designer ___ on it right now.", "options": ["is working", "works", "work"], "answer": "is working", "why": "Work is a real action, and 'right now' shows it is happening, so -ing is right.", "level": 2 },
+      { "kind": "order", "sentence": "She doesn't believe those numbers.", "why": "Believe is a thought, so use doesn't believe, not isn't believing.", "level": 2 },
+      { "kind": "fix", "wrong": "This logo is belonging to another company, so we can't use it.", "right": "This logo belongs to another company, so we can't use it.", "badPart": "is belonging", "goodPart": "belongs", "why": "Belong is about owning, so it never takes am/is/are + -ing.", "level": 3 }
+    ]
+  },
+  {
+    "id": "g-tense-perfect-vs-past",
+    "group": "tenses",
+    "title": "I sent it yesterday, or I have sent it?",
+    "level": 3,
+    "rule": "With a finished time (yesterday, last week, in 2024), use the past: 'We launched last week.' With no time, when the result matters now, use have/has: 'We have launched the site.'",
+    "hindiSpeakers": "In Hindi, 'मैंने कल ही भेज दिया है' is fine, so 'I have sent it yesterday' feels normal. In English, have/has and a finished time like yesterday don't go together.",
+    "memoryTrick": "Do you see yesterday, last week or ago? Take out 'have'.",
+    "right": [
+      "We launched the new site last Tuesday.",
+      "We've launched the new site, so you can share the link.",
+      "I spoke to Priya two days ago.",
+      "Have you ever used a chatbot?",
+      "She has already paid the invoice."
+    ],
+    "wrongRight": [
+      { "wrong": "I have sent the invoice yesterday.", "right": "I sent the invoice yesterday." },
+      { "wrong": "We have met him in 2023.", "right": "We met him in 2023." },
+      { "wrong": "When have you started the business?", "right": "When did you start the business?" },
+      { "wrong": "She has called me two hours ago.", "right": "She called me two hours ago." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "We ___ three new clients last month.", "options": ["have signed", "signed", "have sign"], "answer": "signed", "why": "Last month is finished, so use the simple past.", "level": 2 },
+      { "kind": "fix", "wrong": "I have sent you the quote yesterday.", "right": "I sent you the quote yesterday.", "badPart": "have sent", "goodPart": "sent", "why": "Yesterday is a finished time, so take out have.", "level": 2 },
+      { "kind": "gap", "text": "Good news: we ___ the login bug, so you can try again now.", "options": ["have fixed", "has fixed", "fix"], "answer": "have fixed", "why": "No time is given and the result matters now, so use have + fixed. 'Has' is only for he, she and it.", "level": 2 },
+      { "kind": "gap", "text": "When ___ you open your first café?", "options": ["have", "has", "did"], "answer": "did", "why": "'When' asks for a finished moment, so use did. After have, the verb would be 'opened'.", "level": 3 },
+      { "kind": "fix", "wrong": "Liam has left the company two years ago.", "right": "Liam left the company two years ago.", "badPart": "has left", "goodPart": "left", "why": "Ago always points to a finished time, so use the past.", "level": 2 },
+      { "kind": "order", "sentence": "Have you ever run a paid ad?", "why": "Ever means 'at any time in your life', so the question starts with have.", "level": 2 },
+      { "kind": "gap", "text": "I ___ never used this software, so please go slowly.", "options": ["am", "have", "did"], "answer": "have", "why": "You are talking about your whole life until now, so use have never used.", "level": 2 },
+      { "kind": "gap", "text": "The client ___ our email on Monday and replied the same day.", "options": ["has seen", "seen", "saw"], "answer": "saw", "why": "On Monday is finished, so use the past: saw. 'Seen' can't stand alone.", "level": 3 },
+      { "kind": "fix", "wrong": "Our first app has gone live in 2022, and it still runs today.", "right": "Our first app went live in 2022, and it still runs today.", "badPart": "has gone", "goodPart": "went", "why": "In 2022 is a finished time, so say went live.", "level": 3 },
+      { "kind": "gap", "text": "___ the participant's family yet, or should I ring them today?", "options": ["Have you called", "Have you call", "Are you called"], "answer": "Have you called", "why": "Yet means 'up to now', so use have + called.", "level": 3 },
+      { "kind": "order", "sentence": "We have never missed a deadline.", "why": "This is about all the time until now, so use have. Never goes between have and the verb.", "level": 2 },
+      { "kind": "fix", "wrong": "What have you done last weekend to promote the sale?", "right": "What did you do last weekend to promote the sale?", "badPart": "have you done", "goodPart": "did you do", "why": "Last weekend is finished, so ask with did.", "level": 4 }
+    ]
+  },
+  {
+    "id": "g-tense-how-long",
+    "group": "tenses",
+    "title": "I have worked here for two years",
+    "level": 3,
+    "rule": "If something started in the past and still continues, use have/has, not am/is/are: 'I have worked here for two years' or 'I have been working here for two years'.",
+    "hindiSpeakers": "Hindi uses the present: 'मैं दो साल से यहाँ काम कर रहा हूँ'. A word-by-word copy gives 'I am working here since two years'. Australians will understand you, but it will sound unusual to them.",
+    "memoryTrick": "Started before + still true now = have. Then add for + how long, or since + when.",
+    "right": [
+      "I have lived in Melbourne since 2020.",
+      "We've been running this campaign for six weeks.",
+      "How long have you had this website?",
+      "Tom has been our electrician for years."
+    ],
+    "wrongRight": [
+      { "wrong": "I am working here since two years.", "right": "I have been working here for two years." },
+      { "wrong": "She is our client since 2022.", "right": "She has been our client since 2022." },
+      { "wrong": "How long are you living here?", "right": "How long have you been living here?" },
+      { "wrong": "We know each other for ten years.", "right": "We have known each other for ten years." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "I ___ in digital marketing since 2018.", "options": ["am working", "have worked", "work"], "answer": "have worked", "why": "It started in 2018 and still continues, so use have.", "level": 2 },
+      { "kind": "fix", "wrong": "We are using this roster app since January.", "right": "We have been using this roster app since January.", "badPart": "are using", "goodPart": "have been using", "why": "Since January joins the past to now, so you need have been using.", "level": 3 },
+      { "kind": "gap", "text": "How long ___ your own business now?", "options": ["do you have", "are you having", "have you had"], "answer": "have you had", "why": "You are asking about the time from the start until now, so use have you had.", "level": 3 },
+      { "kind": "fix", "wrong": "Dev is our developer for four years, and he still loves it.", "right": "Dev has been our developer for four years, and he still loves it.", "badPart": "is", "goodPart": "has been", "why": "It started four years ago and is still true, so say has been.", "level": 3 },
+      { "kind": "order", "sentence": "How long have you known each other?", "why": "After how long, use have + you + known.", "level": 2 },
+      { "kind": "gap", "text": "The phones ___ ringing since we posted the reel.", "options": ["have been", "are", "were"], "answer": "have been", "why": "The ringing started with the reel and hasn't stopped, so use have been ringing.", "level": 3 },
+      { "kind": "gap", "text": "She ___ a support worker for twelve years, and she still loves the job.", "options": ["is", "has been", "have been"], "answer": "has been", "why": "She started twelve years ago and still does it. She takes has, not have.", "level": 3 },
+      { "kind": "fix", "wrong": "I know Aisha since school, and I trust her work.", "right": "I have known Aisha since school, and I trust her work.", "badPart": "know", "goodPart": "have known", "why": "Since school means from then until now, so use have known.", "level": 3 },
+      { "kind": "gap", "text": "My brother ___ in Perth for five years. He moved back to Delhi in 2023.", "options": ["has lived", "lives", "lived"], "answer": "lived", "why": "He doesn't live there now. The five years are finished, so use the simple past.", "level": 4 },
+      { "kind": "order", "sentence": "We have been testing the new chatbot.", "why": "Have been + -ing shows that the testing started earlier and is still going, or has only just stopped.", "level": 2 },
+      { "kind": "fix", "wrong": "Sorry for the delay. How long are you waiting for the refund?", "right": "Sorry for the delay. How long have you been waiting for the refund?", "badPart": "are you waiting", "goodPart": "have you been waiting", "why": "The waiting started in the past and continues, so use have you been waiting.", "level": 3 }
+    ]
+  },
+  {
+    "id": "g-tense-did-plain-verb",
+    "group": "tenses",
+    "title": "Did you send it? Not did you sent it",
+    "level": 2,
+    "rule": "After did and didn't, use the plain verb: did you send, didn't go, did he say. The word 'did' already shows the past, so the main verb doesn't change.",
+    "hindiSpeakers": "In Hindi the main verb itself shows the past: 'क्या आपने भेजा?'. So it feels natural to change the English verb as well, and 'did you sent' comes out.",
+    "memoryTrick": "Did carries the past in its bag. The main verb travels with empty hands: did go, did see, did send.",
+    "right": [
+      "Did you see the new design?",
+      "We didn't get many calls last week.",
+      "Where did the customer click?",
+      "The payment didn't go through."
+    ],
+    "wrongRight": [
+      { "wrong": "I did not went to the meeting.", "right": "I did not go to the meeting." },
+      { "wrong": "Did you received my email?", "right": "Did you receive my email?" },
+      { "wrong": "She didn't told me the price.", "right": "She didn't tell me the price." },
+      { "wrong": "What did he said?", "right": "What did he say?" }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "Did you ___ the contract I sent this morning?", "options": ["got", "get", "getting"], "answer": "get", "why": "After did, use the plain verb: get.", "level": 1 },
+      { "kind": "fix", "wrong": "The customer didn't paid the deposit.", "right": "The customer didn't pay the deposit.", "badPart": "paid", "goodPart": "pay", "why": "Didn't already shows the past, so the verb stays plain: pay.", "level": 1 },
+      { "kind": "gap", "text": "We ___ any new leads from that ad.", "options": ["didn't got", "not got", "didn't get"], "answer": "didn't get", "why": "Use didn't + the plain verb get.", "level": 2 },
+      { "kind": "gap", "text": "How did your client ___ about your service?", "options": ["find out", "found out", "finds out"], "answer": "find out", "why": "Did is already in the question, so use the plain verb: find.", "level": 2 },
+      { "kind": "fix", "wrong": "Why did the video stopped after ten seconds?", "right": "Why did the video stop after ten seconds?", "badPart": "stopped", "goodPart": "stop", "why": "Did shows the past once. That is enough, so say stop.", "level": 2 },
+      { "kind": "order", "sentence": "What did they say about the price?", "why": "Question word, then did, then the person, then the plain verb: say.", "level": 1 },
+      { "kind": "gap", "text": "The investors ___ to see a live demo, so we showed them one.", "options": ["did wanted", "wanted", "were want"], "answer": "wanted", "why": "A normal past sentence has no did. The verb shows the past by itself: wanted.", "level": 3 },
+      { "kind": "fix", "wrong": "Nikos did not knew about the new rules.", "right": "Nikos did not know about the new rules.", "badPart": "knew", "goodPart": "know", "why": "After did not, use the plain verb: know.", "level": 2 },
+      { "kind": "gap", "text": "I was at the launch last week, but I ___ get a chance to speak to the owner.", "options": ["wasn't", "didn't", "don't"], "answer": "didn't", "why": "Last week is past, and get is an action verb, so say didn't get. Wasn't can't go before a plain verb.", "level": 2 },
+      { "kind": "order", "sentence": "We didn't change the price.", "why": "Didn't comes first, then the plain verb: change.", "level": 1 },
+      { "kind": "fix", "wrong": "Did she went to the site visit on Thursday?", "right": "Did she go to the site visit on Thursday?", "badPart": "went", "goodPart": "go", "why": "Did + go. The past is already in did.", "level": 1 }
+    ]
+  },
+  {
+    "id": "g-tense-future-forms",
+    "group": "tenses",
+    "title": "I'll call, I'm going to call, I'm meeting",
+    "level": 3,
+    "rule": "Deciding or promising now: will ('I'll check'). A plan you already have: going to ('We're going to open a shop'). A fixed booking: am/is/are + -ing ('I'm meeting Grace at two').",
+    "hindiSpeakers": "Hindi has one future form, 'करूँगा / करूँगी', so 'I will' gets used for everything. People will understand, but 'I'm meeting the client at 3' sounds more natural than 'I will meet the client at 3'.",
+    "memoryTrick": "Just decided? I'll. Decided earlier? I'm going to. Already in the calendar? I'm meeting.",
+    "right": [
+      "I'll check that and get back to you today.",
+      "We're going to raise our prices in July.",
+      "I'm meeting the accountant at three.",
+      "When you sign, we'll send the welcome pack."
+    ],
+    "wrongRight": [
+      { "wrong": "Hold on, I check the price.", "right": "Hold on, I'll check the price." },
+      { "wrong": "We going to launch next week.", "right": "We're going to launch next week." },
+      { "wrong": "I will going to call him.", "right": "I'm going to call him." },
+      { "wrong": "When you will sign, we will start.", "right": "When you sign, we will start." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "Sorry, that link is broken. ___ you a new one now.", "options": ["I send", "I'll send", "I sending"], "answer": "I'll send", "why": "You decide to help at this moment, so use I'll.", "level": 1 },
+      { "kind": "fix", "wrong": "We going to launch the app in August.", "right": "We're going to launch the app in August.", "badPart": "We going", "goodPart": "We're going", "why": "Going to always needs am, is or are in front: we're going to.", "level": 1 },
+      { "kind": "gap", "text": "I can't talk at two because ___ a client then.", "options": ["I'm meeting", "I meeting", "I'll met"], "answer": "I'm meeting", "why": "It is already in the calendar, so use I'm + -ing.", "level": 2 },
+      { "kind": "gap", "text": "As soon as you ___ the deposit, we'll book the photographer.", "options": ["will pay", "are pay", "pay"], "answer": "pay", "why": "After when, as soon as and before, use the present, even for the future.", "level": 3 },
+      { "kind": "fix", "wrong": "I call you back in five minutes, I promise.", "right": "I'll call you back in five minutes, I promise.", "badPart": "I call", "goodPart": "I'll call", "why": "A promise about the future needs will: I'll call.", "level": 2 },
+      { "kind": "order", "sentence": "Are you going to change the logo?", "why": "In a question, are moves in front of you.", "level": 1 },
+      { "kind": "gap", "text": "Look at these numbers. We ___ miss the target this month.", "options": ["will to", "are going to", "are go to"], "answer": "are going to", "why": "You can already see the signs, so use going to. Will never takes to.", "level": 3 },
+      { "kind": "fix", "wrong": "The client is visit our office this Thursday.", "right": "The client is visiting our office this Thursday.", "badPart": "is visit", "goodPart": "is visiting", "why": "A fixed booking is is + -ing: is visiting.", "level": 2 },
+      { "kind": "gap", "text": "The plumber ___ a second van. He has already signed the loan.", "options": ["is going to buy", "will buying", "is going buy"], "answer": "is going to buy", "why": "The plan is already made, so use is going to + the plain verb.", "level": 2 },
+      { "kind": "fix", "wrong": "When the designer will finish the banner, we'll post it.", "right": "When the designer finishes the banner, we'll post it.", "badPart": "will finish", "goodPart": "finishes", "why": "Here 'when' joins two future actions. The when half takes the present (finishes), and the other half takes will.", "level": 3 },
+      { "kind": "order", "sentence": "We won't share your data with anyone.", "why": "Won't means 'will not'. It makes a clear promise.", "level": 2 },
+      { "kind": "gap", "text": "What time ___ tomorrow? I need to pick up the signs.", "options": ["you are opening", "do you opening", "are you opening"], "answer": "are you opening", "why": "Opening time is already fixed, so use are you + -ing in the question.", "level": 3 }
+    ]
+  }
+]

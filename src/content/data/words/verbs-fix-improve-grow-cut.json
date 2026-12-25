@@ -1,0 +1,257 @@
+[
+  {
+    "id": "w-resolve", "word": "resolve", "pos": "verb", "level": 3,
+    "hindi": "सुलझाना",
+    "meaning": "to find an answer to a problem, so that it is finished",
+    "replaces": ["fix"],
+    "synonyms": [
+      { "word": "solve", "nuance": "You find the answer. Used for problems and puzzles." },
+      { "word": "sort out", "nuance": "Casual, and very common in Australia." },
+      { "word": "settle", "nuance": "You end a disagreement, or you pay an open bill." },
+      { "word": "deal with", "nuance": "You take action on a problem, but it may not be finished yet." }
+    ],
+    "antonyms": ["worsen", "prolong"],
+    "collocations": ["resolve an issue", "resolve a complaint", "resolve a dispute", "resolve it quickly"],
+    "examples": [
+      { "context": "client", "text": "We **resolved** the payment error within an hour and told every customer." },
+      { "context": "writing", "text": "The issue is now **resolved**, and we've added a check to catch it earlier next time." },
+      { "context": "pitch", "text": "In our pilot, the support agent **resolved** about half of all questions on its own." }
+    ],
+    "distractors": ["celebrate", "advertise", "purchase", "photograph"]
+  },
+  {
+    "id": "w-troubleshoot", "word": "troubleshoot", "pos": "verb", "level": 4,
+    "hindi": "ख़राबी ढूँढकर ठीक करना",
+    "meaning": "to find out why something isn't working, and then fix it",
+    "replaces": ["fix", "check"],
+    "synonyms": [
+      { "word": "diagnose", "nuance": "You find the cause. The fixing comes later." },
+      { "word": "debug", "nuance": "Only for software and code." },
+      { "word": "investigate", "nuance": "You look into something carefully to find the facts." }
+    ],
+    "antonyms": ["break", "ignore"],
+    "collocations": ["troubleshoot an error", "troubleshoot a slow connection", "troubleshoot by phone", "troubleshoot step by step"],
+    "examples": [
+      { "context": "client", "text": "Could you share your screen for five minutes, so that we can **troubleshoot** this together?" },
+      { "context": "writing", "text": "Our team can **troubleshoot** most login issues by phone." },
+      { "context": "social", "text": "Three questions to ask when you **troubleshoot** a slow website." }
+    ],
+    "watchOut": "The past form is 'troubleshot', but it sounds odd to many people. 'We found and fixed the problem' is easier.",
+    "distractors": ["celebrate", "subscribe", "recruit", "decorate"]
+  },
+  {
+    "id": "w-restore", "word": "restore", "pos": "verb", "level": 3,
+    "hindi": "पहले जैसा करना",
+    "meaning": "to bring something back to the way it was before",
+    "replaces": ["fix"],
+    "synonyms": [
+      { "word": "recover", "nuance": "You get back something that was lost, such as files or money." },
+      { "word": "bring back", "nuance": "The everyday choice for features, people or old ideas." },
+      { "word": "reinstate", "nuance": "Formal. You give back a right, a job or an account." }
+    ],
+    "antonyms": ["damage", "remove"],
+    "collocations": ["restore a backup", "restore access", "restore trust", "restore the website"],
+    "examples": [
+      { "context": "client", "text": "We **restored** your site from last night's backup, and nothing was lost." },
+      { "context": "writing", "text": "Your access has been **restored**. Please log in and change your password." },
+      { "context": "pitch", "text": "After a data leak, it can take years to **restore** trust, so we put security first." }
+    ],
+    "distractors": ["interview", "greet", "hire", "advise"]
+  },
+  {
+    "id": "w-refine", "word": "refine", "pos": "verb", "level": 4,
+    "hindi": "निखारना",
+    "meaning": "to make small changes to something that is already good",
+    "replaces": ["improve"],
+    "synonyms": [
+      { "word": "polish", "nuance": "You make the last small changes before people see it." },
+      { "word": "fine-tune", "nuance": "You make tiny changes to settings or to a message." },
+      { "word": "sharpen", "nuance": "You make an idea or a message clearer and more exact." }
+    ],
+    "antonyms": ["spoil"],
+    "collocations": ["refine the design", "refine the message", "refine a process", "refine it over time"],
+    "examples": [
+      { "context": "client", "text": "We'll launch a simple version first and **refine** it with real feedback." },
+      { "context": "writing", "text": "After your comments, we **refined** the wording on the home page." },
+      { "context": "pitch", "text": "We have **refined** our sales process over 60 client calls." }
+    ],
+    "distractors": ["obey", "vote", "escape", "owe"]
+  },
+  {
+    "id": "w-strengthen", "word": "strengthen", "pos": "verb", "level": 3,
+    "hindi": "मज़बूत करना",
+    "meaning": "to make something stronger or harder to break",
+    "replaces": ["improve"],
+    "synonyms": [
+      { "word": "reinforce", "nuance": "You add support to something that already exists." },
+      { "word": "build up", "nuance": "You make it stronger slowly, over time." },
+      { "word": "boost", "nuance": "You give it a quick push up." }
+    ],
+    "antonyms": ["weaken", "undermine"],
+    "collocations": ["strengthen a relationship", "strengthen your offer", "strengthen security", "strengthen a team"],
+    "examples": [
+      { "context": "client", "text": "One real case study would **strengthen** this page more than three new banners." },
+      { "context": "writing", "text": "We've **strengthened** the login process with a second check by SMS." },
+      { "context": "pitch", "text": "This partnership **strengthens** our position in regional Victoria." }
+    ],
+    "distractors": ["thank", "visit", "cook", "hire"]
+  },
+  {
+    "id": "w-streamline", "word": "streamline", "pos": "verb", "level": 4,
+    "hindi": "आसान और तेज़ बनाना",
+    "meaning": "to make a process simpler and faster by removing extra steps",
+    "replaces": ["improve", "fix"],
+    "synonyms": [
+      { "word": "simplify", "nuance": "You make it easier to understand or to do." },
+      { "word": "speed up", "nuance": "Only about time, not about the number of steps." },
+      { "word": "tidy up", "nuance": "Casual. A small clean-up." }
+    ],
+    "antonyms": ["complicate", "slow down"],
+    "collocations": ["streamline a process", "streamline your bookings", "streamline the checkout", "streamline your admin"],
+    "examples": [
+      { "context": "client", "text": "We can **streamline** your booking process from nine steps to four." },
+      { "context": "writing", "text": "The new form **streamlines** onboarding for support workers and coordinators." },
+      { "context": "pitch", "text": "We **streamline** the paperwork that keeps care teams away from people." }
+    ],
+    "watchOut": "Use it for processes, not for people. 'Streamline my customers' is wrong.",
+    "distractors": ["recruit", "entertain", "repay", "complain"]
+  },
+  {
+    "id": "w-upgrade", "word": "upgrade", "pos": "verb", "level": 2,
+    "hindi": "बेहतर वर्ज़न में बदलना",
+    "meaning": "to change something to a newer or better version",
+    "replaces": ["improve", "change"],
+    "synonyms": [
+      { "word": "modernise", "nuance": "You make an old thing fit today's needs." },
+      { "word": "update", "nuance": "You make it current. Often small and regular." },
+      { "word": "enhance", "nuance": "More formal. You add quality to something. Common in proposals." }
+    ],
+    "antonyms": ["downgrade"],
+    "collocations": ["upgrade your plan", "upgrade the website", "upgrade to a new system", "upgrade the software"],
+    "examples": [
+      { "context": "client", "text": "You can **upgrade** to the larger plan at any time and pay only the difference." },
+      { "context": "writing", "text": "We'll **upgrade** the server on Sunday night, so the site may be slow for ten minutes." },
+      { "context": "social", "text": "**Upgrade** your reels with one change: better light, not a better camera." }
+    ],
+    "distractors": ["queue", "attend", "forgive", "admire"]
+  },
+  {
+    "id": "w-boost", "word": "boost", "pos": "verb", "level": 2,
+    "hindi": "तेज़ी से बढ़ाना",
+    "meaning": "to increase something or make it stronger, often quickly",
+    "replaces": ["increase", "improve"],
+    "synonyms": [
+      { "word": "lift", "nuance": "Common in Australian sales talk: 'lift your bookings'." },
+      { "word": "raise", "nuance": "You move a level or an amount up." },
+      { "word": "strengthen", "nuance": "You make it stronger, not only bigger." }
+    ],
+    "antonyms": ["reduce", "weaken"],
+    "collocations": ["boost sales", "boost bookings", "boost confidence", "boost a post"],
+    "examples": [
+      { "context": "client", "text": "A clear offer can **boost** enquiries without any extra ad spend." },
+      { "context": "social", "text": "Want to **boost** your saves? End with a checklist that people can keep." },
+      { "context": "pitch", "text": "In our first test, SMS reminders **boosted** attendance by 15%." }
+    ],
+    "distractors": ["interview", "apologise", "translate", "obey"]
+  },
+  {
+    "id": "w-expand", "word": "expand", "pos": "verb", "level": 3,
+    "hindi": "विस्तार करना",
+    "meaning": "to become bigger, or to cover more places, people or services",
+    "replaces": ["increase", "grow"],
+    "synonyms": [
+      { "word": "extend", "nuance": "You make it longer, or you make it reach further." },
+      { "word": "broaden", "nuance": "You include more kinds of things." },
+      { "word": "branch out", "nuance": "You start doing something new and different." },
+      { "word": "scale up", "nuance": "You grow in size in a planned way." }
+    ],
+    "antonyms": ["shrink", "scale back"],
+    "collocations": ["expand into Queensland", "expand the team", "expand a service", "expand your reach"],
+    "examples": [
+      { "context": "client", "text": "Start in one suburb. If the numbers work, we'll **expand** to three more." },
+      { "context": "pitch", "text": "We plan to **expand** into New Zealand once we reach 100 paying clinics." },
+      { "context": "writing", "text": "The provider has **expanded** its services to include weekend support." }
+    ],
+    "distractors": ["hesitate", "disagree", "forgive", "park"]
+  },
+  {
+    "id": "w-accelerate", "word": "accelerate", "pos": "verb", "level": 4,
+    "hindi": "गति बढ़ाना",
+    "meaning": "to make something happen faster",
+    "replaces": ["increase", "make faster"],
+    "synonyms": [
+      { "word": "speed up", "nuance": "The everyday choice. The same meaning." },
+      { "word": "fast-track", "nuance": "You move one thing ahead of the normal queue." },
+      { "word": "step up", "nuance": "You increase your effort or your pace." }
+    ],
+    "antonyms": ["slow down", "delay"],
+    "collocations": ["accelerate growth", "accelerate a launch", "accelerate the process", "accelerate your hiring"],
+    "examples": [
+      { "context": "pitch", "text": "With this investment, we can **accelerate** development and launch three months earlier." },
+      { "context": "writing", "text": "To **accelerate** the launch, we need your photos by Friday." },
+      { "context": "client", "text": "An AI agent won't replace your sales team, but it can **accelerate** their follow-up." }
+    ],
+    "distractors": ["apologise", "decorate", "subscribe", "taste"]
+  },
+  {
+    "id": "w-reduce", "word": "reduce", "pos": "verb", "level": 2,
+    "hindi": "कम करना",
+    "meaning": "to make something smaller or less",
+    "replaces": ["decrease"],
+    "synonyms": [
+      { "word": "cut", "nuance": "Short and strong. The change is often quick." },
+      { "word": "lower", "nuance": "Used for prices, costs and levels." },
+      { "word": "bring down", "nuance": "Casual. Good for costs and numbers." }
+    ],
+    "antonyms": ["increase", "raise"],
+    "ladder": ["trim", "reduce", "slash"],
+    "collocations": ["reduce costs", "reduce no-shows", "reduce the risk", "reduce waiting time"],
+    "examples": [
+      { "context": "client", "text": "Automatic reminders can **reduce** the number of missed appointments." },
+      { "context": "writing", "text": "We've **reduced** the form from twelve questions to five." },
+      { "context": "pitch", "text": "We **reduce** admin time for care teams, so they have more time for participants." }
+    ],
+    "distractors": ["invite", "celebrate", "attend", "describe"]
+  },
+  {
+    "id": "w-minimise", "word": "minimise", "pos": "verb", "level": 4,
+    "hindi": "कम से कम रखना",
+    "meaning": "to keep something as small or as low as possible",
+    "replaces": ["decrease"],
+    "synonyms": [
+      { "word": "limit", "nuance": "You set a point that it can't pass." },
+      { "word": "keep down", "nuance": "Casual. Good for costs and noise." },
+      { "word": "contain", "nuance": "You stop a problem from spreading." },
+      { "word": "reduce", "nuance": "You make it smaller, but not always as small as possible." }
+    ],
+    "antonyms": ["maximise"],
+    "collocations": ["minimise the risk", "minimise downtime", "minimise disruption", "minimise costs"],
+    "examples": [
+      { "context": "client", "text": "We'll move the site at night to **minimise** disruption for your customers." },
+      { "context": "writing", "text": "To **minimise** the risk, we test each change on a copy of your site." },
+      { "context": "pitch", "text": "We **minimise** upfront costs by starting every client on a small pilot." }
+    ],
+    "watchOut": "It already means 'as small as possible', so don't say 'minimise as much as possible'.",
+    "distractors": ["recruit", "celebrate", "translate", "earn"]
+  },
+  {
+    "id": "w-trim", "word": "trim", "pos": "verb", "level": 3,
+    "hindi": "थोड़ा काटना",
+    "meaning": "to cut a small amount that isn't needed",
+    "replaces": ["decrease"],
+    "synonyms": [
+      { "word": "shorten", "nuance": "Used for text, video and time." },
+      { "word": "cut back", "nuance": "You use or spend less than before." },
+      { "word": "prune", "nuance": "You remove the weak parts, so that the rest can grow." }
+    ],
+    "antonyms": ["extend", "add to"],
+    "ladder": ["trim", "cut", "slash"],
+    "collocations": ["trim the budget", "trim a video", "trim the script", "trim your costs"],
+    "examples": [
+      { "context": "social", "text": "**Trim** the first three seconds. Many reels start too slowly." },
+      { "context": "client", "text": "If money is tight, we can **trim** the scope and keep the key features." },
+      { "context": "writing", "text": "I've **trimmed** the proposal from ten pages to four." }
+    ],
+    "distractors": ["repay", "interview", "obey", "blame"]
+  }
+]

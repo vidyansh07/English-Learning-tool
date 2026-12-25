@@ -1,0 +1,189 @@
+[
+  {
+    "id": "b-closing-whatsapp-yes",
+    "title": "Close on WhatsApp with a one-word reply",
+    "stage": "closing",
+    "channel": "whatsapp",
+    "domain": "general",
+    "level": 2,
+    "seconds": 25,
+    "goal": "Write a message so clear that the client only has to answer \"yes\".",
+    "when": "You had a good call an hour ago, and the client prefers messages to long emails.",
+    "steps": [
+      { "label": "Thank them", "purpose": "Use one short line. Skip the long greeting.", "starter": "Hi …, thanks for your time today." },
+      { "label": "The deal in one line", "purpose": "Say when it starts, how much it costs and how long it takes.", "starter": "Quick summary: we start on …, it costs …, and the set-up takes …" },
+      { "label": "One-word reply", "purpose": "Tell them exactly what to type.", "starter": "If you're happy with that, just reply \"yes\", and I'll …" },
+      { "label": "Room for changes", "purpose": "Make it easy to correct something first.", "starter": "If you'd like to change anything, tell me here." }
+    ],
+    "script": "Hi {client}, thanks for your time today. Quick summary: we start on 12 May, it costs {price}, and the set-up takes four weeks.\n\nIf you're happy with that, just reply \"yes\", and I'll send the agreement tonight.\n\nIf you'd like to change anything, tell me here, and I'll fix it before I send it.\n\n{name}",
+    "powerWords": ["quick summary", "if you're happy with that", "just reply", "change anything", "before I send it"],
+    "swaps": [
+      { "weak": "Dear Sir/Madam, greetings of the day!", "strong": "Hi {client}, thanks for your time today.", "why": "\"Greetings of the day\" isn't used in Australia. A first name is warm and normal." },
+      { "weak": "Kindly revert at the earliest.", "strong": "Just reply \"yes\", and I'll send the agreement tonight.", "why": "\"Revert\" means \"go back to how it was before\". Say \"reply\", and say what happens next." },
+      { "weak": "Pls let me knw if u r intrstd in this, then we can strt", "strong": "If you're happy with that, just reply \"yes\".", "why": "Short is good. Missing letters look careless when money is involved." }
+    ],
+    "keyPoints": [
+      { "label": "A short thank you", "cues": ["thanks for your time", "thanks for today", "great talking", "good to talk", "thank you for"] },
+      { "label": "Start, price and length", "cues": ["quick summary", "four weeks", "starting on", "start on", "the price is", "it costs"] },
+      { "label": "Tell them what to reply", "cues": ["just reply", "reply yes", "send me a yes", "say yes", "thumbs up", "if you're happy"] },
+      { "label": "Let them change something", "cues": ["change anything", "tell me here", "i'll fix it", "before i send", "want to change", "any changes"] }
+    ],
+    "mistakes": [
+      "Sending six small messages in a row. Write one, read it, and then send it.",
+      "Sending a two-minute voice message with the price hidden in the middle.",
+      "Writing \"yes\" for them, with \"I'll take silence as a yes\"."
+    ],
+    "prompt": "You had a good call today. Write a short WhatsApp message with the start date, the price and the length, so that your client only has to reply \"yes\"."
+  },
+  {
+    "id": "b-closing-proposal-email",
+    "title": "The proposal email that asks for a signature",
+    "stage": "closing",
+    "channel": "email",
+    "domain": "general",
+    "level": 4,
+    "seconds": 55,
+    "goal": "Put the whole proposal in four lines, and explain exactly how to say yes.",
+    "when": "You're sending the proposal, and you don't want it to sit unread for two weeks.",
+    "steps": [
+      { "label": "Say what matters", "purpose": "Tell a busy reader which part to read.", "starter": "It's three pages, but these four lines are the ones that matter." },
+      { "label": "Four lines", "purpose": "Use the labels problem, plan, price and your part.", "starter": "The problem: … The plan: … The price: …" },
+      { "label": "How to say yes", "purpose": "Give one action and one real date.", "starter": "To say yes, sign page three. If I have it by …" },
+      { "label": "How to say \"not quite\"", "purpose": "Invite changes before the signature.", "starter": "If something isn't right, please don't sign it just to be polite." }
+    ],
+    "script": "Hi {client},\n\nHere's the proposal we talked about. It's three pages, but these four lines are the ones that matter.\n\nThe problem: {problem}.\nThe plan: we build and test everything in four weeks, with a short call every Friday.\nThe price: {price}.\nYour part: about two hours in total.\n\nTo say yes, sign page three and send it back. If I have it by 6 June, we can start on 16 June. After that, our next free start is in July.\n\nIf something isn't right, please don't sign it just to be polite. Call me, and we'll change it together.\n\nKind regards,\n{name}\n{business}",
+    "powerWords": ["the ones that matter", "your part", "to say yes", "our next free start", "just to be polite", "change it together"],
+    "swaps": [
+      { "weak": "Please find attached herewith the proposal for your kind perusal.", "strong": "Here's the proposal we talked about.", "why": "\"Herewith\" and \"kind perusal\" sound like an old letter. Write as you speak." },
+      { "weak": "I am waiting for your valuable feedback on the same.", "strong": "To say yes, sign page three and send it back.", "why": "Feedback is not a decision. Tell the reader the one action you need." },
+      { "weak": "Offer valid for limited time only!!!", "strong": "If I have it by 6 June, we can start on 16 June.", "why": "A real date with a real reason is honest. Fake pressure is easy to spot." }
+    ],
+    "keyPoints": [
+      { "label": "The problem and the plan", "cues": ["the problem", "the plan", "we build", "we'll build", "four weeks"] },
+      { "label": "The price and the client's part", "cues": ["the price", "your part", "two hours", "it costs", "from you", "in total"] },
+      { "label": "Exactly how to say yes", "cues": ["to say yes", "sign page", "sign it", "send it back", "to go ahead", "signature"] },
+      { "label": "One real date", "cues": ["by 6 june", "start on", "next free start", "if i have it by", "by friday"] },
+      { "label": "Room for changes", "cues": ["isn't right", "call me", "change it", "any changes", "don't sign", "something's wrong"] }
+    ],
+    "mistakes": [
+      "Attaching the file and writing only \"PFA\". Many people here don't know what it means.",
+      "Inventing a deadline. If July is also free, don't say that it isn't.",
+      "Putting the price only inside the attachment, as if it were a secret."
+    ],
+    "prompt": "Write the email that goes with your proposal. Give the problem, the plan, the price and the client's part in four short lines. Then explain how to say yes, and by when."
+  },
+  {
+    "id": "b-closing-partner-deal",
+    "title": "Close a partnership with one shared client",
+    "stage": "closing",
+    "channel": "call",
+    "domain": "general",
+    "level": 4,
+    "seconds": 58,
+    "goal": "Turn \"we should work together\" into one introduction, one job and one review.",
+    "when": "You and another business like each other, but after three coffees nothing has happened.",
+    "steps": [
+      { "label": "Make it small", "purpose": "Move from a big idea to a real test.", "starter": "We both like this idea, so let's make it small and real." },
+      { "label": "Who brings what", "purpose": "Say each side's strength in one line.", "starter": "Nobody knows … better than you do. We know how to build …" },
+      { "label": "One client, clear roles", "purpose": "Say who does what, and who earns what.", "starter": "You introduce us. We do the work. You earn …" },
+      { "label": "Two review questions", "purpose": "Agree now on how you'll judge it.", "starter": "Afterwards, we answer two questions: …" },
+      { "label": "Ask for a name", "purpose": "Close on the first real introduction.", "starter": "Who's the first client you'd feel comfortable introducing?" }
+    ],
+    "script": "We both like this idea, so let's make it small and real. Nobody knows {audience} better than you do. We know how to build {service}. So let's begin with one client. You introduce us. We do the work and send you a short update every week. You keep the relationship, and you earn 10% of the project price. We're open about that with the client, so nobody gets a surprise. After that one job, we meet for a coffee and answer two questions. Was the client happy? And was it worth your time? If it's two yeses, we write a proper agreement. If not, we've lost one month, not a year. Who's the first client you'd feel comfortable introducing?",
+    "powerWords": ["small and real", "keep the relationship", "open about that", "worth your time", "a proper agreement", "feel comfortable introducing"],
+    "swaps": [
+      { "weak": "Let's collaborate and explore synergies.", "strong": "Let's begin with one client.", "why": "Nobody knows what to do after \"synergies\". Everybody knows how to find one client." },
+      { "weak": "About the commission, don't worry, we are like family now, we will decide it later.", "strong": "You earn 10% of the project price.", "why": "Money that isn't discussed becomes a fight later. Say it early and calmly." },
+      { "weak": "You just give us your clients.", "strong": "You keep the relationship, and we send you an update every week.", "why": "Your partner is lending you their good name. Show that you'll look after it." }
+    ],
+    "keyPoints": [
+      { "label": "What each side brings", "cues": ["better than you", "we know how", "you bring", "we bring", "your clients", "we build"] },
+      { "label": "Start with one client", "cues": ["one client", "one job", "start small", "small and real", "first client", "one project"] },
+      { "label": "Who earns what, openly", "cues": ["you earn", "ten per cent", "ten percent", "a share", "open about", "commission"] },
+      { "label": "How you will judge it", "cues": ["was the client happy", "worth your time", "two questions", "afterwards", "after that", "review"] },
+      { "label": "Ask for the first introduction", "cues": ["who's the first", "who is the first", "introducing", "introduce us", "first name", "who could we"] }
+    ],
+    "mistakes": [
+      "Writing a ten-page agreement before you have done one job together.",
+      "Hiding the referral fee from the client.",
+      "Leaving with \"let's catch up soon\" instead of one client's name."
+    ],
+    "prompt": "You and a possible partner like each other's work. Suggest one shared client. Say who does what, who earns what, how you'll judge it, and ask for the first name."
+  },
+  {
+    "id": "b-closing-renewal",
+    "title": "Renew a client by reviewing the year honestly",
+    "stage": "closing",
+    "channel": "call",
+    "domain": "marketing",
+    "level": 4,
+    "seconds": 50,
+    "goal": "Show the best result, admit the weak part, and propose a better next year.",
+    "when": "A client's plan ends in two months, and you want to talk before they start to wonder.",
+    "steps": [
+      { "label": "Early, on purpose", "purpose": "Tell them why you're calling now.", "starter": "Your plan ends on 30 June, so I wanted to talk early." },
+      { "label": "The best result", "purpose": "Give one result with a number.", "starter": "The best result was …" },
+      { "label": "The weak part", "purpose": "Say what you didn't do well before they say it.", "starter": "What didn't go so well was … That's on us." },
+      { "label": "Next year is different", "purpose": "Keep, change and drop. One of each.", "starter": "Next year, I'd keep …, change … and drop …" },
+      { "label": "Ask", "purpose": "Ask for the renewal, and leave room for a change.", "starter": "Would you like to renew on that basis?" }
+    ],
+    "script": "Your plan ends on 30 June, so I wanted to talk early, not on the last day. Let's look at the year honestly. The best result was {result}. What didn't go so well was the reporting. It was often late, and that's on us. So here's what I'd suggest for next year. I'd keep the work that got you that result. I'd send every report on the first Monday of the month. And I'd drop the monthly blog, because almost nobody reads it. We'd use those hours to follow up old enquiries instead. Would you like to renew on that basis, or is there something you'd change first?",
+    "powerWords": ["talk early", "look at the year honestly", "that's on us", "here's what I'd suggest", "drop the monthly blog", "renew on that basis"],
+    "swaps": [
+      { "weak": "Your contract is expiring, please renew it.", "strong": "Your plan ends on 30 June, so I wanted to talk early.", "why": "The first line sounds like a machine. The second sounds like someone who cares." },
+      { "weak": "We did so many works for you this year: posts, ads, reports, website changes and many other things.", "strong": "The best result was {result}.", "why": "\"Work\" has no plural here. And one result is stronger than a long list." },
+      { "weak": "Some delay was there from our side.", "strong": "The reports were often late, and that's on us.", "why": "Say it directly. A clear apology makes the good news believable." }
+    ],
+    "keyPoints": [
+      { "label": "Talk early about the end date", "cues": ["your plan ends", "ends on", "talk early", "before it ends", "coming to an end", "30 june"] },
+      { "label": "The best result", "cues": ["the best result", "what went well", "went well", "the result was", "we're proud of", "biggest win"] },
+      { "label": "What didn't go well", "cues": ["didn't go", "that's on us", "our fault", "we were late", "could have been better", "often late", "we missed"] },
+      { "label": "What will change next year", "cues": ["next year", "i'd keep", "i'd drop", "i'd suggest", "instead", "from now on"] },
+      { "label": "Ask for the renewal", "cues": ["like to renew", "renew", "another year", "continue with us", "stay with us", "keep going"] }
+    ],
+    "mistakes": [
+      "Calling only when the plan is about to end. Speak to your clients during the year too.",
+      "Showing only good numbers. The client remembers the late reports.",
+      "Offering exactly the same plan again without thinking about it."
+    ],
+    "prompt": "Your client's plan ends in two months. Review the year honestly: the best result, one thing that went badly, and what you'd change. Then ask if they'd like to renew."
+  },
+  {
+    "id": "b-closing-graceful-no",
+    "title": "Say a graceful no to the wrong project",
+    "stage": "closing",
+    "channel": "call",
+    "domain": "care",
+    "level": 4,
+    "seconds": 48,
+    "goal": "Turn down work that doesn't fit you, and still leave the client better off.",
+    "when": "The client is ready to pay, but you know that somebody else would do this job better.",
+    "steps": [
+      { "label": "Thank them", "purpose": "They trusted you with the details.", "starter": "Thank you for being so open with me today." },
+      { "label": "Say it early", "purpose": "Give the no in the second sentence, not the tenth.", "starter": "I don't think … is the right fit for this." },
+      { "label": "One honest reason", "purpose": "Explain the gap between their need and your work.", "starter": "You need … and we …" },
+      { "label": "Point them forward", "purpose": "Tell them what kind of person to look for.", "starter": "Here's what I'd do instead. Look for …" },
+      { "label": "Keep the door open", "purpose": "Say what you'd be happy to help with later.", "starter": "And if you ever need …, I'd love to hear from you." }
+    ],
+    "script": "Thank you for being so open with me today. I've listened carefully, and I don't think {business} is the right fit for this. You need someone to check your NDIS claims line by line, and we build {service}. We could say yes and try, but you'd be paying for us to learn, and that isn't fair to you. Here's what I'd do instead. Look for a bookkeeper who works with care providers every day. I know two, and I'm happy to introduce you. And if you ever need help with the online side, I'd love to hear from you. Does that sound fair?",
+    "powerWords": ["being so open", "the right fit", "line by line", "paying for us to learn", "what I'd do instead", "the online side"],
+    "swaps": [
+      { "weak": "Sorry, we don't do such type of works.", "strong": "I don't think we're the right fit for this.", "why": "\"Right fit\" is about the match, not about their project being bad." },
+      { "weak": "Yes yes, we can do everything.", "strong": "You need a bookkeeper, and we build {service}.", "why": "One wrong yes can cost you six bad months. One honest no costs an afternoon." },
+      { "weak": "You can search somebody else.", "strong": "I know two people, and I'm happy to introduce you.", "why": "Don't close the door and walk off. Point to the next one." }
+    ],
+    "keyPoints": [
+      { "label": "Thank them", "cues": ["thank you", "thanks for", "i appreciate", "being so open", "for your time"] },
+      { "label": "Say no clearly", "cues": ["right fit", "not the right", "can't take this on", "right people for this", "have to say no", "not the best"] },
+      { "label": "Give one honest reason", "cues": ["you need", "we don't do", "we build", "isn't fair to you", "not our strength", "because"] },
+      { "label": "Point them to someone better", "cues": ["look for", "introduce you", "i know someone", "i know two", "i'd do instead", "i can recommend"] },
+      { "label": "Leave the door open", "cues": ["love to hear", "in the future", "if you ever", "come back", "happy to help with", "next time"] }
+    ],
+    "mistakes": [
+      "Doubling your price so the client says no for you.",
+      "Saying \"maybe later\" when you mean \"no\". It gives the client false hope.",
+      "Apologising five times. One thank you and one reason are enough."
+    ],
+    "prompt": "A client wants to hire you, but the project isn't right for you. Say no kindly and clearly, give one honest reason, and point them to a better choice."
+  }
+]

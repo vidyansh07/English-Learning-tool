@@ -1,0 +1,110 @@
+[
+  {
+    "id": "g-verb-explain-suggest",
+    "group": "verb-patterns",
+    "title": "Explain it to me, suggest a time, tell me",
+    "level": 3,
+    "rule": "Tell, show, send and give take a person straight after them: 'tell me the price'. Explain, suggest, describe and say do not: 'explain the price to me', 'suggest a time'. For advice, say 'I suggest you start small', with no to.",
+    "hindiSpeakers": "'मुझे बताइए', 'मुझे समझाइए' and 'मुझे सुझाव दीजिए' look the same in Hindi, so 'explain me' and 'suggest me' are common in India. In Australia, only 'tell me' works that way.",
+    "memoryTrick": "You TELL a person. You EXPLAIN a thing. You SUGGEST a thing or an action.",
+    "right": [
+      "Can you explain the fee to me?",
+      "I suggest starting with one landing page.",
+      "I suggest you test two headlines.",
+      "Let me show you the report.",
+      "She described the problem to our team."
+    ],
+    "wrongRight": [
+      { "wrong": "Explain me the process.", "right": "Explain the process to me." },
+      { "wrong": "I suggest you to start small.", "right": "I suggest you start small." },
+      { "wrong": "Can you suggest me a good time?", "right": "Can you suggest a good time?" },
+      { "wrong": "He said me the price.", "right": "He told me the price." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "Could you explain ___?", "options": ["me the invoice", "the invoice me", "the invoice to me"], "answer": "the invoice to me", "why": "Say the thing first, then to + the person.", "level": 2 },
+      { "kind": "fix", "wrong": "I suggest you to start with a small test.", "right": "I suggest you start with a small test.", "badPart": "to", "goodPart": "", "why": "After 'I suggest you', use the plain verb with no to.", "level": 2 },
+      { "kind": "gap", "text": "Can you ___ a good time for the follow-up call?", "options": ["suggest", "suggest me", "suggest for"], "answer": "suggest", "why": "Suggest goes straight to the thing. The other person knows it is for you.", "level": 2 },
+      { "kind": "order", "sentence": "Can you explain it to me?", "why": "Explain + it + to me.", "level": 1 },
+      { "kind": "fix", "wrong": "Let me explain you how the tracking works.", "right": "Let me explain how the tracking works.", "badPart": "you", "goodPart": "", "why": "Explain doesn't take a person straight after it. Or use tell: 'Let me tell you how it works'.", "level": 2 },
+      { "kind": "gap", "text": "Mei suggested ___ the form shorter.", "options": ["to make", "making", "us to make"], "answer": "making", "why": "When no person is named, use suggest + -ing.", "level": 3 },
+      { "kind": "gap", "text": "The accountant ___ me the difference between the two plans.", "options": ["explained", "suggested", "showed"], "answer": "showed", "why": "Show takes a person straight after it: showed me. Explain needs 'to me' at the end.", "level": 3 },
+      { "kind": "fix", "wrong": "Nikos said me that the site was down.", "right": "Nikos told me that the site was down.", "badPart": "said", "goodPart": "told", "why": "Before a person, use tell: told me. Use said without a person: he said that...", "level": 2 },
+      { "kind": "gap", "text": "The data is still useful, so I suggest that we ___ the old page for now.", "options": ["to keep", "keep", "keeping"], "answer": "keep", "why": "After 'suggest that we', use the plain verb: keep.", "level": 3 },
+      { "kind": "order", "sentence": "She suggested starting with a free trial.", "why": "Suggest + -ing when you don't say who will do it.", "level": 2 },
+      { "kind": "fix", "wrong": "The lawyer described us the risk in plain words.", "right": "The lawyer described the risk to us in plain words.", "badPart": "us the risk", "goodPart": "the risk to us", "why": "Describe works like explain: the thing first, then to + the person.", "level": 4 },
+      { "kind": "fix", "wrong": "Who can suggest me a reliable printer for our flyers?", "right": "Who can suggest a reliable printer for our flyers?", "badPart": "me", "goodPart": "", "why": "Suggest a thing, not a person. Take out me.", "level": 2 }
+    ]
+  },
+  {
+    "id": "g-verb-make-want",
+    "group": "verb-patterns",
+    "title": "Make him do it, but want him to do it",
+    "level": 3,
+    "rule": "After make and let, use person + plain verb: 'It makes people stop.' After want, need, ask, tell and would like, use person + to + verb: 'I want you to see this.' Never say 'I want that you'.",
+    "hindiSpeakers": "Hindi says 'मैं चाहता हूँ कि आप देखें', so 'I want that you see' feels natural. English drops the 'कि' and says 'I want you to see'.",
+    "memoryTrick": "Make and let travel light: no to. Want, need, ask and tell always carry a to.",
+    "right": [
+      "This headline makes people stop scrolling.",
+      "Let me show you one example.",
+      "We want clients to feel calm on the phone.",
+      "I asked Tom to check the links.",
+      "I'd like you to meet our designer."
+    ],
+    "wrongRight": [
+      { "wrong": "The ad makes people to click.", "right": "The ad makes people click." },
+      { "wrong": "I want that you see the design.", "right": "I want you to see the design." },
+      { "wrong": "Let me to explain.", "right": "Let me explain." },
+      { "wrong": "He told me call back later.", "right": "He told me to call back later." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "A clear price makes people ___ you.", "options": ["trust", "to trust", "trusting"], "answer": "trust", "why": "Make + person + plain verb: makes people trust.", "level": 2 },
+      { "kind": "fix", "wrong": "I want that you meet our lead designer.", "right": "I want you to meet our lead designer.", "badPart": "that you meet", "goodPart": "you to meet", "why": "Want + person + to + verb. English doesn't use 'that' here.", "level": 2 },
+      { "kind": "gap", "text": "Let me ___ the numbers and call you back.", "options": ["to check", "checking", "check"], "answer": "check", "why": "After let me, use the plain verb.", "level": 1 },
+      { "kind": "gap", "text": "The owner asked us ___ the music from the video.", "options": ["remove", "to remove", "removing"], "answer": "to remove", "why": "Ask + person + to + verb: asked us to remove.", "level": 2 },
+      { "kind": "fix", "wrong": "My manager made me to redo the whole quote.", "right": "My manager made me redo the whole quote.", "badPart": "to", "goodPart": "", "why": "Make never takes to: made me redo.", "level": 2 },
+      { "kind": "order", "sentence": "We want every customer to feel welcome.", "why": "Want + person + to + verb.", "level": 2 },
+      { "kind": "gap", "text": "We'd like ___ a short review if you're happy.", "options": ["that you leave", "you leaving", "you to leave"], "answer": "you to leave", "why": "Would like works like want: we'd like you to leave.", "level": 3 },
+      { "kind": "fix", "wrong": "The app lets staff to swap shifts in two taps.", "right": "The app lets staff swap shifts in two taps.", "badPart": "to", "goodPart": "", "why": "Let + person + plain verb: lets staff swap.", "level": 2 },
+      { "kind": "gap", "text": "Can you get the print shop ___ us a sample?", "options": ["send", "to send", "sent"], "answer": "to send", "why": "Get + person + to + verb means 'ask someone and make sure they do it'.", "level": 4 },
+      { "kind": "fix", "wrong": "Please tell the driver come to the back door.", "right": "Please tell the driver to come to the back door.", "badPart": "come", "goodPart": "to come", "why": "Tell + person + to + verb: tell the driver to come.", "level": 2 },
+      { "kind": "order", "sentence": "I need you to call me back.", "why": "Need works like want: need you to call.", "level": 2 },
+      { "kind": "gap", "text": "We don't want participants ___ lost on the site.", "options": ["to get", "get", "will get"], "answer": "to get", "why": "Want + person + to + verb, in the negative too.", "level": 3 }
+    ]
+  },
+  {
+    "id": "g-verb-ing-or-to",
+    "group": "verb-patterns",
+    "title": "Look forward to meeting, avoid paying",
+    "level": 3,
+    "rule": "Use -ing after enjoy, avoid, finish, keep, stop, consider and look forward to: 'I look forward to meeting you.' Use to + verb after plan, hope, decide, agree and promise: 'We decided to wait.'",
+    "hindiSpeakers": "Hindi has one form for both: 'मिलना', 'बचना'. Nothing in Hindi tells you when English wants 'to meet' and when it wants 'meeting'. The first verb decides, so learn it with its partner.",
+    "memoryTrick": "Already doing it (enjoy, keep, finish, stop)? Use -ing. Still in the future (plan, hope, decide)? Use to.",
+    "right": [
+      "I look forward to hearing from you.",
+      "We avoid using difficult words.",
+      "She enjoys talking to customers.",
+      "We've decided to keep the old logo.",
+      "Have you finished writing the captions?"
+    ],
+    "wrongRight": [
+      { "wrong": "I look forward to meet you.", "right": "I look forward to meeting you." },
+      { "wrong": "We enjoy to work with cafés.", "right": "We enjoy working with cafés." },
+      { "wrong": "Please avoid to share your password.", "right": "Please avoid sharing your password." },
+      { "wrong": "He decided changing the supplier.", "right": "He decided to change the supplier." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "I look forward to ___ your team on Monday.", "options": ["meet", "meeting", "met"], "answer": "meeting", "why": "Look forward to is followed by a thing or by -ing: look forward to Monday, look forward to meeting.", "level": 2 },
+      { "kind": "fix", "wrong": "Good ads avoid to make big promises.", "right": "Good ads avoid making big promises.", "badPart": "to make", "goodPart": "making", "why": "Avoid takes -ing.", "level": 2 },
+      { "kind": "gap", "text": "We've finished ___ the new menu pages.", "options": ["to build", "build", "building"], "answer": "building", "why": "Finish takes -ing: finished building.", "level": 2 },
+      { "kind": "gap", "text": "Have you considered ___ the call with a question?", "options": ["starting", "to start", "start"], "answer": "starting", "why": "Consider means 'think about', and it takes -ing. It is a gentle way to give an idea.", "level": 3 },
+      { "kind": "fix", "wrong": "We're looking forward to work with you.", "right": "We're looking forward to working with you.", "badPart": "work", "goodPart": "working", "why": "Here to belongs to 'look forward to', so the next verb takes -ing.", "level": 2 },
+      { "kind": "order", "sentence": "We enjoy working with new businesses.", "why": "Enjoy + -ing: enjoy working.", "level": 2 },
+      { "kind": "gap", "text": "The board agreed ___ the trial for another month.", "options": ["extending", "to extend", "extend"], "answer": "to extend", "why": "Agree looks to the future, so it takes to + verb.", "level": 3 },
+      { "kind": "fix", "wrong": "Sione keeps to forget his password.", "right": "Sione keeps forgetting his password.", "badPart": "to forget", "goodPart": "forgetting", "why": "Keep + -ing means it happens again and again.", "level": 2 },
+      { "kind": "gap", "text": "We're planning ___ a second location next year.", "options": ["to open", "opening", "open"], "answer": "to open", "why": "Plan takes to + verb.", "level": 2 },
+      { "kind": "fix", "wrong": "The clinic wants to stop to send paper letters.", "right": "The clinic wants to stop sending paper letters.", "badPart": "to send", "goodPart": "sending", "why": "Stop + -ing means 'not do it any more'. 'Stop to send' means you pause so that you can send.", "level": 4 },
+      { "kind": "order", "sentence": "We decided to test two headlines.", "why": "Decide takes to + verb: decided to test.", "level": 2 },
+      { "kind": "gap", "text": "It's worth ___ the terms before you sign.", "options": ["to read", "read", "reading"], "answer": "reading", "why": "After 'it's worth', use -ing.", "level": 4 }
+    ]
+  }
+]

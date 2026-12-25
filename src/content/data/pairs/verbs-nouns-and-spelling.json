@@ -1,0 +1,112 @@
+[
+  {
+    "id": "cp-affect-effect", "a": "affect", "b": "effect", "level": 3,
+    "difference": "Affect is usually the verb: to change something. Effect is usually the noun: the change that you see.",
+    "gaps": [
+      { "text": "Slow pages ___ your sales.", "answer": "affect", "wrong": "effect", "why": "You need an action here: slow pages change your sales." },
+      { "text": "The new headline had a strong ___ on enquiries.", "answer": "effect", "wrong": "affect", "why": "After 'a strong' you need a noun: 'a strong effect'." },
+      { "text": "Will the public holiday ___ our delivery date?", "answer": "affect", "wrong": "effect", "why": "'Will' needs a verb after it: 'will affect'." },
+      { "text": "We saw the ___ of the price change within a week.", "answer": "effect", "wrong": "affect", "why": "After 'the' you need a noun: 'the effect'." },
+      { "text": "The outage ___ only three clients, and we called each of them.", "answer": "affected", "wrong": "effected", "why": "It is an action in the past: the outage affected them." }
+    ]
+  },
+  {
+    "id": "cp-advice-advise", "a": "advice", "b": "advise", "level": 2,
+    "difference": "Advice (sounds like 'ice') is the noun, and it has no plural. Advise (sounds like 'eyes') is the verb.",
+    "gaps": [
+      { "text": "Thanks for your ___ on the pricing page.", "answer": "advice", "wrong": "advise", "why": "After 'your' you need a noun: 'your advice'." },
+      { "text": "What would you ___ us to fix first?", "answer": "advise", "wrong": "advice", "why": "After 'would you' you need a verb: 'advise'." },
+      { "text": "She gave me two pieces of ___ before the pitch.", "answer": "advice", "wrong": "advise", "why": "It is a noun. Say 'two pieces of advice', never 'two advices'." },
+      { "text": "We usually ___ new clients to start with one channel.", "answer": "advise", "wrong": "advice", "why": "It is an action that we do: 'we advise'." },
+      { "text": "Our accountant ___ us to wait until July.", "answer": "advised", "wrong": "adviced", "why": "The past form comes from the verb 'advise'. 'Adviced' isn't a word." }
+    ]
+  },
+  {
+    "id": "cp-practice-practise", "a": "practice", "b": "practise", "level": 3,
+    "difference": "In Australian spelling, practice with a 'c' is the noun, and practise with an 's' is the verb. They sound the same.",
+    "gaps": [
+      { "text": "I ___ my pitch in the car every morning.", "answer": "practise", "wrong": "practice", "why": "It is an action, a verb: 'I practise'. So use 's'." },
+      { "text": "It takes ___ to sound relaxed on video.", "answer": "practice", "wrong": "practise", "why": "It is a thing that you need, a noun. So use 'c'." },
+      { "text": "The dental ___ has two locations and one shared calendar.", "answer": "practice", "wrong": "practise", "why": "The business of a dentist or a doctor is 'a practice', a noun." },
+      { "text": "Let's ___ your introduction once more before the call.", "answer": "practise", "wrong": "practice", "why": "After 'let's' you need a verb: 'let's practise'." },
+      { "text": "You sound clearer because you've ___ every day.", "answer": "practised", "wrong": "practiced", "why": "This form comes from the verb, so in Australia it has 's'." }
+    ]
+  },
+  {
+    "id": "cp-lose-loose", "a": "lose", "b": "loose", "level": 2,
+    "difference": "Lose (say 'looz') is a verb: you don't have something any more. Loose (say 'looss') means not tight or not fixed.",
+    "gaps": [
+      { "text": "We don't want to ___ a good client over one late reply.", "answer": "lose", "wrong": "loose", "why": "After 'want to' you need a verb: 'to lose a client'." },
+      { "text": "The cable was ___, so the screen kept going black.", "answer": "loose", "wrong": "lose", "why": "The cable wasn't tight, so it was loose." },
+      { "text": "If you miss the call, you may ___ the job.", "answer": "lose", "wrong": "loose", "why": "After 'may' you need a verb: 'lose'." },
+      { "text": "There are a few ___ ends to fix before the launch.", "answer": "loose", "wrong": "lose", "why": "'Loose ends' is a fixed phrase for small jobs that aren't finished." },
+      { "text": "The clinic was ___ two hours a day on phone calls.", "answer": "losing", "wrong": "loosing", "why": "It comes from 'lose', so it has one 'o': 'losing'." }
+    ]
+  },
+  {
+    "id": "cp-its-its-apostrophe", "a": "its", "b": "it's", "level": 2,
+    "difference": "It's is the short form of 'it is' or 'it has'. Its shows that something belongs to a thing, such as 'the app and its settings'.",
+    "gaps": [
+      { "text": "The app saves ___ data every five minutes.", "answer": "its", "wrong": "it's", "why": "The data belongs to the app. 'Saves it is data' makes no sense." },
+      { "text": "___ a simple tool, and anyone can use it.", "answer": "It's", "wrong": "Its", "why": "You can say 'It is a simple tool', so use 'It's'." },
+      { "text": "The clinic has changed ___ opening hours.", "answer": "its", "wrong": "it's", "why": "The hours belong to the clinic, so there is no apostrophe." },
+      { "text": "I think ___ time to update the home page.", "answer": "it's", "wrong": "its", "why": "You can say 'it is time', so use 'it's'." },
+      { "text": "___ been a busy month for the whole team.", "answer": "It's", "wrong": "Its", "why": "Here 'It's' means 'It has': 'It has been a busy month'." }
+    ]
+  },
+  {
+    "id": "cp-everyday-every-day", "a": "everyday", "b": "every day", "level": 3,
+    "difference": "Every day (two words) tells you how often: each day. Everyday (one word) goes before a noun and means normal or common.",
+    "gaps": [
+      { "text": "Tom posts one story ___, even on Sundays.", "answer": "every day", "wrong": "everyday", "why": "It tells you how often: each day. So use two words." },
+      { "text": "Explain it in ___ English, without any jargon.", "answer": "everyday", "wrong": "every day", "why": "It comes before a noun and means 'normal'. So use one word." },
+      { "text": "Missed calls are an ___ problem for busy clinics.", "answer": "everyday", "wrong": "every day", "why": "It describes the noun 'problem', so it is one word." },
+      { "text": "___, about 30 people ask us the same question.", "answer": "Every day", "wrong": "Everyday", "why": "It means 'each day', so use two words." }
+    ]
+  },
+  {
+    "id": "cp-historic-historical", "a": "historic", "b": "historical", "level": 5,
+    "difference": "Historic means very important, so people will remember it. Historical means about the past.",
+    "gaps": [
+      { "text": "The vote was ___: for the first time ever, every member said yes.", "answer": "historic", "wrong": "historical", "why": "It was a very important moment that people will remember." },
+      { "text": "The novel is set in 1850, so the writer did a lot of ___ research.", "answer": "historical", "wrong": "historic", "why": "The research is about the past, so it is historical." },
+      { "text": "An expert checked the ___ accuracy of our video about old Fremantle.", "answer": "historical", "wrong": "historic", "why": "The expert checked that the facts about the past were right." },
+      { "text": "Everybody stood up and clapped. We knew it was a ___ moment for our town.", "answer": "historic", "wrong": "historical", "why": "The moment was so important that people will remember it." }
+    ]
+  },
+  {
+    "id": "cp-say-tell", "a": "say", "b": "tell", "level": 2,
+    "difference": "Tell needs a person straight after it: 'tell me', 'tell the client'. Say doesn't: 'say something', 'say it to me'.",
+    "gaps": [
+      { "text": "Could you ___ me a little about your business?", "answer": "tell", "wrong": "say", "why": "The person, 'me', comes straight after the verb, so use 'tell'." },
+      { "text": "The client ___ that the new form was easier to use.", "answer": "said", "wrong": "told", "why": "There is no person after the verb. 'Told' would need one: 'told us that'." },
+      { "text": "Please ___ the team that the call has moved to 3 pm.", "answer": "tell", "wrong": "say", "why": "'The team' are the people who hear it, so use 'tell'." },
+      { "text": "What did she ___ about the price?", "answer": "say", "wrong": "tell", "why": "There is no person after the verb, so use 'say'." },
+      { "text": "Dev ___ us that the budget was fixed.", "answer": "told", "wrong": "said", "why": "The person, 'us', comes straight after it. 'Said us' is always wrong." },
+      { "text": "I'd like to ___ thank you to everyone who tested the app.", "answer": "say", "wrong": "tell", "why": "You 'say' words such as hello, sorry and thank you." }
+    ]
+  },
+  {
+    "id": "cp-make-do", "a": "make", "b": "do", "level": 2,
+    "difference": "Use make when something new appears: make a plan, make money, make a mistake. Use do for work and activities: do the work, do research.",
+    "gaps": [
+      { "text": "We need to ___ a decision by Friday.", "answer": "make", "wrong": "do", "why": "The phrase is 'make a decision'." },
+      { "text": "Can you ___ me a favour and test this link?", "answer": "do", "wrong": "make", "why": "The phrase is 'do someone a favour'." },
+      { "text": "I ___ a mistake in the invoice, so here is the correct one.", "answer": "made", "wrong": "did", "why": "You make a mistake. You don't 'do' one." },
+      { "text": "We always ___ some research before we write an ad.", "answer": "do", "wrong": "make", "why": "Research is work, so you do it." },
+      { "text": "The café ___ a small profit in its first year.", "answer": "made", "wrong": "did", "why": "You make money and you make a profit." },
+      { "text": "I'll ___ my best to finish it today.", "answer": "do", "wrong": "make", "why": "The phrase is 'do your best'." }
+    ]
+  },
+  {
+    "id": "cp-bring-take", "a": "bring", "b": "take", "level": 3,
+    "difference": "Bring means towards the place where the speaker or the listener is. Take means away from here, to another place.",
+    "gaps": [
+      { "text": "Please ___ your laptop when you come to our office.", "answer": "bring", "wrong": "take", "why": "The laptop comes to the speaker's office: 'come' goes with 'bring'." },
+      { "text": "When you leave, please ___ this brochure home with you.", "answer": "take", "wrong": "bring", "why": "The brochure goes away from here: 'leave' goes with 'take'." },
+      { "text": "Could somebody ___ me a chair, please? I'm over here.", "answer": "bring", "wrong": "take", "why": "The chair comes to the speaker." },
+      { "text": "The courier came this morning to ___ the old printer away.", "answer": "take", "wrong": "bring", "why": "'Away' tells you that it leaves this place." },
+      { "text": "Come and visit us, and ___ your questions with you.", "answer": "bring", "wrong": "take", "why": "The person comes to the speaker, so the questions come too." }
+    ]
+  }
+]

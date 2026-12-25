@@ -1,0 +1,121 @@
+[
+  {
+    "id": "g-articles-no-a-with-uncountables",
+    "group": "articles",
+    "title": "No a or an: feedback, software, advice",
+    "level": 3,
+    "rule": "Some nouns can't be counted: feedback, software, advice, information, equipment, progress, traffic, revenue. Never put 'a' or 'an' with them. Use no article, 'some', or 'the' if you both know which.",
+    "hindiSpeakers": "In Hindi 'एक जानकारी' and 'एक सलाह' are normal, so 'an information' and 'an advice' feel right. English treats these words like water: you can have some, but you can't have one.",
+    "memoryTrick": "You can't say 'two feedbacks', so you can't say 'a feedback'. Say 'some feedback' or 'a piece of feedback'.",
+    "right": [
+      "Thanks, that's useful feedback.",
+      "Can I give you a piece of advice?",
+      "We build software for clinics.",
+      "The traffic from Instagram doubled in March.",
+      "We're making steady progress on the app."
+    ],
+    "wrongRight": [
+      { "wrong": "I have a good advice for you.", "right": "I have some good advice for you." },
+      { "wrong": "They sell a software for gyms.", "right": "They sell software for gyms." },
+      { "wrong": "I need an information about your prices.", "right": "I need some information about your prices." },
+      { "wrong": "We need an extra equipment for the shoot.", "right": "We need extra equipment for the shoot." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "Do you have ___ feedback for us? Anything at all helps.", "options": ["a", "an", "the", "–"], "answer": "–", "why": "You can't count feedback, so no 'a'. 'Anything at all' shows you don't mean one special comment, so no 'the'.", "level": 2 },
+      { "kind": "gap", "text": "What does your company do? We make ___ software for dentists and vets.", "options": ["a", "an", "the", "–"], "answer": "–", "why": "You can't count software. You are describing it in general, so use no article.", "level": 2 },
+      { "kind": "gap", "text": "Can I give you ___ piece of advice? Reply to every comment.", "options": ["a", "an", "the", "–"], "answer": "a", "why": "You can't count advice, but you can count pieces. So: a piece of advice.", "level": 2 },
+      { "kind": "gap", "text": "Thank you for ___ feedback you sent on Friday. We've fixed all three points.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "'You sent on Friday' says exactly which feedback, so use 'the'. 'The' is fine with words you can't count.", "level": 3 },
+      { "kind": "gap", "text": "There was ___ heavy traffic on the site last night, so the pages loaded slowly.", "options": ["a", "an", "the", "–"], "answer": "–", "why": "You can't count traffic. Adding heavy doesn't change that, so still no article.", "level": 3 },
+      { "kind": "gap", "text": "We've made ___ good progress this week: five of the six pages are done.", "options": ["a", "an", "the", "–"], "answer": "–", "why": "Progress can't be counted. Say 'good progress', never 'a good progress'.", "level": 3 },
+      { "kind": "gap", "text": "Hi, I'm just checking: is there ___ update on my refund?", "options": ["a", "an", "the", "–"], "answer": "an", "why": "Be careful: you can count updates (one update, two updates), so this word does take 'an'.", "level": 3 },
+      { "kind": "gap", "text": "We only rent ___ camera equipment when a client needs a video shoot.", "options": ["a", "an", "–"], "answer": "–", "why": "You can't count equipment. Say 'equipment', 'some equipment' or 'a piece of equipment'.", "level": 3 },
+      { "kind": "gap", "text": "Oh, that's ___ useful information. Let me write it down.", "options": ["a", "an", "the", "–"], "answer": "–", "why": "Information can't be counted in English, even with a word like useful in front.", "level": 3 },
+      { "kind": "gap", "text": "Here's ___ useful tip: read your email out loud before you send it.", "options": ["a", "an", "–"], "answer": "a", "why": "You can count tips, so use 'a'. Compare: a useful tip, but useful advice.", "level": 2 },
+      { "kind": "fix", "wrong": "The clinic needs a new software for bookings.", "right": "The clinic needs new software for bookings.", "badPart": "a new", "goodPart": "new", "why": "You can't count software, so no 'a'. You can also say 'a new app', because apps can be counted.", "level": 2 },
+      { "kind": "fix", "wrong": "Our blog gets a steady traffic from people searching for recipes.", "right": "Our blog gets steady traffic from people searching for recipes.", "badPart": "a steady", "goodPart": "steady", "why": "You can't count traffic, so take out 'a'. You can count visitors: 500 visitors.", "level": 3 },
+      { "kind": "fix", "wrong": "She does a research before every sales call.", "right": "She does research before every sales call.", "badPart": "a research", "goodPart": "research", "why": "Research is one more word you can't count. Say 'do research' or 'do some research'.", "level": 3 },
+      { "kind": "fix", "wrong": "Hi Liam, I've got a good news about your campaign.", "right": "Hi Liam, I've got good news about your campaign.", "badPart": "a good", "goodPart": "good", "why": "News looks plural, but you can't count it. Say 'good news' or 'some good news'.", "level": 2 },
+      { "kind": "order", "sentence": "We need information about your customers.", "why": "Information stands alone here. No 'a', no 'an', and never 'informations'.", "level": 2 },
+      { "kind": "order", "sentence": "The software sends a reminder every morning.", "why": "Software can take 'the' when you both know which. A reminder can be counted, so it takes 'a'.", "level": 3 }
+    ]
+  },
+  {
+    "id": "g-articles-plurals-general-or-specific",
+    "group": "articles",
+    "title": "Clients in general, the clients we met",
+    "level": 3,
+    "rule": "Talking about all of them, anywhere? Use no article: Clients want results. Talking about a group your listener can point to? Use 'the': The clients we met want results.",
+    "hindiSpeakers": "Hindi can use ग्राहक for both ideas. So once you learn 'the', you may put it before every plural. If you say 'The clients want results', people wonder: which clients?",
+    "memoryTrick": "Add 'in general' in your head. If it fits, drop 'the'.",
+    "right": [
+      "Clients want results, not long reports.",
+      "The clients we met on Tuesday want weekly calls.",
+      "Small cafés need simple websites.",
+      "All the cafés on this street open at seven."
+    ],
+    "wrongRight": [
+      { "wrong": "In general, nobody enjoys the long forms.", "right": "In general, nobody enjoys long forms." },
+      { "wrong": "The small businesses everywhere need more time.", "right": "Small businesses everywhere need more time." },
+      { "wrong": "A clients want fast answers.", "right": "Clients want fast answers." },
+      { "wrong": "Where are photos I gave you yesterday?", "right": "Where are the photos I gave you yesterday?" }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "Everywhere in the world, ___ customers like fast replies.", "options": ["a", "an", "the", "–"], "answer": "–", "why": "You mean customers in general, not one group. Plural + general = no article.", "level": 2 },
+      { "kind": "gap", "text": "We interviewed five café owners last week. ___ owners all said the same thing: 'Your form is too long.'", "options": ["A", "An", "The", "–"], "answer": "The", "why": "You mean those five owners, not all owners in the world. Use 'the'.", "level": 3 },
+      { "kind": "gap", "text": "As a general rule, ___ short videos hold attention better than long ones.", "options": ["a", "an", "the", "–"], "answer": "–", "why": "'As a general rule' tells you this is about all short videos, so use no article.", "level": 2 },
+      { "kind": "gap", "text": "Can you help me move ___ chairs in this room closer to the screen?", "options": ["a", "an", "the", "–"], "answer": "the", "why": "'In this room' says which chairs you mean. Your listener can point to them, so use 'the'.", "level": 2 },
+      { "kind": "gap", "text": "Most people hate ___ hidden fees, so we show every cost up front.", "options": ["a", "an", "the", "–"], "answer": "–", "why": "You mean hidden fees in general, from any company. Use no article.", "level": 3 },
+      { "kind": "gap", "text": "I love your new home page! Who drew ___ icons at the top?", "options": ["a", "an", "the", "–"], "answer": "the", "why": "You are both looking at the same icons, so use 'the'.", "level": 3 },
+      { "kind": "gap", "text": "Where are ___ keys to the clinic? The cleaner needs them now.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "You mean the exact keys that open this clinic, so use 'the'.", "level": 2 },
+      { "kind": "gap", "text": "We're looking for ___ tradies who hate paperwork. Do you know any?", "options": ["a", "an", "the", "–"], "answer": "–", "why": "'Do you know any?' shows you have no exact group in mind. 'Who hate paperwork' only says what kind of tradies you want.", "level": 4 },
+      { "kind": "gap", "text": "Thanks for the second logo idea. ___ colours in it are perfect.", "options": ["A", "An", "The", "–"], "answer": "The", "why": "You mean the colours in that one logo, so use 'the'.", "level": 3 },
+      { "kind": "gap", "text": "Every city in Australia has ___ cafés with great coffee and terrible websites.", "options": ["a", "an", "the", "–"], "answer": "–", "why": "You mean some cafés, but no exact ones. Plural and not known = no article.", "level": 3 },
+      { "kind": "fix", "wrong": "In general, the people buy from businesses they trust.", "right": "In general, people buy from businesses they trust.", "badPart": "the people", "goodPart": "people", "why": "'In general' means everybody, so say 'people' with no article.", "level": 2 },
+      { "kind": "fix", "wrong": "Where are invoices from last month? The accountant wants to see them.", "right": "Where are the invoices from last month? The accountant wants to see them.", "badPart": "invoices", "goodPart": "the invoices", "why": "'From last month' makes it one exact group, so use 'the'.", "level": 3 },
+      { "kind": "fix", "wrong": "I have always loved the animals, so I built an app for vets.", "right": "I have always loved animals, so I built an app for vets.", "badPart": "the animals", "goodPart": "animals", "why": "You love animals in general, not one group of them. No article.", "level": 2 },
+      { "kind": "fix", "wrong": "A new customers often ask how long the setup takes.", "right": "New customers often ask how long the setup takes.", "badPart": "A new", "goodPart": "New", "why": "'A' means one. Customers is plural, so 'a' can't go with it.", "level": 2 },
+      { "kind": "order", "sentence": "Busy people prefer short emails.", "why": "Both nouns are plural and general, so there is no article at all.", "level": 1 },
+      { "kind": "order", "sentence": "The emails you wrote are excellent.", "why": "'You wrote' says exactly which emails, so start with 'the'.", "level": 3 }
+    ]
+  },
+  {
+    "id": "g-articles-phrases-with-no-article",
+    "group": "articles",
+    "title": "At work, on time, by email: no article",
+    "level": 3,
+    "rule": "Many short phrases with at, in, on and by have no article: at work, in business, in stock, on time, by email. 'Go live' and 'out of stock' work the same way. Learn each phrase as one block.",
+    "hindiSpeakers": "When you find out that English needs 'the', you may start to add it everywhere: 'on the time', 'by the email'. But these phrases describe how something happens, not one thing you can point to.",
+    "memoryTrick": "Nothing to point at? No article. You can point at the email in your inbox, but 'by email' is just a way to send things.",
+    "right": [
+      "We finished the project on time.",
+      "I'll confirm by email.",
+      "The new site goes live on Monday.",
+      "She's at work until five.",
+      "Both colours are in stock."
+    ],
+    "wrongRight": [
+      { "wrong": "Please contact me by the email.", "right": "Please contact me by email." },
+      { "wrong": "Our team is always on the time.", "right": "Our team is always on time." },
+      { "wrong": "The blue shirt is in the stock.", "right": "The blue shirt is in stock." },
+      { "wrong": "It was lovely to meet you in the person.", "right": "It was lovely to meet you in person." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "Good news: every job this month was finished on ___ time.", "options": ["a", "an", "the", "–"], "answer": "–", "why": "'On time' means 'not late'. It is a fixed phrase with no article.", "level": 1 },
+      { "kind": "gap", "text": "I'm not near a printer, so I'll send the contract by ___ email.", "options": ["a", "an", "the", "–"], "answer": "–", "why": "By + a way to send something has no article: by email, by post, by phone.", "level": 2 },
+      { "kind": "gap", "text": "Sorry, the red mugs are out of ___ stock until Friday.", "options": ["a", "an", "the", "–"], "answer": "–", "why": "'In stock' and 'out of stock' never take an article.", "level": 2 },
+      { "kind": "gap", "text": "Did you see ___ email I sent at lunch? The subject line is 'Invoice 214'.", "options": ["a", "an", "the", "–"], "answer": "the", "why": "Here you mean one real email that you can both point to, so use 'the'. Compare: by email.", "level": 3 },
+      { "kind": "gap", "text": "Zoom is fine, but I'd love to meet you in ___ person one day.", "options": ["a", "an", "the", "–"], "answer": "–", "why": "'In person' means 'face to face'. It has no article.", "level": 2 },
+      { "kind": "gap", "text": "They've been in ___ business for 20 years, so they know their customers.", "options": ["a", "an", "the", "–"], "answer": "–", "why": "'In business' means 'running as a company'. It has no article.", "level": 3 },
+      { "kind": "gap", "text": "Mei wants to leave her job and start ___ business of her own.", "options": ["a", "an", "the", "–"], "answer": "a", "why": "Here business means one company, so you can count it: a business. Compare: in business.", "level": 3 },
+      { "kind": "gap", "text": "We ask for half the payment in ___ advance and half at the end.", "options": ["a", "an", "the", "–"], "answer": "–", "why": "'In advance' means 'before the work starts'. It has no article.", "level": 3 },
+      { "kind": "gap", "text": "Please put me on ___ hold while you check. I don't mind waiting.", "options": ["a", "an", "the", "–"], "answer": "–", "why": "'On hold' means 'waiting on the phone'. It has no article.", "level": 3 },
+      { "kind": "gap", "text": "Before we start work, let's agree on the price in ___ writing.", "options": ["a", "an", "the", "–"], "answer": "–", "why": "'In writing' means 'written down, not only spoken'. It has no article.", "level": 3 },
+      { "kind": "fix", "wrong": "The workshop starts at nine sharp, so please be on the time.", "right": "The workshop starts at nine sharp, so please be on time.", "badPart": "the time", "goodPart": "time", "why": "'On time' means 'not late', and it has no article.", "level": 2 },
+      { "kind": "fix", "wrong": "I'll contact the supplier by a phone this afternoon.", "right": "I'll contact the supplier by phone this afternoon.", "badPart": "a phone", "goodPart": "phone", "why": "'By phone' is a way to contact people, so no article.", "level": 2 },
+      { "kind": "fix", "wrong": "Both sizes are in the stock at our Hobart shop.", "right": "Both sizes are in stock at our Hobart shop.", "badPart": "the stock", "goodPart": "stock", "why": "'In stock' means 'ready to buy now'. It has no article.", "level": 2 },
+      { "kind": "fix", "wrong": "The whole team worked from the home last Friday.", "right": "The whole team worked from home last Friday.", "badPart": "the home", "goodPart": "home", "why": "Work from home, stay at home, go home: home has no article in these phrases.", "level": 2 },
+      { "kind": "order", "sentence": "Your new site goes live on Monday.", "why": "'Go live' means 'open to the public'. Nothing sits between 'goes' and 'live'.", "level": 2 },
+      { "kind": "order", "sentence": "Please confirm the date by email.", "why": "You both know which date, so it is 'the date'. 'By email' has no article.", "level": 2 }
+    ]
+  }
+]

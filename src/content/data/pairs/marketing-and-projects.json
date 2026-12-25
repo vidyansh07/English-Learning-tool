@@ -1,0 +1,121 @@
+[
+  {
+    "id": "cp-feature-benefit", "a": "feature", "b": "benefit", "level": 3,
+    "difference": "A feature is something the product has or does. A benefit is the good thing that the client gets from it.",
+    "gaps": [
+      { "text": "'It has a shared calendar' describes a ___ of the app.", "answer": "feature", "wrong": "benefit", "why": "It says what the app has. It doesn't say what you gain." },
+      { "text": "'You get home by 5 pm' describes a ___ for the client.", "answer": "benefit", "wrong": "feature", "why": "It says how the client's life gets better." },
+      { "text": "You can switch this ___ on or off in the settings.", "answer": "feature", "wrong": "benefit", "why": "You switch on a part of the product, not the good result." },
+      { "text": "Small teams would ___ from a simpler form.", "answer": "benefit", "wrong": "feature", "why": "'Benefit from something' means to get something good from it." },
+      { "text": "Which ___ should we build next: voice notes or photo upload?", "answer": "feature", "wrong": "benefit", "why": "Voice notes and photo upload are parts of the product." }
+    ]
+  },
+  {
+    "id": "cp-strategy-tactic", "a": "strategy", "b": "tactic", "level": 4,
+    "difference": "A strategy is your big plan to reach a goal. A tactic is one action inside that plan.",
+    "gaps": [
+      { "text": "The board approved a five-year ___ for growth.", "answer": "strategy", "wrong": "tactic", "why": "A big plan for five years is a strategy." },
+      { "text": "The big plan stays the same. We'll change only one ___: shorter subject lines.", "answer": "tactic", "wrong": "strategy", "why": "Shorter subject lines are one small action inside the plan." },
+      { "text": "Before we choose single posts, we need a long-term ___.", "answer": "strategy", "wrong": "tactic", "why": "'Long-term' tells you that this is the big plan." },
+      { "text": "A free coffee on Mondays is one small ___ inside our bigger plan.", "answer": "tactic", "wrong": "strategy", "why": "It is one action, not the whole plan." }
+    ]
+  },
+  {
+    "id": "cp-reach-impressions", "a": "reach", "b": "impressions", "level": 4,
+    "difference": "Reach counts how many different people saw your post. Impressions count how many times it was shown, even to the same person.",
+    "gaps": [
+      { "text": "One person saw the ad five times, so that is a ___ of only one.", "answer": "reach", "wrong": "impressions", "why": "Reach counts people. There was only one person." },
+      { "text": "One person saw the ad five times, so that is five ___.", "answer": "impressions", "wrong": "reach", "why": "Every time the ad is shown, it counts as one impression." },
+      { "text": "The post got 8,000 ___ from 4,000 people, because many of them saw it again.", "answer": "impressions", "wrong": "reach", "why": "8,000 is the number of times it was shown, not the number of people." },
+      { "text": "To ___ new people, we added two more suburbs to the ad.", "answer": "reach", "wrong": "impressions", "why": "You need a verb here. To reach people means to get your message to them." },
+      { "text": "Our ___ was 4,000 people, and most of them saw the post twice.", "answer": "reach", "wrong": "impressions", "why": "The number of different people is the reach." }
+    ]
+  },
+  {
+    "id": "cp-agenda-minutes", "a": "agenda", "b": "minutes", "level": 3,
+    "difference": "The agenda is the list of topics before a meeting. The minutes are the written record of what people said and decided.",
+    "gaps": [
+      { "text": "Pricing is the first item on today's ___.", "answer": "agenda", "wrong": "minutes", "why": "The list of topics for a meeting is the agenda." },
+      { "text": "Who can take the ___ today? I can't talk and type at once.", "answer": "minutes", "wrong": "agenda", "why": "'Take the minutes' means to write down what happens in the meeting." },
+      { "text": "Could we add one more topic to the ___ for tomorrow's meeting?", "answer": "agenda", "wrong": "minutes", "why": "The meeting hasn't happened yet, so this is the plan." },
+      { "text": "Please read the ___ of last week's meeting to see what we decided.", "answer": "minutes", "wrong": "agenda", "why": "The meeting is over, so you read the record." }
+    ]
+  },
+  {
+    "id": "cp-cancel-postpone", "a": "cancel", "b": "postpone", "level": 2,
+    "difference": "If you cancel a meeting, it won't happen. If you postpone it, it will happen later.",
+    "gaps": [
+      { "text": "Let's ___ the call to Thursday, when everyone is free.", "answer": "postpone", "wrong": "cancel", "why": "The call will still happen, but on a later day." },
+      { "text": "Please ___ my order. I've already bought one from another shop.", "answer": "cancel", "wrong": "postpone", "why": "You don't want the order now or later." },
+      { "text": "We've ___ the launch by one week, from 3 May to 10 May.", "answer": "postponed", "wrong": "cancelled", "why": "There is a new date, so it isn't cancelled." },
+      { "text": "You can ___ your plan at any time, and we'll stop charging you for good.", "answer": "cancel", "wrong": "postpone", "why": "The plan ends completely." },
+      { "text": "The venue closed for good, so the event was ___ and never happened.", "answer": "cancelled", "wrong": "postponed", "why": "It never happened, so it was cancelled." }
+    ]
+  },
+  {
+    "id": "cp-job-work", "a": "job", "b": "work", "level": 2,
+    "difference": "You can count jobs: a job, two jobs. You can't count work, so don't say 'a work' or 'two works' when you mean things you have to do.",
+    "gaps": [
+      { "text": "The plumber has three ___ in Parramatta today.", "answer": "jobs", "wrong": "works", "why": "You can count jobs. 'Three works' is wrong here." },
+      { "text": "I have a lot of ___ to finish before the holidays.", "answer": "work", "wrong": "job", "why": "You can't say 'a lot of job'. Say 'a lot of work' or 'a lot of jobs'." },
+      { "text": "Aisha has a new ___ at a marketing agency.", "answer": "job", "wrong": "work", "why": "After 'a' you need a word you can count: 'a new job'." },
+      { "text": "What time do you finish ___ on Fridays?", "answer": "work", "wrong": "job", "why": "The fixed phrase is 'finish work', with no 'the' or 'a'." },
+      { "text": "That was a big ___, but the whole team helped.", "answer": "job", "wrong": "work", "why": "Say 'a big job'. You can't say 'a big work' for a task." },
+      { "text": "Thanks for all your hard ___ on the launch.", "answer": "work", "wrong": "job", "why": "The phrase is 'hard work'. You can't say 'all your hard job'." }
+    ]
+  },
+  {
+    "id": "cp-remind-remember", "a": "remind", "b": "remember", "level": 2,
+    "difference": "You remember something yourself: it stays in your mind. Someone or something reminds you: it helps you to remember.",
+    "gaps": [
+      { "text": "Please ___ me to send the quote tomorrow.", "answer": "remind", "wrong": "remember", "why": "The other person helps you, so they remind you." },
+      { "text": "Did you ___ to attach the file?", "answer": "remember", "wrong": "remind", "why": "It is about your own mind. Nobody else is helping." },
+      { "text": "The app sends an SMS to ___ patients about their appointment.", "answer": "remind", "wrong": "remember", "why": "The message helps the patients to remember." },
+      { "text": "I can't ___ the password for the booking system.", "answer": "remember", "wrong": "remind", "why": "The password isn't in your mind now." },
+      { "text": "This logo ___ me of a café in Hobart.", "answer": "reminds", "wrong": "remembers", "why": "The logo makes you think of the café. 'Remind me of' is the phrase." }
+    ]
+  },
+  {
+    "id": "cp-licence-license", "a": "licence", "b": "license", "level": 4,
+    "difference": "In Australian spelling, licence with a 'c' is the noun, and license with an 's' is the verb. The words 'licensed' and 'licensing' come from the verb.",
+    "gaps": [
+      { "text": "The electrician showed us his ___ before he started.", "answer": "licence", "wrong": "license", "why": "It is a thing, a noun: 'his licence'. So use 'c'." },
+      { "text": "We ___ the photos for one year, so we can use them in ads.", "answer": "license", "wrong": "licence", "why": "It is an action, a verb: 'we license'. So use 's'." },
+      { "text": "Each user needs a software ___.", "answer": "licence", "wrong": "license", "why": "'A software licence' is a noun, so it has 'c' in Australia." },
+      { "text": "Is your builder fully ___?", "answer": "licensed", "wrong": "licenced", "why": "This form comes from the verb, so it always has 's'." }
+    ]
+  },
+  {
+    "id": "cp-principal-principle", "a": "principal", "b": "principle", "level": 4,
+    "difference": "A principle is a rule or a belief. Principal means 'main', the head of a school, or the money you borrowed before interest.",
+    "gaps": [
+      { "text": "Our first ___ is to be honest about costs.", "answer": "principle", "wrong": "principal", "why": "A rule that you believe in is a principle." },
+      { "text": "The school's ___ approved the new website.", "answer": "principal", "wrong": "principle", "why": "The head of a school is the principal." },
+      { "text": "We agree in ___, but we need to see the contract.", "answer": "principle", "wrong": "principal", "why": "'In principle' means yes to the general idea." },
+      { "text": "Slow replies were the ___ reason they left.", "answer": "principal", "wrong": "principle", "why": "Here it means 'main': the main reason." },
+      { "text": "This month you pay back $500 of the ___, plus interest.", "answer": "principal", "wrong": "principle", "why": "The money that you borrowed, without interest, is the principal." }
+    ]
+  },
+  {
+    "id": "cp-complement-compliment", "a": "complement", "b": "compliment", "level": 4,
+    "difference": "A compliment (with 'i') is something nice that you say about someone. To complement (with 'e') means to go well with something and make it complete.",
+    "gaps": [
+      { "text": "A client paid us a nice ___ about the new design.", "answer": "compliment", "wrong": "complement", "why": "The client said something nice. You 'pay' someone a compliment." },
+      { "text": "The blue buttons ___ your logo well.", "answer": "complement", "wrong": "compliment", "why": "They look good together. Buttons can't say nice things." },
+      { "text": "Priya ___ the team on the quick reply.", "answer": "complimented", "wrong": "complemented", "why": "She said something nice about the team." },
+      { "text": "Email is a good ___ to your paid ads, because it brings people back.", "answer": "complement", "wrong": "compliment", "why": "The two work well together and make a complete plan." },
+      { "text": "Thank you, that's a lovely ___!", "answer": "compliment", "wrong": "complement", "why": "You say this after someone says something nice to you." }
+    ]
+  },
+  {
+    "id": "cp-assure-ensure", "a": "assure", "b": "ensure", "level": 4,
+    "difference": "You assure a person: you tell them not to worry. You ensure a result: you do something to make certain that it happens.",
+    "gaps": [
+      { "text": "I can ___ you that your data stays in Australia.", "answer": "assure", "wrong": "ensure", "why": "You are telling a person, 'you', not to worry." },
+      { "text": "Please ___ that every invoice has the right date.", "answer": "ensure", "wrong": "assure", "why": "You want a result. There is no person after the verb." },
+      { "text": "To ___ fast replies, two people check the inbox.", "answer": "ensure", "wrong": "assure", "why": "Fast replies are a result, and two people make it happen." },
+      { "text": "Grace called the family and ___ them that a worker was on the way.", "answer": "assured", "wrong": "ensured", "why": "She told people, 'them', not to worry." },
+      { "text": "A daily backup ___ that we never lose more than one day of work.", "answer": "ensures", "wrong": "assures", "why": "The backup makes the result certain. It doesn't talk to a person." }
+    ]
+  }
+]

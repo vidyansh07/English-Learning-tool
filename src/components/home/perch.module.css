@@ -1,0 +1,45 @@
+/* One landscape, four times of day. Kooka sits on a branch that grows in from the right edge. */
+.scene { --sky: var(--lagoon-tint); --sun: var(--wattle); --sun-y: 18px; position: relative; isolation: isolate; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1fr) 150px; border-radius: var(--r-l); padding: 24px 18px 20px; background: var(--sky); }
+.scene[data-part="morning"] { --sky: var(--wattle-tint); --sun: var(--wattle); --sun-y: 62px; }
+.scene[data-part="evening"] { --sky: color-mix(in srgb, var(--bottlebrush-tint) 70%, var(--wattle-tint)); --sun: color-mix(in srgb, var(--bottlebrush) 55%, var(--wattle)); --sun-y: 70px; }
+.scene[data-part="night"] { --sky: var(--jacaranda-tint); --sun: var(--card); --sun-y: 16px; }
+:global([data-theme="dark"]) .scene[data-part="night"] { --sun: var(--wattle-deep); }
+/* On a dark page a yellow sky turns to mud: keep only a hint of the colour. */
+:global([data-theme="dark"]) .scene[data-part="morning"] { --sky: color-mix(in srgb, var(--wattle-tint) 34%, var(--reef-tint)); }
+:global([data-theme="dark"]) .scene[data-part="evening"] { --sky: color-mix(in srgb, var(--bottlebrush-tint) 62%, var(--jacaranda-tint)); }
+.sky { position: absolute; inset: 0; z-index: -2; }
+.sun { position: absolute; right: 112px; top: var(--sun-y); width: 62px; height: 62px; border-radius: 50%; background: var(--sun); }
+.star { position: absolute; width: 5px; height: 5px; border-radius: 50%; background: var(--jacaranda); opacity: 0.55; }
+.hills { position: absolute; inset: auto 0 0; z-index: -1; display: none; }
+
+.hello { align-self: center; font-size: 1.75rem; line-height: 1.08; padding: 6px 0 20px 6px; }
+/* A small screen or a large text setting: more room for the greeting, a smaller bird. */
+@media (max-width: 22em) { .scene { grid-template-columns: minmax(0, 1fr) 118px; } .hello { font-size: 1.5rem; } .sun { right: 78px; width: 52px; height: 52px; } }
+.bird { position: relative; height: 134px; margin-right: -18px; }
+.bird > svg:first-child { position: absolute; right: 26px; bottom: 23px; width: 112px; height: 112px; z-index: 1; }
+.branch { position: absolute; right: -34px; bottom: -18px; width: 210px; }
+
+.bubble { grid-column: 1 / -1; display: flex; flex-direction: column; gap: 10px; margin-top: 6px; padding: 20px; z-index: 1; border-color: transparent; }
+.bubble::before { content: ""; position: absolute; width: 0; height: 0; border: 13px solid transparent; top: -25px; right: 74px; border-bottom-color: var(--card); }
+.title { font-size: 1.36rem; padding-right: 34px; }
+.rule { display: flex; gap: 10px; padding: 9px 14px; border-radius: 14px; background: var(--bottlebrush-tint); color: var(--bottlebrush-deep); font-weight: 700; line-height: 1.35; }
+.rule svg { flex: none; }
+.what { font-weight: 400; }
+.fix { display: flex; gap: 10px; margin: 2px 0 6px; font-weight: 600; }
+.fix svg { flex: none; color: var(--wattle-deep); }
+.more { margin: -4px 0 -10px; }
+.close { position: absolute; top: 8px; right: 8px; }
+
+@media (min-width: 720px) {
+  .scene { grid-template-columns: minmax(0, 1fr) 300px; grid-template-rows: auto 1fr; column-gap: 40px; min-height: 400px; padding: 36px 36px 40px; }
+  .hello { font-size: 2.6rem; padding: 0 0 18px 4px; }
+  .bird { grid-column: 2; grid-row: 1 / -1; height: auto; margin-right: -36px; }
+  .bird > svg:first-child { right: 78px; bottom: 74px; width: 210px; height: 210px; }
+  .branch { width: 380px; right: -40px; bottom: 0; }
+  .bubble { grid-column: 1; align-self: start; padding: 24px 28px; margin: 0; }
+  .bubble::before { top: 64px; right: -25px; border-color: transparent; border-left-color: var(--card); }
+  .bubble a { align-self: flex-start; width: auto; }
+  .title { font-size: 1.6rem; }
+  .hills { display: block; }
+  .sun { right: 250px; width: 96px; height: 96px; }
+}

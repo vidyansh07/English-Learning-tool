@@ -1,0 +1,25 @@
+.page { max-width: 760px; margin: 0 auto; }
+.tiers { display: grid; grid-template-columns: repeat(5, 1fr); margin-bottom: 22px; }
+.tiers li { position: relative; display: grid; justify-items: center; gap: 6px; font-size: 0.9rem; font-weight: 600; color: var(--ink-2); }
+.tiers li + li::before { content: ""; position: absolute; right: 50%; top: 11px; width: 100%; height: 4px; background: var(--line); }
+.tiers span { position: relative; z-index: 1; width: 26px; height: 26px; border-radius: 50%; background: var(--bg-2); box-shadow: inset 0 0 0 4px var(--line-2); }
+.tiers li[data-at] span { background: var(--reef); box-shadow: none; }
+.tiers li[data-at="here"]::before, .tiers li[data-at="past"]::before { background: var(--reef); }
+.tiers li[data-at="here"] { color: var(--ink); font-weight: 700; }
+.tiers li[data-at="here"] span { box-shadow: 0 0 0 5px var(--reef-tint); }
+.now { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 22px; margin-bottom: 18px; border-radius: var(--r-l); background: var(--reef-tint); }
+.now > div { flex: 1 1 260px; }
+.now p { margin-top: 4px; }
+.table { padding: 6px 0; border: 2px solid var(--line); border-radius: var(--r-l); background: var(--card); overflow: hidden; }
+.row { display: flex; align-items: center; gap: 14px; min-height: 64px; padding: 6px 18px 0; }
+.row > svg { align-self: flex-end; }
+.place { width: 26px; text-align: center; font-family: var(--display); font-weight: 800; font-size: 1.15rem; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+li[data-zone="up"] .place { color: var(--gum); }
+li[data-zone="down"] .place { color: var(--bottlebrush); }
+.who { flex: 1; min-width: 0; line-height: 1.2; }
+.who strong { display: block; font-size: 1.05rem; }
+.xp { font-family: var(--display); font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.table li[data-you] .row { background: var(--wattle-tint); box-shadow: inset 5px 0 0 var(--wattle), inset -5px 0 0 var(--wattle); }
+.line { display: flex; align-items: center; gap: 6px; padding: 5px 18px; font-size: 0.9rem; font-weight: 700; }
+.line[data-kind="up"] { background: var(--gum-tint); color: var(--gum-deep); }
+.line[data-kind="down"] { background: var(--bottlebrush-tint); color: var(--bottlebrush-deep); }

@@ -1,0 +1,226 @@
+[
+  {
+    "id": "w-launch", "word": "launch", "pos": "verb", "level": 2,
+    "hindi": "लॉन्च करना",
+    "meaning": "to start something new and tell the public about it",
+    "replaces": ["start"],
+    "synonyms": [
+      { "word": "go live", "nuance": "For websites, apps and ads. People can use it from now on." },
+      { "word": "release", "nuance": "You make a product or a new version available." },
+      { "word": "roll out", "nuance": "You start step by step, group by group." }
+    ],
+    "antonyms": ["shut down", "withdraw"],
+    "collocations": ["launch a campaign", "launch a product", "launch a website", "launch a pilot"],
+    "examples": [
+      { "context": "client", "text": "We can **launch** the campaign two days after you approve the ads." },
+      { "context": "social", "text": "We **launched** our first chatbot today, and a florist in Geelong is already using it." },
+      { "context": "pitch", "text": "We'll **launch** in Melbourne first, where we already know 20 providers." }
+    ],
+    "distractors": ["repair", "obey", "hesitate", "owe"]
+  },
+  {
+    "id": "w-introduce", "word": "introduce", "pos": "verb", "level": 3,
+    "hindi": "पेश करना",
+    "meaning": "to bring in something new, or to help people meet for the first time",
+    "replaces": ["start", "bring"],
+    "synonyms": [
+      { "word": "bring in", "nuance": "Everyday choice for rules, systems and people." },
+      { "word": "present", "nuance": "You show something formally to a group." },
+      { "word": "phase in", "nuance": "You start using it slowly, step by step." }
+    ],
+    "antonyms": ["remove", "phase out"],
+    "collocations": ["introduce a new feature", "introduce yourself", "introduce a colleague", "introduce a small fee"],
+    "examples": [
+      { "context": "client", "text": "Let me **introduce** you to Chloe, who will look after your account." },
+      { "context": "writing", "text": "From 1 July, we'll **introduce** a simpler price list with three plans." },
+      { "context": "social", "text": "Today we're **introducing** voice notes: you speak, and the app writes your shift report." }
+    ],
+    "watchOut": "Say 'Let me introduce myself', not 'Let me introduce me' or 'Let me give my introduction'.",
+    "distractors": ["obey", "weigh", "arrive", "persuade"]
+  },
+  {
+    "id": "w-kick-off", "word": "kick off", "pos": "verb", "level": 2,
+    "hindi": "शुरुआत करना",
+    "meaning": "to start a project, a meeting or an event (casual)",
+    "replaces": ["start", "begin"],
+    "synonyms": [
+      { "word": "get started", "nuance": "Friendly. Good for inviting other people to begin." },
+      { "word": "commence", "nuance": "Formal. You see it mostly in contracts." },
+      { "word": "open", "nuance": "You begin a meeting or a talk with some words." }
+    ],
+    "antonyms": ["wrap up", "finish"],
+    "collocations": ["kick off the project", "kick off a meeting", "kick off with a question", "kick off in March"],
+    "examples": [
+      { "context": "client", "text": "Let's **kick off** with a 45-minute workshop next Tuesday." },
+      { "context": "pitch", "text": "We **kick off** every project with one question: what should become easier?" },
+      { "context": "writing", "text": "If Monday suits you, we can **kick off** the build then." }
+    ],
+    "watchOut": "It is friendly and casual. In a contract, write 'start' or 'commence'.",
+    "distractors": ["look up", "give back", "run out", "fall behind"]
+  },
+  {
+    "id": "w-prevent", "word": "prevent", "pos": "verb", "level": 3,
+    "hindi": "पहले से रोकना",
+    "meaning": "to stop something before it happens",
+    "replaces": ["stop"],
+    "synonyms": [
+      { "word": "avoid", "nuance": "You keep away from a problem by your own actions." },
+      { "word": "block", "nuance": "You stop something from passing or coming in." },
+      { "word": "head off", "nuance": "You act early, before a problem grows." }
+    ],
+    "antonyms": ["cause", "allow"],
+    "collocations": ["prevent errors", "prevent double bookings", "prevent delays", "prevent a problem"],
+    "examples": [
+      { "context": "client", "text": "A shared calendar **prevents** double bookings across your three clinics." },
+      { "context": "writing", "text": "To **prevent** delays, please send all the photos in one folder." },
+      { "context": "pitch", "text": "We **prevent** roster gaps instead of fixing them at 6 am." }
+    ],
+    "watchOut": "Say 'prevent staff from making errors', not 'prevent staff to make errors'.",
+    "distractors": ["describe", "purchase", "recruit", "thank"]
+  },
+  {
+    "id": "w-pause", "word": "pause", "pos": "verb", "level": 2,
+    "hindi": "थोड़ी देर रोकना",
+    "meaning": "to stop for a short time and start again later",
+    "replaces": ["stop"],
+    "synonyms": [
+      { "word": "put on hold", "nuance": "You stop a project until there is a decision or a payment." },
+      { "word": "suspend", "nuance": "Formal. You officially stop something for a time." },
+      { "word": "freeze", "nuance": "You keep it exactly as it is. Used for budgets and accounts." }
+    ],
+    "antonyms": ["resume", "continue"],
+    "ladder": ["pause", "suspend", "cancel"],
+    "collocations": ["pause the ads", "pause a campaign", "pause for a second", "pause a subscription"],
+    "examples": [
+      { "context": "client", "text": "Let's **pause** the two weak ads and move that money to the best one." },
+      { "context": "writing", "text": "You can **pause** your subscription for up to three months." },
+      { "context": "social", "text": "Lost your words on a call? **Pause**, breathe, and then answer." }
+    ],
+    "distractors": ["donate", "translate", "recruit", "interview"]
+  },
+  {
+    "id": "w-eliminate", "word": "eliminate", "pos": "verb", "level": 4,
+    "hindi": "पूरी तरह हटाना",
+    "meaning": "to remove something completely",
+    "replaces": ["stop", "remove"],
+    "synonyms": [
+      { "word": "get rid of", "nuance": "Casual and very common in speech." },
+      { "word": "cut out", "nuance": "You remove one part, such as a step or some waste." },
+      { "word": "do away with", "nuance": "You stop using an old rule or process." }
+    ],
+    "antonyms": ["keep", "add"],
+    "ladder": ["reduce", "minimise", "eliminate"],
+    "collocations": ["eliminate errors", "eliminate manual work", "eliminate waste", "eliminate the need for paper"],
+    "examples": [
+      { "context": "client", "text": "The new form **eliminates** double entry: you type the details once." },
+      { "context": "writing", "text": "We can't **eliminate** every delay, but we can warn you early." },
+      { "context": "pitch", "text": "Our tool **eliminates** paper timesheets and the phone calls that follow them." }
+    ],
+    "watchOut": "It means 100% gone. If some of the problem stays, say 'reduce', so that your promise is honest.",
+    "distractors": ["celebrate", "photograph", "obey", "describe"]
+  },
+  {
+    "id": "w-consider", "word": "consider", "pos": "verb", "level": 3,
+    "hindi": "विचार करना",
+    "meaning": "to think about something carefully before you decide",
+    "replaces": ["think"],
+    "synonyms": [
+      { "word": "weigh up", "nuance": "You compare the good points with the bad points." },
+      { "word": "think over", "nuance": "You take some time before you give an answer." },
+      { "word": "take into account", "nuance": "You remember one fact when you decide." }
+    ],
+    "antonyms": ["ignore", "dismiss"],
+    "collocations": ["consider an option", "consider the cost", "consider moving online", "consider it carefully"],
+    "examples": [
+      { "context": "client", "text": "Would you **consider** a small pilot before the full project?" },
+      { "context": "writing", "text": "Please **consider** how much time your team spends on the phone each week." },
+      { "context": "pitch", "text": "**Consider** this: a five-minute form, filled in 200 times a month." }
+    ],
+    "watchOut": "Say 'consider changing the plan', not 'consider to change the plan' or 'consider about the plan'.",
+    "distractors": ["persuade", "arrive", "paint", "install"]
+  },
+  {
+    "id": "w-expect", "word": "expect", "pos": "verb", "level": 2,
+    "hindi": "उम्मीद करना",
+    "meaning": "to think that something will probably happen",
+    "replaces": ["think"],
+    "synonyms": [
+      { "word": "anticipate", "nuance": "You expect it, and you get ready for it." },
+      { "word": "predict", "nuance": "You say what will happen, using data or experience." },
+      { "word": "foresee", "nuance": "You see a future problem early." }
+    ],
+    "antonyms": ["doubt"],
+    "ladder": ["hope for", "expect", "guarantee"],
+    "collocations": ["expect results", "expect a reply", "expect delays", "expect to finish in May"],
+    "examples": [
+      { "context": "client", "text": "You can **expect** a first draft by Thursday afternoon." },
+      { "context": "writing", "text": "We **expect** the work to take about six weeks." },
+      { "context": "pitch", "text": "We **expect** to break even in month 14, based on our current costs." }
+    ],
+    "watchOut": "'Expect' is about what is likely. 'Hope' is about what you want. Choose carefully when you give a date.",
+    "distractors": ["blame", "install", "thank", "repair"]
+  },
+  {
+    "id": "w-reckon", "word": "reckon", "pos": "verb", "level": 2,
+    "hindi": "मानना, सोचना",
+    "meaning": "to think or guess (casual, very common in Australia)",
+    "replaces": ["think"],
+    "synonyms": [
+      { "word": "guess", "nuance": "You aren't sure at all." },
+      { "word": "suppose", "nuance": "You aren't completely sure: 'I suppose we could wait.'" },
+      { "word": "believe", "nuance": "Stronger and more serious. Good in a pitch." }
+    ],
+    "antonyms": ["doubt", "know for sure"],
+    "ladder": ["guess", "reckon", "know"],
+    "collocations": ["I reckon it'll work", "what do you reckon", "do you reckon it's worth it", "we reckon about a week"],
+    "examples": [
+      { "context": "client", "text": "I **reckon** two weeks is enough, but let me check with the team." },
+      { "context": "social", "text": "What do you **reckon**: long captions or short ones?" },
+      { "context": "writing", "text": "I've looked at both logos, and I **reckon** the first one is stronger." }
+    ],
+    "watchOut": "Great on a call or on WhatsApp. In a proposal or a pitch, use 'we believe' or 'we estimate'.",
+    "distractors": ["borrow", "persuade", "thank", "repair"]
+  },
+  {
+    "id": "w-aim", "word": "aim", "pos": "verb", "level": 2,
+    "hindi": "लक्ष्य रखना",
+    "meaning": "to plan and work towards a clear goal",
+    "replaces": ["want", "try"],
+    "synonyms": [
+      { "word": "plan", "nuance": "You have already decided the steps." },
+      { "word": "intend", "nuance": "A little formal. You have decided to do it." },
+      { "word": "strive", "nuance": "Formal. You try very hard." }
+    ],
+    "antonyms": ["give up on"],
+    "ladder": ["hope", "aim", "promise"],
+    "collocations": ["aim to finish by June", "aim for 20 leads a week", "aim high", "aim to please"],
+    "examples": [
+      { "context": "client", "text": "We **aim** to answer every message within two hours." },
+      { "context": "pitch", "text": "We **aim** to reach 50 care providers by the end of next year." },
+      { "context": "writing", "text": "The campaign **aims** to bring in local customers, not only followers." }
+    ],
+    "watchOut": "Say 'aim to do something' or 'aim for a result': 'We aim to launch in May', 'We aim for 20 leads'.",
+    "distractors": ["describe", "enjoy", "interrupt", "explain"]
+  },
+  {
+    "id": "w-prefer", "word": "prefer", "pos": "verb", "level": 2,
+    "hindi": "ज़्यादा पसंद करना",
+    "meaning": "to like one thing more than another",
+    "replaces": ["want", "like"],
+    "synonyms": [
+      { "word": "favour", "nuance": "Formal. Good in reports and proposals." },
+      { "word": "would rather", "nuance": "Common in speech: 'I'd rather call than write.'" },
+      { "word": "lean towards", "nuance": "You're close to a choice, but not completely sure." }
+    ],
+    "antonyms": ["dislike", "reject"],
+    "ladder": ["accept", "prefer", "insist on"],
+    "collocations": ["prefer email", "prefer to wait", "prefer one option to another", "strongly prefer"],
+    "examples": [
+      { "context": "client", "text": "Would you **prefer** a short call or an email summary?" },
+      { "context": "writing", "text": "If you **prefer**, we can invoice you monthly instead of per project." },
+      { "context": "social", "text": "Most of our customers **prefer** a text message to a phone call." }
+    ],
+    "watchOut": "Say 'prefer email to phone', not 'prefer email than phone'.",
+    "distractors": ["repair", "commute", "scold", "paint"]
+  }
+]

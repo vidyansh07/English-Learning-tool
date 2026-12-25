@@ -1,0 +1,218 @@
+[
+  {
+    "id": "a-ship-or-sheep",
+    "title": "ship or sheep?",
+    "group": "vowel",
+    "symbol": "/ɪ/ and /iː/",
+    "level": 1,
+    "why": "Hindi इ and ई give you a good start. The trap is speed: in a fast sentence the long sound gets cut, so \"feel\" becomes \"fill\" and \"least\" becomes \"list\".",
+    "mouth": [
+      "ship: keep it short, with a loose tongue and loose lips.",
+      "sheep: spread your lips a little and hold the sound: sheeep.",
+      "Length is not enough. For the long one, lift your tongue higher too."
+    ],
+    "aussieNote": "Australians often slide into the long sound, so \"me\" can sound a bit like \"muh-ee\".",
+    "words": ["list", "fill", "bill", "quick", "visit", "build", "feel", "team", "need", "reach", "weekly", "meeting"],
+    "sentences": [
+      "Fill in the list before the meeting.",
+      "This bill is easy to read.",
+      "We need six weeks to build it.",
+      "I feel the team needs a quick win.",
+      "Please keep each visit brief.",
+      "Is the clinic open this evening?"
+    ],
+    "pairs": [
+      { "a": "ship", "b": "sheep" },
+      { "a": "fill", "b": "feel" },
+      { "a": "list", "b": "least" },
+      { "a": "chip", "b": "cheap" },
+      { "a": "sit", "b": "seat" },
+      { "a": "slip", "b": "sleep" },
+      { "a": "pick", "b": "peak" },
+      { "a": "fit", "b": "feet" },
+      { "a": "still", "b": "steal" },
+      { "a": "rich", "b": "reach" },
+      { "a": "hit", "b": "heat" },
+      { "a": "bin", "b": "bean" }
+    ]
+  },
+  {
+    "id": "a-bed-or-bad",
+    "title": "bed or bad?",
+    "group": "vowel",
+    "symbol": "/e/ and /æ/",
+    "level": 2,
+    "why": "Hindi ए and ऐ sit close together, so \"men\" and \"man\" can blend. If they do, \"we want to expand\" sounds like \"we want to expend\". One wide mouth movement tells them apart.",
+    "mouth": [
+      "bed: open your mouth a little, about one finger wide.",
+      "bad: drop your jaw, about two fingers wide, and spread your lips.",
+      "Say \"pen, pan, pen, pan\" with a finger on your chin. Your chin must move down on \"pan\"."
+    ],
+    "aussieNote": "Australians hold the vowel longer in \"bad\", \"sad\" and \"glad\" than in \"bat\" or \"sat\".",
+    "words": ["yes", "tech", "spend", "best", "text", "agenda", "plan", "app", "brand", "track", "manage", "expand"],
+    "sentences": [
+      "Yes, the tech plan makes sense.",
+      "Let's track what we spend on ads.",
+      "Pat said the brand deck is ready.",
+      "We plan to expand to ten cafés.",
+      "Can you send Dan the app menu?",
+      "Jen and Jack manage the rental stand."
+    ],
+    "pairs": [
+      { "a": "bed", "b": "bad" },
+      { "a": "men", "b": "man" },
+      { "a": "pen", "b": "pan" },
+      { "a": "said", "b": "sad" },
+      { "a": "send", "b": "sand" },
+      { "a": "lend", "b": "land" },
+      { "a": "set", "b": "sat" },
+      { "a": "guess", "b": "gas" },
+      { "a": "end", "b": "and" },
+      { "a": "trek", "b": "track" },
+      { "a": "letter", "b": "latter" },
+      { "a": "expend", "b": "expand" }
+    ]
+  },
+  {
+    "id": "a-cat-or-cut",
+    "title": "cat or cut?",
+    "group": "vowel",
+    "symbol": "/æ/ and /ɐ/",
+    "level": 2,
+    "why": "The Australian vowel in \"cut\" is more open than Hindi अ. It is almost a very short आ. Get it right and \"much\" won't sound like \"match\", or \"truck\" like \"track\".",
+    "mouth": [
+      "cat: wide mouth, lips spread, tongue low and forward.",
+      "cut: open your mouth as you do for आ, relax your lips and cut the sound very short.",
+      "Say \"cat, cut, cat, cut\". Your lips go wide, then relaxed."
+    ],
+    "aussieNote": "If you hold the \"cut\" vowel longer, you get \"cart\". In Australia, \"much\" and \"march\" differ mostly in length.",
+    "words": ["match", "track", "stand", "package", "contact", "campaign", "much", "number", "budget", "customer", "funnel", "run", "trust", "month"],
+    "sentences": [
+      "How much did the campaign cost?",
+      "The number of customers has jumped.",
+      "Dan's budget runs out on Monday.",
+      "A plan like that builds trust.",
+      "The food truck business is back on track.",
+      "Russ ran the numbers for the van."
+    ],
+    "pairs": [
+      { "a": "cat", "b": "cut" },
+      { "a": "cap", "b": "cup" },
+      { "a": "fan", "b": "fun" },
+      { "a": "ran", "b": "run" },
+      { "a": "match", "b": "much" },
+      { "a": "track", "b": "truck" },
+      { "a": "stack", "b": "stuck" },
+      { "a": "lack", "b": "luck" },
+      { "a": "bag", "b": "bug" },
+      { "a": "began", "b": "begun" },
+      { "a": "crash", "b": "crush" },
+      { "a": "ankle", "b": "uncle" }
+    ]
+  },
+  {
+    "id": "a-pot-or-port",
+    "title": "pot or port?",
+    "group": "vowel",
+    "symbol": "/ɔ/ and /oː/",
+    "level": 3,
+    "why": "Hindi speakers often use one sound, ऑ, for both and add a strong r in \"port\". Australians drop the r. They hold \"port\" longer with tighter lips, and that is your only clue.",
+    "mouth": [
+      "pot: open your mouth, round your lips a little and keep it very short.",
+      "port: push your lips into a small, tight circle and hold it. No r at the end.",
+      "Say \"shot, short\". The second one takes about twice as long."
+    ],
+    "aussieNote": "The long sound has many spellings: sport, four, more, saw, talk, bought, warm. In Australia they all share one vowel, with no r sound.",
+    "words": ["job", "shop", "offer", "option", "stock", "model", "report", "support", "sort", "talk", "launch", "form", "more"],
+    "sentences": [
+      "Let's talk about the cost of support.",
+      "The shop sold more stock in autumn.",
+      "Sort out the form before the launch.",
+      "Tom's report covers all four options.",
+      "We offer a short walk through the shop.",
+      "What did Paul order from the store?"
+    ],
+    "pairs": [
+      { "a": "pot", "b": "port" },
+      { "a": "shot", "b": "short" },
+      { "a": "spot", "b": "sport" },
+      { "a": "cot", "b": "court" },
+      { "a": "fox", "b": "forks" },
+      { "a": "stock", "b": "stork" },
+      { "a": "wok", "b": "walk" },
+      { "a": "collar", "b": "caller" },
+      { "a": "cod", "b": "cord" },
+      { "a": "swan", "b": "sworn" },
+      { "a": "potter", "b": "porter" }
+    ]
+  },
+  {
+    "id": "a-full-or-fool",
+    "title": "full or fool?",
+    "group": "vowel",
+    "symbol": "/ʊ/ and /ʉː/",
+    "level": 2,
+    "why": "Hindi उ and ऊ give you a good start. The trap is spelling: \"good\", \"book\" and \"look\" are short, but \"food\", \"tool\" and \"school\" are long, with the same two letters.",
+    "mouth": [
+      "full: short and relaxed, lips a little round.",
+      "fool: hold it longer, with tighter lips.",
+      "For the long Australian sound, push your tongue forward, nearly to \"ee\", but keep your lips round."
+    ],
+    "aussieNote": "This forward \"oo\" is a clear Australian feature. Listen to \"you\", \"two\" and \"food\". Before l, as in \"school\", it stays further back.",
+    "words": ["good", "book", "look", "full", "push", "would", "tool", "food", "soon", "group", "move", "review", "user"],
+    "sentences": [
+      "Look at the group booking tool.",
+      "Would Tuesday suit you?",
+      "A good review brings in new users.",
+      "The group took a good look at the new tools.",
+      "Could you pull up the full menu?",
+      "We'll move the school booking soon."
+    ],
+    "pairs": [
+      { "a": "full", "b": "fool" },
+      { "a": "pull", "b": "pool" },
+      { "a": "cookie", "b": "kooky" },
+      { "a": "look", "b": "Luke" },
+      { "a": "soot", "b": "suit" },
+      { "a": "hood", "b": "who'd" },
+      { "a": "could", "b": "cooed" },
+      { "a": "should", "b": "shooed" }
+    ]
+  },
+  {
+    "id": "a-vowel-in-work",
+    "title": "The long vowel in work, first and bird",
+    "group": "vowel",
+    "symbol": "/ɜː/",
+    "level": 3,
+    "why": "Hindi has no vowel like this, so \"work\" may sound like \"walk\" and \"first\" like \"fast\". You need it for everyday client words: work, first, person, service, thirty.",
+    "mouth": [
+      "Relax your tongue in the middle of your mouth. It touches nothing.",
+      "Keep your lips flat, not round.",
+      "Hold one long, steady sound. Don't add an r at the end."
+    ],
+    "aussieNote": "The spelling won't help you much: \"work\", \"first\", \"turn\", \"learn\" and \"certain\" all share this one sound.",
+    "words": ["work", "first", "word", "person", "service", "search", "learn", "turn", "thirty", "return", "certain", "research", "confirm"],
+    "sentences": [
+      "The first person to search for us was a nurse.",
+      "Learn which words work.",
+      "We'll confirm the return on Thursday.",
+      "Thirty people searched for her service.",
+      "I'm certain the early version works.",
+      "Kirsty worked on the research first."
+    ],
+    "pairs": [
+      { "a": "work", "b": "walk" },
+      { "a": "first", "b": "fast" },
+      { "a": "firm", "b": "farm" },
+      { "a": "heard", "b": "hard" },
+      { "a": "hurt", "b": "heart" },
+      { "a": "burn", "b": "barn" },
+      { "a": "shirt", "b": "short" },
+      { "a": "worm", "b": "warm" },
+      { "a": "curve", "b": "carve" },
+      { "a": "word", "b": "ward" },
+      { "a": "turn", "b": "torn" }
+    ]
+  }
+]

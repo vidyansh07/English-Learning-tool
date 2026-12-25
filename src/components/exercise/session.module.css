@@ -1,0 +1,78 @@
+.player { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+.top { display: flex; align-items: center; gap: 10px; min-height: 48px; margin: 0 0 14px; }
+.count { flex: 1; font-family: var(--display); font-weight: 700; font-size: 1.12rem; }
+.combo { display: inline-flex; align-items: center; gap: 3px; min-width: 46px; justify-content: flex-end; font-family: var(--display); font-weight: 800; font-size: 1.22rem; line-height: 1; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.combo svg { color: var(--line-2); }
+.comboOn { color: var(--wattle-deep); animation: pop 0.3s; }
+.comboOn svg { color: var(--wattle); }
+.hearts { display: inline-flex; gap: 1px; color: var(--bottlebrush); }
+.hearts .gone { color: var(--line-2); }
+.hearts .lost { color: var(--line-2); animation: pop 0.4s; }
+
+.clock { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 12px; margin: -6px 0 14px; }
+.clockTrack { height: 10px; border-radius: 99px; background: var(--bg-2); overflow: hidden; }
+.clockFill { height: 100%; border-radius: 99px; background: var(--wattle); transform-origin: left; }
+.clockLow .clockFill { background: var(--bottlebrush); }
+.clockNo { min-width: 1.6em; text-align: right; font-family: var(--display); font-weight: 800; font-size: 1.2rem; line-height: 1; font-variant-numeric: tabular-nums; }
+.clockLow .clockNo { color: var(--bottlebrush-deep); }
+
+.note { margin: -4px 0 12px; font-weight: 600; color: var(--ink-2); }
+.stage { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+
+/* Feedback slides up from the bottom, with the one button that matters under the thumb. */
+.panel { position: fixed; z-index: 40; inset: auto 0 0; padding: 18px 16px calc(env(safe-area-inset-bottom) + 16px); border-radius: 28px 28px 0 0; background: var(--tint); color: var(--ink); box-shadow: 0 -14px 34px -22px rgb(6 28 34 / 0.55); animation: up 0.24s cubic-bezier(0.2, 0.9, 0.3, 1.06) both; }
+@keyframes up { from { transform: translateY(100%); } to { transform: none; } }
+.panelIn { width: 100%; max-width: 688px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+/* Long reasons scroll; the button never leaves the screen. */
+.panelText { display: flex; flex-direction: column; gap: 7px; min-width: 0; max-height: calc(68dvh - 100px); overflow-y: auto; }
+.panelText > * { flex: none; }
+.verdict { display: flex; align-items: center; gap: 10px; color: var(--deep); }
+.verdict h2 { font-size: 1.42rem; }
+.badge { flex: none; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--fill); color: var(--on); animation: pop 0.32s 0.06s both; }
+.gain { margin-left: auto; display: flex; align-items: center; gap: 10px; min-height: 44px; font-family: var(--display); font-weight: 700; font-size: 1.05rem; white-space: nowrap; }
+.answerText { font-family: var(--display); font-weight: 700; font-size: 1.22rem; line-height: 1.28; color: var(--deep); }
+.answerIs { font-family: var(--body); font-weight: 600; font-size: 1.04rem; color: var(--ink); }
+.answerLong { font-family: var(--body); font-size: 1.1rem; line-height: 1.4; }
+.why { font-size: 1.04rem; line-height: 1.45; }
+.more { display: inline-flex; align-items: center; gap: 4px; min-height: 40px; margin: -4px 0; line-height: 1.35; align-self: flex-start; font-weight: 700; color: var(--deep); }
+@media (min-width: 720px) {
+  .panel { padding: 24px 24px 26px; }
+  .panelIn { flex-direction: row; align-items: center; gap: 32px; }
+  .panelText { flex: 1; }
+  .panelIn > button { width: 190px; flex: none; }
+  .gain { margin-left: 12px; }
+}
+
+.between { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: var(--s5); animation: rise 0.3s; }
+.between .actions { margin-top: auto; }
+.actions { display: flex; flex-direction: column; gap: 12px; width: 100%; }
+
+.summary { flex: 1; display: flex; flex-direction: column; gap: var(--s5); padding-top: 4px; animation: rise 0.35s; }
+.result { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 20px; }
+.facts { display: grid; gap: 7px; }
+.factPairs { grid-template-columns: 1fr 1fr; gap: 12px; }
+.fact { display: flex; align-items: center; gap: 9px; font-weight: 600; }
+.fact svg { flex: none; color: var(--fill); }
+.fact strong { font-family: var(--display); font-size: 1.24rem; font-variant-numeric: tabular-nums; }
+.misses { display: grid; }
+.miss { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 10px; padding: 12px 0; border-top: 2px solid var(--line); line-height: 1.42; }
+.miss:first-child { border-top: 0; padding-top: 4px; }
+.missQ { color: var(--ink-2); }
+.miss:last-child { padding-bottom: 0; }
+.missA { font-weight: 700; color: var(--gum-deep); font-size: 1.08rem; }
+.missNote { width: fit-content; margin-top: 4px; padding: 1px 9px; border-radius: 8px; background: var(--gum-tint); color: var(--gum-deep); font-size: 0.95rem; font-weight: 700; }
+.missIn { padding: 1px 6px; border-radius: 7px; background: var(--gum-tint); color: var(--gum-deep); }
+.end { position: sticky; bottom: 0; width: auto; flex-direction: row-reverse; margin: auto -16px 0; padding: 16px 16px calc(env(safe-area-inset-bottom) + 8px); background: linear-gradient(to top, var(--bg) 80%, transparent); }
+  .end > :first-child { flex: 1.5; } .end > :nth-child(2) { flex: 1; padding-inline: 10px; }
+@media (min-width: 720px) {
+  .between { flex: 0 1 auto; padding-top: 8vh; }
+  .between .actions, .end { flex-direction: row-reverse; justify-content: flex-start; margin-top: 0; }
+  .between .actions > *, .end > * { width: auto; min-width: 190px; }
+  .end { position: static; background: none; margin: 0; padding: 0; }
+  .end > :first-child, .end > :nth-child(2) { flex: none; }
+  .result { gap: 34px; }
+  .facts { grid-template-columns: repeat(2, auto); justify-content: start; gap: 12px 34px; }
+}
+.badges { display: grid; gap: 12px; padding: 18px var(--s5); border-radius: var(--r); background: var(--wattle-tint); color: var(--wattle-deep); }
+.badgeRow { display: flex; align-items: center; gap: 14px; line-height: 1.35; }
+.badgeIcon { flex: none; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 16px; background: var(--wattle); color: var(--wattle-on); animation: pop 0.4s 0.2s both; }

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "w-straightforward", "word": "straightforward", "pos": "adjective", "level": 3,
+    "hindi": "सीधा और आसान",
+    "meaning": "easy to do or understand; also, honest and direct",
+    "replaces": ["easy", "simple"],
+    "synonyms": [
+      { "word": "uncomplicated", "nuance": "has no difficult parts" },
+      { "word": "clear-cut", "nuance": "leaves no doubt: a clear-cut case" },
+      { "word": "painless", "nuance": "informal; less trouble than you feared" }
+    ],
+    "antonyms": ["complicated", "confusing"],
+    "ladder": ["manageable", "straightforward", "effortless"],
+    "collocations": ["a straightforward process", "a straightforward answer", "straightforward pricing", "fairly straightforward"],
+    "examples": [
+      { "context": "client", "text": "Setup is **straightforward**: you send us your logo, your prices and your opening hours." },
+      { "context": "social", "text": "The most **straightforward** way to get a testimonial? Ask on the day they thank you." },
+      { "context": "writing", "text": "Could you give us a **straightforward** yes or no by Thursday?" },
+      { "context": "pitch", "text": "Our pricing is **straightforward**: $99 a month for each location." }
+    ],
+    "distractors": ["retired", "overwhelmed", "musical", "soundproof"]
+  },
+  {
+    "id": "w-effortless", "word": "effortless", "pos": "adjective", "level": 3,
+    "hindi": "बिना मेहनत का",
+    "meaning": "needing so little work that it feels like nothing",
+    "replaces": ["easy", "simple"],
+    "synonyms": [
+      { "word": "frictionless", "nuance": "for online steps; nothing slows the customer down" },
+      { "word": "undemanding", "nuance": "asks very little from you" },
+      { "word": "natural", "nuance": "looks easy because the person does not force it" }
+    ],
+    "antonyms": ["laborious", "difficult"],
+    "ladder": ["awkward", "easy", "effortless"],
+    "collocations": ["effortless booking", "make it look effortless", "almost effortless", "effortless style"],
+    "examples": [
+      { "context": "client", "text": "We want booking to feel **effortless**: two taps and a text to confirm." },
+      { "context": "social", "text": "Her videos look **effortless**. She records each one six times." },
+      { "context": "writing", "text": "Thank you for making the move **effortless** for our staff." },
+      { "context": "pitch", "text": "For the support worker, the report is **effortless**. She speaks for 30 seconds and it is written." }
+    ],
+    "distractors": ["frozen", "licensed", "delighted", "edible"]
+  },
+  {
+    "id": "w-user-friendly", "word": "user-friendly", "pos": "adjective", "level": 2,
+    "hindi": "इस्तेमाल में आसान",
+    "meaning": "easy to use, even for someone who has never seen it before",
+    "replaces": ["easy", "simple", "good"],
+    "synonyms": [
+      { "word": "intuitive", "nuance": "you understand it without any instructions" },
+      { "word": "easy-to-use", "nuance": "the plain, everyday version" },
+      { "word": "beginner-friendly", "nuance": "good for people doing it for the first time" },
+      { "word": "foolproof", "nuance": "so simple that nobody can get it wrong" }
+    ],
+    "antonyms": ["confusing", "clunky"],
+    "ladder": ["confusing", "usable", "user-friendly"],
+    "collocations": ["a user-friendly app", "a user-friendly design", "user-friendly instructions", "more user-friendly"],
+    "examples": [
+      { "context": "client", "text": "Your staff asked for a more **user-friendly** roster, so we cut the menu from 20 items to six." },
+      { "context": "social", "text": "If your grandad can book a table on it, your website is **user-friendly**." },
+      { "context": "writing", "text": "Please test the form and tell us if it is **user-friendly** on your phone." },
+      { "context": "pitch", "text": "The app is **user-friendly** for people with low vision: large text, strong colours and voice input." }
+    ],
+    "watchOut": "Say 'a user-friendly app', with a, because user starts with a 'you' sound.",
+    "distractors": ["overwhelmed", "forgetful", "salaried", "insured"]
+  },
+  {
+    "id": "w-manageable", "word": "manageable", "pos": "adjective", "level": 3,
+    "hindi": "संभालने लायक",
+    "meaning": "not too big or too difficult to deal with",
+    "replaces": ["easy", "okay", "small"],
+    "synonyms": [
+      { "word": "doable", "nuance": "informal; possible with normal effort" },
+      { "word": "achievable", "nuance": "for goals and targets" },
+      { "word": "controllable", "nuance": "you can keep it from getting worse" }
+    ],
+    "antonyms": ["unmanageable", "overwhelming"],
+    "ladder": ["manageable", "heavy", "crushing"],
+    "collocations": ["a manageable workload", "manageable steps", "a manageable size", "keep it manageable"],
+    "examples": [
+      { "context": "client", "text": "Let's split the project into three **manageable** steps, with a price for each." },
+      { "context": "social", "text": "Big goals scare people. A **manageable** goal, like one call a day, gets done." },
+      { "context": "writing", "text": "The workload is **manageable** until June. After that we will need one more person." },
+      { "context": "pitch", "text": "With 12 clients, support was **manageable**. With 90, we needed the agent." }
+    ],
+    "distractors": ["eligible", "underground", "proud", "washable"]
+  },
+  {
+    "id": "w-accessible", "word": "accessible", "pos": "adjective", "level": 4,
+    "hindi": "सबकी पहुँच में",
+    "meaning": "easy for everyone to reach, use or understand, including people with disability",
+    "replaces": ["easy", "open"],
+    "synonyms": [
+      { "word": "barrier-free", "nuance": "for buildings and public places; no steps or blocks" },
+      { "word": "inclusive", "nuance": "nobody is left out" },
+      { "word": "reachable", "nuance": "you can get to it, or contact them" }
+    ],
+    "antonyms": ["inaccessible", "off-limits"],
+    "collocations": ["an accessible website", "accessible parking", "accessible to everyone", "accessible language"],
+    "examples": [
+      { "context": "client", "text": "An **accessible** website has clear labels, so a screen reader can read every button aloud." },
+      { "context": "social", "text": "Add captions. They make your videos **accessible** to deaf viewers and to people on a noisy train." },
+      { "context": "writing", "text": "The venue is fully **accessible**: there is a ramp at the front door and a lift inside." },
+      { "context": "pitch", "text": "We want to make legal advice **accessible** to people who cannot pay $400 an hour." }
+    ],
+    "watchOut": "Say 'an accessible toilet' or 'accessible parking', not 'disabled toilet' or 'disabled parking'.",
+    "distractors": ["washable", "anxious", "overdue", "jealous"]
+  },
+  {
+    "id": "w-seamless", "word": "seamless", "pos": "adjective", "level": 4,
+    "hindi": "एकदम सहज",
+    "meaning": "so smooth that you do not notice the change from one step to the next",
+    "replaces": ["easy", "smooth"],
+    "synonyms": [
+      { "word": "fluid", "nuance": "moves easily, without stops" },
+      { "word": "uninterrupted", "nuance": "has no breaks: uninterrupted service" },
+      { "word": "joined-up", "nuance": "all the parts work together; common in Australia and Britain" }
+    ],
+    "antonyms": ["clumsy", "disjointed"],
+    "ladder": ["clumsy", "smooth", "seamless"],
+    "collocations": ["a seamless handover", "a seamless experience", "a seamless transition", "almost seamless"],
+    "examples": [
+      { "context": "client", "text": "The handover from bot to person is **seamless**. Your staff see the whole chat." },
+      { "context": "social", "text": "A **seamless** cut between two clips makes a cheap video look expensive." },
+      { "context": "writing", "text": "The move to the new system was **seamless**. Not one booking was lost." },
+      { "context": "pitch", "text": "Our goal is a **seamless** shift change: the next worker hears a one-minute summary." }
+    ],
+    "watchOut": "Ads use this word too much. Prove it with a detail: 'You log in once, not three times.'",
+    "distractors": ["salaried", "forgetful", "insured", "frustrated"]
+  },
+  {
+    "id": "w-concise", "word": "concise", "pos": "adjective", "level": 3,
+    "hindi": "संक्षिप्त",
+    "meaning": "short and clear, with no extra words",
+    "replaces": ["short", "clear"],
+    "synonyms": [
+      { "word": "brief", "nuance": "short in time or length" },
+      { "word": "succinct", "nuance": "formal; says everything in a few words" },
+      { "word": "crisp", "nuance": "short, clear and confident" },
+      { "word": "to the point", "nuance": "the main thing comes first, with no small talk" }
+    ],
+    "antonyms": ["wordy", "long-winded"],
+    "collocations": ["a concise summary", "a concise email", "keep it concise", "clear and concise"],
+    "examples": [
+      { "context": "client", "text": "I'll send a **concise** summary today: what we agreed, who does what and by when." },
+      { "context": "social", "text": "A **concise** caption takes longer to write than a long one. It's worth it." },
+      { "context": "writing", "text": "Please keep your answers **concise**. Two sentences each is enough." },
+      { "context": "pitch", "text": "Our deck is **concise**: eight slides, one idea on each." }
+    ],
+    "distractors": ["insured", "soundproof", "electric", "devastated"]
+  }
+]

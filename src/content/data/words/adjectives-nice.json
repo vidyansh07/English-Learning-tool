@@ -1,0 +1,149 @@
+[
+  {
+    "id": "w-welcoming", "word": "welcoming", "pos": "adjective", "level": 2,
+    "hindi": "अपनापन देने वाला",
+    "meaning": "friendly in a way that makes people feel they belong",
+    "replaces": ["nice", "friendly", "good"],
+    "synonyms": [
+      { "word": "warm", "nuance": "kind and friendly in feeling: a warm hello" },
+      { "word": "hospitable", "nuance": "looks after guests well; for hosts and hotels" },
+      { "word": "inclusive", "nuance": "makes sure everyone can take part" }
+    ],
+    "antonyms": ["unwelcoming", "cold"],
+    "ladder": ["cold", "polite", "welcoming"],
+    "collocations": ["a welcoming space", "a warm and welcoming team", "a welcoming tone", "make the clinic more welcoming"],
+    "examples": [
+      { "context": "client", "text": "The chatbot's first message should sound **welcoming**, not like a tax form." },
+      { "context": "social", "text": "Nervous about your first gym day? We made a **welcoming** corner just for beginners." },
+      { "context": "writing", "text": "Everyone at your office was so **welcoming** on Tuesday. Please thank the whole team." },
+      { "context": "pitch", "text": "Every centre says it is **welcoming**. At ours, a real person answers the phone." }
+    ],
+    "distractors": ["overdue", "scalable", "prepaid", "taxable"]
+  },
+  {
+    "id": "w-thoughtful", "word": "thoughtful", "pos": "adjective", "level": 3,
+    "hindi": "ध्यान रखने वाला",
+    "meaning": "showing that you thought carefully about someone or something",
+    "replaces": ["nice", "kind", "good"],
+    "synonyms": [
+      { "word": "considerate", "nuance": "thinks about what other people need" },
+      { "word": "attentive", "nuance": "notices small needs quickly" },
+      { "word": "well-considered", "nuance": "for plans and answers, not for people" }
+    ],
+    "antonyms": ["thoughtless", "inconsiderate"],
+    "collocations": ["a thoughtful gift", "a thoughtful reply", "thoughtful design", "a thoughtful question"],
+    "examples": [
+      { "context": "client", "text": "That was a **thoughtful** question. Let me show you exactly where the data goes." },
+      { "context": "social", "text": "One **thoughtful** reply to a comment is worth more than ten hashtags." },
+      { "context": "writing", "text": "Thank you for the **thoughtful** note after our first month together. It made our week." },
+      { "context": "pitch", "text": "Small, **thoughtful** details matter, such as larger buttons for people with low vision." }
+    ],
+    "distractors": ["waterproof", "gradual", "rechargeable", "vacant"]
+  },
+  {
+    "id": "w-approachable", "word": "approachable", "pos": "adjective", "level": 3,
+    "hindi": "मिलनसार",
+    "meaning": "easy to talk to, even with a silly question",
+    "replaces": ["nice", "friendly"],
+    "synonyms": [
+      { "word": "easy-going", "nuance": "relaxed and rarely upset" },
+      { "word": "down-to-earth", "nuance": "practical and not proud; Australians love this one" },
+      { "word": "personable", "nuance": "has a pleasant manner; often said about salespeople" }
+    ],
+    "antonyms": ["intimidating", "distant"],
+    "collocations": ["an approachable team", "an approachable tone", "seem approachable", "friendly and approachable"],
+    "examples": [
+      { "context": "client", "text": "Use first names in the chat. It makes your team feel more **approachable**." },
+      { "context": "social", "text": "I'm a developer, but I try to be an **approachable** one. No question is too basic." },
+      { "context": "writing", "text": "Nikos will be your main contact. He is calm, clear and **approachable**." },
+      { "context": "pitch", "text": "AI can scare a small business owner. Our job is to make it **approachable**." }
+    ],
+    "distractors": ["refundable", "underground", "overdue", "laminated"]
+  },
+  {
+    "id": "w-courteous", "word": "courteous", "pos": "adjective", "level": 3,
+    "hindi": "विनम्र",
+    "meaning": "polite and respectful, especially to customers",
+    "replaces": ["nice", "polite"],
+    "synonyms": [
+      { "word": "respectful", "nuance": "shows that the other person matters" },
+      { "word": "well-mannered", "nuance": "has good manners; for people" },
+      { "word": "gracious", "nuance": "polite and generous, even under pressure" }
+    ],
+    "antonyms": ["rude", "disrespectful"],
+    "ladder": ["rude", "blunt", "courteous"],
+    "collocations": ["courteous staff", "a courteous reply", "courteous service", "always courteous"],
+    "examples": [
+      { "context": "client", "text": "Even when the bot says no, it should be **courteous** and offer another time." },
+      { "context": "social", "text": "Your **courteous** answer to an angry review is really for the next 100 readers." },
+      { "context": "writing", "text": "Thank you for your **courteous** reply. The new date suits us." },
+      { "context": "pitch", "text": "In our trial, **courteous** drivers got fewer complaints, so we now score every call." }
+    ],
+    "distractors": ["scalable", "underground", "taxable", "portable"]
+  },
+  {
+    "id": "w-supportive", "word": "supportive", "pos": "adjective", "level": 2,
+    "hindi": "साथ देने वाला",
+    "meaning": "giving help and encouragement when someone needs it",
+    "replaces": ["nice", "helpful", "kind"],
+    "synonyms": [
+      { "word": "encouraging", "nuance": "gives people hope and confidence" },
+      { "word": "caring", "nuance": "shows real concern for people" },
+      { "word": "understanding", "nuance": "accepts that people make mistakes" },
+      { "word": "reassuring", "nuance": "makes worried people feel calmer" }
+    ],
+    "antonyms": ["unsupportive", "discouraging"],
+    "collocations": ["a supportive team", "supportive feedback", "a supportive manager", "supportive of the idea"],
+    "examples": [
+      { "context": "client", "text": "Your staff will need a **supportive** first week while they learn the roster app." },
+      { "context": "social", "text": "The most **supportive** thing you can do for a small business? Leave an honest review." },
+      { "context": "writing", "text": "Thank you for being so **supportive** while we fixed the payment problem." },
+      { "context": "pitch", "text": "We pair every new provider with a **supportive** coach for the first month." }
+    ],
+    "watchOut": "You are supportive of a person or an idea: 'The board was supportive of the change.'",
+    "distractors": ["waterproof", "scalable", "downloadable", "clickable"]
+  },
+  {
+    "id": "w-sincere", "word": "sincere", "pos": "adjective", "level": 3,
+    "hindi": "सच्चा",
+    "meaning": "honest and really meant, not only said to be polite",
+    "replaces": ["nice", "real"],
+    "synonyms": [
+      { "word": "genuine", "nuance": "real, not pretending" },
+      { "word": "heartfelt", "nuance": "full of deep feeling; for thanks and apologies" },
+      { "word": "wholehearted", "nuance": "with complete support, no doubts" }
+    ],
+    "antonyms": ["insincere", "fake"],
+    "ladder": ["forced", "sincere", "heartfelt"],
+    "collocations": ["a sincere apology", "sincere thanks", "a sincere compliment", "sound sincere"],
+    "examples": [
+      { "context": "client", "text": "I owe you a **sincere** apology. We missed the deadline, and here is our plan." },
+      { "context": "social", "text": "People can tell when praise isn't **sincere**. Name one specific thing you liked." },
+      { "context": "writing", "text": "Please accept our **sincere** thanks for your patience during the move." },
+      { "context": "pitch", "text": "Our founder has a **sincere** interest in care. She was a support worker for six years." }
+    ],
+    "watchOut": "To close a formal letter, write 'Yours sincerely', not 'Yours sincere'.",
+    "distractors": ["scalable", "detachable", "refundable", "wireless"]
+  },
+  {
+    "id": "w-smooth", "word": "smooth", "pos": "adjective", "level": 2,
+    "hindi": "बिना रुकावट का",
+    "meaning": "happening without problems or delays",
+    "replaces": ["nice", "good", "easy"],
+    "synonyms": [
+      { "word": "trouble-free", "nuance": "no problems at all" },
+      { "word": "hassle-free", "nuance": "informal; no annoying extra work" },
+      { "word": "seamless", "nuance": "stronger; you cannot see where one step ends and the next begins" }
+    ],
+    "antonyms": ["bumpy", "rough"],
+    "ladder": ["bumpy", "smooth", "flawless"],
+    "collocations": ["a smooth launch", "a smooth handover", "a smooth transition", "a smooth start"],
+    "examples": [
+      { "context": "client", "text": "We'll run both systems for two weeks, so the change is **smooth** for your patients." },
+      { "context": "social", "text": "What a **smooth** wedding day needs: one timeline, one contact and one backup plan." },
+      { "context": "writing", "text": "Thanks for a **smooth** launch. Nobody had to call support all weekend." },
+      { "context": "pitch", "text": "Our first release was not **smooth**. The second had no downtime, and here is why." }
+    ],
+    "distractors": ["edible", "jealous", "taxable", "salaried"]
+  }
+]

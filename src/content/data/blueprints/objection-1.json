@@ -1,0 +1,221 @@
+[
+  {
+    "id": "b-objection-too-expensive",
+    "title": "\"It's too expensive\": compared with what?",
+    "stage": "objection",
+    "channel": "call",
+    "domain": "general",
+    "level": 3,
+    "seconds": 48,
+    "goal": "Find out what \"expensive\" really means before you change anything.",
+    "when": "The client hears your price and says, \"Hmm, that's a lot.\"",
+    "steps": [
+      { "label": "Stay calm", "purpose": "Thank them. Don't defend the price and don't drop it.", "starter": "That's fair, and I'm glad you said it out loud." },
+      { "label": "Compared with what?", "purpose": "Ask one question, because \"expensive\" has several meanings.", "starter": "Can I ask what you're comparing it with?" },
+      { "label": "Answer the real reason", "purpose": "Give a different answer for a rival quote and for a small budget.", "starter": "If it's another quote, let's … If it's your budget, tell me …" },
+      { "label": "Back to the problem", "purpose": "If the problem looks small, every price looks big.", "starter": "And if you're not sure it's worth that much, we should talk about …" }
+    ],
+    "script": "That's fair, and I'm glad you said it out loud. It costs {price}, and that's a real decision. Can I ask what you're comparing it with? If it's another quote, let's put the two side by side, because they may not cover the same work. If it's your budget for this year, tell me the number, and I'll be honest about what it can buy. And if you're not sure it's worth that much, we should go back to the reason you called me: {problem}. What does that cost you now, in a normal month? Until we know that, any price will feel high.",
+    "powerWords": ["that's fair", "that's a real decision", "side by side", "cover the same work", "in a normal month", "any price will feel high"],
+    "swaps": [
+      { "weak": "No no, it is not expensive at all.", "strong": "That's fair, and I'm glad you said it.", "why": "If you disagree with a feeling, the client stops sharing feelings." },
+      { "weak": "Okay, only for you, I will give 20% discount.", "strong": "Can I ask what you're comparing it with?", "why": "A quick discount makes your first price look dishonest." },
+      { "weak": "Quality is always costly, sir.", "strong": "The two quotes may not cover the same work.", "why": "A saying sounds like a lecture. A side-by-side check is useful." }
+    ],
+    "keyPoints": [
+      { "label": "Accept the feeling", "cues": ["that's fair", "i understand", "i hear you", "glad you said", "thanks for being honest", "thanks for telling me"] },
+      { "label": "Ask what they compare it with", "cues": ["comparing it with", "compared with", "compared to", "another quote", "what did you expect", "expensive compared"] },
+      { "label": "Ask about the budget", "cues": ["your budget", "tell me the number", "how much did you plan", "what can you spend"] },
+      { "label": "Return to the cost of the problem", "cues": ["cost you now", "costing you", "the reason you called", "the problem", "normal month", "what happens if"] }
+    ],
+    "mistakes": [
+      "Lowering the price in the first ten seconds.",
+      "Asking \"compared to what?\" in a sharp voice. Ask it slowly, with real interest.",
+      "Repeating the feature list again, but faster."
+    ],
+    "prompt": "The client says, \"That's too expensive.\" Stay calm, find out what they're comparing it with, and bring the talk back to the cost of the problem."
+  },
+  {
+    "id": "b-objection-need-to-think",
+    "title": "\"I need to think about it\": which part?",
+    "stage": "objection",
+    "channel": "call",
+    "domain": "general",
+    "level": 2,
+    "seconds": 35,
+    "goal": "Give the client space, find the open question, and agree on a day to talk.",
+    "when": "The call went well, but at the end the client says, \"Let me think about it.\"",
+    "steps": [
+      { "label": "Give space", "purpose": "Say yes to the thinking time, and mean it.", "starter": "Of course. Take the time you need." },
+      { "label": "Offer three parts", "purpose": "Make it easy for them to name the worry.", "starter": "Is it the price, the timing or …?" },
+      { "label": "Offer an answer now", "purpose": "Solve it if you can. Don't push if you can't.", "starter": "If it's something I can answer, I'd rather …" },
+      { "label": "Agree on a day", "purpose": "Choose when you'll talk, and make \"no\" easy.", "starter": "Shall I call you on Thursday morning?" }
+    ],
+    "script": "Of course, {client}. Take the time you need. Just so I can help, which part do you want to think about? Is it the price, the timing, or whether we're the right fit? If it's something I can answer, I'd rather do it now than leave you guessing. And if you simply need a quiet day with it, that's fine too. Shall I call you on Thursday morning? You can tell me yes, no or not yet.",
+    "powerWords": ["take the time you need", "which part", "the right fit", "leave you guessing", "a quiet day", "yes, no or not yet"],
+    "swaps": [
+      { "weak": "What is there to think?", "strong": "Which part do you want to think about?", "why": "The first one sounds annoyed. The second one opens the door." },
+      { "weak": "Okay, no problem, then you only call me whenever you have finished thinking.", "strong": "Shall I call you on Thursday morning?", "why": "If nobody owns the next call, it won't happen. Offer a day." },
+      { "weak": "Please decide fast, offer is limited.", "strong": "You can tell me yes, no or not yet.", "why": "Pressure can win one sale and lose a client. A calm choice keeps the trust." }
+    ],
+    "keyPoints": [
+      { "label": "Give them time", "cues": ["take your time", "the time you need", "of course", "no rush", "no problem", "that's fine"] },
+      { "label": "Ask which part is open", "cues": ["which part", "is it the price", "the timing", "the right fit", "what's worrying", "what is holding"] },
+      { "label": "Offer to answer it now", "cues": ["answer now", "do it now", "i can answer", "happy to explain", "leave you guessing", "can i help with"] },
+      { "label": "Agree when to talk again", "cues": ["shall i call", "can i call", "on thursday", "on monday", "next week", "tomorrow", "in two days"] }
+    ],
+    "mistakes": [
+      "Saying \"no problem, bye\" and never learning what the worry was.",
+      "Asking which part worries them, and then talking over the answer.",
+      "Making the client feel bad for needing time."
+    ],
+    "prompt": "The client says, \"I need to think about it.\" Give them time, find out which part is still open, and agree on a day to talk again."
+  },
+  {
+    "id": "b-objection-already-have-someone",
+    "title": "\"We already have someone for that\"",
+    "stage": "objection",
+    "channel": "call",
+    "domain": "marketing",
+    "level": 3,
+    "seconds": 45,
+    "goal": "Respect the current supplier and look for one small gap, without criticising anyone.",
+    "when": "The client already pays an agency, a freelancer or a cousin who \"does the marketing\".",
+    "steps": [
+      { "label": "Respect it", "purpose": "Be happy for them. It surprises people.", "starter": "That's good to hear. If they're doing a good job, please keep them." },
+      { "label": "One curious question", "purpose": "Ask what they would improve, not what is wrong.", "starter": "If you could improve one part of what they do, what would it be?" },
+      { "label": "The gap", "purpose": "Offer to do one missing job beside the current team.", "starter": "Sometimes one job slips through the gaps. We could take on just that." },
+      { "label": "Leave the door open", "purpose": "Make it easy to come back later.", "starter": "And if there's no gap, that's great. Keep my number, …" }
+    ],
+    "script": "That's good to hear. If they're doing a good job, please keep them. I'm not here to criticise somebody else's work. Can I ask one thing, though? If you could improve one part of what they do for you, what would it be? I ask because a team can be strong at most things, and still one job slips through the gaps. It might be weekend messages, or a page nobody has updated since 2022. {business} can take on just that one job and work beside your current team. And if there's no gap, that's great. Keep my number, just in case.",
+    "powerWords": ["please keep them", "criticise", "improve one part", "slips through the gaps", "work beside", "just in case"],
+    "swaps": [
+      { "weak": "They are cheating you, sir. We are better.", "strong": "If they're doing a good job, please keep them.", "why": "If you attack their supplier, you attack the client's own choice." },
+      { "weak": "What problems are you facing with them? Tell me frankly.", "strong": "If you could improve one part, what would it be?", "why": "People don't want to complain about someone they know. \"Improve\" is easier to answer." },
+      { "weak": "Give us one chance, please. We will work very hard, and we will never disappoint you.", "strong": "We can take on just that one job.", "why": "Don't ask for a favour. Offer something small and useful." }
+    ],
+    "keyPoints": [
+      { "label": "Respect the current supplier", "cues": ["good to hear", "please keep them", "keep them", "doing a good job", "not here to criticise", "that's great"] },
+      { "label": "Ask what could be better", "cues": ["improve one", "could improve", "what would it be", "could be better", "one thing you'd change", "wish they did"] },
+      { "label": "Offer one small job", "cues": ["just that one", "one job", "work beside", "alongside", "fill the gap", "through the gaps", "small part"] },
+      { "label": "Leave the door open", "cues": ["keep my number", "in the future", "if anything changes", "no gap", "just in case", "later on"] }
+    ],
+    "mistakes": [
+      "Asking how much they pay the other company. It's private, and it sounds like an attack.",
+      "Offering to do everything cheaper. You become a price, not a person.",
+      "Giving up at once. One curious question is polite, not pushy."
+    ],
+    "prompt": "The client says, \"Thanks, but we already have an agency.\" Respect that, ask one curious question, and offer one small job without criticising anyone."
+  },
+  {
+    "id": "b-objection-ai-replace-staff",
+    "title": "\"Will AI replace my staff?\" Make two lists",
+    "stage": "objection",
+    "channel": "call",
+    "domain": "care",
+    "level": 4,
+    "seconds": 55,
+    "goal": "Separate the tasks a tool can do from the work that needs a person.",
+    "when": "A care manager likes the tool but is worried about the team, and may not say so directly.",
+    "steps": [
+      { "label": "Take it seriously", "purpose": "Show that you understand why they ask.", "starter": "I understand why you're asking." },
+      { "label": "List one: for the tool", "purpose": "Name small, repeated tasks.", "starter": "The first list is for the assistant: …" },
+      { "label": "List two: for people", "purpose": "Name the work that needs care and judgement.", "starter": "The second list stays with your team: …" },
+      { "label": "Whose decision?", "purpose": "Be clear that the client decides how to use the saved time.", "starter": "What you do with the time you save is your decision." },
+      { "label": "Ask the team", "purpose": "Suggest letting the staff write the first list.", "starter": "My suggestion is to ask them which jobs they'd love to give away." }
+    ],
+    "script": "I understand why you're asking, Grace. Let me split the work into two lists. The first list is for the assistant: sending shift reminders, answering the same five questions, and copying details from one form to another. The second list stays with your team: talking to a worried family, matching a participant with the right support worker, and making any decision about care. The assistant never touches that second list. What you do with the time you save is your decision, and I'd be open with your staff about it from day one. My suggestion is to ask them which jobs they'd love to give away. I think they'll write that first list for you.",
+    "powerWords": ["split the work", "stays with your team", "never touches", "your decision", "from day one", "love to give away"],
+    "swaps": [
+      { "weak": "Don't worry, AI will not take anybody's job.", "strong": "What you do with the time you save is your decision.", "why": "You can't promise what the client will do. Be honest about who decides." },
+      { "weak": "It will reduce your manpower, so you will save on salaries.", "strong": "It takes the repeated jobs off your team.", "why": "\"Reduce manpower\" sounds like firing people. Talk about tasks, not people." },
+      { "weak": "AI can handle the clients also.", "strong": "Any decision about care stays with your team.", "why": "In care, people need to hear exactly where the tool stops." }
+    ],
+    "keyPoints": [
+      { "label": "Tasks for the tool", "cues": ["reminders", "same questions", "same five questions", "copying", "typing", "repeated", "forms", "boring jobs"] },
+      { "label": "Work that stays with people", "cues": ["stays with your team", "stay with your team", "worried family", "families", "decision about care", "needs a person", "support worker"] },
+      { "label": "The client decides, and is open about it", "cues": ["your decision", "you decide", "up to you", "open with your staff", "honest with your staff", "tell your staff", "tell your team"] },
+      { "label": "Include the staff", "cues": ["ask them", "ask your team", "ask your staff", "give away", "let them choose", "involve"] }
+    ],
+    "mistakes": [
+      "Laughing at the question. For the staff, it isn't a small question.",
+      "Promising that no job will ever change. You don't control that.",
+      "Saying the tool can \"care\" for participants. It can't. It can remind, sort and copy."
+    ],
+    "prompt": "A care manager asks, \"Is this going to replace my staff?\" Make two lists: what the tool does, and what stays with people. Be honest about who decides."
+  },
+  {
+    "id": "b-objection-is-my-data-safe",
+    "title": "\"Is my data safe?\" Answer in three parts",
+    "stage": "objection",
+    "channel": "call",
+    "domain": "ai",
+    "level": 4,
+    "seconds": 58,
+    "goal": "Say what you collect, where it is kept and who can see it, without promising perfection.",
+    "when": "The client asks about privacy, and you want to sound careful and not nervous.",
+    "steps": [
+      { "label": "Welcome the question", "purpose": "Treat it as a normal question that good clients ask.", "starter": "Good question, and you should ask every supplier the same thing." },
+      { "label": "What and where", "purpose": "Say what you collect, then where it is kept.", "starter": "What do we collect? Only … Where is it kept? …" },
+      { "label": "Who", "purpose": "Count the people who can see it.", "starter": "Who can see it? Two people at …, and whoever you choose." },
+      { "label": "The honest limit", "purpose": "Say that no system is perfect, and what you do if something goes wrong.", "starter": "No system is perfectly safe, so I won't tell you this one is." },
+      { "label": "Put it in writing", "purpose": "Offer something they can check with their own adviser.", "starter": "I'll send all of this in writing, so you can …" }
+    ],
+    "script": "Good question, and you should ask every supplier the same thing. Let me answer in three parts. What do we collect? Only what the job needs: a name, a phone number and the reason for the call. We don't ask for health details. Where is it kept? On servers in Australia, and it's encrypted, which means nobody can read it without the key. Who can see it? Two people at {business}, and whoever you choose on your side. No system is perfectly safe, so I won't tell you this one is. What I can tell you is this: if something goes wrong, we'll call you the same day we find out. I'll send all of this in writing, so you can check it with your own adviser.",
+    "powerWords": ["in three parts", "only what the job needs", "encrypted", "whoever you choose", "perfectly safe", "in writing"],
+    "swaps": [
+      { "weak": "Data is 100% safe, don't take tension.", "strong": "No system is perfectly safe, so here's what we do.", "why": "\"100% safe\" is never true, and \"don't take tension\" isn't used in Australia." },
+      { "weak": "We are using very high-level security, with advanced protocols and the best firewalls.", "strong": "It's encrypted, so nobody can read it without the key.", "why": "Name one real protection and explain it in a few plain words." },
+      { "weak": "Only our team can access all the data.", "strong": "Two people at {business} can see it.", "why": "A number of people is clearer, and safer, than \"our team\"." }
+    ],
+    "keyPoints": [
+      { "label": "What you collect", "cues": ["we collect", "only what", "a name", "phone number", "we don't ask for", "we only need", "we store"] },
+      { "label": "Where it is kept", "cues": ["servers", "in australia", "it is kept", "stored in", "stored on", "encrypted", "locked"] },
+      { "label": "Who can see it", "cues": ["who can see", "can see it", "two people", "whoever you choose", "has access", "only you"] },
+      { "label": "What happens if something goes wrong", "cues": ["goes wrong", "same day", "no system is", "we'll call you", "tell you straight away", "not perfect"] },
+      { "label": "Offer it in writing", "cues": ["in writing", "send you", "send all of this", "privacy policy", "your own adviser", "document"] }
+    ],
+    "mistakes": [
+      "Saying \"the servers are in Australia\" before you have checked. Only say what is true for your set-up.",
+      "Using words like \"SSL\" or \"tokens\" and hoping the client stops asking.",
+      "Answering \"yes, it's safe\" and changing the subject."
+    ],
+    "prompt": "The client asks, \"Is my data safe with you?\" Answer in three parts: what you collect, where it's kept and who can see it. Be honest that nothing is perfect."
+  },
+  {
+    "id": "b-objection-bad-past-experience",
+    "title": "\"The last developer burned us\"",
+    "stage": "objection",
+    "channel": "call",
+    "domain": "web",
+    "level": 3,
+    "seconds": 48,
+    "goal": "Repeat the client's bad story back, then offer one protection for each thing that hurt.",
+    "when": "The client paid someone before, got nothing useful, and now doubts everybody.",
+    "steps": [
+      { "label": "Repeat the story", "purpose": "Say the facts back, so they feel heard.", "starter": "So they took the deposit, went quiet for …, and …" },
+      { "label": "Agree with the caution", "purpose": "Say that being careful makes sense.", "starter": "I'd be careful too." },
+      { "label": "One pain, one protection", "purpose": "Answer each bad moment with one clear rule.", "starter": "You'd see … every Friday. You'd have … You'd pay …" },
+      { "label": "Don't ask for trust", "purpose": "Give them a day when they can judge you.", "starter": "You don't have to trust me today. Judge us on …" }
+    ],
+    "script": "So they took the deposit, went quiet for two months, and you didn't see the site until the very end. I'd be careful too. Let me tell you what would be different here. You'd see a working page every Friday, even if it's rough. You'd have my mobile number, not a help desk. And you'd pay in stages, so your money never runs far ahead of our work. You don't have to trust me today. Judge us on the first Friday. If there's nothing to look at, you can walk away, and I'd understand. Would that make it feel safer?",
+    "powerWords": ["went quiet", "I'd be careful too", "even if it's rough", "in stages", "far ahead of", "judge us on", "walk away"],
+    "swaps": [
+      { "weak": "We are not like that, trust me. We are very honest people.", "strong": "You don't have to trust me today.", "why": "The last person also said \"trust me\". Give proof and a date instead." },
+      { "weak": "You should have taken proper contract.", "strong": "I'd be careful too.", "why": "Don't teach the client what they did wrong. They already know." },
+      { "weak": "We will give regular updates.", "strong": "You'd see a working page every Friday.", "why": "\"Regular\" can mean anything. Name the day and the thing." }
+    ],
+    "keyPoints": [
+      { "label": "Repeat what happened to them", "cues": ["took the deposit", "went quiet", "took your money", "never finished", "what happened", "you didn't see"] },
+      { "label": "Show you understand", "cues": ["careful too", "i understand", "i'm sorry", "that sounds", "makes sense", "i'd feel the same"] },
+      { "label": "Name clear protections", "cues": ["every friday", "every week", "my mobile", "my number", "in stages", "working page", "pay after"] },
+      { "label": "Let them judge you later", "cues": ["judge us", "walk away", "don't have to trust", "see for yourself", "you can stop", "feel safer"] }
+    ],
+    "mistakes": [
+      "Criticising the last developer by name. You heard only one side of the story.",
+      "Offering ten protections. Answer the two or three things that really hurt.",
+      "Saying \"I'm sorry\" and then starting your normal sales talk."
+    ],
+    "prompt": "The client says, \"The last developer took our money and disappeared.\" Repeat the story back, show you understand, and offer one clear protection for each problem."
+  }
+]

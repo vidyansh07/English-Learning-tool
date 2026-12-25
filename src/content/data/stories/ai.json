@@ -1,0 +1,247 @@
+[
+  {
+    "id": "s-bot-that-didnt-know",
+    "title": "The Bot That Didn't Know",
+    "domain": "ai",
+    "stage": "proof",
+    "level": 2,
+    "takeaway": "Showing a client where your product stops can build more trust than showing that it can do everything.",
+    "paragraphs": [
+      "Aisha had ten minutes to show her new AI assistant to Dr Chen, who owned a busy dental clinic in Parramatta. She had practised the demo twenty times, and every answer was perfect.",
+      "Then Dr Chen took the laptop. 'Can I ask it something?' she said. She typed, 'I'm pregnant. Can I have an X-ray next week?' Aisha's stomach dropped. That question wasn't in her demo.",
+      "The assistant replied, 'I can't answer that safely. I'll ask one of our dentists to call you today. What's the best number?' Aisha started to apologise. 'It doesn't know everything yet,' she said.",
+      "But Dr Chen was smiling. 'The last company showed me a bot with an answer for everything,' she said. 'It told me in two seconds that an X-ray was fine. It had no idea who was asking. That scared me.' She closed the laptop. 'Yours knows when to stop. When can we start?'",
+      "Now Aisha begins every demo with a question that her assistant can't answer."
+    ],
+    "vocab": [
+      { "word": "demo", "meaning": "a short show of how a product works" },
+      { "word": "stomach dropped", "meaning": "she suddenly felt worried or afraid" },
+      { "word": "safely", "meaning": "in a way that doesn't put anyone in danger" },
+      { "word": "apologise", "meaning": "say sorry for something" },
+      { "word": "scared", "meaning": "made someone feel afraid" }
+    ],
+    "questions": [
+      { "q": "What did Dr Chen do during the demo?", "options": ["She left the room to see a patient.", "She typed a question of her own.", "She asked for a lower price.", "She called another company."], "answer": 1, "why": "She took the laptop and typed a question about an X-ray." },
+      { "q": "How did the assistant reply to the question about the X-ray?", "options": ["It said that an X-ray was fine.", "It didn't reply at all.", "It offered a call from a dentist.", "It told her to look online."], "answer": 2, "why": "It said it couldn't answer safely and would ask a dentist to call her." },
+      { "q": "Why did the other company's bot scare Dr Chen?", "options": ["It was slow and often stopped working in the middle.", "It cost more than a new member of staff.", "It was rude to her patients.", "It was sure about something it couldn't know."], "answer": 3, "why": "It said that an X-ray was fine, but it had no idea who was asking." },
+      { "q": "What does Aisha do differently now?", "options": ["She starts with a question the assistant can't answer.", "She never lets a client touch her laptop or type a question.", "She practises each demo a hundred times.", "She shows her product only to dentists."], "answer": 0, "why": "She learned that clients trust a product that knows when to stop." }
+    ],
+    "keyPoints": [
+      { "label": "Aisha showed an AI assistant to a dentist", "cues": ["demo", "dentist", "dental", "clinic", "dr chen", "ai assistant"] },
+      { "label": "The dentist asked her own question", "cues": ["x-ray", "x ray", "pregnant", "typed", "her own question", "asked a question"] },
+      { "label": "The assistant said it couldn't answer", "cues": ["can't answer", "couldn't answer", "could not answer", "didn't know", "did not know", "doesn't know", "one of our dentists", "dentist will call", "dentist would call", "ask a dentist"] },
+      { "label": "The dentist trusted it for that", "cues": ["trust", "knows when to stop", "knew when to stop", "honest", "scared", "last company", "other company"] },
+      { "label": "Now she starts with a hard question", "cues": ["every demo", "each demo", "starts her demo", "begins her demo", "start her demo", "hard question", "difficult question", "now she starts", "now she begins"] }
+    ]
+  },
+  {
+    "id": "s-eleven-minutes",
+    "title": "Eleven Minutes",
+    "domain": "ai",
+    "stage": "explain",
+    "level": 2,
+    "takeaway": "Start with the problem your client feels, in words a child could use. Keep the technical words for later.",
+    "paragraphs": [
+      "Dev loved his work, and you could hear it. When Nikos, who runs a café in Brunswick, asked, 'So what does your AI agent do?', Dev talked for eleven minutes. He said 'large language model', 'orchestration' and 'vector database'. Somewhere in the middle, he also said 'phone calls'. Nikos nodded the whole time.",
+      "'Any questions?' asked Dev. 'No, no, very interesting,' said Nikos, and he looked at the coffee machine.",
+      "At the next table, his daughter Eleni was doing her homework. She was nine. 'Dad,' she said, 'is it like a helper who answers the phone when your hands are full of milk?'",
+      "Nobody spoke for a second. Then Nikos turned around. 'Wait. It answers the phone? In the morning rush?' He missed about fifteen calls every morning. 'It writes down the order, too,' said Dev. 'Why didn't you say that?' asked Nikos.",
+      "That night, Dev put Eleni's sentence at the top of his notes. He still knows what orchestration means. But now he waits for the client to ask."
+    ],
+    "vocab": [
+      { "word": "nodded", "meaning": "moved his head up and down, as if to say yes" },
+      { "word": "helper", "meaning": "a person who helps you with a job" },
+      { "word": "hands are full", "meaning": "you are holding things, so you can't pick up anything else" },
+      { "word": "morning rush", "meaning": "the very busy time early in the day" },
+      { "word": "missed", "meaning": "didn't answer or catch something in time" }
+    ],
+    "questions": [
+      { "q": "How did Nikos react while Dev was talking?", "options": ["He asked many questions.", "He wrote everything down.", "He only nodded politely.", "He told Dev to stop."], "answer": 2, "why": "He nodded the whole time, said it was interesting and looked at the coffee machine." },
+      { "q": "Who explained the AI agent clearly?", "options": ["Nikos's nine-year-old daughter", "Dev's business partner", "A customer who was waiting for coffee", "Nikos himself"], "answer": 0, "why": "Eleni compared it to a helper who answers the phone when your hands are full." },
+      { "q": "Why did her sentence interest Nikos so much?", "options": ["He wanted to stop selling coffee.", "He was looking for a new waiter for the café.", "He had just bought a new phone.", "He missed many calls every morning."], "answer": 3, "why": "He missed about fifteen calls each morning, so this was a problem he could feel." },
+      { "q": "What does Dev do with technical words now?", "options": ["He has forgotten what they mean.", "He waits until the client asks.", "He teaches them to children.", "He writes them on his price list."], "answer": 1, "why": "He starts with the simple sentence and keeps the technical words for later." }
+    ],
+    "keyPoints": [
+      { "label": "Dev talked for too long", "cues": ["eleven minutes", "11 minutes", "too long", "talked for", "a long time", "kept talking"] },
+      { "label": "He used technical words", "cues": ["orchestration", "vector", "language model", "technical", "jargon", "difficult words", "big words"] },
+      { "label": "The daughter explained it simply", "cues": ["daughter", "eleni", "nine", "homework", "little girl", "helper"] },
+      { "label": "It answers the phone in the busy time", "cues": ["answers the phone", "answer the phone", "missed", "phone calls", "morning rush", "hands are full"] },
+      { "label": "Now Dev uses her sentence first", "cues": ["eleni's sentence", "her sentence", "top of his notes", "simple words", "waits for the client", "simple sentence"] }
+    ]
+  },
+  {
+    "id": "s-two-seconds-of-silence",
+    "title": "Two Seconds of Silence",
+    "domain": "ai",
+    "stage": "features",
+    "level": 3,
+    "takeaway": "Before you rebuild something, listen to real customers. The fix may be one short sentence.",
+    "paragraphs": [
+      "Priya built a voice assistant for a plumbing company in Geelong. It picked up every call, day and night, and it almost never made a mistake. Even so, one caller in four hung up in the first ten seconds.",
+      "Her team had ideas: a faster model, a warmer voice, a new greeting. Each one would take weeks. Before they chose, Priya did something old-fashioned. She sat in her car and listened to thirty recorded calls.",
+      "By the ninth one, she knew. A man said, 'Hi, there's water coming through my ceiling.' Then came two seconds of silence while the assistant checked the calendar. 'Hello? Hello?' said the man, and he was gone.",
+      "Two seconds is nothing on a screen. On the phone, with water on your floor, it feels like nobody is there.",
+      "Priya didn't change the model. She added one short sentence: 'Oh no, let me find someone for you right now.' The assistant said it while it was checking. The next week, only one caller in twenty hung up."
+    ],
+    "vocab": [
+      { "word": "hung up", "meaning": "ended a phone call" },
+      { "word": "greeting", "meaning": "the first words you say to someone, like hello" },
+      { "word": "old-fashioned", "meaning": "simple and from an earlier time, not modern" },
+      { "word": "recorded", "meaning": "saved so that you can listen again later" },
+      { "word": "ceiling", "meaning": "the top part of a room, above your head" }
+    ],
+    "questions": [
+      { "q": "What was the problem with the voice assistant?", "options": ["It didn't pick up calls at night.", "It gave some callers the wrong price for a job.", "It spoke too quickly.", "Many callers left in the first few seconds."], "answer": 3, "why": "One caller in four hung up in the first ten seconds." },
+      { "q": "What did Priya do before she changed anything?", "options": ["She bought a faster model.", "She listened to real calls.", "She asked the plumbers for new ideas.", "She wrote a new greeting."], "answer": 1, "why": "She sat in her car and listened to thirty recorded calls." },
+      { "q": "Why did the man with the leak hang up?", "options": ["He found another plumber.", "He thought nobody was there.", "He didn't like the voice.", "The water had already stopped coming in."], "answer": 1, "why": "There were two seconds of silence, so he said 'Hello? Hello?' and left." },
+      { "q": "What fixed the problem?", "options": ["A calendar with more free times in the morning", "A new team of plumbers", "One sentence said while it was checking", "A warmer and slower voice"], "answer": 2, "why": "The sentence filled the silence, so callers knew that someone was helping them." }
+    ],
+    "keyPoints": [
+      { "label": "A voice assistant for a plumbing company", "cues": ["plumbing", "plumber", "voice assistant", "phone assistant", "answers calls", "every call"] },
+      { "label": "Many callers hung up early", "cues": ["hung up", "hang up", "one caller in four", "one in four", "ended the call", "cut the call"] },
+      { "label": "Priya listened to real calls", "cues": ["listened", "recorded", "recordings", "thirty", "in her car", "real calls"] },
+      { "label": "The problem was a short silence", "cues": ["silence", "two seconds", "2 seconds", "quiet", "nobody is there", "gap"] },
+      { "label": "One sentence fixed it", "cues": ["one short sentence", "one sentence", "let me find", "added a sentence", "while it was checking", "one in twenty"] }
+    ]
+  },
+  {
+    "id": "s-grace-names-the-robot",
+    "title": "Grace Names the Robot",
+    "domain": "ai",
+    "stage": "objection",
+    "level": 3,
+    "takeaway": "When people are afraid of a change, don't argue. Ask what they'd like to give away and what they want to keep.",
+    "paragraphs": [
+      "Everyone at the physio clinic was polite about the new AI assistant, except Grace. She had run the front desk for fourteen years. 'So this is the thing that takes my job,' she said, and she folded her arms.",
+      "Sam could have shown her his slides. Instead, he pulled up a chair. 'What part of your day would you happily give away?' he asked. Grace thought about it. 'The reminder calls,' she said. 'Forty a day, and half of them go to voicemail.'",
+      "'And what should it never touch?' 'Mr Costa,' she said at once. 'He rings about his appointment, but really he wants a chat.'",
+      "So that was the plan. The assistant made the reminder calls, and anyone who needed a person went straight to Grace. She wrote the rules herself. She also chose its name: Kevin.",
+      "Six months later, another clinic rang to ask if the system was any good. Grace took the call. 'Oh, Kevin's all right,' she said. 'I trained him myself.'"
+    ],
+    "vocab": [
+      { "word": "folded her arms", "meaning": "crossed her arms over her chest, often a sign of being unhappy" },
+      { "word": "pulled up a chair", "meaning": "sat down close to someone to talk" },
+      { "word": "voicemail", "meaning": "a recorded message when nobody answers the phone" },
+      { "word": "at once", "meaning": "straight away, without waiting" },
+      { "word": "front desk", "meaning": "the place where visitors are welcomed" }
+    ],
+    "questions": [
+      { "q": "Why was Grace unhappy at the start?", "options": ["She thought she would lose her job.", "She wanted more holidays and less work.", "She didn't like Sam's slides.", "She was new at the clinic."], "answer": 0, "why": "She said, 'So this is the thing that takes my job.'" },
+      { "q": "What did Sam do when Grace folded her arms?", "options": ["He showed her a long presentation.", "He asked her manager for help.", "He asked about her day.", "He offered her more money."], "answer": 2, "why": "He sat down and asked which part of her day she would happily give away." },
+      { "q": "Which job did the assistant take over?", "options": ["Talking to Mr Costa", "Making reminder calls", "Welcoming patients at the desk", "Writing the rules"], "answer": 1, "why": "Grace was glad to give away the forty reminder calls a day." },
+      { "q": "How did Grace feel about the assistant six months later?", "options": ["She was still angry about it.", "She was a little proud of it.", "She wanted a different one.", "She had stopped using it."], "answer": 1, "why": "She told the other clinic, 'I trained him myself.'" }
+    ],
+    "keyPoints": [
+      { "label": "Grace was afraid for her job", "cues": ["takes my job", "her job", "lose her job", "folded her arms", "afraid", "worried"] },
+      { "label": "Sam asked what she would give away", "cues": ["give away", "what part of your day", "asked her", "pulled up a chair", "sat down"] },
+      { "label": "She gave away the reminder calls", "cues": ["reminder", "forty a day", "40 a day", "voicemail", "boring calls"] },
+      { "label": "She kept the people who need a person", "cues": ["mr costa", "needed a person", "wants a chat", "want to chat", "straight to grace", "never touch"] },
+      { "label": "She named it and became proud of it", "cues": ["kevin", "named", "chose its name", "trained him", "wrote the rules", "proud"] }
+    ]
+  },
+  {
+    "id": "s-report-nobody-read",
+    "title": "The Report Nobody Read",
+    "domain": "ai",
+    "stage": "discovery",
+    "level": 3,
+    "takeaway": "Ask who uses something before you offer to build it. An honest question can win you bigger work later.",
+    "paragraphs": [
+      "Every Friday, Tom's staff spent five hours making a fourteen-page report. He ran an accounting firm in Hobart, and he wanted Mei to automate it. 'Name your price,' he said.",
+      "Mei could see an easy job. She could have sent a quote that afternoon. But she had one more question. 'Who reads it?' 'The partners, of course,' said Tom. 'Shall we check?' said Mei.",
+      "They walked down the hall. The first partner said, 'I only look at page two.' The second said, 'I thought you read it.' The third had a rule in his email that sent the report straight to a folder. He had never opened the folder.",
+      "Tom went quiet. Then he started to laugh, and he couldn't stop. The report had started nine years ago, for a client who had since left.",
+      "Mei didn't get the job, because there was no job. She put the numbers from page two into a short weekly email, and that was the new report. In March, Tom called her about a much bigger project. He didn't ask anybody else for a quote."
+    ],
+    "vocab": [
+      { "word": "automate", "meaning": "make a job run by itself with software" },
+      { "word": "name your price", "meaning": "tell me how much you want, and I'll pay it" },
+      { "word": "quote", "meaning": "a price you give before you start a job" },
+      { "word": "partners", "meaning": "people who own a business together" },
+      { "word": "went quiet", "meaning": "suddenly stopped talking" }
+    ],
+    "questions": [
+      { "q": "What did Tom want Mei to do?", "options": ["Read the weekly report", "Find new partners for the firm", "Build an automatic report", "Train his staff to write faster"], "answer": 2, "why": "His staff spent five hours a week on the report, and he wanted to automate it." },
+      { "q": "What did they learn when they walked down the hall?", "options": ["The report was full of mistakes.", "Almost nobody read the report.", "The partners wanted a longer report.", "The staff had stopped making it."], "answer": 1, "why": "One partner read only page two, and the other two didn't read it at all." },
+      { "q": "What happened to the fourteen-page report?", "options": ["A short weekly email replaced it.", "It was printed in colour.", "Another company took it over.", "The staff now make it on Monday, not on Friday."], "answer": 0, "why": "Mei put the useful numbers from page two into a short email." },
+      { "q": "Why didn't Tom ask others for a quote in March?", "options": ["He had no time to look.", "Mei was the cheapest.", "The partners said no.", "He trusted Mei."], "answer": 3, "why": "She had told him the truth when she could have taken easy money." }
+    ],
+    "keyPoints": [
+      { "label": "Tom wanted to automate a long weekly report", "cues": ["report", "every friday", "fourteen", "14 page", "five hours", "automate"] },
+      { "label": "Mei asked who reads it", "cues": ["who reads it", "who read it", "one more question", "who uses it", "asked who"] },
+      { "label": "Almost nobody read it", "cues": ["page two", "nobody read", "never opened", "no one read", "folder", "i thought you read it"] },
+      { "label": "A short email replaced it", "cues": ["short weekly email", "short email", "small email", "no job", "didn't get the job"] },
+      { "label": "She won a bigger project later", "cues": ["bigger project", "big project", "called her", "in march", "anybody else", "trusted her"] }
+    ]
+  },
+  {
+    "id": "s-smaller-dream",
+    "title": "The Smaller Dream",
+    "domain": "ai",
+    "stage": "vision",
+    "level": 4,
+    "takeaway": "A vision is easier to believe when people can picture one person whose day gets better.",
+    "paragraphs": [
+      "Arjun had practised his last line for a week: 'We will revolutionise global healthcare with artificial intelligence.' At the pitch night in Sydney, he said it loud and clear. Six judges wrote something down. None of them looked up.",
+      "In the break, one of the judges found him at the drinks table. 'I've heard that line four times tonight,' she said kindly. 'What made you start?'",
+      "Arjun told her about his aunt in Dubbo. She had waited on hold for fifty minutes to change one appointment. Then the line went dead, and she gave up. 'I want every small clinic to answer its phone,' he said. 'That's all.' 'That isn't small,' said the judge. 'I can see that. I can't see global healthcare.'",
+      "He was back on stage for the final round at nine. He cut eight slides and told the story of one phone call. When he reached his last line, the room was completely still.",
+      "He didn't win first prize. But three people asked for his card that night, and one of them owned eleven clinics."
+    ],
+    "vocab": [
+      { "word": "revolutionise", "meaning": "change something completely (often used too much in pitches)" },
+      { "word": "judges", "meaning": "people who decide who wins" },
+      { "word": "on hold", "meaning": "waiting on the phone until someone is free to talk" },
+      { "word": "line went dead", "meaning": "the phone call suddenly ended" },
+      { "word": "still", "meaning": "quiet, with nobody moving" }
+    ],
+    "questions": [
+      { "q": "How did the judges react to Arjun's first pitch?", "options": ["They asked him to stop early.", "They laughed at his last line.", "They clapped for a long time.", "They didn't look up."], "answer": 3, "why": "Six judges wrote something down, but none of them looked up." },
+      { "q": "What had happened to Arjun's aunt?", "options": ["She had lost her job at a clinic.", "She had paid twice for one appointment.", "She had started her own phone company.", "She couldn't get through to her clinic."], "answer": 3, "why": "She waited fifty minutes on hold, and then the line went dead." },
+      { "q": "What did the judge mean by 'I can see that'?", "options": ["She could picture it in her mind.", "She had seen his slides before.", "She was standing near the stage.", "She agreed that it was a small idea."], "answer": 0, "why": "A clinic that answers its phone is easy to imagine. 'Global healthcare' isn't." },
+      { "q": "What changed in Arjun's second pitch?", "options": ["He spoke more loudly.", "He added more numbers.", "He told one true story.", "He asked for more money."], "answer": 2, "why": "He cut eight slides and told the story of one phone call instead." }
+    ],
+    "keyPoints": [
+      { "label": "His first pitch was too big", "cues": ["revolutionise", "global healthcare", "too big", "none of them looked up", "big words", "nobody listened"] },
+      { "label": "A judge asked why he started", "cues": ["what made you start", "why he started", "why did you start", "why he had started", "one of the judges", "a judge", "in the break", "during the break"] },
+      { "label": "His aunt's phone call", "cues": ["aunt", "on hold", "fifty minutes", "50 minutes", "appointment", "dubbo"] },
+      { "label": "He told one simple story on stage", "cues": ["one phone call", "told the story", "cut eight slides", "fewer slides", "one story"] },
+      { "label": "People were interested afterwards", "cues": ["asked for his card", "eleven clinics", "three people", "didn't win", "did not win", "business card"] }
+    ]
+  },
+  {
+    "id": "s-assistant-talked-too-much",
+    "title": "The Assistant That Talked Too Much",
+    "domain": "ai",
+    "stage": "money",
+    "level": 3,
+    "takeaway": "Short, direct answers save money and help customers. That's true for software and for people.",
+    "paragraphs": [
+      "The first bill was fine. The second one was $640, and Chloe called Hamish before she had finished her breakfast. Her online shop sold dog beds. Why did an AI assistant cost more than her storeroom?",
+      "Hamish opened the chats. A customer had asked, 'Do you post to Perth?' The assistant had written six paragraphs. It explained the history of the shop, the three kinds of dog bed and the summer weather in Perth. The word 'yes' was in paragraph five.",
+      "'You pay for what it reads and what it writes,' Hamish explained. 'It's like a taxi, and ours has been taking the long way round.'",
+      "He changed two things that morning. The assistant had to answer the question first, and it could write three sentences at most. The next bill was $210.",
+      "Chloe was happy about the money. Then she noticed something else. Sales from the chat had gone up by a fifth. 'It turns out,' she told Hamish, 'that customers like a short answer too.'"
+    ],
+    "vocab": [
+      { "word": "storeroom", "meaning": "a room where a shop keeps its products" },
+      { "word": "the long way round", "meaning": "a longer route than you need" },
+      { "word": "at most", "meaning": "not more than this number" },
+      { "word": "noticed", "meaning": "saw something for the first time" },
+      { "word": "it turns out", "meaning": "we have now learned something we didn't expect" }
+    ],
+    "questions": [
+      { "q": "Why did Chloe call Hamish?", "options": ["The assistant had stopped working.", "A customer in Perth was angry.", "She wanted to sell more dog beds.", "The second bill was much too high."], "answer": 3, "why": "The second bill was $640, which was more than her storeroom cost." },
+      { "q": "What was wrong with the answer about Perth?", "options": ["It hid the answer in a long text.", "It said no by mistake.", "It was written in another language.", "It never came."], "answer": 0, "why": "The assistant wrote six paragraphs, and 'yes' was in paragraph five." },
+      { "q": "Why did Hamish talk about a taxi?", "options": ["He was late for a meeting.", "To explain why long answers cost more", "To show how the dog beds are sent", "To explain why the parcels to Perth were late"], "answer": 1, "why": "In a taxi, a longer trip costs more. Here, a longer answer costs more." },
+      { "q": "What was the surprise at the end?", "options": ["The bill went up again in the next month.", "The assistant learned to drive.", "Shorter answers also brought more sales.", "Chloe closed the chat."], "answer": 2, "why": "Sales from the chat went up by a fifth after the answers became shorter." }
+    ],
+    "keyPoints": [
+      { "label": "The bill was too high", "cues": ["second bill", "big bill", "high bill", "bill was high", "640", "expensive", "cost more", "too high"] },
+      { "label": "The assistant wrote very long answers", "cues": ["six paragraphs", "long answer", "paragraph", "too much", "do you post to perth", "perth"] },
+      { "label": "You pay for what it reads and writes", "cues": ["you pay for", "taxi", "reads and", "the long way", "longer"] },
+      { "label": "Hamish made the answers short", "cues": ["three sentences", "answer the question first", "answer first", "short answer", "shorter"] },
+      { "label": "Sales went up too", "cues": ["sales", "a fifth", "went up", "gone up", "customers like"] }
+    ]
+  }
+]

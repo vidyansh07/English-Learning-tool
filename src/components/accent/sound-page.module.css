@@ -1,0 +1,22 @@
+.symbol { display: inline-flex; align-items: center; min-height: 34px; padding: 3px 14px; border-radius: 12px; background: var(--tint); color: var(--deep); font-weight: 700; font-size: 1.1rem; }
+.why { font-size: 1.1rem; }
+.how { display: grid; gap: var(--s5); }
+.art { min-width: 0; }
+.steps { display: flex; flex-direction: column; gap: var(--s4); }
+.steps li { display: grid; grid-template-columns: 34px 1fr; gap: 12px; align-items: start; font-size: 1.1rem; line-height: 1.45; }
+.n { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 12px; background: var(--wattle); color: var(--wattle-on); font-family: var(--display); font-weight: 800; }
+.words { display: flex; flex-wrap: wrap; gap: 8px; }
+.word { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 6px 18px 5px 14px; border: 2px solid var(--line); border-radius: 99px; background: var(--card); font-family: var(--display); font-weight: 600; font-size: 1.15rem; transition: background 0.12s, border-color 0.12s; }
+.word svg { color: var(--reef); }
+.word:hover, .now { background: var(--reef-tint); border-color: transparent; }
+.melody { display: grid; grid-template-columns: 96px 1fr auto; align-items: center; gap: var(--s4); padding: var(--s4) var(--s5); border-radius: var(--r-l); background: var(--reef-tint); color: var(--reef-deep); text-decoration: none; }
+.melody path { fill: none; stroke: var(--reef); stroke-width: 6; stroke-linecap: round; }
+.melody strong { font-family: var(--display); font-size: 1.2rem; }
+.after { display: flex; flex-direction: column; gap: var(--s3); }
+.nav { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s4); padding-top: var(--s4); border-top: 2px solid var(--line); }
+.nav a { display: flex; align-items: center; gap: 12px; min-height: 56px; color: var(--ink); font-weight: 600; line-height: 1.25; text-decoration: none; }
+.nav a:hover { color: var(--lagoon-deep); }
+.next { justify-content: flex-end; text-align: right; }
+@media (min-width: 960px) {
+  .how { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: var(--s6); align-items: center; }
+}

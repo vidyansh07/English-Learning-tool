@@ -1,0 +1,263 @@
+[
+  {
+    "id": "w-demonstrate", "word": "demonstrate", "pos": "verb", "level": 3,
+    "hindi": "करके दिखाना",
+    "meaning": "to show clearly how something works, or that it is true",
+    "replaces": ["show"],
+    "synonyms": [
+      { "word": "illustrate", "nuance": "You use an example or a picture to make it clear." },
+      { "word": "present", "nuance": "You show it formally to a group of people." },
+      { "word": "prove", "nuance": "Stronger. After this, nobody can doubt it." }
+    ],
+    "antonyms": ["hide", "disprove"],
+    "ladder": ["suggest", "demonstrate", "prove"],
+    "collocations": ["demonstrate the product", "demonstrate value", "demonstrate how it works", "demonstrate progress"],
+    "examples": [
+      { "context": "client", "text": "Let me **demonstrate** the agent with one of your real questions." },
+      { "context": "pitch", "text": "This pilot **demonstrates** that small clinics will pay for faster replies." },
+      { "context": "writing", "text": "The attached video **demonstrates** how to add a new shift." }
+    ],
+    "distractors": ["purchase", "thank", "divide", "postpone"]
+  },
+  {
+    "id": "w-highlight", "word": "highlight", "pos": "verb", "level": 3,
+    "hindi": "ख़ास तौर पर दिखाना",
+    "meaning": "to make the most important point easy to notice",
+    "replaces": ["show", "say"],
+    "synonyms": [
+      { "word": "point out", "nuance": "You direct someone's attention to one thing." },
+      { "word": "emphasise", "nuance": "You say it with extra force." },
+      { "word": "underline", "nuance": "You show how important or serious something is." }
+    ],
+    "antonyms": ["hide", "downplay"],
+    "collocations": ["highlight a benefit", "highlight the key numbers", "highlight a risk", "highlight the difference"],
+    "examples": [
+      { "context": "client", "text": "Let me **highlight** the one number that matters this month: cost per booking." },
+      { "context": "writing", "text": "I've **highlighted** three risks in the proposal, each with a solution." },
+      { "context": "social", "text": "Your caption should **highlight** one benefit, not ten features." }
+    ],
+    "distractors": ["invite", "commute", "repay", "borrow"]
+  },
+  {
+    "id": "w-reveal", "word": "reveal", "pos": "verb", "level": 3,
+    "hindi": "सामने लाना",
+    "meaning": "to show something that was hidden or not known before",
+    "replaces": ["show"],
+    "synonyms": [
+      { "word": "uncover", "nuance": "You find something hidden after looking for it." },
+      { "word": "disclose", "nuance": "Formal. You share information that people have a right to know." },
+      { "word": "unveil", "nuance": "You show a new product or design for the first time." },
+      { "word": "expose", "nuance": "You show something bad that someone was hiding." }
+    ],
+    "antonyms": ["hide", "conceal"],
+    "collocations": ["reveal a problem", "reveal a pattern", "reveal the winner", "reveal the results"],
+    "examples": [
+      { "context": "client", "text": "The audit **revealed** that 40% of your ad clicks came from other states." },
+      { "context": "social", "text": "Before we **reveal** the new menu design, guess which colour won." },
+      { "context": "pitch", "text": "Our data **reveals** a gap: most late shifts are still booked by phone." }
+    ],
+    "watchOut": "'Reveal' needs a surprise. For normal facts, say 'show': 'The report shows the totals.'",
+    "distractors": ["apologise", "hire", "thank", "taste"]
+  },
+  {
+    "id": "w-emphasise", "word": "emphasise", "pos": "verb", "level": 4,
+    "hindi": "ज़ोर देना",
+    "meaning": "to say something with extra force because it is important",
+    "replaces": ["say"],
+    "synonyms": [
+      { "word": "stress", "nuance": "The same meaning. Shorter and common in speech." },
+      { "word": "highlight", "nuance": "You make it easy to notice, in speech or on a page." },
+      { "word": "underline", "nuance": "You show how serious a point is." }
+    ],
+    "antonyms": ["downplay", "understate"],
+    "collocations": ["emphasise a point", "emphasise the value", "emphasise the importance of training", "emphasise that it's free"],
+    "examples": [
+      { "context": "client", "text": "I want to **emphasise** that you own all the data, not us." },
+      { "context": "pitch", "text": "Let me **emphasise** one point: our clients stay for 14 months on average." },
+      { "context": "writing", "text": "Your brief **emphasises** speed, so we have kept the design simple." }
+    ],
+    "watchOut": "Don't add 'on'. Say 'emphasise the value', not 'emphasise on the value'.",
+    "distractors": ["donate", "attend", "recruit", "paint"]
+  },
+  {
+    "id": "w-confirm", "word": "confirm", "pos": "verb", "level": 2,
+    "hindi": "पुष्टि करना",
+    "meaning": "to say that something is definitely true or agreed",
+    "replaces": ["say", "check"],
+    "synonyms": [
+      { "word": "verify", "nuance": "You check the facts with proof." },
+      { "word": "lock in", "nuance": "Casual. You fix a time or a deal so that it won't change." },
+      { "word": "double-check", "nuance": "Casual. You look one more time to be sure." }
+    ],
+    "antonyms": ["deny", "cancel"],
+    "collocations": ["confirm a time", "confirm a booking", "confirm in writing", "confirm the details"],
+    "examples": [
+      { "context": "client", "text": "Can I **confirm** the time: Tuesday at 10 am, Sydney time?" },
+      { "context": "writing", "text": "I'm writing to **confirm** the three points we agreed on today." },
+      { "context": "pitch", "text": "Two clinics have **confirmed** that they will join the pilot in May." }
+    ],
+    "distractors": ["interrupt", "hire", "decorate", "donate"]
+  },
+  {
+    "id": "w-mention", "word": "mention", "pos": "verb", "level": 2,
+    "hindi": "ज़िक्र करना",
+    "meaning": "to say something briefly, without many details",
+    "replaces": ["say", "tell"],
+    "synonyms": [
+      { "word": "bring up", "nuance": "You start talking about a topic." },
+      { "word": "refer to", "nuance": "You talk about something that you both already know." },
+      { "word": "touch on", "nuance": "You talk about a topic, but only for a short time." }
+    ],
+    "antonyms": ["leave out", "omit"],
+    "ladder": ["hint at", "mention", "emphasise"],
+    "collocations": ["mention the price", "mention a name", "as I mentioned", "forget to mention"],
+    "examples": [
+      { "context": "client", "text": "You **mentioned** that your phone rings all day. Tell me more about that." },
+      { "context": "writing", "text": "As I **mentioned** on the call, hosting is included for the first year." },
+      { "context": "social", "text": "When you visit the shop, **mention** this post and we'll show you the new range." }
+    ],
+    "watchOut": "Don't add 'about'. Say 'She mentioned the price', not 'She mentioned about the price'.",
+    "distractors": ["scold", "arrive", "repay", "divide"]
+  },
+  {
+    "id": "w-explain", "word": "explain", "pos": "verb", "level": 1,
+    "hindi": "समझाना",
+    "meaning": "to make something clear and easy to understand",
+    "replaces": ["tell", "say"],
+    "synonyms": [
+      { "word": "clarify", "nuance": "You clear up one confusing point." },
+      { "word": "break down", "nuance": "You divide a hard idea into small parts." },
+      { "word": "describe", "nuance": "You say what something is like, not why or how." }
+    ],
+    "antonyms": ["confuse"],
+    "collocations": ["explain the process", "explain why", "explain how it works", "explain in plain English"],
+    "examples": [
+      { "context": "client", "text": "Let me **explain** how the agent works, without any jargon." },
+      { "context": "pitch", "text": "In two minutes I'll **explain** how we make money and why clients stay." },
+      { "context": "social", "text": "I **explain** one AI idea every Monday, in plain English." }
+    ],
+    "watchOut": "Say 'explain it to me', never 'explain me'. You explain a thing to a person.",
+    "distractors": ["hire", "refund", "repair", "obey"]
+  },
+  {
+    "id": "w-notify", "word": "notify", "pos": "verb", "level": 3,
+    "hindi": "सूचित करना",
+    "meaning": "to tell someone about something new, officially or automatically",
+    "replaces": ["tell"],
+    "synonyms": [
+      { "word": "inform", "nuance": "A little formal. You give someone the facts." },
+      { "word": "alert", "nuance": "You tell someone fast, because it is urgent." },
+      { "word": "update", "nuance": "You give the latest news about something they already know." }
+    ],
+    "antonyms": ["keep in the dark"],
+    "collocations": ["notify the family", "notify the team", "notify customers by SMS", "notify us of any change"],
+    "examples": [
+      { "context": "client", "text": "The system **notifies** you when a worker is running late." },
+      { "context": "writing", "text": "Please **notify** us at least 24 hours before you cancel." },
+      { "context": "pitch", "text": "If a shift is empty, the app **notifies** the five nearest workers first." }
+    ],
+    "watchOut": "Don't add 'to' before the person. Say 'notify the client', not 'notify to the client'.",
+    "distractors": ["purchase", "measure", "install", "admire"]
+  },
+  {
+    "id": "w-clarify", "word": "clarify", "pos": "verb", "level": 3,
+    "hindi": "स्पष्ट करना",
+    "meaning": "to make something clearer, so that nobody gets the wrong idea",
+    "replaces": ["tell", "explain"],
+    "synonyms": [
+      { "word": "clear up", "nuance": "Casual. You remove a misunderstanding." },
+      { "word": "spell out", "nuance": "You say every detail in a very direct way." },
+      { "word": "simplify", "nuance": "You make it easier, not only clearer." }
+    ],
+    "antonyms": ["confuse", "complicate"],
+    "collocations": ["clarify a point", "clarify the scope", "clarify expectations", "clarify who does what"],
+    "examples": [
+      { "context": "client", "text": "Can I **clarify** one thing? The price includes GST, but not the ad spend." },
+      { "context": "writing", "text": "This email **clarifies** what is included and what costs extra." },
+      { "context": "pitch", "text": "Let me **clarify** the model: we charge per location, not per user." }
+    ],
+    "distractors": ["attend", "arrive", "invite", "earn"]
+  },
+  {
+    "id": "w-recommend", "word": "recommend", "pos": "verb", "level": 2,
+    "hindi": "सिफ़ारिश करना",
+    "meaning": "to say that something is a good choice for someone",
+    "replaces": ["say", "tell"],
+    "synonyms": [
+      { "word": "suggest", "nuance": "Softer. You share an idea, not firm advice." },
+      { "word": "advise", "nuance": "You tell someone what they should do, as an expert." },
+      { "word": "endorse", "nuance": "You say publicly that you support a product or a person." },
+      { "word": "propose", "nuance": "More formal. You put forward a plan, so that people can decide." }
+    ],
+    "antonyms": ["discourage", "warn against"],
+    "ladder": ["suggest", "recommend", "insist on"],
+    "collocations": ["recommend a plan", "recommend starting small", "highly recommend", "recommend that you wait"],
+    "examples": [
+      { "context": "client", "text": "I **recommend** starting with one service and testing it for 30 days." },
+      { "context": "writing", "text": "We **recommend** the basic plan for a team of your size." },
+      { "context": "social", "text": "Here are three free tools that I **recommend** to every new business owner." }
+    ],
+    "watchOut": "Don't say 'I recommend you to start small'. Say 'I recommend that you start small' or 'I recommend starting small'.",
+    "distractors": ["translate", "borrow", "greet", "arrive"]
+  },
+  {
+    "id": "w-apply", "word": "apply", "pos": "verb", "level": 3,
+    "hindi": "लागू करना",
+    "meaning": "to use an idea, a rule or a skill in a real situation",
+    "replaces": ["use", "put"],
+    "synonyms": [
+      { "word": "put into practice", "nuance": "You use an idea in real work and don't only talk about it." },
+      { "word": "implement", "nuance": "You put a whole plan or system into action." },
+      { "word": "employ", "nuance": "Formal. You use a method or a tool." }
+    ],
+    "antonyms": ["ignore", "disregard"],
+    "collocations": ["apply a rule", "apply a discount", "apply the same method", "apply what you learn"],
+    "examples": [
+      { "context": "client", "text": "We **apply** the same three checks to every ad before it goes live." },
+      { "context": "writing", "text": "We have **applied** the 10% discount to your first three invoices." },
+      { "context": "social", "text": "Save this tip, and then **apply** it to your next caption." }
+    ],
+    "watchOut": "'Apply for' is different. It means to ask for something: 'We applied for a grant.'",
+    "distractors": ["interrupt", "arrive", "describe", "persuade"]
+  },
+  {
+    "id": "w-adopt", "word": "adopt", "pos": "verb", "level": 4,
+    "hindi": "अपनाना",
+    "meaning": "to start using a new tool, method or idea as your normal way",
+    "replaces": ["use", "start"],
+    "synonyms": [
+      { "word": "take up", "nuance": "You start a new habit or activity." },
+      { "word": "embrace", "nuance": "You accept something new with real energy." },
+      { "word": "switch to", "nuance": "You stop using one thing and start using another." }
+    ],
+    "antonyms": ["reject", "abandon"],
+    "collocations": ["adopt a new system", "adopt an approach", "adopt a habit", "adopt AI"],
+    "examples": [
+      { "context": "client", "text": "Your team will **adopt** the tool faster if they help to choose it." },
+      { "context": "writing", "text": "The clinic **adopted** online forms in June, and the paper files are almost gone." },
+      { "context": "pitch", "text": "Small businesses **adopt** AI when it saves them time in the first week." }
+    ],
+    "distractors": ["inform", "owe", "scold", "complain"]
+  },
+  {
+    "id": "w-implement", "word": "implement", "pos": "verb", "level": 4,
+    "hindi": "अमल में लाना",
+    "meaning": "to put a plan or a system into action",
+    "replaces": ["do", "start", "use"],
+    "synonyms": [
+      { "word": "put in place", "nuance": "Friendlier. You set up a rule or a system so that it's ready." },
+      { "word": "roll out", "nuance": "You introduce it step by step to more people." },
+      { "word": "execute", "nuance": "Formal. Common when people talk about strategy." },
+      { "word": "carry out", "nuance": "You do what was planned." }
+    ],
+    "antonyms": ["shelve", "abandon"],
+    "collocations": ["implement a plan", "implement a system", "implement changes", "implement a strategy"],
+    "examples": [
+      { "context": "client", "text": "We can **implement** the booking system without closing your shop." },
+      { "context": "writing", "text": "The changes were **implemented** over two weekends, so customers saw no downtime." },
+      { "context": "pitch", "text": "We have a clear plan, and we have the team to **implement** it." }
+    ],
+    "watchOut": "It can sound heavy on a call. 'Put in place' or 'set up' is often friendlier.",
+    "distractors": ["persuade", "borrow", "entertain", "apologise"]
+  }
+]

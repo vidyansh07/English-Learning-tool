@@ -1,0 +1,185 @@
+[
+  {
+    "id": "b-discovery-clarify",
+    "title": "When you didn't catch what they said",
+    "stage": "discovery",
+    "channel": "call",
+    "domain": "general",
+    "level": 2,
+    "seconds": 30,
+    "goal": "Ask again without shame, and ask only for the part you missed.",
+    "when": "When the client speaks fast, the line is bad or they use a word you don't know. They answer between your lines.",
+    "steps": [
+      { "label": "Name the missing part", "purpose": "Say what you did hear, so they only repeat a little.", "starter": "Sorry, I missed the last part. Did you say …" },
+      { "label": "Ask what a word means", "purpose": "Ask about their use of the word. It sounds careful, not weak.", "starter": "What do you mean by …" },
+      { "label": "Say it in your words", "purpose": "Prove that you understand now.", "starter": "Ah, so your receptionist …" },
+      { "label": "Thank them", "purpose": "Close it lightly and move on.", "starter": "Thanks. I'd rather ask twice than …" }
+    ],
+    "script": "Sorry, {client}, I missed the last part. Did you say fifteen or fifty?\n\nFifteen, got it. And can I check one more thing? What do you mean by 'triage'? People use that word in different ways.\n\nAh, so your receptionist decides which calls are urgent. Is that right?\n\nPerfect. Thanks for your patience. The line's a bit rough, and I'd rather ask twice than get it wrong once.",
+    "powerWords": ["I missed the last part", "Did you say", "What do you mean by", "Is that right", "Thanks for your patience", "I'd rather ask twice"],
+    "swaps": [
+      { "weak": "What? Come again?", "strong": "Sorry, I missed the last part. Did you say fifteen or fifty?", "why": "'What?' can sound rude. When you give two choices, the answer is quick and clear." },
+      { "weak": "I have a few doubts here. Can you clear them for me?", "strong": "Can I check one more thing?", "why": "In Australia, 'doubt' means you don't believe something. Say 'a question' or 'check'." },
+      { "weak": "I'm so sorry, my English is not so good, don't mind me.", "strong": "I'd rather ask twice than get it wrong once.", "why": "Don't apologise for your English. Checking is what professionals do." }
+    ],
+    "keyPoints": [
+      { "label": "Say what you missed", "cues": ["missed the last", "didn't catch", "did you say", "say that again", "repeat the last", "i lost you"] },
+      { "label": "Ask what a word means", "cues": ["what do you mean", "what does that mean", "could you explain", "not sure what", "that word"] },
+      { "label": "Check in your own words", "cues": ["is that right", "so you mean", "so your", "in other words", "did i get that right"] },
+      { "label": "Close it warmly", "cues": ["thanks for your patience", "thank you", "i'd rather ask", "thanks for explaining", "that's clear now", "perfect"] }
+    ],
+    "mistakes": [
+      "Saying 'yes, yes' when you didn't understand. A two-second question now saves a wrong invoice later.",
+      "Mixing up 'fifteen' and 'fifty' yourself. Say 'fif-TEEN' with a long end and 'FIF-ty' with a short one."
+    ],
+    "prompt": "{client} speaks fast and the line is bad. You heard a number, but was it fifteen or fifty? They also used a word you don't know. Sort it out."
+  },
+  {
+    "id": "b-discovery-repeat-back",
+    "title": "Play it back in their own words",
+    "stage": "discovery",
+    "channel": "call",
+    "domain": "marketing",
+    "level": 3,
+    "seconds": 45,
+    "goal": "Show you listened, and find the one thing you got wrong.",
+    "when": "After the client has explained their situation for a few minutes. They correct you before your last lines.",
+    "steps": [
+      { "label": "Announce it", "purpose": "Tell them what you are going to do, so they listen for errors.", "starter": "Let me play that back to you, …" },
+      { "label": "Now", "purpose": "Say what is true today, in their words.", "starter": "You run three gyms, and each one …" },
+      { "label": "Tried and wanted", "purpose": "Say what they already tried and what they want instead.", "starter": "You've tried …, but … What you want is …" },
+      { "label": "Ask for the mistake", "purpose": "Ask what is wrong, not whether it is right.", "starter": "What did I miss, or get slightly wrong?" },
+      { "label": "Fix it at once", "purpose": "Say the corrected version so they hear the change.", "starter": "Good catch. So it's …" }
+    ],
+    "script": "Let me play that back to you, {client}, so I know I've understood. You run three gyms, and each one answers messages in its own way. Leads get lost between them. You've tried a shared inbox, but nobody felt responsible for it. What you want is one clear owner for every message, and you want it in place before January. What did I miss, or get slightly wrong?\n\nGood catch. So it's two gyms for now, and the third one joins later. I'll add that to my notes.",
+    "powerWords": ["Let me play that back", "Leads get lost", "nobody felt responsible", "one clear owner", "What did I miss", "Good catch"],
+    "swaps": [
+      { "weak": "Okay, okay, I understood everything. I have noted down each and every point.", "strong": "Let me play that back to you, so I know I've understood.", "why": "Don't tell them you understood. Show them." },
+      { "weak": "Is it correct?", "strong": "What did I miss, or get slightly wrong?", "why": "People say 'yes' to be polite. This question gives them permission to correct you." },
+      { "weak": "You have a lead management inefficiency.", "strong": "Leads get lost between them.", "why": "Use the client's own simple words. They will feel heard." }
+    ],
+    "keyPoints": [
+      { "label": "Say you will repeat it", "cues": ["play that back", "let me repeat", "let me check", "so i know i've understood", "let me say that back", "to summarise"] },
+      { "label": "Describe the situation now", "cues": ["you run", "you have", "at the moment", "each one", "get lost", "right now"] },
+      { "label": "Say what they tried", "cues": ["you've tried", "you tried", "already tried", "didn't work", "nobody felt"] },
+      { "label": "Say what they want", "cues": ["what you want", "you'd like", "you're looking for", "your goal", "you want it", "you need"] },
+      { "label": "Ask for corrections", "cues": ["what did i miss", "get slightly wrong", "anything wrong", "did i miss", "have i got that", "anything to add"] }
+    ],
+    "mistakes": [
+      "Repeating everything. Three or four sentences are enough.",
+      "Adding your solution to the summary. First repeat, then stop. Ideas come later."
+    ],
+    "prompt": "A gym owner has just talked for five minutes about lost messages. Play it back in under 45 seconds, then ask what you got wrong."
+  },
+  {
+    "id": "b-discovery-silent-client",
+    "title": "When the client gives one-word answers",
+    "stage": "discovery",
+    "channel": "video",
+    "domain": "general",
+    "level": 4,
+    "seconds": 40,
+    "goal": "Make it easy for a quiet person to talk, and be comfortable with silence.",
+    "when": "When you hear only 'yes', 'no' and 'fine' on a call. The client answers between your lines.",
+    "steps": [
+      { "label": "Blame yourself, not them", "purpose": "Say you talked too much, so nobody feels bad.", "starter": "I've been talking a lot, so let me …" },
+      { "label": "Give time", "purpose": "Say out loud that a pause is fine, then really wait.", "starter": "No rush. Take a moment." },
+      { "label": "Offer two choices", "purpose": "It's easier to choose than to invent an answer.", "starter": "Which sounds closer to you: … or …" },
+      { "label": "Use a scale", "purpose": "A number from one to ten opens a small door.", "starter": "From one to ten, how annoying is that?" },
+      { "label": "Follow the door", "purpose": "Ask why the number isn't lower. The real story comes out here.", "starter": "What makes it an eight and not a five?" }
+    ],
+    "script": "I've been talking a lot, so let me hand over to you. How does this look from your side?\n\nNo rush. Take a moment if you need it.\n\nMaybe I can make the question easier. Which sounds closer to you: too few enquiries, or too many to handle?\n\nToo many, okay. From one to ten, how annoying is that?\n\nAn eight is high. What makes it an eight and not a five?\n\nThat's really useful, thank you. Tell me a bit more about the weekends.",
+    "powerWords": ["let me hand over to you", "from your side", "No rush", "Which sounds closer to you", "From one to ten", "Tell me a bit more"],
+    "swaps": [
+      { "weak": "Why are you not saying anything?", "strong": "I've been talking a lot, so let me hand over to you.", "why": "The first line blames them. The second makes the silence your fault, so they can relax." },
+      { "weak": "Any questions? No? Nobody? Okay, very good, next slide.", "strong": "No rush. Take a moment if you need it.", "why": "Quiet people need a few seconds. If you hurry, you lose their best answer." },
+      { "weak": "Can you please elaborate on all your processes in detail?", "strong": "Tell me a bit more about the weekends.", "why": "'Elaborate' feels like an exam. Choose one word they used and ask about that." }
+    ],
+    "keyPoints": [
+      { "label": "Hand the talking over", "cues": ["hand over", "been talking", "i'd love to hear", "over to you", "from your side", "your view"] },
+      { "label": "Give them time", "cues": ["no rush", "take a moment", "take your time", "there's no hurry", "have a think"] },
+      { "label": "Offer two choices", "cues": ["which sounds", "closer to", "or too many", "is it more", "either", "one or the other"] },
+      { "label": "Use a number", "cues": ["one to ten", "out of ten", "scale", "1 to 10", "how annoying"] },
+      { "label": "Ask a small follow-up", "cues": ["what makes it", "tell me a bit more", "tell me more", "why not a", "what happens on"] }
+    ],
+    "mistakes": [
+      "Filling every silence. Count to five in your head before you speak again.",
+      "Thinking they are not interested. Some people are quiet because they are thinking hard."
+    ],
+    "prompt": "The client has answered 'fine', 'yes' and 'not sure' for ten minutes. Help them open up without making them feel uncomfortable."
+  },
+  {
+    "id": "b-discovery-chatty-client",
+    "title": "Guide a chatty client back, kindly",
+    "stage": "discovery",
+    "channel": "call",
+    "domain": "general",
+    "level": 4,
+    "seconds": 40,
+    "goal": "Interrupt with kindness, save their idea and get your last answers.",
+    "when": "When a friendly client tells story after story and the clock is running. They speak between your lines.",
+    "steps": [
+      { "label": "Enjoy it first", "purpose": "React to the story, so the client feels heard.", "starter": "That's a great story, {client}, and …" },
+      { "label": "Jump in on their word", "purpose": "Interrupt to go back to something they said, not to your list.", "starter": "Can I jump in for a second? You said …" },
+      { "label": "Park the extra idea", "purpose": "Promise that the side topic is safe in your notes.", "starter": "I'll park … in my notes, so …" },
+      { "label": "Show the clock", "purpose": "Say the time left and the number of questions left.", "starter": "We've got about ten minutes left, and …" },
+      { "label": "Ask a closed question", "purpose": "Choose a question with a short answer.", "starter": "First one: who looks after …" }
+    ],
+    "script": "That's a great story, {client}, and I'd love to hear the end of it another time. Can I jump in for a second? You said something important about refunds, and I don't want to lose it.\n\nI'll park the trade show idea in my notes, so it's safe. We've got about ten minutes left, and there are two questions I still need to ask. Is that alright with you?\n\nThank you. First one: who looks after the refunds at the moment?",
+    "powerWords": ["That's a great story", "Can I jump in for a second", "I don't want to lose it", "I'll park", "We've got about ten minutes left", "Is that alright with you"],
+    "swaps": [
+      { "weak": "Sir, please come to the point.", "strong": "Can I jump in for a second? You said something important about refunds.", "why": "Use their own words to turn the conversation. They feel important, not stopped." },
+      { "weak": "We are getting late.", "strong": "We've got about ten minutes left, and there are two questions I still need to ask.", "why": "Give the exact time and the exact number. That is polite and clear." },
+      { "weak": "That is not related to our topic.", "strong": "I'll park the trade show idea in my notes, so it's safe.", "why": "To 'park' an idea means to keep it for later. Nobody feels rejected." }
+    ],
+    "keyPoints": [
+      { "label": "Say something kind about their story", "cues": ["great story", "love that", "that's funny", "that's interesting", "love to hear"] },
+      { "label": "Interrupt politely", "cues": ["jump in", "can i stop you", "sorry to interrupt", "for a second", "before i forget", "can i go back"] },
+      { "label": "Save the extra topic", "cues": ["park", "in my notes", "come back to", "write that down", "for later", "save that"] },
+      { "label": "Mention the time", "cues": ["minutes left", "ten minutes", "the time", "before we finish", "two questions", "running out"] },
+      { "label": "Ask one short question", "cues": ["who looks after", "first one", "who handles", "how many", "quick question"] }
+    ],
+    "mistakes": [
+      "Waiting for a gap that never comes. Use the moment when they breathe, and start with their name.",
+      "Forgetting the parked idea. Mention it in your email after the call, or 'park' becomes a lie."
+    ],
+    "prompt": "{client} is lovely, but they have been talking about a trade show for eight minutes. You have two questions left. Bring them back kindly."
+  },
+  {
+    "id": "b-discovery-close",
+    "title": "Finish a discovery call with a clear next step",
+    "stage": "discovery",
+    "channel": "call",
+    "domain": "web",
+    "level": 3,
+    "seconds": 50,
+    "goal": "Say what you can help with, who does what next and when you will talk again.",
+    "when": "In the last three minutes of a first call.",
+    "steps": [
+      { "label": "Signal the end", "purpose": "Help them get ready to finish.", "starter": "We're nearly at time, so let me …" },
+      { "label": "Honest fit", "purpose": "Say what you can do and what you can't.", "starter": "I think we can help with two of …" },
+      { "label": "You do, they do", "purpose": "Give each side one job.", "starter": "I'll send you … From you, I just need …" },
+      { "label": "Book it now", "purpose": "Put the next talk in the calendar before you hang up.", "starter": "Could we book twenty minutes on …" },
+      { "label": "Freedom to say no", "purpose": "Take the pressure away. It brings honest answers.", "starter": "If the plan isn't right for you, just …" }
+    ],
+    "script": "We're nearly at time, so let me wrap up. I think we can help with two of the three things you told me about today. The stock system isn't our area, but I know someone good, and I can introduce you. Here's what happens next. By Thursday, I'll send you a two-page plan with a price and a start date. From you, I just need last month's enquiries, so I can use real numbers. Could we book twenty minutes on Tuesday to go through it together? If the plan isn't right for you, just say so. No hard feelings at all.",
+    "powerWords": ["let me wrap up", "isn't our area", "Here's what happens next", "From you, I just need", "go through it together", "No hard feelings"],
+    "swaps": [
+      { "weak": "I will get back to you soon.", "strong": "By Thursday, I'll send you a two-page plan with a price and a start date.", "why": "'Soon' means nothing. A day and a thing to expect build trust." },
+      { "weak": "No problem at all, we can do all three, and if you need anything else, we can do that also.", "strong": "The stock system isn't our area, but I know someone good.", "why": "Saying no to one part makes your 'yes' to the others stronger." },
+      { "weak": "Please do the needful from your side and share the data.", "strong": "From you, I just need last month's enquiries.", "why": "Australians don't use 'do the needful'. Ask for the exact thing." }
+    ],
+    "keyPoints": [
+      { "label": "Signal the end of the call", "cues": ["nearly at time", "wrap up", "before we finish", "almost out of time", "to finish"] },
+      { "label": "Say what you can and can't do", "cues": ["we can help with", "isn't our area", "we can't", "not something we do", "two of the three"] },
+      { "label": "Say what you will send and when", "cues": ["i'll send", "by thursday", "by friday", "two-page", "a plan", "what happens next"] },
+      { "label": "Ask for one thing from them", "cues": ["from you", "i just need", "could you send", "can you send me", "i'll need"] },
+      { "label": "Book the next talk", "cues": ["could we book", "on tuesday", "twenty minutes", "next week", "in the calendar", "what day suits"] }
+    ],
+    "mistakes": [
+      "Ending with 'So, let me know'. Then nobody knows who moves first.",
+      "Saying 'I will send you plan'. One plan needs 'a': 'I'll send you a plan'."
+    ],
+    "prompt": "Three minutes are left on a good first call. Say what you can and can't help with, share the next steps and book the next talk."
+  }
+]

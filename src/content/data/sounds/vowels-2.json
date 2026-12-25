@@ -1,0 +1,183 @@
+[
+  {
+    "id": "a-schwa",
+    "title": "The lazy vowel: a quiet \"uh\"",
+    "group": "vowel",
+    "symbol": "/ə/",
+    "level": 2,
+    "why": "This is the most common vowel in English. Hindi speakers often read the spelling and give it a full vowel. Say \"about\" as \"uh-BOUT\" and your English starts to flow.",
+    "mouth": [
+      "Open your mouth a little and relax everything: tongue, lips, jaw.",
+      "Make a tiny \"uh\", quick and quiet.",
+      "Never stress it. All the energy goes to the strong beat: uh-JEN-duh."
+    ],
+    "aussieNote": "Australians use it at the end of \"customer\" and \"partner\", with no r: KUS-tuh-muh, PAAHT-nuh.",
+    "words": ["about", "account", "amount", "agenda", "customer", "partner", "problem", "support", "common", "system", "assistant", "again"],
+    "sentences": [
+      "About a hundred customers have an account.",
+      "The agenda for today is open.",
+      "Our partner will answer on Monday.",
+      "It's a problem with the old system.",
+      "The amount is on the second page.",
+      "Let's arrange a meeting for the support team."
+    ],
+    "pairs": [
+      { "a": "account", "b": "count" },
+      { "a": "amount", "b": "mount" },
+      { "a": "assign", "b": "sign" },
+      { "a": "appoint", "b": "point" },
+      { "a": "arrange", "b": "range" },
+      { "a": "award", "b": "ward" },
+      { "a": "ahead", "b": "head" },
+      { "a": "allowed", "b": "loud" },
+      { "a": "around", "b": "round" },
+      { "a": "apart", "b": "part" },
+      { "a": "alone", "b": "loan" },
+      { "a": "aware", "b": "where" }
+    ]
+  },
+  {
+    "id": "a-vowel-in-day",
+    "title": "The gliding vowel in day and face",
+    "group": "vowel",
+    "symbol": "/æɪ/",
+    "level": 3,
+    "why": "Hindi ए is one steady sound. The Australian vowel in \"day\" starts wide and glides up to \"ee\". If you keep it short and flat, \"sale\" can sound like \"sell\" and \"later\" like \"letter\".",
+    "mouth": [
+      "Start with an open mouth, close to the vowel in \"bad\".",
+      "Glide up towards \"ee\" in one smooth move: da-ee.",
+      "Don't stop halfway. You should feel your jaw close."
+    ],
+    "aussieNote": "With a strong accent, \"today\" can sound like \"to-die\" to new ears. Nobody expects you to say it that way. Just train your ear for it.",
+    "words": ["day", "pay", "rate", "sale", "email", "paper", "trade", "make", "change", "delay", "campaign", "explain", "available"],
+    "sentences": [
+      "Take a day to think it over.",
+      "The sale page changed today.",
+      "We may delay the campaign until May.",
+      "Jane explained the daily rate.",
+      "Eight clinics moved away from paper.",
+      "Make the payment page plain."
+    ],
+    "pairs": [
+      { "a": "sale", "b": "sell" },
+      { "a": "later", "b": "letter" },
+      { "a": "paper", "b": "pepper" },
+      { "a": "taste", "b": "test" },
+      { "a": "date", "b": "debt" },
+      { "a": "gate", "b": "get" },
+      { "a": "wait", "b": "wet" },
+      { "a": "trade", "b": "tread" },
+      { "a": "main", "b": "men" },
+      { "a": "pain", "b": "pen" },
+      { "a": "fail", "b": "fell" }
+    ]
+  },
+  {
+    "id": "a-vowel-in-go",
+    "title": "The gliding vowel in go and know",
+    "group": "vowel",
+    "symbol": "/əʉ/",
+    "level": 3,
+    "why": "Hindi ओ is one steady, round sound. The Australian vowel in \"go\" moves. If it stays flat, \"flow\" may sound like \"floor\" and \"loan\" like \"lawn\".",
+    "mouth": [
+      "Start with a relaxed \"uh\", mouth a little open.",
+      "Glide to \"oo\" and round your lips: guh-oo.",
+      "Keep moving to the end. Don't hold one steady sound."
+    ],
+    "aussieNote": "Australians can stretch this glide a long way, above all in \"no\" at the end of a sentence. Online, people jokingly write it as \"naur\".",
+    "words": ["go", "know", "grow", "show", "home", "phone", "open", "quote", "photo", "social", "video", "program", "most", "loan"],
+    "sentences": [
+      "The phone quote is only for October.",
+      "Show me the home page on your phone.",
+      "I don't know, but I'll go and ask.",
+      "Most clients open the video at home.",
+      "Joe's social posts show slow growth.",
+      "Nobody wrote notes, so I'll go over it again."
+    ],
+    "pairs": [
+      { "a": "flow", "b": "floor" },
+      { "a": "show", "b": "shore" },
+      { "a": "so", "b": "saw" },
+      { "a": "low", "b": "law" },
+      { "a": "loan", "b": "lawn" },
+      { "a": "boat", "b": "bought" },
+      { "a": "coat", "b": "court" },
+      { "a": "load", "b": "lord" },
+      { "a": "tone", "b": "torn" },
+      { "a": "note", "b": "nought" },
+      { "a": "goes", "b": "gauze" },
+      { "a": "bowl", "b": "ball" }
+    ]
+  },
+  {
+    "id": "a-vowel-in-price",
+    "title": "The gliding vowel in price and time",
+    "group": "vowel",
+    "symbol": "/ɑe/",
+    "level": 2,
+    "why": "You already know this sound from \"price\" and \"time\". The risk is hearing it in the wrong place: an Australian \"rate\" can sound like \"right\" to you, and that is a costly mix-up on a money call.",
+    "mouth": [
+      "Start with a wide open \"ah\".",
+      "Glide up towards \"ee\": pr-ah-ee-s.",
+      "For \"day\", the start is further forward. Say \"late, light\" slowly and feel your tongue start in a new place."
+    ],
+    "aussieNote": "With a strong accent, \"nice\" can sound close to \"noice\". Australians even write it that way as a joke.",
+    "words": ["price", "time", "online", "site", "client", "trial", "design", "right", "mind", "decide", "sign", "finance", "timeline", "guide"],
+    "sentences": [
+      "The price of the trial is on the site.",
+      "I'd like to find the right time.",
+      "Nine clients signed online.",
+      "Do you mind if I outline the timeline?",
+      "Decide by Friday if you like it.",
+      "My advice is to try it twice."
+    ],
+    "pairs": [
+      { "a": "day", "b": "die" },
+      { "a": "pay", "b": "pie" },
+      { "a": "late", "b": "light" },
+      { "a": "rate", "b": "right" },
+      { "a": "lane", "b": "line" },
+      { "a": "race", "b": "rice" },
+      { "a": "paint", "b": "pint" },
+      { "a": "tale", "b": "tile" },
+      { "a": "mate", "b": "might" },
+      { "a": "bay", "b": "buy" }
+    ]
+  },
+  {
+    "id": "a-near-or-square",
+    "title": "near or square?",
+    "group": "vowel",
+    "symbol": "/ɪə/ and /eː/",
+    "level": 3,
+    "why": "Both vowels have an r on paper, so it feels natural to finish with a strong r. Australians don't say it. The vowel does all the work: \"fear\" or \"fair\", \"here\" or \"hair\".",
+    "mouth": [
+      "near: start at the short \"i\" in \"ship\", then relax into \"uh\": ni-uh. Many Australians just hold the first part longer.",
+      "square: take the vowel in \"bed\" and hold it. No slide and no r.",
+      "Keep your tongue tip down at the end. If it curls up, an r slips in."
+    ],
+    "aussieNote": "\"There\", \"their\" and \"they're\" all sound the same: the vowel in \"bed\", held long. \"Where\" and \"wear\" sound the same too.",
+    "words": ["near", "year", "clear", "idea", "here", "engineer", "share", "care", "where", "their", "software", "repair", "aware"],
+    "sentences": [
+      "We care about clear ideas.",
+      "Share the link here so it's clear.",
+      "Where's the software engineer?",
+      "The repair crew is nearly there.",
+      "Is there a spare chair near here?",
+      "Claire flies here twice a year."
+    ],
+    "pairs": [
+      { "a": "beer", "b": "bear" },
+      { "a": "cheer", "b": "chair" },
+      { "a": "fear", "b": "fair" },
+      { "a": "here", "b": "hair" },
+      { "a": "ear", "b": "air" },
+      { "a": "rear", "b": "rare" },
+      { "a": "steer", "b": "stair" },
+      { "a": "spear", "b": "spare" },
+      { "a": "dear", "b": "dare" },
+      { "a": "pier", "b": "pair" },
+      { "a": "shear", "b": "share" }
+    ]
+  }
+]

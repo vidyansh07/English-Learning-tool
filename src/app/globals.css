@@ -1,0 +1,91 @@
+@import "@fontsource-variable/baloo-2/wght.css";
+@import "@fontsource/mukta/latin-400.css";
+@import "@fontsource/mukta/latin-600.css";
+@import "@fontsource/mukta/latin-700.css";
+@import "@fontsource/mukta/latin-ext-400.css";
+@import "@fontsource/mukta/devanagari-400.css";
+@import "@fontsource/mukta/devanagari-600.css";
+
+/*
+ * Kooka's colours come from the Australian bush and coast.
+ *   lagoon: main action · wattle: energy, streak · gum: right, growth
+ *   bottlebrush: wrong, hearts · jacaranda: words · reef: listening
+ * Each has: base (fills), -deep (text on tint, button edge), -tint (soft background), -on (text on base).
+ */
+:root {
+  color-scheme: light;
+  --bg: #eff8f7;
+  --bg-2: #e0f0ee;
+  --card: #ffffff;
+  --ink: #0f3038;
+  --ink-2: #48636a;
+  --line: #cfe2e0;
+  --line-2: #a9c8c6;
+
+  --lagoon: #007c89; --lagoon-deep: #00565f; --lagoon-tint: #d3f0f0; --lagoon-on: #ffffff;
+  --wattle: #ffc62e; --wattle-deep: #7a5200; --wattle-tint: #fff1c4; --wattle-on: #3d2a00;
+  --gum: #278044; --gum-deep: #1a6334; --gum-tint: #d8f3de; --gum-on: #ffffff;
+  --bottlebrush: #d9343f; --bottlebrush-deep: #a31b27; --bottlebrush-tint: #ffe1e1; --bottlebrush-on: #ffffff;
+  --jacaranda: #7458cf; --jacaranda-deep: #5038a3; --jacaranda-tint: #e9e3ff; --jacaranda-on: #ffffff;
+  --reef: #2069c9; --reef-deep: #124a95; --reef-tint: #dcebff; --reef-on: #ffffff;
+
+  --shadow: 0 1px 0 var(--line), 0 10px 24px -18px rgb(15 48 56 / 0.35);
+  --r-s: 12px; --r: 18px; --r-l: 28px;
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px;
+  --display: "Baloo 2 Variable", "Mukta", system-ui, sans-serif;
+  --body: "Mukta", "Nirmala UI", "Noto Sans Devanagari", system-ui, sans-serif;
+  --tabbar: 68px;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0a1e24; --bg-2: #0f2a32; --card: #143640; --ink: #e9f6f5; --ink-2: #a5c3c6; --line: #24505b; --line-2: #3b6d79;
+  --lagoon: #35c1c9; --lagoon-deep: #8be4e6; --lagoon-tint: #0f4850; --lagoon-on: #04252a;
+  --wattle: #ffc62e; --wattle-deep: #ffdc83; --wattle-tint: #4a3a0c; --wattle-on: #3d2a00;
+  --gum: #55c878; --gum-deep: #a0e6b4; --gum-tint: #15462a; --gum-on: #04260f;
+  --bottlebrush: #ff7078; --bottlebrush-deep: #ffb3b6; --bottlebrush-tint: #54212a; --bottlebrush-on: #35060a;
+  --jacaranda: #a993ff; --jacaranda-deep: #cfc2ff; --jacaranda-tint: #362b69; --jacaranda-on: #180b45;
+  --reef: #6fadff; --reef-deep: #b1d2ff; --reef-tint: #17396a; --reef-on: #041b3d;
+  --shadow: 0 1px 0 var(--line), 0 12px 26px -18px rgb(0 0 0 / 0.8);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 80px; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 1.0625rem; line-height: 1.5; -webkit-font-smoothing: antialiased; overflow-wrap: break-word; }
+h1, h2, h3, h4, p, ul, ol, figure, fieldset, dl, dd, blockquote { margin: 0; padding: 0; }
+fieldset { border: 0; min-width: 0; }
+ul, ol { list-style: none; }
+h1, h2, h3, h4, legend { font-family: var(--display); font-weight: 700; line-height: 1.15; letter-spacing: -0.01em; text-wrap: balance; }
+h1 { font-size: clamp(1.75rem, 1.4rem + 1.6vw, 2.5rem); }
+h2 { font-size: clamp(1.35rem, 1.2rem + 0.7vw, 1.7rem); }
+h3 { font-size: 1.17rem; }
+p { text-wrap: pretty; }
+a { color: var(--lagoon-deep); text-underline-offset: 3px; }
+button, input, textarea, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; }
+svg { display: block; flex: none; }
+:focus-visible { outline: 3px solid var(--reef); outline-offset: 3px; border-radius: 8px; }
+[lang="hi"] { font-family: var(--body); }
+::placeholder { color: var(--ink-2); opacity: 1; }
+::selection { background: var(--wattle); color: var(--wattle-on); }
+
+.sr { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.muted { color: var(--ink-2); }
+.small { font-size: 0.92rem; }
+.num { font-variant-numeric: tabular-nums; }
+.stack { display: flex; flex-direction: column; gap: var(--s4); min-width: 0; }
+.stack-s { display: flex; flex-direction: column; gap: var(--s2); min-width: 0; }
+.stack-l { display: flex; flex-direction: column; gap: var(--s6); min-width: 0; }
+.row { display: flex; align-items: center; gap: var(--s3); min-width: 0; }
+.row-wrap { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); min-width: 0; }
+.between { display: flex; align-items: center; justify-content: space-between; gap: var(--s3); min-width: 0; }
+.grow { flex: 1; min-width: 0; }
+.grid { display: grid; gap: var(--s4); grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); }
+.center { text-align: center; }
+
+@keyframes pop { 0% { transform: scale(0.85); opacity: 0; } 60% { transform: scale(1.05); } 100% { transform: scale(1); opacity: 1; } }
+@keyframes rise { from { transform: translateY(14px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes shake { 20%, 60% { transform: translateX(-6px); } 40%, 80% { transform: translateX(6px); } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}

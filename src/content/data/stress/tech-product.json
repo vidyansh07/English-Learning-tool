@@ -1,0 +1,22 @@
+[
+  { "id": "st-machine", "word": "machine", "syllables": ["ma", "chine"], "stress": 1, "sentence": "Machine learning finds patterns in your old bookings.", "note": "The \"ch\" sounds like sh: muh-SHEEN.", "level": 1 },
+  { "id": "st-mechanism", "word": "mechanism", "syllables": ["mech", "a", "ni", "sm"], "stress": 0, "sentence": "There is a simple mechanism for passing a call to a person.", "note": "The \"ch\" sounds like k: MEK-uh-ni-zum.", "level": 4 },
+  { "id": "st-notification", "word": "notification", "syllables": ["no", "ti", "fi", "ca", "tion"], "stress": 3, "sentence": "You get a notification when a new lead comes in.", "level": 2 },
+  { "id": "st-parameter", "word": "parameter", "syllables": ["pa", "ram", "e", "ter"], "stress": 1, "sentence": "Changing one parameter made the answers much shorter.", "note": "Not pa-ra-MEE-ter. Say puh-RAM-i-tuh.", "level": 4 },
+  { "id": "st-privacy", "word": "privacy", "syllables": ["pri", "va", "cy"], "stress": 0, "sentence": "The privacy policy is written in plain English.", "note": "Australians say both PRIV-uh-see and PRY-vuh-see. The beat is the same.", "level": 2 },
+  { "id": "st-prototype", "word": "prototype", "syllables": ["pro", "to", "type"], "stress": 0, "sentence": "Liam will show you a working prototype on Friday.", "level": 3 },
+  { "id": "st-reliable", "word": "reliable", "syllables": ["re", "li", "a", "ble"], "stress": 1, "sentence": "They wanted a reliable site, not a flashy one.", "level": 2 },
+  { "id": "st-specific", "word": "specific", "syllables": ["spe", "cif", "ic"], "stress": 1, "sentence": "Could you give me a specific example?", "note": "Watch the start: \"spe\" is one beat, with no vowel before the s.", "level": 2 },
+  { "id": "st-technical", "word": "technical", "syllables": ["tech", "ni", "cal"], "stress": 0, "sentence": "I'll skip the technical part and show you the result.", "level": 1 },
+  { "id": "st-technique", "word": "technique", "syllables": ["tech", "nique"], "stress": 1, "sentence": "This technique cuts the loading time in half.", "note": "The ending rhymes with \"week\": tek-NEEK.", "level": 3 },
+  { "id": "st-technology", "word": "technology", "syllables": ["tech", "nol", "o", "gy"], "stress": 1, "sentence": "Good technology should feel boring and easy.", "level": 2 },
+  { "id": "st-template", "word": "template", "syllables": ["tem", "plate"], "stress": 0, "sentence": "Use this template for every quote you send.", "level": 2 },
+  { "id": "st-interactive", "word": "interactive", "syllables": ["in", "ter", "ac", "tive"], "stress": 2, "sentence": "The interactive map shows which streets we service.", "level": 3 },
+  { "id": "st-compatible", "word": "compatible", "syllables": ["com", "pat", "i", "ble"], "stress": 1, "sentence": "Is the plugin compatible with your old website?", "level": 3 },
+  { "id": "st-capability", "word": "capability", "syllables": ["ca", "pa", "bil", "i", "ty"], "stress": 2, "sentence": "The new version adds one useful capability: voice notes.", "note": "Words ending in -ity are strong on the beat just before it.", "level": 4 },
+  { "id": "st-accessible", "word": "accessible", "syllables": ["ac", "ces", "si", "ble"], "stress": 1, "sentence": "An accessible website works for people who use screen readers.", "level": 3 },
+  { "id": "st-generate", "word": "generate", "syllables": ["gen", "er", "ate"], "stress": 0, "sentence": "The tool can generate a first draft of the report.", "level": 2 },
+  { "id": "st-accuracy", "word": "accuracy", "syllables": ["ac", "cu", "ra", "cy"], "stress": 0, "sentence": "We check the accuracy of ten answers every morning.", "note": "Not ac-CU-ra-cy. The beat is right at the start.", "level": 3 },
+  { "id": "st-dialogue", "word": "dialogue", "syllables": ["di", "a", "logue"], "stress": 0, "sentence": "Write the chatbot's dialogue the way your staff speak.", "level": 3 },
+  { "id": "st-efficient", "word": "efficient", "syllables": ["ef", "fi", "cient"], "stress": 1, "sentence": "Two short forms are more efficient than one long one.", "level": 3 }
+]

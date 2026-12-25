@@ -1,0 +1,159 @@
+[
+  {
+    "id": "x-4-you-promised-last-week",
+    "part": 4,
+    "prompt": "An angry client says, 'You promised me this page last Tuesday! It's Friday, and I've heard nothing.' She's right. Answer her. Own it, tell her where things are, and give her a date you can keep.",
+    "prepSeconds": 15,
+    "talkSeconds": 45,
+    "level": 3,
+    "keyPoints": [
+      { "label": "Say sorry and own it", "cues": ["i'm sorry", "you're right", "my mistake", "our fault", "i should have", "that's on me", "sorry"] },
+      { "label": "Say where things are", "cues": ["the page is", "almost done", "finished", "what's left", "still", "it's ready", "waiting for", "nearly"] },
+      { "label": "Give a date you can keep", "cues": ["monday", "by noon", "by midday", "tomorrow", "tuesday", "by two", "o'clock", "by the end of"] }
+    ],
+    "modelAnswer": "You're right, and I'm sorry. I said Tuesday, and then I went quiet, which is worse than being late. Here's where we are. The page is finished, but the payment button failed our test on Wednesday, and I didn't want to give you something that doesn't take money. I should have rung you that day. We've fixed it now, and we're testing it again this afternoon. You'll have the page on Monday by midday. I'll also ring you tonight at five, whatever happens, so you're not left wondering over the weekend. Is there anything on your side that can't wait until Monday?"
+  },
+  {
+    "id": "x-4-too-expensive",
+    "part": 4,
+    "prompt": "A client looks at your quote of $7,500 and says, 'That's way too expensive.' Stay calm. Find out what he's comparing it with, explain the value in plain words, and offer a smaller option.",
+    "prepSeconds": 15,
+    "talkSeconds": 50,
+    "level": 3,
+    "keyPoints": [
+      { "label": "Ask what he's comparing it with", "cues": ["compared with", "comparing", "what did you", "what were you", "expect", "in mind", "your budget", "can i ask"] },
+      { "label": "Explain the value simply", "cues": ["include", "you get", "save you", "cover", "hours a week", "it pays", "for that", "worth"] },
+      { "label": "Offer a smaller option", "cues": ["smaller", "start with", "only the", "first part", "take out", "half", "simpler version", "leave out"] }
+    ],
+    "modelAnswer": "Fair enough, it's a lot of money. Can I ask what you're comparing it with? If it's another quote, I'm happy to look at the two side by side with you, because they may not include the same things. Ours covers the booking page, the reminder texts and three months of support. You told me that your team spends six hours a week on reminders, so that's the part that saves you the most. If $7,500 is too much right now, we could start with only the reminders. That's $2,800, and you can add the booking page later, or not at all. Which one feels closer to what you had in mind?"
+  },
+  {
+    "id": "x-4-ai-is-a-gimmick",
+    "part": 4,
+    "prompt": "A sceptical business owner says, 'AI is a gimmick. In two years, nobody will talk about it.' Don't argue and don't sell. Agree with what's true, give one small useful example, and leave the choice to her.",
+    "prepSeconds": 15,
+    "talkSeconds": 45,
+    "level": 4,
+    "keyPoints": [
+      { "label": "Agree with the true part", "cues": ["you might be right", "some of it is", "a lot of it", "i agree", "fair", "true", "plenty of"] },
+      { "label": "Give one small, useful example", "cues": ["for example", "one client", "one small", "every evening", "save her", "an hour", "invoices", "emails"] },
+      { "label": "Leave the choice to her", "cues": ["you don't need", "up to you", "if not", "no problem", "you decide", "your choice"] }
+    ],
+    "modelAnswer": "You might be right about a lot of it. Plenty of AI products look clever and save nobody any time. So forget the word for a minute. One client of mine has a cleaning business. Every evening, she typed nearly the same email twenty times. Now a tool writes the drafts, and she checks them over a cup of tea. It saves her about an hour a day. She doesn't care if it's called AI or not. So my question is a boring one: what do you type again and again? If there's nothing, you don't need me. If there is, let's look at just that."
+  },
+  {
+    "id": "x-4-i-want-my-money-back",
+    "part": 4,
+    "prompt": "After two months of ads, a client says, 'I've had three calls. I want my money back.' You did the work, but the results are weak. Listen, be honest about what happened, and make a fair offer.",
+    "prepSeconds": 20,
+    "talkSeconds": 60,
+    "level": 5,
+    "keyPoints": [
+      { "label": "Show you understand", "cues": ["i understand", "i'd be", "you're right", "frustrated", "three calls", "not good enough", "disappointed", "i hear you"] },
+      { "label": "Be honest about what happened", "cues": ["we did", "the ads", "didn't work", "wrong people", "we should have", "too wide", "our part", "what happened", "honest", "mistake"] },
+      { "label": "Make a fair, clear offer", "cues": ["our fee", "i can offer", "for free", "give you back", "refund", "two choices", "without a fee", "here's what"] },
+      { "label": "Let him choose", "cues": ["you choose", "which one", "up to you", "what would you", "either", "if you'd rather", "your decision"] }
+    ],
+    "modelAnswer": "I understand. Three calls in two months isn't good enough, and I'd be frustrated, too. Let me tell you what I think happened. The ads ran every day, so we did that part. But we showed them to people all over the city, and you only work in the western suburbs. We should have caught that in week two. I can't give back what you spent on the ads, because that money went to the platform. But I can do something about our fee. You've got two choices. I can refund you our fee for the second month, and we shake hands. Or we fix the ads and run them for one more month without a fee from us. If you'd rather stop, I won't argue. Which one feels fair to you?"
+  },
+  {
+    "id": "x-4-my-team-hates-it",
+    "part": 4,
+    "prompt": "Four weeks after launch, a manager says, 'My team hates your system. They've gone back to paper.' Don't defend the system. Ask questions, find the real problem and suggest one next step this week.",
+    "prepSeconds": 15,
+    "talkSeconds": 45,
+    "level": 3,
+    "keyPoints": [
+      { "label": "Thank her and don't defend it", "cues": ["thanks for telling", "thank you for", "glad you told", "good to know", "i'd rather know", "sorry to hear", "that's useful"] },
+      { "label": "Ask what's difficult", "cues": ["what do they", "which part", "when do they", "what happens", "where do they", "who uses", "is it the", "how long", "difficult", "slow"] },
+      { "label": "Suggest one step this week", "cues": ["this week", "come in", "sit with", "watch", "thursday", "tomorrow", "an hour", "wednesday"] }
+    ],
+    "modelAnswer": "Thanks for telling me. I'd rather know now than in six months. When people go back to paper, there's usually a good reason, and it's often something small. Which part do they skip first? Is it slow, or does it ask for things they don't have? I've got an idea. Could I come in on Thursday and sit with two of them for an hour? I won't teach them anything. I just want to watch. I'll fix the most annoying thing that same week, and then we'll ask them again. If they still prefer paper after that, we'll have an honest talk about whether this is the right tool."
+  },
+  {
+    "id": "x-4-messages-at-eleven-pm",
+    "part": 4,
+    "prompt": "A client sends you WhatsApp messages at 11 p.m. and gets upset if you don't answer. You like working with him. Set a clear, friendly limit: when you answer, and what to do in a real emergency.",
+    "prepSeconds": 15,
+    "talkSeconds": 40,
+    "level": 3,
+    "keyPoints": [
+      { "label": "Be friendly first", "cues": ["i love", "i like working", "your ideas", "i enjoy", "i know", "you care", "great that", "appreciate"] },
+      { "label": "Say when you answer", "cues": ["between", "from nine", "by ten", "working hours", "next morning", "until six", "in the morning", "during the day"] },
+      { "label": "Explain what to do in an emergency", "cues": ["emergency", "urgent", "ring me", "if the website", "is down", "call me", "really can't wait"] }
+    ],
+    "modelAnswer": "Can I raise something small? I love that you have ideas at eleven at night. Please keep sending them. But I don't answer messages after six, because I want to be fresh when I work on your project, and I've got two kids to put to bed. So here's what I'd suggest. Send me anything, any time, and you'll have an answer by ten the next morning. If something's really urgent, like the website is down, don't text me. Ring me, and I'll pick up, even on a Sunday. Does that work for you?"
+  },
+  {
+    "id": "x-4-fake-reviews",
+    "part": 4,
+    "prompt": "A restaurant owner asks you to write twenty five-star reviews for him. 'Everybody does it,' he says. Say no clearly without giving him a lecture, explain the risk, and offer a better way.",
+    "prepSeconds": 15,
+    "talkSeconds": 45,
+    "level": 3,
+    "keyPoints": [
+      { "label": "Say no clearly", "cues": ["i won't", "i can't do that", "it's a no", "not something", "we don't", "i'm not going to", "that's a no"] },
+      { "label": "Explain the risk", "cues": ["if people find out", "trust", "against the law", "get you into trouble", "fake", "customers can tell", "real customers", "in trouble"] },
+      { "label": "Offer a better way", "cues": ["instead", "ask your", "real reviews", "happy customers", "a card", "a message", "after dinner", "regulars"] }
+    ],
+    "modelAnswer": "That's a no from me, but I can see why you're asking. The place across the road has two hundred reviews, and you've got eleven. The problem is that fake reviews are against the law in Australia, and customers can often tell. If one customer finds out, nobody will trust your real ones, either. Here's what I'd do instead. You've got thirty regulars who love you, and nobody has ever asked them. Let's make a small card with a link, and every guest gets one with the bill. They'll come slowly, and some won't be perfect. But they'll be real, and people trust that."
+  },
+  {
+    "id": "x-4-can-you-guarantee-it",
+    "part": 4,
+    "prompt": "A client says, 'If you're so good, guarantee me fifty new customers in three months.' Don't promise it. Tell him what you can't control, what you can promise, and how he can check on you.",
+    "prepSeconds": 15,
+    "talkSeconds": 50,
+    "level": 4,
+    "keyPoints": [
+      { "label": "Say you can't guarantee it", "cues": ["can't guarantee", "can't promise", "won't promise", "no one can", "nobody can", "i'd be lying"] },
+      { "label": "Say what you can't control", "cues": ["your prices", "the phone", "the market", "competitors", "i don't control", "can't control", "depends on", "the weather"] },
+      { "label": "Say what you can promise", "cues": ["i can promise", "what i can", "you'll know", "every friday", "every week", "our work", "i'll tell you", "on time", "report"] },
+      { "label": "Give him a way to check", "cues": ["after six weeks", "you can stop", "check", "one page", "walk away", "the numbers", "see for yourself"] }
+    ],
+    "modelAnswer": "I can't guarantee fifty customers, and I'd be careful with anyone who does. I don't control your prices, your competitors or how fast your team picks up the phone. But let me tell you what I can promise. The ads will be live in ten days. Every Friday, you'll get one page with the numbers, good or bad. And if something isn't working, I'll tell you before you have to ask. Is fifty possible? Maybe. I'd like to say more after six weeks, when we've seen real enquiries. At that point, we'll look at it together, and if you don't like what you see, you can stop. Is that fair?"
+  },
+  {
+    "id": "x-4-message-to-the-wrong-person",
+    "part": 4,
+    "prompt": "You look after messages for a care provider. Your system sent one participant's appointment time to the wrong family. The provider's manager rings you, upset. Explain what happened, what you've done, and what happens next.",
+    "prepSeconds": 20,
+    "talkSeconds": 60,
+    "level": 5,
+    "keyPoints": [
+      { "label": "Take it seriously and say sorry", "cues": ["i'm sorry", "sorry", "serious", "our mistake", "this shouldn't", "you're right to", "should never"] },
+      { "label": "Say exactly what happened", "cues": ["one message", "the wrong family", "first name", "same name", "at nine", "a time", "it included", "what was in it"] },
+      { "label": "Say what you've done already", "cues": ["we've stopped", "stopped", "turned off", "paused", "we checked", "i've checked", "no other", "we've already"] },
+      { "label": "Say what happens next", "cues": ["next", "in writing", "report", "your privacy", "by four", "help you", "before we switch", "tell the participant"] }
+    ],
+    "modelAnswer": "I'm sorry. This is serious, and it's our mistake. Let me tell you what we know. At nine this morning, one message went to the wrong family. It included a participant's first name and an appointment time, and nothing about their health or address. It happened because two people in the list have the same name, and our system chose the wrong one. We've stopped all messages. I've checked every message from the last thirty days, and there was no other case like this. Now, what happens next. You'll have all of this in writing by four o'clock, so your privacy officer can decide who needs to be told. I think the participant should hear it from you first, and I'll help you with the words if you'd like. And we won't switch the messages back on until you've seen the fix and said yes."
+  },
+  {
+    "id": "x-4-one-more-small-thing",
+    "part": 4,
+    "prompt": "The website is finished and paid for. The client says, 'Just add a members' area, it's only a small thing.' It would take two weeks. Be warm, explain the work in plain words, and give him a choice.",
+    "prepSeconds": 15,
+    "talkSeconds": 50,
+    "level": 3,
+    "keyPoints": [
+      { "label": "Be positive about the idea", "cues": ["good idea", "great idea", "i like", "makes sense", "i can see why", "love that", "nice idea", "love"] },
+      { "label": "Explain why it's not small", "cues": ["passwords", "log in", "two weeks", "every member", "behind it", "forget", "bigger than", "keep it safe"] },
+      { "label": "Give a choice", "cues": ["two options", "or we", "you could", "a quote", "a simple version", "which one", "send you a price", "either"] }
+    ],
+    "modelAnswer": "I like the idea. Your regulars would feel special. It's a bit bigger than it looks, though. Every member needs a login. Somebody will forget a password on a Sunday night. And we have to keep their details safe. That's about two weeks of work, so it's a new job, not a small change. You could go two ways. I can send you a price for the full members' area. Or we try something simple first: one hidden page, with a link that you email to your members. That takes me an hour, and it's included in your support. If they love it, we build the real one. Which would you prefer?"
+  },
+  {
+    "id": "x-4-im-not-following-you",
+    "part": 4,
+    "prompt": "In the middle of your explanation, the client stops you: 'Sorry, I'm not following you at all.' Don't get nervous and don't repeat the same words. Slow down, use a picture from daily life, and check that it's clear.",
+    "prepSeconds": 10,
+    "talkSeconds": 35,
+    "level": 2,
+    "keyPoints": [
+      { "label": "Stay calm and thank him", "cues": ["thanks for stopping me", "thank you", "no problem", "that's on me", "good that you", "let me try again", "let me explain again", "simpler"] },
+      { "label": "Use a picture from daily life", "cues": ["imagine", "like a", "think of", "a waiter", "a restaurant", "the kitchen", "a letter", "it's like"] },
+      { "label": "Check that it's clear", "cues": ["does that", "is that clearer", "make sense", "which part", "better", "in your own words", "shall i"] }
+    ],
+    "modelAnswer": "Thanks for stopping me. That's on me. I used too many computer words. Let me try again. Imagine a restaurant. Your customer sits at a table, and the kitchen is in the back. Our tool is the waiter. It takes the question to the kitchen, brings back the answer, and only offers what's on the menu. That's all it does. Does that make more sense? If not, tell me which part, and I'll draw it for you."
+  }
+]

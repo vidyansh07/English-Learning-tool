@@ -1,0 +1,150 @@
+[
+  {
+    "id": "w-minor", "word": "minor", "pos": "adjective", "level": 2,
+    "hindi": "मामूली",
+    "meaning": "small and not serious",
+    "replaces": ["small", "little"],
+    "synonyms": [
+      { "word": "trivial", "nuance": "so small that it does not matter at all" },
+      { "word": "insignificant", "nuance": "too small to be important" },
+      { "word": "small-scale", "nuance": "limited in size: a small-scale test" }
+    ],
+    "antonyms": ["major", "serious"],
+    "ladder": ["minor", "serious", "catastrophic"],
+    "collocations": ["a minor change", "a minor issue", "minor damage", "a minor delay"],
+    "examples": [
+      { "context": "client", "text": "It's a **minor** issue: the logo is too wide on one type of phone." },
+      { "context": "social", "text": "A **minor** change with a big effect: we moved the 'Book now' button to the top." },
+      { "context": "writing", "text": "I've made two **minor** changes to the invoice: the date and the postcode." },
+      { "context": "pitch", "text": "Setup needs only **minor** changes to the client's current website." }
+    ],
+    "watchOut": "As a noun, a minor is a person under 18: 'We need a parent's consent for minors.'",
+    "distractors": ["grateful", "jealous", "vacant", "insured"]
+  },
+  {
+    "id": "w-modest", "word": "modest", "pos": "adjective", "level": 3,
+    "hindi": "ज़्यादा बड़ा नहीं",
+    "meaning": "fairly small but enough; also, not boasting about yourself",
+    "replaces": ["small", "low", "little"],
+    "synonyms": [
+      { "word": "moderate", "nuance": "in the middle, not too much" },
+      { "word": "humble", "nuance": "simple and not proud; for people and beginnings" },
+      { "word": "unpretentious", "nuance": "does not try to impress anyone" }
+    ],
+    "antonyms": ["excessive", "boastful"],
+    "ladder": ["modest", "healthy", "huge"],
+    "collocations": ["a modest budget", "a modest increase", "a modest profit", "modest beginnings"],
+    "examples": [
+      { "context": "client", "text": "With a **modest** budget of $20 a day, we can test three ads in two weeks." },
+      { "context": "social", "text": "She is too **modest** to say it, so I will: Priya's cakes won three local awards." },
+      { "context": "writing", "text": "There will be a **modest** price rise from 1 July: $4 a month." },
+      { "context": "pitch", "text": "We made a **modest** profit last year: $18,000 after wages." }
+    ],
+    "distractors": ["modern", "rechargeable", "furnished", "allergic"]
+  },
+  {
+    "id": "w-slight", "word": "slight", "pos": "adjective", "level": 2,
+    "hindi": "हल्का-सा",
+    "meaning": "small in amount; you only just notice it",
+    "replaces": ["small", "little", "a bit of"],
+    "synonyms": [
+      { "word": "marginal", "nuance": "a very small difference, usually in numbers" },
+      { "word": "subtle", "nuance": "so small that only careful people notice" },
+      { "word": "faint", "nuance": "weak: a faint sound, a faint line" }
+    ],
+    "antonyms": ["considerable", "huge"],
+    "ladder": ["slight", "moderate", "sharp"],
+    "collocations": ["a slight delay", "a slight increase", "a slight difference", "a slight problem"],
+    "examples": [
+      { "context": "client", "text": "There is a **slight** delay when the AI answers, about one second." },
+      { "context": "social", "text": "Try a **slight** smile in your cover photo. A serious face can look angry on a small screen." },
+      { "context": "writing", "text": "We need a **slight** change to Saturday's roster: Sam starts at 10, not 9." },
+      { "context": "pitch", "text": "We saw a **slight** dip in January, because many of our clients close for two weeks." }
+    ],
+    "distractors": ["edible", "insured", "bilingual", "skilled"]
+  },
+  {
+    "id": "w-tiny", "word": "tiny", "pos": "adjective", "level": 1,
+    "hindi": "बहुत छोटा",
+    "meaning": "extremely small",
+    "replaces": ["small", "little"],
+    "synonyms": [
+      { "word": "minuscule", "nuance": "even smaller than tiny; check the spelling" },
+      { "word": "miniature", "nuance": "a small copy of something bigger" },
+      { "word": "teeny", "nuance": "informal and cute; only for chats and captions" }
+    ],
+    "antonyms": ["huge", "giant"],
+    "ladder": ["small", "tiny", "microscopic"],
+    "collocations": ["tiny text", "a tiny team", "a tiny budget", "a tiny mistake"],
+    "examples": [
+      { "context": "client", "text": "The text on your menu is **tiny** on a phone, so people leave before they order." },
+      { "context": "social", "text": "A **tiny** kitchen, two cooks and 90 lunches a day. Watch how they do it." },
+      { "context": "writing", "text": "I found one **tiny** mistake on the flyer: the postcode is missing a number." },
+      { "context": "pitch", "text": "We are a **tiny** team of three, so our first tools were built to save our own time." }
+    ],
+    "distractors": ["allergic", "refundable", "overdue", "licensed"]
+  },
+  {
+    "id": "w-negligible", "word": "negligible", "pos": "adjective", "level": 5,
+    "hindi": "न के बराबर",
+    "meaning": "so small that you can ignore it",
+    "replaces": ["small", "little"],
+    "synonyms": [
+      { "word": "minimal", "nuance": "as small as possible" },
+      { "word": "marginal", "nuance": "a very small difference, usually in numbers" },
+      { "word": "insignificant", "nuance": "too small to be important" }
+    ],
+    "antonyms": ["substantial", "considerable"],
+    "ladder": ["negligible", "small", "considerable"],
+    "collocations": ["a negligible cost", "a negligible effect", "a negligible difference", "almost negligible"],
+    "examples": [
+      { "context": "client", "text": "The effect on page speed is **negligible**: less than a tenth of a second." },
+      { "context": "writing", "text": "The difference between the two quotes is **negligible**, so please choose by delivery date." },
+      { "context": "pitch", "text": "Once the agent is built, the cost of one extra chat is **negligible**, around two cents." }
+    ],
+    "watchOut": "Do not mix it up with negligent, which means careless.",
+    "distractors": ["musical", "proud", "bilingual", "negligent"]
+  },
+  {
+    "id": "w-compact", "word": "compact", "pos": "adjective", "level": 3,
+    "hindi": "छोटा और सुविधाजनक",
+    "meaning": "small and well designed, so it takes little space",
+    "replaces": ["small", "little"],
+    "synonyms": [
+      { "word": "space-saving", "nuance": "praise for furniture and devices" },
+      { "word": "pocket-sized", "nuance": "small enough to carry in a pocket" },
+      { "word": "condensed", "nuance": "for text: shorter, with the main points kept" }
+    ],
+    "antonyms": ["bulky", "spacious"],
+    "collocations": ["a compact kitchen", "a compact design", "a compact menu", "a compact camera"],
+    "examples": [
+      { "context": "client", "text": "On phones we use a **compact** menu, so the photo and the price stay on the screen." },
+      { "context": "social", "text": "My filming kit fits in a lunch box: a **compact** light, a mic and a phone stand." },
+      { "context": "writing", "text": "The new reception desk is **compact**, so a wheelchair can turn easily beside it." },
+      { "context": "pitch", "text": "The device is **compact** enough to sit next to a cash register." }
+    ],
+    "watchOut": "Compact is a compliment. If you say 'a small office', it can sound like a problem.",
+    "distractors": ["overdue", "polite", "grateful", "fluent"]
+  },
+  {
+    "id": "w-limited", "word": "limited", "pos": "adjective", "level": 2,
+    "hindi": "सीमित",
+    "meaning": "small in amount, time or number",
+    "replaces": ["small", "little", "not much"],
+    "synonyms": [
+      { "word": "restricted", "nuance": "controlled by rules: restricted access" },
+      { "word": "scarce", "nuance": "hard to find, because there is not enough" },
+      { "word": "finite", "nuance": "formal; it will run out one day" }
+    ],
+    "antonyms": ["unlimited", "endless"],
+    "ladder": ["limited", "wide", "unlimited"],
+    "collocations": ["limited time", "a limited budget", "limited space", "a limited range"],
+    "examples": [
+      { "context": "client", "text": "Your time is **limited**, so I'll only show you the two screens you will use daily." },
+      { "context": "social", "text": "Only say 'places are **limited**' if they really are. Fake urgency costs you trust." },
+      { "context": "writing", "text": "Parking is **limited** on Saturdays, so please come by train if you can." },
+      { "context": "pitch", "text": "We have **limited** money, so we chose one city and one type of customer." }
+    ],
+    "distractors": ["grateful", "anxious", "musical", "fluent"]
+  }
+]

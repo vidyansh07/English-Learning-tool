@@ -1,0 +1,238 @@
+[
+  {
+    "id": "w-outstanding", "word": "outstanding", "pos": "adjective", "level": 3,
+    "hindi": "बेहतरीन",
+    "meaning": "much better than most others, so people notice it",
+    "replaces": ["good", "great", "amazing"],
+    "synonyms": [
+      { "word": "excellent", "nuance": "very good; the safe everyday choice" },
+      { "word": "exceptional", "nuance": "unusually good, almost a one-off; a little more formal" },
+      { "word": "superb", "nuance": "warm and strong, for work or service you loved" }
+    ],
+    "antonyms": ["poor", "mediocre"],
+    "ladder": ["acceptable", "good", "outstanding"],
+    "collocations": ["outstanding service", "outstanding results", "an outstanding team", "outstanding reviews"],
+    "examples": [
+      { "context": "client", "text": "Your front-desk team gets **outstanding** reviews, so let's put them on the home page." },
+      { "context": "social", "text": "Six tables, no sign outside and **outstanding** coffee. Here's how this café fills every seat." },
+      { "context": "writing", "text": "Thank you, Mei. The photos you took for the brochure are **outstanding**." },
+      { "context": "pitch", "text": "Our tools are simple. What people pay for is **outstanding** support from a real person." }
+    ],
+    "watchOut": "An outstanding invoice is an unpaid invoice, not a great one. The word has both meanings.",
+    "distractors": ["vacant", "shy", "anxious", "taxable"]
+  },
+  {
+    "id": "w-impressive", "word": "impressive", "pos": "adjective", "level": 2,
+    "hindi": "काबिल-ए-तारीफ़",
+    "meaning": "so good, large or clever that people admire it",
+    "replaces": ["good", "great", "amazing"],
+    "synonyms": [
+      { "word": "striking", "nuance": "catches your attention at once; good for visuals and differences" },
+      { "word": "remarkable", "nuance": "good in a way that also surprises people" },
+      { "word": "admirable", "nuance": "for people and their effort, not for numbers" }
+    ],
+    "antonyms": ["unimpressive", "ordinary"],
+    "ladder": ["decent", "impressive", "extraordinary"],
+    "collocations": ["impressive results", "an impressive track record", "an impressive increase", "look impressive"],
+    "examples": [
+      { "context": "client", "text": "A 4.9 rating from 300 people is **impressive** for a gym with two trainers." },
+      { "context": "social", "text": "The view count looks **impressive**, but only one number pays the bills: bookings." },
+      { "context": "writing", "text": "Hi Nikos, I saw your new showroom online. It looks really **impressive**." },
+      { "context": "pitch", "text": "Nine hundred people joined our waiting list in six weeks. That is **impressive** with no paid ads." }
+    ],
+    "watchOut": "The work is impressive. The people who see it are impressed. Say 'I am impressed with your work'.",
+    "distractors": ["fluent", "verbal", "insured", "shy"]
+  },
+  {
+    "id": "w-effective", "word": "effective", "pos": "adjective", "level": 2,
+    "hindi": "असरदार",
+    "meaning": "giving the result you wanted",
+    "replaces": ["good", "useful"],
+    "synonyms": [
+      { "word": "successful", "nuance": "the good result has already happened" },
+      { "word": "powerful", "nuance": "has a strong effect on people's feelings or actions" },
+      { "word": "productive", "nuance": "gets a lot done; used for meetings, days and people" }
+    ],
+    "antonyms": ["ineffective", "useless"],
+    "collocations": ["an effective campaign", "highly effective", "an effective way to", "the most effective headline"],
+    "examples": [
+      { "context": "client", "text": "For this clinic, text reminders were more **effective** than phone calls." },
+      { "context": "social", "text": "The most **effective** ad I made this year was filmed on a phone in a car park." },
+      { "context": "writing", "text": "The second headline was more **effective**. It brought 40 per cent more clicks in this test." },
+      { "context": "pitch", "text": "Our follow-up messages are **effective** because each one answers a single question." }
+    ],
+    "watchOut": "Effective means it works. Efficient means it works without wasting time or money.",
+    "distractors": ["frozen", "insured", "salaried", "frustrated"]
+  },
+  {
+    "id": "w-solid", "word": "solid", "pos": "adjective", "level": 3,
+    "hindi": "ठोस",
+    "meaning": "strong and dependable, so you can build on it",
+    "replaces": ["good", "strong", "okay"],
+    "synonyms": [
+      { "word": "sound", "nuance": "sensible and well reasoned: sound advice, a sound decision" },
+      { "word": "robust", "nuance": "strong enough to handle problems; common for systems" },
+      { "word": "firm", "nuance": "definite and not likely to change: a firm agreement" }
+    ],
+    "antonyms": ["shaky", "weak"],
+    "ladder": ["shaky", "solid", "rock-solid"],
+    "collocations": ["a solid plan", "solid evidence", "a solid start", "a solid offer"],
+    "examples": [
+      { "context": "client", "text": "We have a **solid** plan for the first 30 days, and we can adjust it after that." },
+      { "context": "social", "text": "You don't need a fancy logo. You need a **solid** offer and a clear price." },
+      { "context": "writing", "text": "It was a **solid** first month: 22 enquiries and nine booked jobs." },
+      { "context": "pitch", "text": "We have **solid** evidence of demand: 14 of the 20 clinics we asked agreed to a paid trial." }
+    ],
+    "distractors": ["forgetful", "allergic", "devastated", "vacant"]
+  },
+  {
+    "id": "w-valuable", "word": "valuable", "pos": "adjective", "level": 2,
+    "hindi": "कीमती",
+    "meaning": "very useful, or worth a lot of money",
+    "replaces": ["good", "important"],
+    "synonyms": [
+      { "word": "worthwhile", "nuance": "worth the time or effort you put in" },
+      { "word": "precious", "nuance": "for time, memories and things you care about" },
+      { "word": "invaluable", "nuance": "extremely useful; stronger than valuable, not the opposite" }
+    ],
+    "antonyms": ["worthless", "useless"],
+    "ladder": ["useful", "valuable", "invaluable"],
+    "collocations": ["valuable feedback", "a valuable lesson", "valuable customers", "a valuable skill"],
+    "examples": [
+      { "context": "client", "text": "Your repeat customers are your most **valuable** audience, so let's write to them first." },
+      { "context": "social", "text": "The most **valuable** lesson from my first failed shop: talk to customers before you build." },
+      { "context": "writing", "text": "Thanks for the **valuable** feedback on the draft. I have rewritten the pricing page." },
+      { "context": "pitch", "text": "The most **valuable** part of the product is the summary it writes after every call." }
+    ],
+    "watchOut": "Invaluable looks like an opposite, but it means extremely valuable. The real opposite is worthless.",
+    "distractors": ["rechargeable", "self-employed", "available", "licensed"]
+  },
+  {
+    "id": "w-polished", "word": "polished", "pos": "adjective", "level": 3,
+    "hindi": "निखरा हुआ",
+    "meaning": "carefully finished, with no rough edges",
+    "replaces": ["good", "nice", "perfect"],
+    "synonyms": [
+      { "word": "refined", "nuance": "improved through many small changes" },
+      { "word": "professional", "nuance": "looks as if an expert made it" },
+      { "word": "sleek", "nuance": "smooth and modern; for designs and gadgets" },
+      { "word": "slick", "nuance": "very smooth, sometimes so smooth it feels fake" }
+    ],
+    "antonyms": ["rough", "sloppy"],
+    "ladder": ["rough", "tidy", "polished", "flawless"],
+    "collocations": ["a polished presentation", "a polished video", "look polished", "a polished final draft"],
+    "examples": [
+      { "context": "client", "text": "Your website looks **polished** on a laptop, but the phone version still needs work." },
+      { "context": "social", "text": "Your first reel does not have to be **polished**. It has to be useful." },
+      { "context": "writing", "text": "I have attached a more **polished** version of the proposal, with the new figures on page two." },
+      { "context": "pitch", "text": "This early version is not **polished**, but the booking flow works from start to finish." }
+    ],
+    "distractors": ["punctual", "grateful", "rechargeable", "taxable"]
+  },
+  {
+    "id": "w-promising", "word": "promising", "pos": "adjective", "level": 3,
+    "hindi": "उम्मीद जगाने वाला",
+    "meaning": "showing early signs of success",
+    "replaces": ["good", "nice"],
+    "synonyms": [
+      { "word": "encouraging", "nuance": "makes you feel you should keep going" },
+      { "word": "hopeful", "nuance": "softer; for signs, news and people" },
+      { "word": "up-and-coming", "nuance": "for people and brands that are becoming popular" }
+    ],
+    "antonyms": ["discouraging", "hopeless"],
+    "collocations": ["a promising start", "promising results", "a promising lead", "look promising"],
+    "examples": [
+      { "context": "client", "text": "Week one looks **promising**: 18 people started a chat and five left a phone number." },
+      { "context": "social", "text": "My first ad looked **promising** for two days. Then the clicks stopped. Here's why." },
+      { "context": "writing", "text": "I have two **promising** leads for you, both from the Geelong campaign." },
+      { "context": "pitch", "text": "The early numbers are **promising**, but we need three more months of data to be sure." }
+    ],
+    "watchOut": "Promising does not mean somebody made a promise. It means the early signs are good.",
+    "distractors": ["proud", "printable", "edible", "washable"]
+  },
+  {
+    "id": "w-ideal", "word": "ideal", "pos": "adjective", "level": 2,
+    "hindi": "बिल्कुल सही",
+    "meaning": "exactly right for a person, purpose or situation",
+    "replaces": ["good", "best"],
+    "synonyms": [
+      { "word": "perfect", "nuance": "nothing could be better; more emotional" },
+      { "word": "suitable", "nuance": "right for the purpose, but weaker than ideal" },
+      { "word": "well-suited", "nuance": "a close match between two things: well-suited to small teams" }
+    ],
+    "antonyms": ["unsuitable", "wrong"],
+    "ladder": ["acceptable", "suitable", "ideal"],
+    "collocations": ["our ideal customer", "an ideal time", "ideal for small teams", "an ideal location"],
+    "examples": [
+      { "context": "client", "text": "Tuesday is **ideal** for the launch, because all your staff are in that day." },
+      { "context": "social", "text": "Describe your **ideal** customer in one sentence. If you can't, your ads can't either." },
+      { "context": "writing", "text": "The starter plan is **ideal** for a business with one location and fewer than five staff." },
+      { "context": "pitch", "text": "Our **ideal** customer is a clinic with two to ten practitioners and no full-time receptionist." }
+    ],
+    "watchOut": "Say 'an ideal customer', with an. Do not mix it up with idle, which means doing nothing.",
+    "distractors": ["idle", "soundproof", "devastated", "rechargeable"]
+  },
+  {
+    "id": "w-favourable", "word": "favourable", "pos": "adjective", "level": 4,
+    "hindi": "अनुकूल",
+    "meaning": "helping you, or showing that people like your idea",
+    "replaces": ["good", "positive"],
+    "synonyms": [
+      { "word": "advantageous", "nuance": "formal; puts you in a stronger position" },
+      { "word": "encouraging", "nuance": "makes you want to continue" },
+      { "word": "approving", "nuance": "shows that someone agrees: an approving nod" }
+    ],
+    "antonyms": ["unfavourable", "hostile"],
+    "ladder": ["hostile", "neutral", "favourable"],
+    "collocations": ["favourable terms", "a favourable response", "a favourable review", "favourable conditions"],
+    "examples": [
+      { "context": "client", "text": "Because you pay once a year, we can offer more **favourable** terms on support." },
+      { "context": "writing", "text": "We had a **favourable** response from the board, and they would like a second meeting." },
+      { "context": "pitch", "text": "The timing is **favourable**, because many small providers are replacing paper rosters this year." }
+    ],
+    "watchOut": "Australian spelling keeps the u: favour, favourite, favourable.",
+    "distractors": ["laminated", "homemade", "furnished", "sleepy"]
+  },
+  {
+    "id": "w-rewarding", "word": "rewarding", "pos": "adjective", "level": 3,
+    "hindi": "संतोष देने वाला",
+    "meaning": "giving you a good feeling because the work is worth doing",
+    "replaces": ["good", "nice", "great"],
+    "synonyms": [
+      { "word": "satisfying", "nuance": "a pleasant feeling after a job is done" },
+      { "word": "fulfilling", "nuance": "deeper; gives your work or life meaning" },
+      { "word": "gratifying", "nuance": "formal; you are pleased that the effort paid off" }
+    ],
+    "antonyms": ["thankless", "unrewarding"],
+    "ladder": ["worthwhile", "rewarding", "life-changing"],
+    "collocations": ["a rewarding job", "a rewarding project", "deeply rewarding", "financially rewarding"],
+    "examples": [
+      { "context": "client", "text": "Training your support team was the most **rewarding** project we did this year." },
+      { "context": "social", "text": "Freelancing is lonely, then slow, then **rewarding**. Nobody posts about the slow part." },
+      { "context": "writing", "text": "It was **rewarding** to see your older customers book online for the first time." },
+      { "context": "pitch", "text": "Care work is **rewarding**, but the paperwork pushes great people out. We fix the paperwork." }
+    ],
+    "distractors": ["grateful", "washable", "waterproof", "printable"]
+  },
+  {
+    "id": "w-sustainable", "word": "sustainable", "pos": "adjective", "level": 4,
+    "hindi": "टिकाऊ",
+    "meaning": "able to continue for a long time without running out of money, energy or people",
+    "replaces": ["good", "healthy"],
+    "synonyms": [
+      { "word": "lasting", "nuance": "continues for a long time: a lasting change" },
+      { "word": "viable", "nuance": "able to work and survive as a business" },
+      { "word": "long-term", "nuance": "simple; planned for years, not weeks" }
+    ],
+    "antonyms": ["unsustainable", "short-lived"],
+    "collocations": ["sustainable growth", "a sustainable pace", "a sustainable business model", "financially sustainable"],
+    "examples": [
+      { "context": "client", "text": "Three posts a day is not **sustainable** for a team of two. Let's start with two a week." },
+      { "context": "social", "text": "Discounts bring quick sales. They are rarely a **sustainable** plan." },
+      { "context": "writing", "text": "Grace wants a roster that stays **sustainable** in winter, when more staff call in sick." },
+      { "context": "pitch", "text": "We want **sustainable** growth, so each new customer must pay back the ad cost within four months." }
+    ],
+    "watchOut": "Many people hear 'kind to the environment'. If you mean money or energy, say so: 'financially sustainable'.",
+    "distractors": ["bilingual", "furnished", "fluent", "proud"]
+  }
+]

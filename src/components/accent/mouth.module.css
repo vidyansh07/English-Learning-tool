@@ -1,0 +1,27 @@
+.svg { width: 100%; height: auto; display: block; }
+.lip { fill: color-mix(in srgb, var(--bottlebrush) 62%, var(--card)); stroke: color-mix(in srgb, var(--bottlebrush) 78%, black); stroke-width: 2; stroke-linejoin: round; }
+.dark { fill: color-mix(in srgb, var(--bottlebrush-deep) 38%, #1c0a12); }
+:global(:root[data-theme="dark"]) .dark { fill: color-mix(in srgb, var(--bottlebrush) 22%, #14070c); }
+.tongue { fill: color-mix(in srgb, var(--bottlebrush) 66%, #ffd9d0); stroke: color-mix(in srgb, var(--bottlebrush) 74%, black); stroke-width: 2; stroke-linejoin: round; }
+.tooth { fill: #fffdf6; stroke: color-mix(in srgb, #fffdf6 62%, #6b5a4a); stroke-width: 1.2; }
+.seam { fill: none; stroke: color-mix(in srgb, var(--bottlebrush) 45%, black); stroke-width: 3.5; stroke-linecap: round; }
+.touch { stroke: var(--wattle); stroke-width: 5; stroke-linecap: round; fill: none; }
+.skin { fill: color-mix(in srgb, var(--wattle-tint) 55%, var(--bottlebrush-tint)); stroke: color-mix(in srgb, var(--wattle) 40%, var(--bottlebrush-deep)); stroke-width: 2; stroke-linejoin: round; }
+.air { fill: none; stroke: var(--reef); stroke-width: 3; stroke-linecap: round; }
+.buzz path, .mute path { fill: none; stroke-width: 3; stroke-linecap: round; }
+.buzz path { stroke: var(--wattle); }
+.mute path { stroke: color-mix(in srgb, #fff 30%, transparent); stroke-dasharray: 1 7; }
+.lead { stroke: var(--ink-2); stroke-width: 1.5; stroke-dasharray: 3 3; }
+.good { fill: none; stroke: var(--gum); stroke-width: 4; }
+.bad circle { fill: var(--bottlebrush); stroke: var(--card); stroke-width: 2; }
+.bad path { fill: none; stroke: var(--bottlebrush-on); stroke-width: 2.2; stroke-linecap: round; }
+.text { fill: var(--ink); font: 700 12.5px var(--body); paint-order: stroke; stroke: var(--card); stroke-width: 4px; stroke-linejoin: round; }
+.side { border-radius: var(--r); background: var(--bg-2); }
+.row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s3); }
+.one { width: 100%; max-width: 440px; margin-inline: auto; }
+.figure { display: flex; flex-direction: column; align-items: center; gap: 8px; width: 100%; height: 100%; padding: 12px 10px; border: 2px solid transparent; border-radius: var(--r-l); background: transparent; color: inherit; text-align: center; line-height: 1.3; }
+button.figure { background: var(--card); border-color: var(--line); transition: border-color 0.12s; }
+button.figure:hover { border-color: var(--line-2); }
+.word { display: inline-flex; align-items: center; gap: 6px; font-family: var(--display); font-weight: 700; font-size: 1.35rem; line-height: 1.1; }
+.word svg { color: var(--reef); }
+.paper { fill: none; stroke: var(--ink); stroke-width: 5; stroke-linecap: round; }

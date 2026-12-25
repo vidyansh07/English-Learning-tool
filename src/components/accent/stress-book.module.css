@@ -1,0 +1,28 @@
+.layout { display: grid; gap: var(--s5); }
+.filters { display: flex; gap: 8px; margin-inline: -16px; padding-inline: 16px; overflow-x: auto; scrollbar-width: none; }
+.filters > * { flex: none; }
+.group { display: flex; flex-direction: column; gap: 12px; margin-top: var(--s3); content-visibility: auto; contain-intrinsic-size: auto 400px; }
+.head { display: flex; align-items: center; gap: 12px; font-size: 1.15rem; }
+.head > :first-child { color: var(--wattle-deep); }
+.words { display: flex; flex-wrap: wrap; gap: 8px; }
+.word { min-height: 66px; padding: 8px 14px 9px; border: 2px solid var(--line); border-radius: 18px; background: var(--card); transition: border-color 0.12s, background 0.12s; }
+.word:hover { border-color: var(--line-2); }
+.on { border-color: var(--wattle); background: var(--wattle-tint); }
+
+/* Phone: the open word sits above the tab bar, near the thumb. */
+.side { position: sticky; z-index: 10; bottom: calc(var(--tabbar) + env(safe-area-inset-bottom) + 10px); }
+.panel { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: var(--s3); padding: var(--s4) var(--s4) var(--s3); border: 2px solid var(--wattle); border-radius: var(--r-l); background: var(--card); box-shadow: 0 16px 40px -16px rgb(6 28 34 / 0.5); animation: rise 0.2s; }
+.top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; width: 100%; }
+.acts { display: inline-flex; flex: none; margin: -6px -8px 0 0; }
+.example { display: flex; justify-content: space-between; width: 100%; align-items: center; gap: 8px; font-size: 1.08rem; line-height: 1.4; }
+.note { padding: 8px 14px; border-radius: 14px; background: var(--wattle-tint); color: var(--wattle-deep); font-weight: 600; line-height: 1.35; }
+.hint { display: none; }
+@media (min-width: 960px) {
+  .layout { grid-template-columns: minmax(0, 1fr) 330px; align-items: start; }
+  .filters { flex-wrap: wrap; margin-inline: 0; padding-inline: 0; }
+  .side { top: 76px; bottom: auto; }
+  .panel, .hint { padding: var(--s5); }
+  .top { flex-direction: column-reverse; }
+  .acts { align-self: flex-end; }
+  .hint { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; border: 2px dashed var(--line-2); border-radius: var(--r-l); }
+}

@@ -1,0 +1,519 @@
+[
+  {
+    "id": "sc-price-talk-website",
+    "title": "All right, how much is it?",
+    "persona": "p-nikos-pappas",
+    "stage": "money",
+    "domain": "web",
+    "level": 3,
+    "brief": "Nikos sells tiles and bathrooms. Your price for his website is $9,600 plus GST: twelve pages, photos, a quote form and two training sessions. Hosting and support is $120 a month. You take payment in three parts: 40%, 30% and 30%.",
+    "goal": "Say the price calmly and explain what it buys in plain words.",
+    "turns": [
+      {
+        "client": "All right, no games. How much is it?",
+        "options": [
+          { "text": "So, actually, the price depends on many factors, but I will try to explain. We have considered the planning, the design, the development, the photos and so many other things...", "quality": 1, "why": "He asked for a number and hears a long run-up. The longer you wait, the bigger the price feels.", "reaction": "I heard a lot of words and no number." },
+          { "text": "It's $9,600 plus GST, and then $120 a month for hosting and support.", "quality": 2, "why": "The number comes first, with the monthly cost beside it. No apology, no surprise later.", "reaction": "Okay. At least you say it straight." },
+          { "text": "It's a bit expensive, sorry. But don't worry, for you we can always bring it down.", "quality": 0, "why": "If you apologise for your price, you tell him it isn't real. Now he has to bargain.", "reaction": "Bring it down? Good. How far down?" }
+        ],
+        "keyPoints": [
+          { "label": "Say the price clearly", "cues": ["$9,600", "9,600", "nine thousand six hundred", "ninety-six hundred"] },
+          { "label": "Say the monthly cost too", "cues": ["$120", "120 a month", "a month", "per month", "one hundred and twenty", "monthly"] }
+        ]
+      },
+      {
+        "client": "I'm looking at your quote here. $9,600 for a website? I could buy a van for that.",
+        "options": [
+          { "text": "You could, and you'd expect the van to earn its money. This should too. How much is a normal bathroom job worth to you?", "quality": 2, "why": "You stay friendly, use his own comparison, and move the talk from cost to what he earns.", "reaction": "Ha. Okay, that's a fair question." },
+          { "text": "If you think like that, you're not ready to grow your business.", "quality": 0, "why": "You insult him because he questioned the price. Every good buyer questions the price.", "reaction": "I've grown it for twenty-six years, my friend." },
+          { "text": "The market rate is much higher than this, so our price is very reasonable only. You can check with any other agency and compare.", "quality": 1, "why": "He doesn't care about the market. Also, drop 'only': say 'our price is reasonable'. Then talk about his jobs.", "reaction": "The market doesn't pay my bills." }
+        ],
+        "keyPoints": [
+          { "label": "Stay calm and accept his point", "cues": ["you could", "fair", "that's true", "i understand", "i hear you", "it's a lot of money", "good comparison"] },
+          { "label": "Ask what a job is worth", "cues": ["how much is a", "a normal job", "worth to you", "do you make", "one job", "a bathroom job", "how much do you earn", "profit"] }
+        ]
+      },
+      {
+        "client": "One bathroom is about fifteen thousand, and I keep maybe four of that. So what am I getting for my money here?",
+        "options": [
+          { "text": "You're getting a fully responsive, SEO-friendly, modern and dynamic website, made with the latest technologies and the best practices.", "quality": 1, "why": "These words fit any website in the world. Tell him what's in the box, and tie it to bathrooms.", "reaction": "Dynamic. My nephew is dynamic. What does it do?" },
+          { "text": "At least ten extra jobs a month, so it pays for itself in the first week.", "quality": 0, "why": "You can't promise that. When ten jobs don't come, he'll ring you, and he'll be right.", "reaction": "Ten a month? I've only got two tilers." },
+          { "text": "Twelve pages of your best bathrooms, professional photos, and a form where people give their room size and budget. At four thousand a job, three extra jobs would pay for it.", "quality": 2, "why": "Things he can picture, then simple maths with his own number. 'Would' keeps it honest: it's a sum, not a promise.", "reaction": "Three jobs. Hm. I can think about three jobs." }
+        ],
+        "keyPoints": [
+          { "label": "Say what is included", "cues": ["twelve pages", "photos", "a form", "quote form", "your best bathrooms", "training", "room size"] },
+          { "label": "Link the price to his jobs", "cues": ["three extra", "three jobs", "pay for it", "pays for itself", "pay for itself", "four thousand", "at $4,000"] }
+        ]
+      },
+      {
+        "client": "And this $120 a month? What for? The website's already built.",
+        "options": [
+          { "text": "It's for the hosting, SSL, CDN, plugin updates, backups, uptime monitoring and maintenance.", "quality": 1, "why": "It's all true, but four of those words need explaining. Group it: online, safe, up to date.", "reaction": "SSL, CDN. Sounds like my cholesterol pills." },
+          { "text": "It's like servicing the van. It keeps the site online, safe and up to date, and it covers small changes, like a new price or photo.", "quality": 2, "why": "He knows you service a van after you buy it. One picture, then what he gets each month.", "reaction": "Like servicing the van. Okay, okay." },
+          { "text": "That's a standard charge. Everybody in the industry takes it, so there's nothing to discuss. It's the same with your phone, your internet and your electricity.", "quality": 0, "why": "'Everybody does it' tells him nothing and closes the talk. If you can't explain a fee, it sounds like a trick.", "reaction": "Everybody? Then why can't you tell me what it is?" }
+        ],
+        "keyPoints": [
+          { "label": "Compare it with something he pays for", "cues": ["like servicing", "the van", "like a car", "like rent", "service", "it's like"] },
+          { "label": "Say what he gets each month", "cues": ["keep the site", "online", "up to date", "small changes", "safe", "backups", "updates", "support"] }
+        ]
+      },
+      {
+        "client": "Do I have to pay it all in one go?",
+        "options": [
+          { "text": "No. It's 40 per cent to start, 30 when you approve the design and 30 when it goes live. So the first invoice is $3,840 plus GST.", "quality": 2, "why": "Three parts, each tied to something he can see. And you do the maths, so he doesn't have to.", "reaction": "So I see something before I pay the next part. Good." },
+          { "text": "Yes, the full payment upfront, please. That's how we know that you're serious.", "quality": 0, "why": "You turn payment into a test of his character. It also isn't true: you take payment in parts.", "reaction": "Serious? I'm serious. Are you?" },
+          { "text": "We can adjust, no problem. You just tell me how much you can pay now, and the remaining we will see later on, once the work is moving.", "quality": 1, "why": "It's flexible, but it's fog. A clear plan protects you both. Also: 'the rest', not 'the remaining'.", "reaction": "Dangerous thing to say to me." }
+        ],
+        "keyPoints": [
+          { "label": "Explain the three payments", "cues": ["40 per cent", "forty per cent", "40%", "three parts", "three payments", "30", "thirty", "to start"] },
+          { "label": "Say the first amount", "cues": ["$3,840", "3,840", "the first invoice", "first payment", "three thousand eight hundred"] }
+        ]
+      }
+    ],
+    "win": "Nikos shakes your hand and says he'll talk to his wife. You said the number, stayed calm and used his own maths.",
+    "lose": "Nikos goes to the guy down the road. Next time, say the price in one breath and explain it with bathrooms, not buzzwords."
+  },
+  {
+    "id": "sc-discount-request",
+    "title": "Thirty per cent off, and I'll sign today",
+    "persona": "p-nikos-pappas",
+    "stage": "objection",
+    "domain": "web",
+    "level": 4,
+    "brief": "Nikos wants the $9,600 website for 30% less. You don't cut the price for nothing, but you can take things out: the photographer ($1,400) or the second training session ($350). If he pays it all upfront, you can give 2% off.",
+    "goal": "Protect your price, stay friendly and give him real choices.",
+    "turns": [
+      {
+        "client": "I like you, so here's the deal. Take off thirty per cent, and I'll sign today.",
+        "options": [
+          { "text": "Okay, okay. For you, thirty per cent. But please don't tell anyone.", "quality": 0, "why": "In one second, you've shown him the first price wasn't real. He'll wonder what else isn't.", "reaction": "That was quick. Maybe I should have said forty." },
+          { "text": "Sorry, it's not possible from our side. The price is final, and we don't give any discounts to anybody, because we have fixed rates.", "quality": 1, "why": "It's clear, but it's a wall. He hears 'no' three times and no way forward.", "reaction": "Everything is possible, my friend. Everything." },
+          { "text": "I'd love to sign today too. I can't do the same work for less, but I can make the job smaller. What matters most to you?", "quality": 2, "why": "Warm, firm and open. The price only moves if the work moves, and he gets to choose.", "reaction": "Hm. What matters most? Let me see the list." }
+        ],
+        "keyPoints": [
+          { "label": "Say no to the free discount", "cues": ["i can't", "i can't do", "not for the same", "same work for less", "the price stays", "not possible", "can't take off"] },
+          { "label": "Offer a smaller job", "cues": ["make the job smaller", "smaller", "take something out", "take out", "remove", "fewer", "a lighter version"] }
+        ]
+      },
+      {
+        "client": "The guy down the road said he'd do it for five thousand.",
+        "options": [
+          { "text": "Cheap is always cheap. You get what you pay for, and quality matters in the long term.", "quality": 1, "why": "Proverbs sound clever but prove nothing. Give him a fair way to compare the two offers.", "reaction": "My mother says that too. She still wants a discount." },
+          { "text": "He might do a good job. Ask him if that includes the photos, the quote form and someone to ring when it breaks. If it does, that's a good price.", "quality": 2, "why": "You don't attack the other person. You hand Nikos three questions that make the difference clear.", "reaction": "He didn't mention photos, now that you say it." },
+          { "text": "I know that guy. His websites get hacked all the time.", "quality": 0, "why": "Attacking a competitor makes you look worried, and if it isn't true, it could get you into real trouble.", "reaction": "Careful. He's married to my cousin." }
+        ],
+        "keyPoints": [
+          { "label": "Be fair about the other person", "cues": ["he might", "might be good", "a good job", "i don't know him", "fair price", "that's a good price", "could be"] },
+          { "label": "Help him compare", "cues": ["ask him", "include", "included", "the photos", "someone to ring", "when it breaks", "compare", "check if"] }
+        ]
+      },
+      {
+        "client": "Come on. Everyone has a bit of fat in the price. Where's yours?",
+        "options": [
+          { "text": "I can show you. The photographer is $1,400, and the second training session is $350. If you don't need them, they come off.", "quality": 2, "why": "You open the price and let him look inside. There's no secret fat, just parts he can keep or drop.", "reaction": "Now we're talking. Show me that list again." },
+          { "text": "Fine, I'll take two thousand off, and we'll save the time somewhere.", "quality": 0, "why": "'Somewhere' means a worse website, and you've just told him so. Say what you'd take out, or keep the price.", "reaction": "Somewhere? Where's somewhere?" },
+          { "text": "There is no fat, believe me. Each and every dollar in this quotation is fully justified and calculated properly by our finance team.", "quality": 1, "why": "'Believe me' asks for trust and gives nothing back. Show him two lines from the quote instead.", "reaction": "When somebody says 'believe me', I count my fingers." }
+        ],
+        "keyPoints": [
+          { "label": "Open the price up", "cues": ["$1,400", "1,400", "$350", "i can show you", "let me show you", "the photographer", "training session", "photographer"] },
+          { "label": "Say what can come off", "cues": ["come off", "take it out", "don't need", "without", "remove", "leave out", "drop"] }
+        ]
+      },
+      {
+        "client": "My wife took photos for the showroom last year. They're actually pretty good.",
+        "options": [
+          { "text": "Sure, any photos are fine. It's only a website.", "quality": 0, "why": "Your own quote charges $1,400 for photos. Now you say they don't matter. Which one should he believe?", "reaction": "Only a website? For nine thousand dollars?" },
+          { "text": "Amateur photos are usually not looking so professional, but okay, you can send and we will see if we can use some of them.", "quality": 1, "why": "Those are his wife's photos, so be kind. And say 'don't usually look professional', not 'are not looking'.", "reaction": "Don't let her hear you say 'amateur'." },
+          { "text": "Great, send them to me tonight. If they look sharp on a big screen, we drop the photographer, and the price is $8,200.", "quality": 2, "why": "A friendly yes with one clear condition and the new number. $9,600 less $1,400 is $8,200.", "reaction": "Eight two. She'll be proud. And a little bit smug." }
+        ],
+        "keyPoints": [
+          { "label": "Ask to see the photos", "cues": ["send them", "send me", "show me", "let me see", "have a look", "i'd love to see", "if they look"] },
+          { "label": "Say the new price", "cues": ["$8,200", "8,200", "eight thousand two hundred", "$1,400 less", "eighty-two hundred"] }
+        ]
+      },
+      {
+        "client": "And if I pay the whole lot upfront? What do I get then?",
+        "options": [
+          { "text": "That would be really great for our cash flow. Thank you so much, it will help us a lot!", "quality": 1, "why": "You tell him what you get. He asked what he gets.", "reaction": "I'm happy for you. And for me?" },
+          { "text": "Two per cent off, as a thank-you. Same work, same dates, and I'll put it in writing.", "quality": 2, "why": "A small, fixed reward for something that really helps you. In writing, so nobody has to remember it.", "reaction": "Two per cent. You're a hard man. Okay, send it." },
+          { "text": "Pay me in cash with no invoice, and we'll work something out between us.", "quality": 0, "why": "That's hiding income from tax, and it leaves both of you with no proof of the deal.", "reaction": "My accountant would kill me. No." }
+        ],
+        "keyPoints": [
+          { "label": "Say exactly what he gets", "cues": ["two per cent", "2%", "a small discount", "a thank-you", "thank you"] },
+          { "label": "Say what stays the same", "cues": ["same work", "same dates", "in writing", "nothing else changes", "stays the same", "the same"] }
+        ]
+      }
+    ],
+    "win": "Nikos signs a smaller job at a fair price, and he feels he won something. Your price moved only when the work moved.",
+    "lose": "Either you worked for free or he walked away. Next time, don't cut the price. Cut the work, or keep both."
+  },
+  {
+    "id": "sc-payback-with-accountant",
+    "title": "Show me the working",
+    "persona": "p-mei-zhao",
+    "stage": "money",
+    "domain": "ai",
+    "level": 4,
+    "brief": "An assistant would remind Mei's clients to send documents: $4,500 to set up, $300 a month. Her team spends 20 hours a month chasing, at $60 an hour. In one six-week test with a small bookkeeping firm, chasing fell by half.",
+    "goal": "Explain the cost, the saving and the doubt in clear, simple numbers.",
+    "turns": [
+      {
+        "client": "Numbers first. What does this cost me in the first year?",
+        "options": [
+          { "text": "$8,100. That's $4,500 to set it up, plus $300 a month for twelve months.", "quality": 2, "why": "The total first, then the two parts. She can check it in her head, and she will.", "reaction": "Eighty-one hundred. Good. Next." },
+          { "text": "It's only $300 per month, which is nothing compared to the value that you will be getting out of the system.", "quality": 1, "why": "You left out the $4,500. She'll find it in the proposal, and then she'll check everything twice.", "reaction": "And the set-up fee on page three?" },
+          { "text": "Cost isn't really the right question. Think about the opportunity you're missing.", "quality": 0, "why": "She asked a simple question. When you tell an accountant that cost doesn't matter, you're finished.", "reaction": "It's the only question I've asked so far." }
+        ],
+        "keyPoints": [
+          { "label": "Give the total for year one", "cues": ["$8,100", "8,100", "eight thousand one hundred", "eighty-one hundred"] },
+          { "label": "Show the two parts", "cues": ["$4,500", "4,500", "set it up", "set-up", "$300 a month", "300 a month", "twelve months"] }
+        ]
+      },
+      {
+        "client": "And what would I save? Show me the working, not just the answer.",
+        "options": [
+          { "text": "You'll save at least $50,000 a year. All of our clients do.", "quality": 0, "why": "It's invented, and it's more than her team spends on chasing. She'll see that in five seconds.", "reaction": "We only spend about fourteen thousand on it." },
+          { "text": "You'll save around fifty per cent of the time, which is a huge saving for any firm, especially in the busy season when everybody is overloaded.", "quality": 1, "why": "Fifty per cent of what? Give her the hours, the rate and the dollars.", "reaction": "Fifty per cent of which number?" },
+          { "text": "Your team spends 20 hours a month chasing, at $60 an hour. That's $1,200. Halve it, and you save $600. After our fee, $300 a month.", "quality": 2, "why": "One small step per sentence, and your own fee is in the sum. She can follow it without a calculator.", "reaction": "You took your fee out. Most people forget to mention that." }
+        ],
+        "keyPoints": [
+          { "label": "Start from her team's hours", "cues": ["20 hours", "twenty hours", "$60", "sixty dollars", "$1,200", "1,200", "hours a month"] },
+          { "label": "Say what's left after the fee", "cues": ["after our fee", "$300", "three hundred", "after the fee", "minus", "take away our fee", "you keep"] }
+        ]
+      },
+      {
+        "client": "I've done the sum myself. That's fifteen months before I get my money back. It's not very exciting, is it?",
+        "options": [
+          { "text": "You might have calculated it wrong. Most clients see a return in the first month, so please check the formula once again.", "quality": 0, "why": "She's right: $4,500 divided by $300 is fifteen. Never tell an accountant she can't divide.", "reaction": "I might have. But I didn't." },
+          { "text": "No, it isn't. It gets better if your team uses that time for paid work. If they won't, I'd wait.", "quality": 2, "why": "You agree, name the one thing that changes the answer, and you're ready to lose the sale. That's trust.", "reaction": "They would. We turn work away every July." },
+          { "text": "But there are also many intangible benefits, like the team morale, the client experience and the overall digital transformation of the firm.", "quality": 1, "why": "Some of that is real, but it sounds like you're changing the subject. Answer the fifteen months first.", "reaction": "I can't put 'morale' in a spreadsheet." }
+        ],
+        "keyPoints": [
+          { "label": "Agree with the true part", "cues": ["it isn't", "you're right", "that's true", "it's slow", "not exciting", "fair", "i agree"] },
+          { "label": "Say what would change the answer", "cues": ["it gets better if", "paid work", "if your team", "use that time", "if they", "more clients", "busy season", "depends"] }
+        ]
+      },
+      {
+        "client": "Your proposal says 'cut by half'. That's a big assumption. Where does it come from?",
+        "options": [
+          { "text": "It's based on our experience with the different different clients we have worked with over the years, in many industries and sizes.", "quality": 1, "why": "Say 'several clients', and only if it's true. You have one real test, so tell her about that.", "reaction": "How many clients? Which years?" },
+          { "text": "It's the industry average. You can look it up anywhere.", "quality": 0, "why": "It isn't. She will look it up, and she won't find it.", "reaction": "I will look it up." },
+          { "text": "From one test: one small bookkeeping firm, six weeks. So let's do your sum again with a quarter instead of a half.", "quality": 2, "why": "You say how small the proof is before she does, then you test your own number harder. That's how she thinks.", "reaction": "At a quarter, I'd only just cover your fee. Good to know." }
+        ],
+        "keyPoints": [
+          { "label": "Say how small the test was", "cues": ["one test", "one firm", "six weeks", "a small", "bookkeeping", "only one", "one client"] },
+          { "label": "Offer a more careful number", "cues": ["a quarter", "25 per cent", "again with", "a lower number", "be careful", "worst case", "instead of a half", "quarter"] }
+        ]
+      },
+      {
+        "client": "So if you were in my chair, what would you do?",
+        "options": [
+          { "text": "I'd sign now, before the price goes up in January. A lot of other firms are looking at it too, and we can only take a few of them.", "quality": 0, "why": "If the price isn't really going up, that's a lie. If it is, she should have heard it earlier.", "reaction": "January. I see. I don't buy things that way." },
+          { "text": "I'd try it on ten clients for two months. If the chasing doesn't drop by half, I'd stop there.", "quality": 2, "why": "A small test, a clear number and an exit. It's advice she could give to her own clients.", "reaction": "That, I can take to my partner." },
+          { "text": "If I were you, I will definitely go for it, because in today's world every firm has to move with the technology.", "quality": 1, "why": "Say 'If I were you, I'd go for it'. And 'today's world' isn't a reason. Give her one from her own numbers.", "reaction": "Every firm? I'm only asking about one." }
+        ],
+        "keyPoints": [
+          { "label": "Suggest a small test", "cues": ["ten clients", "try it", "a small test", "two months", "a trial", "test it", "start with", "pilot", "trial"] },
+          { "label": "Say when to stop", "cues": ["i'd stop", "stop there", "if it doesn't", "doesn't drop", "walk away", "if not", "stop"] }
+        ]
+      }
+    ],
+    "win": "Mei takes the ten-client test to her partner. You gave her the weak spot of your own numbers, and she trusts the rest.",
+    "lose": "Mei says 'interesting' and closes the folder. With numbers people, show each step and say what you're not sure about."
+  },
+  {
+    "id": "sc-small-ad-budget",
+    "title": "Is $500 embarrassing?",
+    "persona": "p-chloe-bennett",
+    "stage": "money",
+    "domain": "marketing",
+    "level": 2,
+    "brief": "Chloe can spend $500 a month on ads for her catering. Your fee is $300 a month on top. She has never run ads before. In your tests with other cafés, one visit to the page costs about $2.50. You can't promise orders.",
+    "goal": "Explain the budget simply and set fair expectations.",
+    "turns": [
+      {
+        "client": "So I've got $500 a month for ads. Is that, like, embarrassing?",
+        "options": [
+          { "text": "It's a little bit on the lower side, because usually our clients are spending much more, but we can manage with that.", "quality": 1, "why": "You make her feel small before you've started. Tell her what $500 can do.", "reaction": "Oh. So it is embarrassing. Great." },
+          { "text": "Not at all. It's enough to test one thing well. Let's pick one: office lunches close to your café.", "quality": 2, "why": "You answer the feeling first, then give the money a job. A small budget needs one clear target.", "reaction": "Phew. Office lunches, yes! That's the good stuff." },
+          { "text": "Honestly, nobody will take you seriously under two thousand. I'd wait until you've got a proper budget.", "quality": 0, "why": "It isn't true, and it hurts. You can learn a lot from a small, careful test.", "reaction": "Two thousand? That's my new fridge." }
+        ],
+        "keyPoints": [
+          { "label": "Make her feel okay about the budget", "cues": ["not at all", "it's enough", "that's fine", "plenty", "a good start", "not embarrassing", "it's okay"] },
+          { "label": "Choose one target", "cues": ["one thing", "pick one", "office lunches", "one product", "one offer", "focus on", "just one", "focus", "lunches"] }
+        ]
+      },
+      {
+        "client": "Does your fee come out of the $500, or is it extra?",
+        "options": [
+          { "text": "It's extra. $500 goes to the ads and $300 goes to us, so it's $800 a month all up.", "quality": 2, "why": "She asked a yes-or-no money question. You answer it, show both parts and give the total.", "reaction": "Eight hundred all up. Okay. Good to know now and not later." },
+          { "text": "Our management fees is separate from the ad spend, which will be directly charged by the platform to your card.", "quality": 1, "why": "Say 'our fee is'. And give her the total, because that's the number she's scared of.", "reaction": "So what's the total? I'm bad at this." },
+          { "text": "Let's not worry about fees yet. Let me get you excited about the campaign first!", "quality": 0, "why": "When you hide from a money question, people expect bad news. Answer it straight away.", "reaction": "I can't get excited until I know what it costs, haha." }
+        ],
+        "keyPoints": [
+          { "label": "Say the fee is extra", "cues": ["it's extra", "extra", "on top", "separate", "$300", "three hundred", "not included"] },
+          { "label": "Give the total", "cues": ["$800", "eight hundred", "800", "all up", "in total", "altogether"] }
+        ]
+      },
+      {
+        "client": "And how many orders will that get me?",
+        "options": [
+          { "text": "It depends on so many things, like the creative, the audience, the offer, the season and the competition.", "quality": 1, "why": "It's true, and it doesn't help her. Give her the part you can estimate, with a simple sum.", "reaction": "So, you don't know. That's okay, I guess." },
+          { "text": "At least thirty, guaranteed. Cafés always do really well on Instagram.", "quality": 0, "why": "You can't guarantee what strangers will order. If she plans her staff around thirty, you've hurt her.", "reaction": "Thirty?! I'd need another oven." },
+          { "text": "I can't promise a number. One visit costs about $2.50, so $500 should bring around 200 people to your page. After a month, we'll know how many of them order.", "quality": 2, "why": "You say what you can't promise, then what you can estimate, then when you'll know more.", "reaction": "Two hundred people looking at my sandwiches. Wow." }
+        ],
+        "keyPoints": [
+          { "label": "Say you can't promise orders", "cues": ["can't promise", "can't guarantee", "no guarantee", "i don't know yet", "hard to say", "won't promise"] },
+          { "label": "Give a simple estimate", "cues": ["$2.50", "200 people", "two hundred", "around 200", "about 200", "visits", "one visit costs"] }
+        ]
+      },
+      {
+        "client": "What if the first month is a total flop?",
+        "options": [
+          { "text": "Then we'd need to double the budget, so the ads can work properly.", "quality": 0, "why": "More money on a bad ad just loses money faster. Fix the ad first.", "reaction": "Double? But it's already flopped!" },
+          { "text": "It might be. Then we change one thing, the photo or the offer, and try again. If month two is no better, I'll tell you to stop.", "quality": 2, "why": "You accept the risk, show the next step and promise to be honest. She can relax a bit.", "reaction": "You'd actually tell me to stop? Okay, that helps." },
+          { "text": "Don't think negative, it will not flop! We have to be positive and give our hundred per cent, and then the results will definitely come.", "quality": 1, "why": "She wants a plan, not a pep talk. Say what you'd do if it fails. Also, it's 'Don't be negative', and even that sounds like a telling-off.", "reaction": "I am positive! I'm also paying rent." }
+        ],
+        "keyPoints": [
+          { "label": "Accept that it could fail", "cues": ["it might", "it could", "it can happen", "possible", "sometimes it does", "maybe"] },
+          { "label": "Say what you would do next", "cues": ["change one thing", "the photo", "the offer", "try again", "another ad", "month two", "tell you to stop", "change", "improve"] }
+        ]
+      },
+      {
+        "client": "Okay, I'm nearly in. Can you say the plan back to me, super simple?",
+        "options": [
+          { "text": "One ad, for office lunches, for one month. $800 all up. Then we count the orders together and decide.", "quality": 2, "why": "Three short lines: what, how much, what then. She can repeat it to her partner over dinner.", "reaction": "One ad, one month, count the orders. Done. I'm in." },
+          { "text": "Don't worry about the plan at all. Leave everything to me, and I'll surprise you with the results at the end of the month.", "quality": 0, "why": "It's her money. A client who can't repeat the plan can't trust it.", "reaction": "I don't love surprises with my money in them." },
+          { "text": "So we will do the campaign set-up, audience research, creatives, A/B testing, optimisation and the monthly reporting for you.", "quality": 1, "why": "That's your to-do list, not her plan. She asked for super simple: what, how much, what then.", "reaction": "That was, like, six things. Which one is the plan?" }
+        ],
+        "keyPoints": [
+          { "label": "Say what you'll do and for how long", "cues": ["one ad", "one month", "office lunches", "for a month", "four weeks", "one campaign"] },
+          { "label": "Say the cost and the next decision", "cues": ["$800", "eight hundred", "count the orders", "then we decide", "decide", "all up"] }
+        ]
+      }
+    ],
+    "win": "Chloe says yes, and she can repeat the whole plan. Clear money talk made a small budget feel safe.",
+    "lose": "Chloe keeps her $500 and her worries. When someone is new to ads, give one target, one total and one honest 'I don't know'."
+  },
+  {
+    "id": "sc-why-a-monthly-fee",
+    "title": "Why am I paying every month?",
+    "persona": "p-liam-oconnor",
+    "stage": "money",
+    "domain": "ai",
+    "level": 3,
+    "brief": "Liam has paid for set-up. Now he sees the $280 monthly fee for his phone assistant. About $90 of it goes to phone and AI companies. The rest is your time: checking calls and small changes. No exit fee. One month free if he pays for a year.",
+    "goal": "Explain a monthly fee in a way a plumber would explain it.",
+    "turns": [
+      {
+        "client": "Mate, I paid you to build this thing. Why am I paying again every month?",
+        "options": [
+          { "text": "Because it was in the contract that you signed. Page four, third paragraph. I can send you a copy if you like, so that there's no confusion.", "quality": 0, "why": "You may be right, but he hears 'gotcha'. Explain the fee before you talk about the paperwork.", "reaction": "Righto. So that's how it's going to be." },
+          { "text": "Because it's a SaaS model, so there are recurring costs for the infrastructure and the API usage, and that's why it's a monthly subscription.", "quality": 1, "why": "Your reason is fair, but he can't see it behind the jargon. Say 'phone lines', 'the AI' and 'my time'.", "reaction": "Sass? I get enough of that from my daughter." },
+          { "text": "Fair question. The first payment built it. The $280 keeps it running: the phone line, the AI, and me checking it still gets things right.", "quality": 2, "why": "Two payments, two jobs: one to build, one to run. You name three things he can picture.", "reaction": "Okay. The phone line, I get. Go on." }
+        ],
+        "keyPoints": [
+          { "label": "Separate building from running", "cues": ["built it", "to build", "keep it running", "running", "the first payment", "set-up was", "to run it"] },
+          { "label": "Say what the money covers", "cues": ["phone line", "the ai", "checking", "my time", "changes", "phone company", "support"] }
+        ]
+      },
+      {
+        "client": "It says 'weekly checks' on the bill. What is there to check? If it works, it works.",
+        "options": [
+          { "text": "It's like a hot water system. It's fine until the day it isn't. Every week, I listen to ten calls and fix whatever it got wrong.", "quality": 2, "why": "It's his world, so he feels it at once. Then you say exactly what you do and how often.", "reaction": "Ha. Yeah, nobody rings me until it's cold." },
+          { "text": "You wouldn't really understand it. It's a software thing.", "quality": 0, "why": "He'll understand it if you explain it. This just says, 'Pay and don't ask.'", "reaction": "Try me, mate. I'm not thick." },
+          { "text": "We need to monitor the performance continuously for quality purpose, and to make sure that everything is as per the standard process.", "quality": 1, "why": "Say 'for quality' or, better, say what you do: 'I listen to ten calls a week.'", "reaction": "Sounds like the message I get when I'm on hold." }
+        ],
+        "keyPoints": [
+          { "label": "Compare it with his trade", "cues": ["hot water", "like a", "a service", "a van", "a pipe", "until it breaks", "a leak", "maintenance", "service"] },
+          { "label": "Say what you check", "cues": ["listen to", "ten calls", "every week", "each week", "fix whatever", "got wrong", "check the calls", "listen", "weekly"] }
+        ]
+      },
+      {
+        "client": "And how much of that $280 is just profit for you?",
+        "options": [
+          { "text": "There is not much margin in it, trust me. We are giving you the best price only.", "quality": 1, "why": "'Trust me' next to money makes people check their wallet. Also, drop 'only': 'our best price'.", "reaction": "Every salesman I've met says that." },
+          { "text": "About $90 goes to the phone and AI companies. The rest pays for my time. And yes, I make some money on it.", "quality": 2, "why": "You give the part you know, and you don't pretend to work for free. He runs a business. He gets it.", "reaction": "Good. I'd worry if you didn't." },
+          { "text": "That's a bit personal. I don't ask you how much you make on a tap, and I'm sure your customers don't ask you, either.", "quality": 0, "why": "It's quick and clever, and it hurts. A client who feels silly for asking stops asking, and then leaves.", "reaction": "All right. I only asked." }
+        ],
+        "keyPoints": [
+          { "label": "Say what goes to other companies", "cues": ["$90", "ninety", "phone and ai", "other companies", "goes to the", "the phone company"] },
+          { "label": "Be open about your part", "cues": ["my time", "the rest", "i make", "some money", "our profit", "pays for", "pay for", "profit"] }
+        ]
+      },
+      {
+        "client": "What if I just stop paying it?",
+        "options": [
+          { "text": "Then we'd delete everything, and we'd have to charge you again to start over.", "quality": 0, "why": "It sounds like a threat. Explain what happens calmly, and make it fair.", "reaction": "That's a bit rough." },
+          { "text": "Basically, the service would be discontinued from our side, and the number would be deactivated as per the terms and conditions.", "quality": 1, "why": "It's cold and only half an answer. He wants to know what happens to his calls and his records.", "reaction": "Discontinued. So do my phones ring or not?" },
+          { "text": "Then it stops, and calls go to your voicemail like before. You keep your number and your call records. There's no exit fee.", "quality": 2, "why": "What stops, what he keeps, what it costs. When leaving sounds easy, staying feels safe.", "reaction": "No exit fee. Fair enough." }
+        ],
+        "keyPoints": [
+          { "label": "Say what happens to the calls", "cues": ["voicemail", "like before", "it stops", "calls go", "your phone rings", "back to"] },
+          { "label": "Say what he keeps", "cues": ["you keep", "your number", "call records", "your records", "no exit fee", "nothing to pay", "records"] }
+        ]
+      },
+      {
+        "client": "Can you do it cheaper if I pay for the whole year?",
+        "options": [
+          { "text": "Yes, you get one month free, so it's $3,080 instead of $3,360. But try it for three months first. I'd rather you were sure.", "quality": 2, "why": "You give the numbers, then advise him against paying you more today. He'll remember that.", "reaction": "Huh. You're talking me out of paying you. Righto." },
+          { "text": "I'll have to check with my team and revert.", "quality": 1, "why": "You already know this answer, so give it. And 'revert' means 'go back to the old way' here. Say 'get back to you'.", "reaction": "No rush. Well, a bit of a rush." },
+          { "text": "Only if you pay today. Tomorrow, it goes back to the full price.", "quality": 0, "why": "The yearly offer doesn't end tomorrow, so this is a lie. Fake deadlines cost you more than one month's fee.", "reaction": "I don't do 'today only', mate." }
+        ],
+        "keyPoints": [
+          { "label": "Give the yearly price", "cues": ["one month free", "a month free", "$3,080", "3,080", "eleven months"] },
+          { "label": "Help him decide without pressure", "cues": ["try it", "three months", "be sure", "you were sure", "no rush", "up to you"] }
+        ]
+      }
+    ],
+    "win": "Liam keeps the assistant and stops worrying about the bill. You explained it with a hot water system and one honest number.",
+    "lose": "Liam cancels, and not because of the money. He just never understood it. Say what the fee does every week."
+  },
+  {
+    "id": "sc-nephew-cheaper",
+    "title": "My nephew can do it for $500",
+    "persona": "p-tom-whitfield",
+    "stage": "objection",
+    "domain": "web",
+    "level": 2,
+    "brief": "Tom liked your website plan ($6,500). Now his nephew Josh, a uni student, has offered to build it for $500. Don't attack Josh. Help Tom make a good choice, even if the choice is Josh. Your quote is good for thirty days.",
+    "goal": "Stay respectful and help Tom see the real difference.",
+    "turns": [
+      {
+        "client": "Slight problem. My nephew Josh says he can do the website for five hundred dollars.",
+        "options": [
+          { "text": "Good on him for offering. It might even work. Can I give you three questions to ask him before you decide?", "quality": 2, "why": "You're kind about his family and useful at the same time. Now it's not you against Josh.", "reaction": "That's decent of you. I thought you'd be cross." },
+          { "text": "But he doesn't have the experience which we are having, so the quality will not be same like ours in the end.", "quality": 1, "why": "Say 'the experience we have'. And don't compare yourself with his nephew. Help him ask good questions.", "reaction": "No, well, he's only twenty." },
+          { "text": "For five hundred dollars, you'll get rubbish, and in six months you'll come back and pay me double to fix it.", "quality": 0, "why": "You insult his family and threaten him in one sentence. Even if you're right, he won't come back.", "reaction": "That's my sister's boy you're talking about." }
+        ],
+        "keyPoints": [
+          { "label": "Be kind about Josh", "cues": ["good on him", "that's nice of him", "nice of josh", "great that", "it might", "kind of him", "generous"] },
+          { "label": "Offer to help him decide", "cues": ["questions to ask", "three questions", "before you decide", "help you", "compare", "ask him"] }
+        ]
+      },
+      {
+        "client": "I'm not sure how to choose, to be honest. What should I be asking him?",
+        "options": [
+          { "text": "Ask him about SEO, security, hosting, responsiveness, page speed and accessibility. If he can't answer all of these, then you know.", "quality": 1, "why": "Tom can't judge the answers to these. Give him questions that he understands himself.", "reaction": "I wouldn't know if his answers were right." },
+          { "text": "Ask him how many real websites he's built. You'll see his face go red.", "quality": 0, "why": "You want Josh to look silly. Tom wants to stay friends with his nephew.", "reaction": "I don't want to embarrass the boy." },
+          { "text": "Who fixes it if it breaks at Christmas? Can you change prices yourself? And who owns the web address, you or him?", "quality": 2, "why": "Three everyday questions. Tom can understand the answers, and they show what the price includes.", "reaction": "Owns the address? I never thought about that." }
+        ],
+        "keyPoints": [
+          { "label": "Ask who fixes problems", "cues": ["who fixes", "if it breaks", "who do you call", "something goes wrong", "at christmas", "who helps", "support", "repair"] },
+          { "label": "Ask who owns or controls it", "cues": ["who owns", "web address", "change prices", "change it yourself", "your name", "the password", "the domain", "own", "password"] }
+        ]
+      },
+      {
+        "client": "He's a good kid. He's at uni, though, so he's flat out until November.",
+        "options": [
+          { "text": "And spring is your busy season, isn't it? When do you need the website to be working?", "quality": 2, "why": "You don't say 'too late'. You ask one question, and Tom works it out for himself.", "reaction": "Oh. September, really. That's when everyone wants tomatoes." },
+          { "text": "Students are never reliable. Everybody knows that. He'll start it, get bored, and you'll be left with half a website.", "quality": 0, "why": "It's unfair and it's about his family. Talk about dates, not about people's character.", "reaction": "Josh has never missed a shift in my shop." },
+          { "text": "So he will not give the proper time to it, I think so. For these type of projects, full focus is needed.", "quality": 1, "why": "You may be right, but it's a guess. Ask about the date. Also: 'I don't think he'll have enough time.'", "reaction": "Maybe. He does work hard, though." }
+        ],
+        "keyPoints": [
+          { "label": "Ask when he needs it", "cues": ["when do you need", "by when", "what date", "before spring", "ready by", "how soon", "deadline"] },
+          { "label": "Mention the busy season", "cues": ["spring", "busy season", "september", "busy time", "peak", "christmas"] }
+        ]
+      },
+      {
+        "client": "I'd feel bad saying no to him. He's family.",
+        "options": [
+          { "text": "I understand, but business is business. You have to think professionally and keep the family matters separate, otherwise it becomes difficult.", "quality": 1, "why": "It's advice he didn't ask for, and it sounds like a lecture. Look for a way that keeps everyone happy.", "reaction": "Not in a family business, it isn't." },
+          { "text": "Then go with Josh, if family matters more to you than your business.", "quality": 0, "why": "Making him feel guilty might feel clever, but it only makes him want to end the call.", "reaction": "Well, it does, actually." },
+          { "text": "You don't have to. Josh could take the photos and look after the news page. We'd build the rest, and he'd learn a lot.", "quality": 2, "why": "You find a third choice. Tom gets a good website and keeps a happy nephew.", "reaction": "Now that's an idea. He's got a very good camera." }
+        ],
+        "keyPoints": [
+          { "label": "Find a role for Josh", "cues": ["josh could", "he could", "take the photos", "work together", "help with", "news page", "both"] }
+        ]
+      },
+      {
+        "client": "Let me sleep on it. Is that all right?",
+        "options": [
+          { "text": "Sure, but I can't promise that we'll still have a place for you tomorrow. We have a long waiting list at the moment.", "quality": 0, "why": "Fake pressure on a careful man. If he finds out there's no list, he'll choose Josh.", "reaction": "Oh. Well, if it's meant to be, it's meant to be." },
+          { "text": "Of course. The quote is good for thirty days, so there's no rush. I'll email you a few questions for Josh tonight.", "quality": 2, "why": "You take the pressure off, give a real date and do something useful. That's how you stay in his mind.", "reaction": "Thanks. You've been very fair about this." },
+          { "text": "OK, no problem. Then I will wait for your reply only.", "quality": 1, "why": "Drop 'only'. And don't just wait: send something helpful, and say how long the price is good for.", "reaction": "Righto. I'll try not to forget." }
+        ],
+        "keyPoints": [
+          { "label": "Give him time", "cues": ["of course", "no rush", "take your time", "thirty days", "that's fine", "sleep on it"] },
+          { "label": "Say what you'll send", "cues": ["i'll email", "i'll send", "questions", "tonight", "a summary"] }
+        ]
+      }
+    ],
+    "win": "Tom chooses you, and Josh takes the photos. You never said one bad word about him.",
+    "lose": "Tom goes with Josh, mostly because you made it a fight. Next time, ask the questions that let him see the difference."
+  },
+  {
+    "id": "sc-need-to-think-about-it",
+    "title": "I need to think about it",
+    "persona": "p-liam-oconnor",
+    "stage": "objection",
+    "domain": "general",
+    "level": 3,
+    "brief": "You sent Liam a proposal last week: a phone assistant, $2,900 to set up. Then he went quiet. The first month is a trial for $400, and he pays the other $2,500 only if he keeps it. You need forty minutes of his time, once.",
+    "goal": "Find the real reason behind 'I need to think' without pushing.",
+    "turns": [
+      {
+        "client": "Yeah, look, I got your proposal. I need to think about it.",
+        "options": [
+          { "text": "What's there to think about? You're losing calls every single day, and every day you wait is costing you real money.", "quality": 0, "why": "You argue with him instead of asking. Pressure makes a slow yes into a quick no.", "reaction": "Mate, I said I need to think." },
+          { "text": "That's fine. So I can help: is it the price, the timing, or something that doesn't feel right?", "quality": 2, "why": "You accept it, then make the real reason easy to say. Three choices are easier than 'why?'", "reaction": "Good question, actually." },
+          { "text": "OK sure, take your time. I will call you again after some days, and then we can see how to move ahead.", "quality": 1, "why": "It's polite, but you still don't know what stopped him. Ask one soft question first. And say 'in a few days'.", "reaction": "Yeah, no worries. Give us a ring sometime." }
+        ],
+        "keyPoints": [
+          { "label": "Accept that he needs time", "cues": ["that's fine", "no problem", "of course", "fair enough", "i understand", "no worries", "take your time"] },
+          { "label": "Ask what is behind it", "cues": ["is it the price", "the timing", "doesn't feel right", "what's holding", "what worries you", "what's stopping", "anything unclear"] }
+        ]
+      },
+      {
+        "client": "It's not really the money. I'm just not sure I'd ever get around to setting it up.",
+        "options": [
+          { "text": "So it's time, not price. I need forty minutes from you, once. I do the rest.", "quality": 2, "why": "You name the real problem, then make it small. One number and a promise, in ten seconds.", "reaction": "Forty minutes? That's it?" },
+          { "text": "No, no, set-up is very easy. You just have to fill the forms, share the FAQs, connect your calendar and test the calls with your team.", "quality": 1, "why": "You say 'easy' and then give him four jobs. Also, it's 'fill in the forms'.", "reaction": "That's four things I'm not going to do." },
+          { "text": "If you can't find the time for your own business, nobody can help you.", "quality": 0, "why": "He works ten hours a day under houses. He told you something honest, and you judged him for it.", "reaction": "Steady on." }
+        ],
+        "keyPoints": [
+          { "label": "Name the real problem", "cues": ["it's time", "not the price", "not price", "you're busy", "it's the time", "not the money"] },
+          { "label": "Make it small", "cues": ["forty minutes", "once", "i do the rest", "we do the rest", "i'll do", "just one"] }
+        ]
+      },
+      {
+        "client": "And my wife does the books. She'd want to know what it is.",
+        "options": [
+          { "text": "You can forward her the proposal. Everything is mentioned there in detail, including the scope, the timeline and the terms.", "quality": 1, "why": "Now Liam has to explain eleven pages. Give his wife something short, written for her.", "reaction": "She won't read all that. She'll just say no." },
+          { "text": "Is she the boss, or are you?", "quality": 0, "why": "It's rude to both of them. She looks after the money, so her opinion is a good sign, not a problem.", "reaction": "She is, mate. And you just lost a point." },
+          { "text": "Makes sense. Would it help if I wrote her a few lines? What it does, what it costs and how to stop it.", "quality": 2, "why": "You respect her place in the decision and do the explaining for him. She gets the three things she'd ask.", "reaction": "Yeah, it would. Keep it short. She's busier than me." }
+        ],
+        "keyPoints": [
+          { "label": "Respect his wife's role", "cues": ["makes sense", "good idea", "of course", "she should", "i'd want to know", "happy to talk to her", "fair"] },
+          { "label": "Offer a short note for her", "cues": ["a few lines", "write her", "wrote her", "a short email", "one page", "send her", "what it costs", "summary", "email"] }
+        ]
+      },
+      {
+        "client": "What if I start and it's just not for us?",
+        "options": [
+          { "text": "That won't happen. Everyone who tries it loves it, and nobody has ever asked me to switch it off.", "quality": 0, "why": "He asked about the exit, and you said there's no need for one. Now he thinks there isn't one.", "reaction": "Everyone. Right." },
+          { "text": "There is a trial period for that, so you can evaluate the solution properly and then take the final decision accordingly.", "quality": 1, "why": "Good news in stiff words, and no number. Say how long, how much, and what happens after.", "reaction": "And what does the trial cost?" },
+          { "text": "Then you stop. The first month is $400. You pay the other $2,500 only if you keep it.", "quality": 2, "why": "Three words answer his worry. Then two numbers show him the most he can lose.", "reaction": "So the worst case is four hundred bucks. I can live with that." }
+        ],
+        "keyPoints": [
+          { "label": "Say he can stop", "cues": ["you stop", "you can stop", "cancel", "walk away", "you can switch", "any time"] },
+          { "label": "Say what the trial costs", "cues": ["$400", "four hundred", "first month", "only if you keep", "the trial", "$2,500", "trial"] }
+        ]
+      },
+      {
+        "client": "Okay. Leave it with me.",
+        "options": [
+          { "text": "Great, I'll put you down as a yes, then.", "quality": 0, "why": "He didn't say yes. If you pretend he did, he'll stop picking up your calls.", "reaction": "That's not what I said." },
+          { "text": "Will do. I'll email you both a short summary today and ring on Thursday after four. If it's a no, just say so. I won't bug you.", "quality": 2, "why": "You do your part, set a time and make 'no' easy to say. That usually brings an honest answer.", "reaction": "Thursday after four. Yeah, good. Cheers." },
+          { "text": "OK, please let me know once you have discussed about it.", "quality": 1, "why": "Say 'once you've discussed it', with no 'about'. And agree on a day, or this will sleep for months.", "reaction": "Yep, will do." }
+        ],
+        "keyPoints": [
+          { "label": "Agree on when you'll talk again", "cues": ["thursday", "ring you", "i'll ring", "call you on", "after four", "next week", "tomorrow", "on monday"] },
+          { "label": "Make it easy to say no", "cues": ["if it's a no", "just say so", "won't bug you", "no hard feelings", "that's okay too", "either way", "no pressure"] }
+        ]
+      }
+    ],
+    "win": "Liam rings you on Thursday, before you ring him. You found out it was about time, not money, and you made it small.",
+    "lose": "Liam never calls back, and you never learn why. When you hear 'I need to think', ask kindly what the thinking is about."
+  }
+]

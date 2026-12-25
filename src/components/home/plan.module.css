@@ -1,0 +1,23 @@
+.plan { grid-area: plan; display: grid; align-content: start; grid-template-rows: auto auto 1fr; gap: 18px; padding: 22px 20px; border-radius: var(--r-l); background: var(--card); border: 2px solid var(--line); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 12px; }
+.steps li { position: relative; display: grid; grid-template-columns: 58px minmax(0, 1fr); gap: 14px; padding-bottom: 18px; }
+.steps li:last-child { padding-bottom: 0; }
+/* The trail between the marks. */
+.steps li:not(:last-child)::before { content: ""; position: absolute; left: 27px; top: 40px; bottom: -4px; width: 4px; border-radius: 4px; background: var(--line); }
+.steps li[data-state="done"]:not(:last-child)::before { background: var(--gum); }
+.mark { position: relative; z-index: 1; justify-self: center; display: grid; place-items: end center; width: 46px; height: 46px; border-radius: 50%; overflow: hidden; background: var(--bg-2); }
+li[data-state="done"] .mark { place-items: center; background: var(--gum); color: var(--gum-on); }
+li[data-state="now"] .mark { width: 58px; height: 58px; background: var(--wattle-tint); box-shadow: 0 0 0 4px var(--wattle); }
+li[data-state="later"] .mark { box-shadow: 0 0 0 4px var(--card); }
+.body { display: flex; flex-direction: column; justify-content: center; min-height: 46px; min-width: 0; }
+.title { font-family: var(--display); font-weight: 700; font-size: 1.1rem; line-height: 1.2; color: var(--ink); text-decoration: none; }
+a.title { display: inline-flex; align-items: center; min-height: 28px; }
+a.title:hover { text-decoration: underline; }
+.why { color: var(--ink-2); font-size: 0.97rem; line-height: 1.35; }
+li[data-state="done"] .title { color: var(--ink-2); font-weight: 600; }
+li[data-state="now"] .title { font-size: 1.36rem; }
+li[data-state="now"] .body { gap: 4px; padding-top: 4px; }
+li[data-state="now"] .body > a { margin: 10px 0 6px; }
+.body .again { align-self: flex-start; margin-top: 6px; }
+.goal { align-self: end; display: grid; gap: 8px; padding-top: 16px; border-top: 2px solid var(--line); }
+@media (min-width: 960px) { .plan { padding: 28px 30px; } li[data-state="now"] .body > a { width: auto; align-self: flex-start; padding-inline: 34px; } }

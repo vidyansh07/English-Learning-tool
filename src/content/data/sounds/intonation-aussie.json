@@ -1,0 +1,125 @@
+[
+  {
+    "id": "a-falling-tone",
+    "title": "Fall at the end to sound sure",
+    "group": "intonation",
+    "symbol": "down ↘",
+    "level": 2,
+    "why": "If your voice stays flat or goes up at the end, your price can sound like a question. A clear fall tells the client: this is my answer, and I'm sure of it.",
+    "mouth": [
+      "Find the last important word in the sentence.",
+      "Start it a little high, then let your voice drop low: four hundred DOLlars.",
+      "Stop there. Don't add \"right?\" or \"okay?\" after it.",
+      "Use a fall for facts, prices and most questions with what, when, where, why and how."
+    ],
+    "words": ["of course", "that's right", "it works", "by Friday", "two weeks", "we can start", "no hidden fees", "I'm certain", "on the invoice", "all done"],
+    "sentences": [
+      "The total is four thousand dollars.",
+      "We can start on Monday.",
+      "Yes, that's included in the price.",
+      "What does success look like for you?",
+      "I don't know yet, but I'll find out today.",
+      "When do you need it by?"
+    ],
+    "pairs": []
+  },
+  {
+    "id": "a-rising-tone",
+    "title": "Questions and the friendly Aussie rise",
+    "group": "intonation",
+    "symbol": "up ↗",
+    "level": 3,
+    "why": "A rise is often the clearest sign that a yes/no question is over and it's the client's turn. Australians also rise in normal sentences, just to check you're with them.",
+    "mouth": [
+      "For a yes/no question, let your voice climb from the last important word to the end: Does Friday SUIT you?",
+      "Questions with what, how or why usually fall, not rise.",
+      "A small rise in the middle of a story says \"are you with me?\". Nod or say \"yeah\" to answer it.",
+      "Always fall on your price and your final offer. A rise there sounds unsure."
+    ],
+    "aussieNote": "This friendly rise is sometimes called \"upspeak\". From an Australian, it doesn't mean they are unsure, so you don't need to answer it like a question.",
+    "words": ["really?", "does that help?", "is that clear?", "any questions?", "ready to start?", "this week?", "make sense?", "on your phone?", "shall we?", "all good?"],
+    "sentences": [
+      "Does that make sense so far?",
+      "Are you free on Thursday afternoon?",
+      "Is it okay if I share my screen?",
+      "Have you used a chatbot before?",
+      "Would you like to see it on your phone?",
+      "So we had this café in Geelong, and they were flat out."
+    ],
+    "pairs": []
+  },
+  {
+    "id": "a-list-tone",
+    "title": "Lists: up, up, then down",
+    "group": "intonation",
+    "symbol": "↗ ↗ ↘",
+    "level": 2,
+    "why": "In a flat list, your client can't hear where it ends and may cut in too early. Rise on each item and fall on the last one. It says \"wait, there's more\" and then \"that's all\".",
+    "mouth": [
+      "Go up a little on each item: calls (up), bookings (up).",
+      "Slow down before \"and\", then fall on the last item: and reminders (down).",
+      "If you forget the last item, don't stay up in the air. Fall on the one you have and stop.",
+      "Keep it to three items. People remember three better than six."
+    ],
+    "words": ["one, two, three", "calls, emails and texts", "fast, clear and simple", "today, tomorrow or Friday", "plan, build, launch", "red, green or blue", "you, me and the team", "design, content and ads", "weekly, monthly or yearly"],
+    "sentences": [
+      "It answers calls, books jobs and sends invoices.",
+      "You'll need a logo, some photos and a login.",
+      "We tested it with a gym, a florist and a dentist.",
+      "You can reach me by phone, email or WhatsApp.",
+      "The fee covers design, setup and training.",
+      "First we plan, then we build, and then we launch."
+    ],
+    "pairs": []
+  },
+  {
+    "id": "a-soft-t",
+    "title": "The soft t in better and data",
+    "group": "aussie",
+    "symbol": "/ɾ/",
+    "level": 3,
+    "why": "Between two vowels, many Australians turn t into a quick, soft d, so \"better\" sounds like \"bedda\". Train your ears first. A clear t is always correct in your own speech.",
+    "mouth": [
+      "Let your tongue tip touch the ridge behind your top teeth once, very fast.",
+      "Don't hold the air and don't add a puff. It is one light tap, close to a quick Hindi र.",
+      "It happens inside words (data, meeting) and between words: \"get it\" is \"geddit\".",
+      "At the start of a strong beat, keep a full t: hotel, return."
+    ],
+    "aussieNote": "\"Data\" is usually \"dah-ta\" in Australia, and \"day-ta\" is common too. Either way, the t is often soft.",
+    "words": ["better", "data", "meeting", "water", "later", "waiting", "matter", "city", "quality", "get it", "what if", "a lot of", "put it on"],
+    "sentences": [
+      "What if we put it on the website?",
+      "The data is a lot better now.",
+      "There's a waiting list at the city clinic.",
+      "It doesn't matter, we can meet later.",
+      "Let me write it down before the meeting.",
+      "The quality got a little better."
+    ],
+    "pairs": []
+  },
+  {
+    "id": "a-casual-short-forms",
+    "title": "gonna, reckon, how're you going",
+    "group": "aussie",
+    "symbol": "gonna, wanna",
+    "level": 2,
+    "why": "In real Australian speech, small words melt together. \"What do you reckon?\" can arrive as \"whaddaya reckon?\". Learn to hear these shapes, then choose the ones that feel like you.",
+    "mouth": [
+      "\"Going to\" plus an action becomes \"gonna\": We're gonna call them.",
+      "\"How are you going?\" becomes \"how-ya goin?\". It only means \"How are you?\".",
+      "\"No worries\" runs together like one word. The weight is on \"wor\".",
+      "Say these if you like, but don't write \"gonna\" or \"wanna\" in a proposal or a client email."
+    ],
+    "aussieNote": "\"Reckon\" means \"think\". It's warm and normal in meetings: \"I reckon Tuesday works best.\"",
+    "words": ["gonna", "wanna", "gotta", "kinda", "dunno", "lemme", "reckon", "no worries", "how ya going", "whaddaya reckon", "g'day"],
+    "sentences": [
+      "How're you going, Tom?",
+      "I reckon we're gonna need more time.",
+      "No worries, I'll sort it out today.",
+      "What do you reckon about the new logo?",
+      "Do you wanna grab a coffee after this?",
+      "Dunno, but I'll check and let you know."
+    ],
+    "pairs": []
+  }
+]

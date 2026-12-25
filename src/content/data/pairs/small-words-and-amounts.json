@@ -1,0 +1,116 @@
+[
+  {
+    "id": "cp-by-until", "a": "by", "b": "until", "level": 3,
+    "difference": "By Friday means on Friday or before it: it is a deadline. Until Friday means something continues all the time up to Friday.",
+    "gaps": [
+      { "text": "Please pay the deposit ___ Friday. Earlier is fine too.", "answer": "by", "wrong": "until", "why": "Friday is the deadline. You pay once, on Friday or before." },
+      { "text": "The offer is open ___ 30 June, and then it closes.", "answer": "until", "wrong": "by", "why": "It stays open all the time up to that date." },
+      { "text": "I'll be in meetings ___ 4 pm, so please call after that.", "answer": "until", "wrong": "by", "why": "The meetings continue up to 4 pm." },
+      { "text": "The site must be ready ___ 9 am on Monday.", "answer": "by", "wrong": "until", "why": "9 am is the deadline: at 9 am or before." },
+      { "text": "We can't start ___ you sign the agreement.", "answer": "until", "wrong": "by", "why": "We wait up to that moment. 'By' can't go before 'you sign'." },
+      { "text": "We hope to finish the design ___ the end of next week.", "answer": "by", "wrong": "until", "why": "'Finish' happens once, and the end of next week is the limit." }
+    ]
+  },
+  {
+    "id": "cp-for-since", "a": "for", "b": "since", "level": 2,
+    "difference": "Use for with a length of time: for three years. Use since with the starting point: since 2022, since Monday.",
+    "gaps": [
+      { "text": "Nikos has run his own café ___ three years.", "answer": "for", "wrong": "since", "why": "'Three years' is a length of time." },
+      { "text": "The shop has been online ___ last March.", "answer": "since", "wrong": "for", "why": "Last March is the starting point." },
+      { "text": "The ads have been running ___ ten days.", "answer": "for", "wrong": "since", "why": "'Ten days' is a length of time." },
+      { "text": "Sales have been higher ___ we changed the headline.", "answer": "since", "wrong": "for", "why": "Changing the headline is the starting point." },
+      { "text": "I haven't heard from Tom ___ Monday morning.", "answer": "since", "wrong": "for", "why": "Monday morning is when the silence started." },
+      { "text": "He talked ___ twenty minutes and never mentioned the price.", "answer": "for", "wrong": "since", "why": "'Twenty minutes' is a length of time." }
+    ]
+  },
+  {
+    "id": "cp-during-while", "a": "during", "b": "while", "level": 2,
+    "difference": "Use during before a noun: during the call. Use while before a person or thing and a verb: while we talk.",
+    "gaps": [
+      { "text": "Please mute your phone ___ the presentation.", "answer": "during", "wrong": "while", "why": "'The presentation' is a noun, so use 'during'." },
+      { "text": "I took notes ___ you were talking.", "answer": "while", "wrong": "during", "why": "'You were talking' has a person and a verb, so use 'while'." },
+      { "text": "___ we wait for the photos, let's write the captions.", "answer": "While", "wrong": "During", "why": "'We wait' has a person and a verb." },
+      { "text": "Nobody asked about price ___ the first meeting.", "answer": "during", "wrong": "while", "why": "'The first meeting' is a noun, so use 'during'." },
+      { "text": "The agent answers new enquiries ___ your team sleeps.", "answer": "while", "wrong": "during", "why": "'Your team sleeps' has a verb, so use 'while'." }
+    ]
+  },
+  {
+    "id": "cp-fewer-less", "a": "fewer", "b": "less", "level": 3,
+    "difference": "Use fewer with things you can count: fewer calls. Use less with things you can't count: less time, less paper. You will hear 'less calls' in casual speech, but use fewer in business.",
+    "gaps": [
+      { "text": "We had ___ complaints this month: three, not nine.", "answer": "fewer", "wrong": "less", "why": "You can count complaints: one, two, three." },
+      { "text": "The new form takes ___ time to fill in.", "answer": "less", "wrong": "fewer", "why": "You can't count time as 'one time, two times' here." },
+      { "text": "With online forms, your staff do ___ paperwork.", "answer": "less", "wrong": "fewer", "why": "You can't say 'two paperworks', so use 'less'." },
+      { "text": "There are ___ steps in the new checkout: four, not nine.", "answer": "fewer", "wrong": "less", "why": "You can count steps, so use 'fewer'." },
+      { "text": "___ people read the second page than the first.", "answer": "Fewer", "wrong": "Less", "why": "You can count people, so use 'fewer'." },
+      { "text": "The basic plan costs ___ than the one you have now.", "answer": "less", "wrong": "fewer", "why": "'Cost less' is about an amount of money, not a number of things." }
+    ]
+  },
+  {
+    "id": "cp-much-many", "a": "much", "b": "many", "level": 2,
+    "difference": "Use many with things you can count: many calls. Use much with things you can't count: much time, much information.",
+    "gaps": [
+      { "text": "How ___ pages does your website have?", "answer": "many", "wrong": "much", "why": "You can count pages: one page, two pages." },
+      { "text": "How ___ does the monthly plan cost?", "answer": "much", "wrong": "many", "why": "For a price, the question is always 'How much?'" },
+      { "text": "We don't have ___ time before the launch.", "answer": "much", "wrong": "many", "why": "You can't count time here, so use 'much'." },
+      { "text": "Not ___ gyms reply to messages on Sundays.", "answer": "many", "wrong": "much", "why": "You can count gyms, so use 'many'." },
+      { "text": "There isn't ___ information on your contact page.", "answer": "much", "wrong": "many", "why": "'Information' has no plural in English, so use 'much'." },
+      { "text": "How ___ enquiries do you get on a normal day?", "answer": "many", "wrong": "much", "why": "You can count enquiries, so use 'many'." }
+    ]
+  },
+  {
+    "id": "cp-few-a-few", "a": "few", "b": "a few", "level": 4,
+    "difference": "A few means some: a small number, and that's fine. Few means almost none: not enough. Use both with things you can count.",
+    "gaps": [
+      { "text": "Could you give me ___ minutes to open the file?", "answer": "a few", "wrong": "few", "why": "You want some minutes, a small number." },
+      { "text": "Very ___ people clicked the ad, so we stopped it.", "answer": "few", "wrong": "a few", "why": "'Very few' means almost nobody. 'Very a few' is never correct." },
+      { "text": "We only need ___ more photos. Two or three are enough.", "answer": "a few", "wrong": "few", "why": "'A few more' means some more, a small number." },
+      { "text": "There are so ___ bookings on Mondays that the salon stays closed.", "answer": "few", "wrong": "a few", "why": "'So few' means almost none. 'So a few' is never correct." },
+      { "text": "Let's wait ___ days and then check the numbers again.", "answer": "a few", "wrong": "few", "why": "You mean some days, a small number. 'Wait few days' is wrong without 'a'." }
+    ]
+  },
+  {
+    "id": "cp-little-a-little", "a": "little", "b": "a little", "level": 4,
+    "difference": "A little means some: a small amount, and that's fine. Little means almost none: not enough. Use both with things you can't count.",
+    "gaps": [
+      { "text": "Can I give you ___ background before we look at the numbers?", "answer": "a little", "wrong": "little", "why": "You want to give some background, a small amount." },
+      { "text": "There is very ___ money left in the budget.", "answer": "little", "wrong": "a little", "why": "'Very little' means almost none. 'Very a little' is never correct." },
+      { "text": "We just need ___ more time: one or two days.", "answer": "a little", "wrong": "little", "why": "'A little more' means some more, a small amount." },
+      { "text": "We had so ___ time that we kept the page very simple.", "answer": "little", "wrong": "a little", "why": "'So little' means almost none. 'So a little' is never correct." },
+      { "text": "There was ___ or no interest in the event, so we cancelled it.", "answer": "little", "wrong": "a little", "why": "The fixed phrase is 'little or no', which means almost none." }
+    ]
+  },
+  {
+    "id": "cp-interested-interesting", "a": "interested", "b": "interesting", "level": 1,
+    "difference": "Interested is how a person feels. Interesting describes the thing that gives you that feeling.",
+    "gaps": [
+      { "text": "Would you be ___ in a free check of your website?", "answer": "interested", "wrong": "interesting", "why": "It is about how you feel. The phrase is 'interested in'." },
+      { "text": "That's an ___ idea. Can you tell me more?", "answer": "interesting", "wrong": "interested", "why": "It describes the idea. An idea can't feel anything." },
+      { "text": "The client was very ___ in the reminder tool.", "answer": "interested", "wrong": "interesting", "why": "It is about the client's feeling. The phrase is 'interested in'." },
+      { "text": "The most ___ number in the report is on page three.", "answer": "interesting", "wrong": "interested", "why": "It describes the number, not a person's feeling." },
+      { "text": "I'd be ___ to hear how you manage your bookings today.", "answer": "interested", "wrong": "interesting", "why": "It is about how you feel: you want to hear it." }
+    ]
+  },
+  {
+    "id": "cp-bored-boring", "a": "bored", "b": "boring", "level": 1,
+    "difference": "Bored is how a person feels. Boring describes the thing that makes you feel that way. 'I am boring' means other people don't enjoy your company!",
+    "gaps": [
+      { "text": "Viewers feel ___ after five seconds if nothing happens.", "answer": "bored", "wrong": "boring", "why": "It is about how the viewers feel." },
+      { "text": "Copying data by hand is slow and ___.", "answer": "boring", "wrong": "bored", "why": "It describes the task. A task can't feel anything." },
+      { "text": "I was so ___ in that webinar that I checked my email.", "answer": "bored", "wrong": "boring", "why": "It is about your feeling during the webinar." },
+      { "text": "Nobody shares a ___ video.", "answer": "boring", "wrong": "bored", "why": "It describes the video, not a person's feeling." },
+      { "text": "Are the kids in your waiting room ___? A few puzzles could help.", "answer": "bored", "wrong": "boring", "why": "It is about how the kids feel while they wait." }
+    ]
+  },
+  {
+    "id": "cp-hard-hardly", "a": "hard", "b": "hardly", "level": 3,
+    "difference": "Hard means with a lot of effort: 'work hard'. Hardly means almost not: 'I can hardly hear you.' Never use 'hardly' to mean 'with effort'.",
+    "gaps": [
+      { "text": "The team worked ___ to finish before Friday.", "answer": "hard", "wrong": "hardly", "why": "They used a lot of effort. 'Hardly worked' would mean almost no work." },
+      { "text": "The text is so small that I can ___ read it.", "answer": "hardly", "wrong": "hard", "why": "'Can hardly read' means almost can't read." },
+      { "text": "We ___ ever get complaints now: maybe one a year.", "answer": "hardly", "wrong": "hard", "why": "'Hardly ever' means almost never." },
+      { "text": "Think ___ before you sign a two-year contract.", "answer": "hard", "wrong": "hardly", "why": "'Think hard' means think with a lot of effort." },
+      { "text": "There was ___ any traffic on the old page.", "answer": "hardly", "wrong": "hard", "why": "'Hardly any' means almost none." }
+    ]
+  }
+]

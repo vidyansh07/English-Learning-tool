@@ -1,0 +1,186 @@
+[
+  {
+    "id": "b-hook-reel-contrast",
+    "title": "Reel: \"You don't have this problem. You have that one.\"",
+    "stage": "hook",
+    "channel": "video",
+    "domain": "marketing",
+    "level": 3,
+    "seconds": 30,
+    "goal": "Stop the scroll with a contrast, teach one useful thing, and ask for one word.",
+    "when": "You have 30 seconds on Instagram and one tip that really helps small businesses.",
+    "steps": [
+      { "label": "The contrast", "purpose": "Take away the problem they expect, and give them the real one.", "starter": "You don't have a … problem. You have a … problem." },
+      { "label": "Show it", "purpose": "Describe one scene that proves your point.", "starter": "All weekend, … On Monday morning, …" },
+      { "label": "One fix", "purpose": "Give something they can do tonight for free.", "starter": "Try this tonight. …" },
+      { "label": "One word", "purpose": "Ask for a single word in the comments, and keep your promise.", "starter": "Want my exact words? Comment …, and I'll send them." }
+    ],
+    "script": "You don't have a marketing problem. You have a Monday problem. All weekend, people message your business. On Monday morning, you finally answer, and some of them have already booked somebody else. Try this tonight. Set up one automatic reply that says when you'll answer, and what they should send you. It takes ten minutes, and it's free. Want my exact words? Comment \"Monday\", and I'll send them.",
+    "powerWords": ["a Monday problem", "finally answer", "already booked", "try this tonight", "my exact words"],
+    "swaps": [
+      { "weak": "Hello friends, welcome back to my channel.", "strong": "You don't have a marketing problem.", "why": "People decide in two seconds. A greeting gives them no reason to stay." },
+      { "weak": "Today I'm going to talk about automation.", "strong": "You have a Monday problem.", "why": "\"Automation\" is your topic. Monday morning is their life." },
+      { "weak": "DM me for more details.", "strong": "Comment \"Monday\", and I'll send my exact words.", "why": "One word is easy to write. And they know exactly what they'll get." }
+    ],
+    "keyPoints": [
+      { "label": "Open with a contrast", "cues": ["you don't have", "it's not", "isn't the problem", "you have a", "the real problem"] },
+      { "label": "Show one real scene", "cues": ["all weekend", "monday morning", "every night", "somebody else", "someone else", "people message"] },
+      { "label": "Give one fix for today", "cues": ["try this", "tonight", "automatic reply", "ten minutes", "do this", "set up"] },
+      { "label": "Ask for one simple action", "cues": ["comment", "i'll send", "send me", "save this", "write the word"] }
+    ],
+    "mistakes": [
+      "Explaining who you are before the hook. Nobody has decided to care yet.",
+      "Giving three tips in thirty seconds. One tip they use beats three they forget.",
+      "Promising to send something and then sending a sales message instead."
+    ],
+    "prompt": "Record a 30-second reel. Open with \"You don't have a … problem. You have a … problem.\" Show one scene, give one free fix, and ask for one word in the comments."
+  },
+  {
+    "id": "b-hook-camera-confession",
+    "title": "Talk to camera: a mistake you made",
+    "stage": "hook",
+    "channel": "video",
+    "domain": "general",
+    "level": 3,
+    "seconds": 45,
+    "goal": "Win trust by telling a small, true mistake and the rule it gave you.",
+    "when": "You want to talk to camera for 45 seconds without teaching or selling.",
+    "steps": [
+      { "label": "Confess first", "purpose": "Say the mistake in the very first line.", "starter": "I nearly lost a client last year, and it was my fault." },
+      { "label": "Tell it quickly", "purpose": "Give two or three facts, no long background.", "starter": "I'd sent her … She went quiet." },
+      { "label": "Their words", "purpose": "Repeat one sentence the other person said.", "starter": "When I finally called, she said, \"…\"" },
+      { "label": "Your new rule", "purpose": "Turn the pain into one simple rule.", "starter": "Now, before I send anything, I ask myself …" },
+      { "label": "Give it away", "purpose": "Finish with advice for the viewer.", "starter": "So if somebody ever …, ask them to …" }
+    ],
+    "script": "I nearly lost a client last year, and it was my fault. I'd sent her a long email, full of words like \"pipeline\" and \"integration\". She went quiet for a week. When I finally called, she said, \"I didn't understand it, and I felt silly asking.\" That sentence stayed with me. Now, before I send anything, I ask myself one question. Would I say this to a friend at a barbecue? If not, I write it again. So if somebody ever sends you a message full of hard words, don't feel silly. Ask them to say it in plain English. That's their job, not yours.",
+    "powerWords": ["it was my fault", "went quiet", "felt silly", "stayed with me", "at a barbecue", "in plain English"],
+    "swaps": [
+      { "weak": "Communication is very important in business.", "strong": "I nearly lost a client last year.", "why": "A lesson at the start sounds like school. A small disaster sounds like a story." },
+      { "weak": "She told that she is not understanding.", "strong": "She said, \"I didn't understand it.\"", "why": "\"Told\" needs a person: \"she told me\". Her exact words are even better." },
+      { "weak": "So always keep things simple, guys.", "strong": "Would I say this to a friend at a barbecue?", "why": "\"Keep it simple\" is easy to forget. A picture gives people a test they can use." }
+    ],
+    "keyPoints": [
+      { "label": "Admit a real mistake", "cues": ["my fault", "i nearly lost", "i made a mistake", "i got it wrong", "i was wrong", "my mistake"] },
+      { "label": "What happened, quickly", "cues": ["went quiet", "i'd sent", "i sent", "she said", "he said", "when i called"] },
+      { "label": "The rule you use now", "cues": ["now before", "i ask myself", "since then", "these days", "would i say"] },
+      { "label": "Advice for the viewer", "cues": ["so if", "don't feel silly", "ask them", "if you ever", "plain english", "next time"] }
+    ],
+    "mistakes": [
+      "Choosing a fake mistake, like \"I work too hard\".",
+      "Showing the client's name or message without asking.",
+      "Reading a script with your eyes. Learn the first line and the last line, and talk through the middle."
+    ],
+    "prompt": "Talk to camera for 45 seconds about a real, small mistake you made with a client. Say what happened, what they said, the rule you use now, and what viewers can learn."
+  },
+  {
+    "id": "b-hook-carousel-caption",
+    "title": "A carousel caption that adds something",
+    "stage": "hook",
+    "channel": "video",
+    "domain": "marketing",
+    "level": 3,
+    "seconds": 35,
+    "goal": "Write a caption that makes people swipe, tells a small extra story and asks one question.",
+    "when": "Your slides are ready, and you're about to write \"Swipe to know more\" under them.",
+    "steps": [
+      { "label": "First line alone", "purpose": "People see only this line. It has to work without the rest.", "starter": "Five words that make your captions sound tired." },
+      { "label": "Tell them what's inside", "purpose": "Say what each slide gives them.", "starter": "Swipe to see each one, with …" },
+      { "label": "Add the story", "purpose": "Write something that isn't on the slides.", "starter": "I cut these from my own posts, and …" },
+      { "label": "One easy question", "purpose": "Ask something people can answer in one word.", "starter": "Which word do you use too often? Mine is …" }
+    ],
+    "script": "Five words that make your captions sound tired.\n\nSwipe to see each one, with a fresher word beside it.\n\nI cut these from my own posts last month, and it felt strange at first. \"Amazing\" was the hardest one to give up. But without it, I had to say what really happened, and that's the part people replied to.\n\nWhich word do you use too often? Mine is on slide four.",
+    "powerWords": ["sound tired", "a fresher word", "felt strange at first", "the hardest one to give up", "what really happened"],
+    "swaps": [
+      { "weak": "Swipe to know more!!!", "strong": "Swipe to see each one, with a fresher word beside it.", "why": "\"More\" of what? Tell people exactly what is on the next slide." },
+      { "weak": "Hope you all like it. I put a lot of hard work into this post, so do support me.", "strong": "Which word do you use too often?", "why": "Hoping ends the talk. A small question starts one." },
+      { "weak": "Read the caption for the full post. Link in bio for more.", "strong": "I cut these from my own posts last month.", "why": "Don't send people from place to place. Give them one new thing here." }
+    ],
+    "keyPoints": [
+      { "label": "A first line that works alone", "cues": ["five words", "three things", "five things", "the word", "stop saying", "sound tired"] },
+      { "label": "What they'll see when they swipe", "cues": ["swipe", "each slide", "each one", "the last slide", "beside it", "inside"] },
+      { "label": "A small personal story", "cues": ["i cut", "my own posts", "last month", "i used to", "i tried", "at first"] },
+      { "label": "One easy question", "cues": ["which word", "which one", "do you use", "what's yours", "mine is", "tell me"] }
+    ],
+    "mistakes": [
+      "Copying the text from the slides into the caption.",
+      "Putting a row of hashtags in the middle of the story.",
+      "Starting with \"New post!\" The first line is your shop window."
+    ],
+    "prompt": "You've made five slides with tips. Write the caption, then read it aloud: a first line that works alone, what's inside, a small story from you, and one easy question."
+  },
+  {
+    "id": "b-hook-linkedin-lesson",
+    "title": "LinkedIn post: the lesson nobody expected",
+    "stage": "hook",
+    "channel": "video",
+    "domain": "general",
+    "level": 4,
+    "seconds": 55,
+    "goal": "Share a project without boasting, by making one small, human detail the hero.",
+    "when": "You finished a project and want to post about it, but \"Proud to announce\" feels empty.",
+    "steps": [
+      { "label": "Not the technology", "purpose": "Say what you built, and that it wasn't the hard part.", "starter": "We built … That wasn't the hard part." },
+      { "label": "The question", "purpose": "Give the client's question word for word.", "starter": "The hard part was a question from …: \"…?\"" },
+      { "label": "What you did", "purpose": "Say the small, practical thing that answered it.", "starter": "We didn't have a good answer. So we …" },
+      { "label": "The result, then the surprise", "purpose": "Give the number, then say what really helped.", "starter": "The result was … But ask … what helped most, and …" },
+      { "label": "Advice and a question", "purpose": "Make it useful for the reader's own work.", "starter": "If you build things for …, write that page first." }
+    ],
+    "script": "We built {project}. That wasn't the hard part.\n\nThe hard part was a question from {client}: \"Who do I call when you're not here?\"\n\nWe didn't have a good answer. So we stopped for a day and wrote one. It was a single page in plain English, with one name and one phone number at the top.\n\nThe project went well. The result was {result}. But ask {client} what helped most, and you'll hear about that page.\n\nIf you make things for {audience}, write that page first. People don't only buy what you build. They buy the feeling that somebody will pick up the phone.\n\nWhat would you put on yours?",
+    "powerWords": ["the hard part", "a good answer", "a single page", "what helped most", "write that page first", "pick up the phone"],
+    "swaps": [
+      { "weak": "Thrilled and humbled to announce that our new project is finally live! What an incredible journey!", "strong": "We built {project}. That wasn't the hard part.", "why": "\"Thrilled and humbled\" is on every second post. A small mystery makes people read on." },
+      { "weak": "Customer satisfaction is our top most priority.", "strong": "We wrote one page with one name and one phone number.", "why": "Show one thing you did for a customer. Then you never need the slogan." },
+      { "weak": "Agree?", "strong": "What would you put on your page?", "why": "\"Agree?\" gets a nod. A real question gets a real comment." }
+    ],
+    "keyPoints": [
+      { "label": "What you built, in one line", "cues": ["we built", "we made", "our project", "we finished", "we launched"] },
+      { "label": "The question or problem you didn't expect", "cues": ["the hard part", "a question from", "who do i call", "didn't expect", "surprised us", "we didn't have"] },
+      { "label": "The small thing that solved it", "cues": ["a single page", "one page", "we wrote", "phone number", "so we stopped", "one name"] },
+      { "label": "One result", "cues": ["the result was", "went well", "since then", "in the end", "went up", "we saved"] },
+      { "label": "Advice and a question", "cues": ["if you", "what would you", "write that", "next time", "how do you", "my advice"] }
+    ],
+    "mistakes": [
+      "Naming a client who hasn't agreed to be in your post. Ask first.",
+      "Putting each word on a new line to look dramatic.",
+      "Tagging twenty people who had nothing to do with the project."
+    ],
+    "prompt": "Write a LinkedIn post about a project, then read it aloud. Start with what you built, give one question you didn't expect, the small thing that solved it, the result, and a question for readers."
+  },
+  {
+    "id": "b-hook-behind-the-build",
+    "title": "Behind the build: show the messy day",
+    "stage": "hook",
+    "channel": "video",
+    "domain": "web",
+    "level": 3,
+    "seconds": 48,
+    "goal": "Let people watch you work: one thing that works, one thing that doesn't, and what's next.",
+    "when": "You're in the middle of a project, and nothing looks finished enough to post.",
+    "steps": [
+      { "label": "Which day is it?", "purpose": "Say what you're building and how far you are.", "starter": "This is day nine of building …" },
+      { "label": "What works", "purpose": "Show one good thing on your screen.", "starter": "Here's the good news. We're using …, and …" },
+      { "label": "What doesn't", "purpose": "Show one real problem. This is why people stay.", "starter": "Here's the bad news. On a phone, …" },
+      { "label": "What's next", "purpose": "Say what you'll try tomorrow.", "starter": "So tomorrow, I'll …" },
+      { "label": "Promise the truth", "purpose": "Give people a reason to come back.", "starter": "I'll show you what happens, even if …" }
+    ],
+    "script": "This is day nine of building {project}. It isn't pretty yet, and that's why I'm filming it. Here's the good news. We're using {stack}, and all the parts finally talk to each other. Here's the bad news. On a phone, the main button hides behind the keyboard. I've looked at it for two hours, and now I can't see it clearly any more. So tonight, I'm going to sleep. Tomorrow, I'll put it in front of somebody who has never seen it, and I'll keep quiet and watch. I'll show you what happens, even if it's embarrassing.",
+    "powerWords": ["it isn't pretty yet", "finally talk to each other", "here's the bad news", "put it in front of", "keep quiet and watch", "even if it's embarrassing"],
+    "swaps": [
+      { "weak": "Work is in progress, coming soon.", "strong": "This is day nine, and it isn't pretty yet.", "why": "\"Coming soon\" hides the story. The messy middle is the story." },
+      { "weak": "We are facing some technical issues at the moment, but our team is working on it.", "strong": "On a phone, the main button hides behind the keyboard.", "why": "Name the exact problem. People enjoy a problem that they can see." },
+      { "weak": "Stay tuned for more updates.", "strong": "I'll show you what happens, even if it's embarrassing.", "why": "\"Stay tuned\" is a TV line. A small risk makes people come back." }
+    ],
+    "keyPoints": [
+      { "label": "What you're building, and which day it is", "cues": ["day nine", "day three", "building", "this week", "we're making", "halfway"] },
+      { "label": "One thing that works", "cues": ["good news", "it works", "is working", "finally", "we're using", "this part"] },
+      { "label": "One thing that doesn't", "cues": ["bad news", "doesn't work", "isn't working", "broken", "the problem is", "hides behind"] },
+      { "label": "What you'll do next", "cues": ["tomorrow", "next", "i'll show you", "i'm going to", "i'll try", "we'll test"] }
+    ],
+    "mistakes": [
+      "Showing a client's private data on your screen.",
+      "Waiting until everything is perfect. Then there's nothing left to watch.",
+      "Explaining the code. Show what the user sees."
+    ],
+    "prompt": "Film about 45 seconds in the middle of a project. Say what you're building, show one thing that works and one thing that doesn't, and tell people what you'll try next."
+  }
+]

@@ -1,0 +1,124 @@
+[
+  {
+    "id": "cp-revenue-profit", "a": "revenue", "b": "profit", "level": 2,
+    "difference": "Revenue is all the money that comes in from sales. Profit is what is left after you pay the costs.",
+    "gaps": [
+      { "text": "We sold $10,000 of services and spent $7,000, so our ___ was $3,000.", "answer": "profit", "wrong": "revenue", "why": "$3,000 is what is left after the costs. That is profit." },
+      { "text": "Our ___ was $80,000 last year, but after wages and rent we kept only $12,000.", "answer": "revenue", "wrong": "profit", "why": "$80,000 is all the money that came in, before any costs." },
+      { "text": "We had $50,000 in sales and $50,000 in costs, so we made no ___.", "answer": "profit", "wrong": "revenue", "why": "Money came in, but nothing was left. So there was revenue, but no profit." },
+      { "text": "Ten clients paid us $500 each, so the month's total ___ was $5,000, before any costs.", "answer": "revenue", "wrong": "profit", "why": "You are only adding up the money that came in." },
+      { "text": "If you cut your costs and your sales stay the same, your ___ goes up.", "answer": "profit", "wrong": "revenue", "why": "Sales don't change, so revenue doesn't change. More money is left, so profit goes up." }
+    ]
+  },
+  {
+    "id": "cp-price-cost", "a": "price", "b": "cost", "level": 3,
+    "difference": "The price is what the customer pays you. The cost is what you pay to make or deliver something. 'Cost' is also a verb: 'It costs $20.'",
+    "gaps": [
+      { "text": "The ___ on the menu is $18, but the ingredients come to only $6.", "answer": "price", "wrong": "cost", "why": "The number on the menu is what the customer pays." },
+      { "text": "The ingredients ___ us $6 for each plate.", "answer": "cost", "wrong": "price", "why": "You need a verb here. 'It costs us $6' means we pay $6." },
+      { "text": "The shop has put the wrong ___ tag on this jacket.", "answer": "price", "wrong": "cost", "why": "The label with the number for customers is always a 'price tag'." },
+      { "text": "Wages are our biggest ___, followed by rent.", "answer": "cost", "wrong": "price", "why": "Wages are money that the business pays out." },
+      { "text": "If we sell it below ___, we lose money on every order.", "answer": "cost", "wrong": "price", "why": "'Below cost' means for less than you paid to make it." }
+    ]
+  },
+  {
+    "id": "cp-margin-markup", "a": "margin", "b": "markup", "level": 5,
+    "difference": "Both describe the same profit. Margin compares it with the selling price. Markup compares it with your cost.",
+    "gaps": [
+      { "text": "We buy it for $50 and add a ___ of 100%, so we sell it for $100.", "answer": "markup", "wrong": "margin", "why": "You add 100% of the cost on top. That is markup." },
+      { "text": "We sell it for $100 and keep $50 of that, so our ___ is 50%.", "answer": "margin", "wrong": "markup", "why": "$50 is half of the selling price. That is margin." },
+      { "text": "The cost is $80 and the price is $100. The profit is 25% of the cost, so that is our ___.", "answer": "markup", "wrong": "margin", "why": "When you compare the profit with the cost, you get the markup." },
+      { "text": "The cost is $80 and the price is $100. The profit is 20% of the price, so that is our ___.", "answer": "margin", "wrong": "markup", "why": "When you compare the profit with the selling price, you get the margin." },
+      { "text": "If something costs you money to make, your ___ on it can never reach 100%.", "answer": "margin", "wrong": "markup", "why": "Profit is always less than the full price, so margin stays under 100%. Markup can be 200% or more." }
+    ]
+  },
+  {
+    "id": "cp-gross-net", "a": "gross", "b": "net", "level": 4,
+    "difference": "Gross is the full amount before anything is taken off. Net is what is left after tax, fees or other costs.",
+    "gaps": [
+      { "text": "Her ___ pay is $1,500 a week, and about $1,200 reaches her bank account after tax.", "answer": "gross", "wrong": "net", "why": "$1,500 is the full amount, before tax is taken off." },
+      { "text": "The platform took a 10% fee from our $1,000, so our ___ income was $900.", "answer": "net", "wrong": "gross", "why": "$900 is what was left after the fee." },
+      { "text": "___ sales were $20,000. After $2,000 of refunds, we were left with $18,000.", "answer": "Gross", "wrong": "Net", "why": "$20,000 is the total before you take off the refunds." },
+      { "text": "The ___ amount is what you really receive after tax and fees.", "answer": "net", "wrong": "gross", "why": "What you really receive is the net amount." },
+      { "text": "The salary in the job ad is ___, so remember that tax will come out of it.", "answer": "gross", "wrong": "net", "why": "Tax hasn't been taken off yet, so it is gross." }
+    ]
+  },
+  {
+    "id": "cp-invoice-receipt", "a": "invoice", "b": "receipt", "level": 2,
+    "difference": "An invoice asks someone to pay. A receipt shows that they have already paid.",
+    "gaps": [
+      { "text": "Please pay this ___ within 14 days.", "answer": "invoice", "wrong": "receipt", "why": "You pay an invoice. A receipt comes after you pay." },
+      { "text": "You've paid in full, so here is your ___.", "answer": "receipt", "wrong": "invoice", "why": "The payment is finished, and the receipt proves it." },
+      { "text": "The café printed a ___ after I tapped my card.", "answer": "receipt", "wrong": "invoice", "why": "You had already paid, so you got proof of payment." },
+      { "text": "Our ___ hasn't been paid yet, so I'll send Liam a friendly reminder.", "answer": "invoice", "wrong": "receipt", "why": "We are still waiting for the money, so it is an invoice." },
+      { "text": "Keep the ___ to prove that you've already paid for the laptop.", "answer": "receipt", "wrong": "invoice", "why": "A receipt is proof of payment. An invoice only asks for it." }
+    ]
+  },
+  {
+    "id": "cp-quote-estimate", "a": "quote", "b": "estimate", "level": 3,
+    "difference": "A quote is a fixed price for a job. If the client accepts it, you keep to it. An estimate is your best guess, so the final price can change.",
+    "gaps": [
+      { "text": "I haven't seen the roof yet, so this is only a rough ___. The final price may change.", "answer": "estimate", "wrong": "quote", "why": "The number can still change, so it's a best guess: an estimate." },
+      { "text": "The ___ is fixed: if you accept it, you pay exactly $2,400.", "answer": "quote", "wrong": "estimate", "why": "A fixed price that you keep to is a quote." },
+      { "text": "You accepted our ___ of $1,900, so we can't charge you more for the same work.", "answer": "quote", "wrong": "estimate", "why": "The client accepted a fixed price, so you must keep to it." },
+      { "text": "My ___ is somewhere between $3,000 and $5,000. I'll know more after the site visit.", "answer": "estimate", "wrong": "quote", "why": "A range that depends on more information is an estimate." },
+      { "text": "My time ___ was wrong: I guessed 20 hours, and the job took 34.", "answer": "estimate", "wrong": "quote", "why": "It was a guess about time. In business, a quote is about price." }
+    ]
+  },
+  {
+    "id": "cp-economic-economical", "a": "economic", "b": "economical", "level": 4,
+    "difference": "Economic means about the economy: jobs, money and trade in a country or an area. Economical means not wasting money, fuel or time.",
+    "gaps": [
+      { "text": "The report looks at ___ growth in Queensland.", "answer": "economic", "wrong": "economical", "why": "This is about the whole economy of the state." },
+      { "text": "Reusing one video for three posts is a very ___ way to make content.", "answer": "economical", "wrong": "economic", "why": "It doesn't waste time or money, so it is economical." },
+      { "text": "Many cafés closed during the ___ crisis.", "answer": "economic", "wrong": "economical", "why": "A crisis in the economy is an economic crisis." },
+      { "text": "We need an ___ printer that doesn't waste ink.", "answer": "economical", "wrong": "economic", "why": "Not wasting something means economical." },
+      { "text": "The government's ___ policy affects small businesses.", "answer": "economic", "wrong": "economical", "why": "A plan for the country's economy is an economic policy." }
+    ]
+  },
+  {
+    "id": "cp-borrow-lend", "a": "borrow", "b": "lend", "level": 2,
+    "difference": "You borrow something from a person: it comes to you. You lend something to a person: it goes away from you. In both, it must come back.",
+    "gaps": [
+      { "text": "Could I ___ your charger for this meeting?", "answer": "borrow", "wrong": "lend", "why": "The charger comes to you, so you borrow it." },
+      { "text": "Could you ___ me your pen for a minute?", "answer": "lend", "wrong": "borrow", "why": "The pen goes from the other person to you, so they lend it." },
+      { "text": "The bank agreed to ___ us $30,000 for the new kitchen.", "answer": "lend", "wrong": "borrow", "why": "The bank gives the money, so the bank lends." },
+      { "text": "We had to ___ money from the bank to pay for the new kitchen.", "answer": "borrow", "wrong": "lend", "why": "'From the bank' shows that the money comes to you." },
+      { "text": "Mei ___ her laptop to Tom while his was being repaired.", "answer": "lent", "wrong": "borrowed", "why": "It went from Mei 'to Tom', so Mei lent it. 'Lent' is the past of 'lend'." }
+    ]
+  },
+  {
+    "id": "cp-hire-rent", "a": "hire", "b": "rent", "level": 3,
+    "difference": "You hire people for a job. You rent a home, a shop or an office for a long time. For short use, such as a van for one day, Australians usually say 'hire'.",
+    "gaps": [
+      { "text": "We plan to ___ two support workers before Christmas.", "answer": "hire", "wrong": "rent", "why": "You hire people. You never rent them." },
+      { "text": "How much do you pay each month to ___ this shop?", "answer": "rent", "wrong": "hire", "why": "You pay every month to use a building, so you rent it." },
+      { "text": "Sione was ___ in March as our first salesperson.", "answer": "hired", "wrong": "rented", "why": "He was given a job, so he was hired." },
+      { "text": "The family has ___ the same flat for six years.", "answer": "rented", "wrong": "hired", "why": "A home for a long time is rented." },
+      { "text": "The ___ on our office goes up by $200 a month in July.", "answer": "rent", "wrong": "hire", "why": "The monthly payment for a building is called the rent." }
+    ]
+  },
+  {
+    "id": "cp-raise-rise", "a": "raise", "b": "rise", "level": 4,
+    "difference": "You raise something: a person or a company moves it up (raise, raised, raised). Something rises by itself (rise, rose, risen).",
+    "gaps": [
+      { "text": "We're going to ___ our prices by 5% in July.", "answer": "raise", "wrong": "rise", "why": "We move the prices up. After 'raise' you say what: 'our prices'." },
+      { "text": "Ad costs usually ___ before Christmas.", "answer": "rise", "wrong": "raise", "why": "The costs go up by themselves. You can't 'rise' something." },
+      { "text": "They ___ $200,000 from two investors last year.", "answer": "raised", "wrong": "rose", "why": "'Raise money' means to collect it. The past form is 'raised'." },
+      { "text": "Enquiries ___ from 20 to 35 last month.", "answer": "rose", "wrong": "raised", "why": "The number went up by itself. The past of 'rise' is 'rose'." },
+      { "text": "I'd like to ___ one question before we finish.", "answer": "raise", "wrong": "rise", "why": "You raise a question or a problem. You start talking about it." },
+      { "text": "If wages ___ again, we'll have to look at the budget.", "answer": "rise", "wrong": "raise", "why": "Wages go up by themselves here, so use 'rise'." }
+    ]
+  },
+  {
+    "id": "cp-customer-client", "a": "customer", "b": "client", "level": 3,
+    "difference": "A customer buys goods or a simple service, such as a coffee. A client pays for professional advice or work, such as legal help or design.",
+    "gaps": [
+      { "text": "The café serves about 200 ___ every morning.", "answer": "customers", "wrong": "clients", "why": "People who buy coffee are customers." },
+      { "text": "The lawyer is meeting a ___ about her contract at 10 am.", "answer": "client", "wrong": "customer", "why": "People who pay for legal advice are clients." },
+      { "text": "The supermarket opened another checkout, because ___ were waiting too long.", "answer": "customers", "wrong": "clients", "why": "People who shop in a supermarket are customers." },
+      { "text": "Our accountant looks after 40 ___, and she knows each business well.", "answer": "clients", "wrong": "customers", "why": "An accountant gives professional advice, so she has clients." },
+      { "text": "A ___ at the petrol station asked for a receipt.", "answer": "customer", "wrong": "client", "why": "Someone who buys petrol is a customer." }
+    ]
+  }
+]

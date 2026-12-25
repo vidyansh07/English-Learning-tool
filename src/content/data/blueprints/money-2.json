@@ -1,0 +1,257 @@
+[
+  {
+    "id": "b-money-margin-one-dollar",
+    "title": "Explain your margin with $1,000",
+    "stage": "money",
+    "channel": "pitch",
+    "domain": "general",
+    "level": 4,
+    "seconds": 50,
+    "goal": "Show where each dollar goes, what you keep, and why your margin is getting better.",
+    "when": "An investor, a partner or your accountant asks, \"What's your margin?\"",
+    "steps": [
+      { "label": "One sale", "purpose": "Start with a round amount, so nobody needs a calculator.", "starter": "Say a client pays us $1,000." },
+      { "label": "Take the costs away", "purpose": "Name the two or three biggest costs.", "starter": "People cost us about … Software and hosting cost another …" },
+      { "label": "Name the margin", "purpose": "Say the percentage, then say it again in cents.", "starter": "That leaves … In plain words, we keep …" },
+      { "label": "Explain the change", "purpose": "Show what you did to improve it.", "starter": "Two years ago it was closer to … What changed?" }
+    ],
+    "script": "Here's what happens to the money {business} earns. Say a client pays us $1,000. People cost us about $450. Software and hosting cost another $150. That leaves $400, so our margin is 40%. In plain words, we keep forty cents of every dollar, before office costs and tax. Two years ago, it was closer to twenty-five cents. What changed? We stopped starting every project from zero. Now we reuse the parts that work, and we spend our hours on the parts that are different for each client. So clients get a faster start, and we keep a healthier margin.",
+    "powerWords": ["that leaves", "in plain words", "of every dollar", "closer to", "from zero", "a healthier margin"],
+    "swaps": [
+      { "weak": "Our margins are very good only.", "strong": "We keep forty cents of every dollar.", "why": "A number answers the question. \"Very good\" makes people ask it again." },
+      { "weak": "We have optimised our cost structure and achieved significant operational efficiencies.", "strong": "We stopped starting every project from zero.", "why": "Say what you really did. Then the listener can believe the better number." },
+      { "weak": "Margin is 40%, means profit is 40%.", "strong": "Our margin is 40%, before office costs and tax.", "why": "Margin on a job is not the same as final profit. Say what you have not counted yet." }
+    ],
+    "keyPoints": [
+      { "label": "Start from one simple sale", "cues": ["say a client pays", "a client pays", "for every", "let's say", "for example", "imagine"] },
+      { "label": "Name the main costs", "cues": ["people cost", "wages", "software", "hosting", "staff", "costs us", "our costs"] },
+      { "label": "Say what you keep", "cues": ["that leaves", "we keep", "margin is", "of every dollar", "cents", "per cent", "percent"] },
+      { "label": "Say why it is changing", "cues": ["what changed", "we reuse", "we stopped", "used to be", "it was closer to", "two years ago", "last year"] }
+    ],
+    "mistakes": [
+      "Giving only the percentage. Many people can't picture 40%, but everyone can picture forty cents.",
+      "Hiding the costs you left out. Say \"before office costs and tax\" clearly.",
+      "Practising with the sample numbers in a real meeting. Put in your own before you go."
+    ],
+    "prompt": "Someone asks, \"What's your margin?\" Take one simple sale, remove the costs, and say what you keep in cents. Then explain one thing that improved it. Use your own real numbers."
+  },
+  {
+    "id": "b-money-recurring-revenue",
+    "title": "Recurring revenue, told to an investor",
+    "stage": "money",
+    "channel": "pitch",
+    "domain": "web",
+    "level": 4,
+    "seconds": 55,
+    "goal": "Show that part of next month's income is already there, and be open about who leaves.",
+    "when": "An investor wants to know how steady your income is, not only how big it is.",
+    "steps": [
+      { "label": "Explain the term", "purpose": "Give the plain meaning before the number.", "starter": "Recurring revenue is the money that comes in every month without …" },
+      { "label": "The base", "purpose": "Multiply clients by the fee, out loud.", "starter": "Today, … clients pay us … a month each." },
+      { "label": "In and out", "purpose": "Say how many joined and how many left.", "starter": "Last quarter, … joined and … left." },
+      { "label": "What you learned", "purpose": "Show that you asked why they left.", "starter": "We called both of them. One … The other …" },
+      { "label": "Why it matters", "purpose": "Connect it to the investor's risk.", "starter": "Here's why this matters to you." }
+    ],
+    "script": "The calmest number in our business is recurring revenue. That's the money that comes in every month without a new sale. We work with {audience}, and today forty of them pay us $300 a month each. So on the first day of every month, $12,000 is already on its way. Last quarter, nine joined and two left. We called both of them. One no longer needed us. The other found our reports hard to read, so we've rebuilt the reports. Here's why this matters to you. We don't start from zero each month. New sales sit on top of a base that mostly stays. And when a client does leave, we find out why, and we fix what we can.",
+    "powerWords": ["the calmest number", "recurring revenue", "on its way", "last quarter", "start from zero", "a base that mostly stays"],
+    "swaps": [
+      { "weak": "We have fixed income coming every month.", "strong": "On the first of every month, $12,000 is already on its way.", "why": "\"Fixed income\" usually means a pension here. Show the real monthly number." },
+      { "weak": "Nobody leaves us.", "strong": "Last quarter, nine joined and two left.", "why": "Investors don't believe \"nobody\". The true number makes the rest believable." },
+      { "weak": "Our churn was reduced drastically because of our strong focus on customer success.", "strong": "One found our reports hard to read, so we've rebuilt them.", "why": "Tell the reason and the repair. It proves that you listen." }
+    ],
+    "keyPoints": [
+      { "label": "Explain recurring revenue simply", "cues": ["every month", "without a new sale", "comes in again", "each month", "recurring", "repeat income"] },
+      { "label": "Clients multiplied by the fee", "cues": ["a month each", "pay us", "per month", "already on its way", "clients pay", "of them pay"] },
+      { "label": "Who joined and who left", "cues": ["left", "joined", "new clients", "cancelled", "stopped", "lost"] },
+      { "label": "What you did about it", "cues": ["we called", "we asked", "find out why", "we fixed", "rebuilt", "we changed", "we learned"] }
+    ],
+    "mistakes": [
+      "Counting one-off projects as recurring revenue. An investor will find it, and then doubt every other number.",
+      "Waiting to be asked how many clients leave. Say it yourself, with the reason.",
+      "Saying next year's hope in the same sentence as this month's fact."
+    ],
+    "prompt": "An investor asks, \"How steady is your income?\" Explain recurring revenue in plain words, give the monthly number, say who joined and who left, and what you learned. Use your real numbers."
+  },
+  {
+    "id": "b-money-cost-of-doing-nothing",
+    "title": "What does doing nothing cost?",
+    "stage": "money",
+    "channel": "call",
+    "domain": "ai",
+    "level": 3,
+    "seconds": 52,
+    "goal": "Put a fair number on the problem before you talk about your price.",
+    "when": "The client says, \"We've managed like this for years,\" and thinks that waiting is free.",
+    "steps": [
+      { "label": "Ask permission", "purpose": "Show that you want to count, not to scare.", "starter": "Before we talk about my price, can we put a number on the problem?" },
+      { "label": "Hours, then dollars", "purpose": "Go from hours a week to dollars a year.", "starter": "You said your team loses … hours a week. At … an hour, that's …" },
+      { "label": "Be fair", "purpose": "Say when you would tell them to leave it alone.", "starter": "If it only cost you an hour a week, I'd tell you to …" },
+      { "label": "Let them check it", "purpose": "Ask if your number is right.", "starter": "Does that look right to you, or have I got something wrong?" }
+    ],
+    "script": "{client}, before we talk about my price, can we put a number on the problem? You said your team loses about six hours a week because of {problem}. At $35 an hour, that's $210 a week. Over a working year, it's roughly $10,000. And that's only the wages. It doesn't count the stress, or the mistakes people make when they rush. I'm not saying this to scare you. If it only cost you an hour a week, I'd tell you to leave it alone. But at six hours, doing nothing has a price too. You just don't get an invoice for it. Does that number look right to you, or have I got something wrong?",
+    "powerWords": ["put a number on", "roughly", "I'm not saying this to scare you", "leave it alone", "doing nothing has a price", "look right to you"],
+    "swaps": [
+      { "weak": "You are wasting lots of money, sir.", "strong": "It's roughly $10,000 a year in wages.", "why": "\"Wasting\" blames the client. A number lets them decide for themselves." },
+      { "weak": "If you will not act now, you will lose everything.", "strong": "Doing nothing has a price too.", "why": "Fear makes people defensive. A calm fact makes them think." },
+      { "weak": "This is the actual cost, you can trust me.", "strong": "Does that number look right to you?", "why": "When clients check the sum themselves, they believe it." }
+    ],
+    "keyPoints": [
+      { "label": "Count the hours or losses", "cues": ["hours a week", "hours every week", "loses about", "you said", "each week", "every week"] },
+      { "label": "Turn it into money", "cues": ["an hour", "over a year", "a year", "roughly", "that's about", "in wages", "adds up"] },
+      { "label": "Be fair and calm", "cues": ["not saying this to scare", "leave it alone", "if it only", "to be fair", "i'm not trying to scare", "it's up to you"] },
+      { "label": "Ask them to check the number", "cues": ["look right", "sound right", "got something wrong", "is that fair", "do you agree", "correct me"] }
+    ],
+    "mistakes": [
+      "Inventing the hours yourself. Ask the client, even if their answer is smaller than you hoped.",
+      "Adding every possible loss until the number is silly. One believable cost is enough.",
+      "Going straight from the scary number to \"so sign today\"."
+    ],
+    "prompt": "A client says, \"We've always done it this way.\" Turn their lost hours into a yearly cost, stay calm and fair, and ask them to check your number."
+  },
+  {
+    "id": "b-money-ad-spend-vs-result",
+    "title": "Ad spend and what it brought back",
+    "stage": "money",
+    "channel": "call",
+    "domain": "marketing",
+    "level": 3,
+    "seconds": 55,
+    "goal": "Lead the client from money spent, to enquiries, to customers, to value, one step at a time.",
+    "when": "It's the monthly report call, and the client only wants to know if the ads are working.",
+    "steps": [
+      { "label": "Spend", "purpose": "Start with the money that went out.", "starter": "In March, we spent … on ads." },
+      { "label": "Enquiries", "purpose": "Say how many people asked, and the cost of each one.", "starter": "That brought in … enquiries, so each one cost …" },
+      { "label": "Customers", "purpose": "Say how many bought, and the cost of each one.", "starter": "From those, you won … new …" },
+      { "label": "Value", "purpose": "Put the cost beside what one customer is worth.", "starter": "One member brings in around …, and you paid … in ads." },
+      { "label": "The weak spot", "purpose": "Say what you will improve next.", "starter": "I can see a weak spot, though." }
+    ],
+    "script": "Let me walk you through March, one step at a time. We spent $2,000 on ads. That brought in 80 enquiries, so each enquiry cost you $25. From those 80, you won ten new members. That means each new member cost you $200 in ads. Now, the part that matters. Your members usually stay for about a year and pay $60 a month, so one member brings in around $720. You paid $200 in ads to bring in $720. That's before our fee, but I'm happy with it. I can see a weak spot, though. Seventy people asked and didn't join. So in April, I'd like to keep the ad spend the same and work on how fast we call people back.",
+    "powerWords": ["walk you through", "brought in", "the part that matters", "around", "a weak spot", "keep the ad spend the same"],
+    "swaps": [
+      { "weak": "Reach and impressions are increased by 40%.", "strong": "That brought in 80 enquiries.", "why": "Clients can't pay wages with impressions. Start with people who asked." },
+      { "weak": "Per lead cost is coming as $25.", "strong": "Each enquiry cost you $25.", "why": "Use a short sentence with \"each\". \"Is coming as\" is not natural English." },
+      { "weak": "Overall performance was good only, better than last month.", "strong": "You paid $200 in ads to bring in $720.", "why": "Put the two numbers side by side and let the client judge." }
+    ],
+    "keyPoints": [
+      { "label": "How much was spent", "cues": ["we spent", "ad spend", "the budget was", "spent on ads", "you spent"] },
+      { "label": "How many people asked", "cues": ["enquiries", "leads", "people asked", "messages", "calls came in", "each enquiry"] },
+      { "label": "How many became customers", "cues": ["new members", "new customers", "you won", "signed up", "bought", "joined"] },
+      { "label": "What one customer is worth", "cues": ["brings in", "is worth", "a month", "over a year", "they pay", "in return"] },
+      { "label": "What you will improve next", "cues": ["weak spot", "in april", "next month", "improve", "work on", "i'd like to"] }
+    ],
+    "mistakes": [
+      "Opening with clicks and impressions. The client is waiting to hear about customers.",
+      "Hiding the weak part of the month. If you say it first, the client trusts the good part.",
+      "Mixing two months in one sentence, so nobody knows which number is new."
+    ],
+    "prompt": "It's report day for a gym. Explain last month's ads in order: money spent, enquiries, new members, what a member is worth, and one thing you'll improve."
+  },
+  {
+    "id": "b-money-deposit-and-terms",
+    "title": "Deposit and payment terms, made friendly",
+    "stage": "money",
+    "channel": "email",
+    "domain": "general",
+    "level": 3,
+    "seconds": 45,
+    "goal": "Tie every payment to something the client receives, so the terms feel fair.",
+    "when": "The client has just said yes, and you need the deposit before you begin.",
+    "steps": [
+      { "label": "Thank them", "purpose": "Keep the good feeling. Don't jump straight to money.", "starter": "Thanks for saying yes." },
+      { "label": "Payment and reason", "purpose": "Put each payment next to what happens at that moment.", "starter": "1. Deposit: 40% when you sign. This books …" },
+      { "label": "Practical details", "purpose": "Say when and how they can pay.", "starter": "You have 14 days to pay each invoice." },
+      { "label": "One easy question", "purpose": "Finish with something quick to answer.", "starter": "Should the first invoice go to you or to …?" }
+    ],
+    "script": "Hi {client},\n\nThanks for saying yes. I'm looking forward to this one. Here's how the payments work, so there are no surprises.\n\n1. Deposit: 40% when you sign. This books your start date.\n2. Second payment: 40% when you approve the first working version.\n3. Final payment: 20% on the day we go live.\n\nWe send each invoice by email, and you have 14 days to pay it. Bank transfer or card is fine. If something changes on your side in the first week, tell me, and we'll work out a fair refund.\n\nOne quick question: should the first invoice go to you or to your accounts team?\n\nTalk soon,\n{name}\n{business}",
+    "powerWords": ["no surprises", "books your start date", "the first working version", "go live", "a fair refund", "one quick question"],
+    "swaps": [
+      { "weak": "Kindly do the needful and make the payment.", "strong": "You have 14 days to pay each invoice.", "why": "\"Do the needful\" isn't used in Australia. Say exactly what and when." },
+      { "weak": "Advance payment is compulsory.", "strong": "The deposit books your start date.", "why": "In Australia, say \"deposit\". Then give the reason instead of a rule." },
+      { "weak": "Balance amount will be taken after completion of work.", "strong": "The final 20% is due on the day we go live.", "why": "Name a clear moment. \"After completion\" can start an argument." }
+    ],
+    "keyPoints": [
+      { "label": "The deposit and what it does", "cues": ["deposit", "books your start date", "to get started", "when you sign", "upfront", "up front"] },
+      { "label": "Payments linked to progress", "cues": ["when you approve", "first working version", "second payment", "on the day we go live", "final payment", "in stages"] },
+      { "label": "How long they have to pay", "cues": ["14 days", "fourteen days", "seven days", "two weeks", "due in", "due within"] },
+      { "label": "An easy question to finish", "cues": ["should the first", "who should i send", "accounts team", "is that okay", "any questions", "quick question"] }
+    ],
+    "mistakes": [
+      "Sending the payment terms before you say thank you.",
+      "Writing \"as per our terms\" with no details. The client has to go and look for them.",
+      "Forgetting to say what happens if the client changes their mind."
+    ],
+    "prompt": "Your client has said yes. Write a friendly email that explains the deposit, the other payments and what each one is for. Finish with one easy question."
+  },
+  {
+    "id": "b-money-price-rise",
+    "title": "Tell a client the price is going up",
+    "stage": "money",
+    "channel": "email",
+    "domain": "general",
+    "level": 4,
+    "seconds": 50,
+    "goal": "Give early notice, one true reason and a real choice.",
+    "when": "Your costs have gone up, and a good client has been paying the old price for a long time.",
+    "steps": [
+      { "label": "Early and direct", "purpose": "Put the date and both prices in the first lines.", "starter": "From 1 July, your monthly plan will go from … to …" },
+      { "label": "One true reason", "purpose": "Explain it without a long defence.", "starter": "The reason is simple: …" },
+      { "label": "What stays the same", "purpose": "Calm the worry that everything is changing.", "starter": "What stays the same: …" },
+      { "label": "A real choice", "purpose": "Offer a smaller plan and say what it leaves out.", "starter": "If that doesn't suit your budget, we have a lighter plan at …" }
+    ],
+    "script": "Hi {client},\n\nI'm writing early about a change to your plan. From 1 July, it will go from $800 to $860 a month. This is our first increase in two years.\n\nThe reason is simple: the software we run for you costs more now, and we've added a second person to our support team.\n\nWhat stays the same: your contact, your reply times and everything in your current plan.\n\nIf $860 doesn't suit your budget, we have a lighter plan at $650. It has no monthly report, and I'm happy to talk you through the other differences.\n\nYou don't need to do anything today. If you have questions, reply here or call me before 15 June.\n\nThank you for working with us.\n\n{name}\n{business}",
+    "powerWords": ["I'm writing early", "our first increase", "the reason is simple", "what stays the same", "a lighter plan", "talk you through"],
+    "swaps": [
+      { "weak": "Due to unavoidable circumstances, prices are revised.", "strong": "From 1 July, it will go from $800 to $860 a month.", "why": "Say the date and both numbers. Vague words make people suspicious." },
+      { "weak": "We regret to inform you that …", "strong": "I'm writing early about a change to your plan.", "why": "\"Regret to inform\" sounds like terrible news. A small rise is only a change." },
+      { "weak": "Hope you will understand our situation and cooperate with us in this matter.", "strong": "If you have questions, reply here or call me.", "why": "\"Cooperate\" sounds like an order. Offer a conversation instead." }
+    ],
+    "keyPoints": [
+      { "label": "The date, the old price and the new price", "cues": ["from 1 july", "from july", "will go from", "will go up", "the new price", "a month", "starting from"] },
+      { "label": "One honest reason", "cues": ["the reason is", "because", "costs more", "our costs", "gone up", "we've added"] },
+      { "label": "What will not change", "cues": ["stays the same", "stay the same", "won't change", "will not change", "nothing else changes", "same service"] },
+      { "label": "A choice for the client", "cues": ["lighter plan", "smaller plan", "if it doesn't suit", "doesn't suit your budget", "another option", "happy to talk"] }
+    ],
+    "mistakes": [
+      "Hiding the new price in the fourth paragraph.",
+      "Giving five reasons. One true reason is easier to believe.",
+      "Telling the client one week before the rise. Give them at least a month."
+    ],
+    "prompt": "Your monthly price goes up on 1 July. Write to a long-term client. Give the old price, the new price, one honest reason, what stays the same, and a choice."
+  },
+  {
+    "id": "b-money-big-number",
+    "title": "Make a big number easy to hear",
+    "stage": "money",
+    "channel": "pitch",
+    "domain": "general",
+    "level": 3,
+    "seconds": 40,
+    "goal": "Say a large number slowly, then cut it down until people can feel it.",
+    "when": "You have one impressive number, and you want the room to remember it.",
+    "steps": [
+      { "label": "Say it slowly", "purpose": "Use words like \"one point two million\". Then wait.", "starter": "The number is one point two million dollars." },
+      { "label": "Say what it is", "purpose": "Explain what was counted, and where.", "starter": "That's what … cost the … we spoke to last year." },
+      { "label": "Cut it down", "purpose": "Divide it by people, then by months.", "starter": "That's … each, on average. Or think of it this way: …" },
+      { "label": "Leave one number", "purpose": "Tell them which number to keep.", "starter": "So forget the million. Remember …" }
+    ],
+    "script": "The number is one point two million dollars. That's what late invoices cost the trade businesses we spoke to last year. It's hard to picture, so let me cut it down. We spoke to one hundred businesses, so that's $12,000 each, on average. Or think of it this way: a thousand dollars a month, every month, for the average electrician, plumber or painter on our list. Most of them couldn't tell us their own figure until we did the sum together. So forget the million. Remember a thousand dollars a month.",
+    "powerWords": ["one point two million", "hard to picture", "cut it down", "think of it this way", "their own figure", "did the sum"],
+    "swaps": [
+      { "weak": "It is 1.2 millions dollars.", "strong": "It's one point two million dollars.", "why": "After a number, \"million\" has no s: two million dollars, five million people." },
+      { "weak": "It is around 12 lakh dollars.", "strong": "It's around one point two million dollars.", "why": "People here don't use lakh and crore. Say thousand, million and billion." },
+      { "weak": "This is a very huge amount.", "strong": "That's about a thousand dollars a month for each business.", "why": "\"Huge\" is already strong, so don't add \"very\". A comparison shows the size better." }
+    ],
+    "keyPoints": [
+      { "label": "Say the big number clearly", "cues": ["million", "billion", "thousand", "the number is", "in total"] },
+      { "label": "Say what was counted", "cues": ["that's what", "we spoke to", "last year", "in one year", "the cost of", "we counted"] },
+      { "label": "Make it smaller", "cues": ["each", "a month", "per person", "think of it this way", "that's the same as", "cut it down", "every day"] },
+      { "label": "Leave one number to remember", "cues": ["remember", "forget the", "if you keep one number", "the one to keep", "so just think"] }
+    ],
+    "mistakes": [
+      "Reading every digit. Round it: say \"about one point two million\", not \"one million, one hundred and ninety-eight thousand\".",
+      "Giving a number without its source. People will ask, \"Says who?\"",
+      "Putting two big numbers in the same sentence."
+    ],
+    "prompt": "Choose one big, true number from your work. Say it slowly, say what it counts, and cut it down to one person or one month. Finish with the number you want people to remember."
+  }
+]

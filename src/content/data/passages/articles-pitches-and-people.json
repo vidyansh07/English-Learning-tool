@@ -1,0 +1,143 @@
+[
+  {
+    "id": "ap-pitch-clinic-opening",
+    "title": "Opening an investor pitch",
+    "domain": "ai",
+    "level": 4,
+    "text": "Imagine you run [[a]] small clinic. [[The]] phone rings 60 times [[a]] day, and one in four callers hangs up. Each of them is [[a]] person in pain and [[an]] appointment you didn't book. We're building [[an]] AI receptionist for clinics like that. In [[the]] next 12 months, we want to reach 200 clinics in [[–]] Australia. We're raising $400,000, and [[the]] money has one job: to hire [[–]] good engineers.",
+    "reasons": [
+      "This is an imaginary clinic, mentioned for the first time.",
+      "It is the phone in that clinic, so it is clear which one.",
+      "It means 'in each day'.",
+      "Each caller is one person, and you don't know who.",
+      "It pairs with 'a person'. Appointment starts with a vowel sound.",
+      "Your listener hears about it for the first time.",
+      "The next 12 months are the ones that start today.",
+      "Most country names take no article.",
+      "It is the $400,000 you just talked about.",
+      "You don't know them yet. Plural and not known = no article."
+    ]
+  },
+  {
+    "id": "ap-pitch-calmer-care",
+    "title": "A vision for calmer care",
+    "domain": "care",
+    "level": 5,
+    "text": "My mother was [[a]] support worker for 20 years. She loved her job, but she spent [[the]] last hour of every shift on forms. That adds up to about five hours [[a]] week that nobody, neither worker nor participant, gets back. So our vision is simple: [[–]] notes that write themselves while you talk, checked by the person who did [[the]] work. We don't want to replace [[–]] human care. We want to protect it. In [[the]] long run, every provider, whether it is [[a]] two-person team or [[a]] national organisation, should be able to end [[the]] day with a conversation, not [[a]] keyboard.",
+    "reasons": [
+      "It is a job, and many people do it.",
+      "Each shift has one last hour, so use 'the'.",
+      "It means 'in each week'.",
+      "Notes like this in general. Plural = no article.",
+      "It is the work from that shift, so it is clear which work.",
+      "Care in general can't be counted.",
+      "'In the long run' is a fixed phrase.",
+      "Any team of two people. The next word sounds like 'too'.",
+      "Any organisation of this size, not a known one.",
+      "It means the working day that is ending.",
+      "It pairs with 'a conversation': one thing, any one."
+    ]
+  },
+  {
+    "id": "ap-pitch-how-we-make-money",
+    "title": "Two ways we earn",
+    "domain": "web",
+    "level": 4,
+    "text": "We make [[–]] money in two ways. First, every customer pays [[a]] monthly fee of $79. Second, larger customers pay [[a]] one-off setup fee, because they usually need [[–]] help with old data. Our revenue grew from $40,000 to $110,000 last year. [[The]] biggest cost is [[–]] support, not marketing. That's why we're building [[a]] help centre that answers [[the]] ten most common questions. If it works, we can grow without hiring [[an]] extra person every month.",
+    "reasons": [
+      "You can't count money, and you mean it in general.",
+      "Each customer pays one fee. You mention it for the first time.",
+      "'One' in one-off sounds like 'won', a consonant sound.",
+      "You can't count help here, so no article.",
+      "'Biggest' takes 'the'.",
+      "Support in general can't be counted.",
+      "It is new and not finished yet.",
+      "'Most common' takes 'the': the ten most common questions.",
+      "One more person, any person. Extra starts with a vowel sound."
+    ]
+  },
+  {
+    "id": "ap-proposal-what-is-included",
+    "title": "What is included",
+    "domain": "web",
+    "level": 4,
+    "text": "[[The]] price above covers six pages, including the writing and testing. It doesn't cover a photo shoot, but we can recommend [[a]] local photographer. You'll see [[an]] early version after ten days, so if there are [[–]] problems, we can fix them before they get expensive. Please send us one set of changes at [[a]] time, by [[–]] email. Your last payment is due on [[the]] day your site goes [[–]] live, not before.",
+    "reasons": [
+      "'Above' says exactly which price you mean.",
+      "It is a job, and you haven't named a person.",
+      "First mention. Early starts with a vowel sound.",
+      "You don't know which problems yet. Plural = no article.",
+      "'One at a time' is a fixed phrase.",
+      "'By email' is a fixed phrase with no article.",
+      "'Your site goes live' says exactly which day.",
+      "'Go live' is a fixed phrase with no article."
+    ]
+  },
+  {
+    "id": "ap-networking-meet-dev",
+    "title": "Hi, I'm Dev",
+    "domain": "general",
+    "level": 1,
+    "text": "Hi, I'm Dev. I'm [[a]] web developer, and I live in [[–]] Perth. I help small shops sell [[–]] things online. My wife is [[an]] artist, so I built my first website for her. It was [[a]] simple site with ten paintings. She sold [[the]] first painting in two days! So, what do you do?",
+    "reasons": [
+      "It is a job, and many people do it.",
+      "Most city names take no article.",
+      "Many different things, no exact ones. Plural = no article.",
+      "It is a job. Artist starts with a vowel sound.",
+      "You are telling Dev's story for the first time, so the site is new.",
+      "'First' takes 'the': only one painting can be first."
+    ]
+  },
+  {
+    "id": "ap-tips-before-a-client-coffee",
+    "title": "My coffee-meeting routine",
+    "domain": "general",
+    "level": 2,
+    "text": "Before I meet [[a]] new client, I do three things. First, I read [[the]] home page of their website and look at their latest reviews. Second, I write down one question that [[the]] internet can't answer. Third, I arrive ten minutes early and find [[a]] quiet table. [[The]] client always talks first. I listen for [[an]] hour if I need to. I never open my laptop unless they ask for [[a]] demo. It sounds simple, but [[–]] good questions win more work than good slides.",
+    "reasons": [
+      "You do this with any new client, not one known person.",
+      "A website has one home page.",
+      "There is only one internet.",
+      "Any quiet table is fine.",
+      "Now you mean the person at your table.",
+      "The h in hour is silent, so use 'an'.",
+      "One demo that nobody has planned yet.",
+      "This is true for good questions in general."
+    ]
+  },
+  {
+    "id": "ap-care-family-update",
+    "title": "Your father's week",
+    "domain": "care",
+    "level": 3,
+    "text": "Hi Mrs Nguyen, here's [[a]] quick update about your father's week. On Monday he went to our community garden with Sione and planted [[–]] tomatoes. He told everyone [[a]] funny story about his old farm. On Wednesday he felt tired, so they stayed at [[–]] home and listened to [[–]] music. [[The]] next visit is on Friday at ten. He'd love to see [[the]] family photos you mentioned, so please bring them if you can.",
+    "reasons": [
+      "You can count updates, and this one is new for her.",
+      "Some tomatoes, no exact ones. Plural = no article.",
+      "She hears about this story for the first time.",
+      "'At home' is a fixed phrase with no article.",
+      "Music in general can't be counted.",
+      "There is only one next visit.",
+      "'You mentioned' says exactly which photos."
+    ]
+  },
+  {
+    "id": "ap-marketing-may-report",
+    "title": "Explaining the May report",
+    "domain": "marketing",
+    "level": 4,
+    "text": "[[The]] number of people who saw your ads in May fell by 10%, but [[the]] number who booked went up from 22 to 35. That's [[a]] good sign: you're reaching fewer people, but they're [[the]] right ones. [[The]] cost of each booking dropped from $41 to $26. We tested two ads, and [[the]] one with a real staff photo won easily. For June, I suggest [[a]] small change: let's move $200 [[a]] month from search to [[–]] Instagram. It's [[an]] easy test, because we can switch back at any time.",
+    "reasons": [
+      "You mean one exact figure: the number of people.",
+      "One exact figure again. 'A number' would mean 'several'.",
+      "One of many possible signs. You can count signs.",
+      "You mean the people who are right for this business.",
+      "Each booking has one cost, so say the cost of it.",
+      "'With a real staff photo' says which of the two ads.",
+      "Your client hears this idea for the first time.",
+      "It means 'in each month'.",
+      "Brand names of apps take no article.",
+      "One kind of test. Easy starts with a vowel sound."
+    ]
+  }
+]

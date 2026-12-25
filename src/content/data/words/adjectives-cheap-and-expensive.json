@@ -1,0 +1,151 @@
+[
+  {
+    "id": "w-affordable", "word": "affordable", "pos": "adjective", "level": 2,
+    "hindi": "किफ़ायती",
+    "meaning": "not too expensive for the person who is buying",
+    "replaces": ["cheap"],
+    "synonyms": [
+      { "word": "inexpensive", "nuance": "neutral; the price is low" },
+      { "word": "budget-friendly", "nuance": "informal; for people who watch their money" },
+      { "word": "reasonable", "nuance": "a fair price, not too high" }
+    ],
+    "antonyms": ["expensive", "unaffordable"],
+    "ladder": ["affordable", "cheap", "dirt-cheap"],
+    "collocations": ["affordable prices", "an affordable plan", "affordable for small businesses", "affordable housing"],
+    "examples": [
+      { "context": "client", "text": "We have an **affordable** starter plan at $49 a month. You can change it any time." },
+      { "context": "social", "text": "Five **affordable** gifts from local makers, all under $30." },
+      { "context": "writing", "text": "Could you suggest a more **affordable** venue? Our limit is $600." },
+      { "context": "pitch", "text": "A night receptionist isn't **affordable** for a clinic of three people. We built this for them." }
+    ],
+    "watchOut": "Cheap can also mean poor quality. When you talk about your own price, say affordable.",
+    "distractors": ["forgetful", "frustrated", "overdue", "verbal"]
+  },
+  {
+    "id": "w-cost-effective", "word": "cost-effective", "pos": "adjective", "level": 3,
+    "hindi": "पैसा वसूल",
+    "meaning": "giving a good result for the money you spend",
+    "replaces": ["cheap", "good"],
+    "synonyms": [
+      { "word": "economical", "nuance": "uses less money, fuel or time" },
+      { "word": "good-value", "nuance": "simple; worth its price" },
+      { "word": "money-saving", "nuance": "helps you spend less" }
+    ],
+    "antonyms": ["wasteful", "uneconomical"],
+    "collocations": ["a cost-effective solution", "the most cost-effective option", "cost-effective marketing", "highly cost-effective"],
+    "examples": [
+      { "context": "client", "text": "Email is your most **cost-effective** channel: $3 for each booking, compared with $21 for ads." },
+      { "context": "social", "text": "My most **cost-effective** purchase this year: a $35 microphone." },
+      { "context": "writing", "text": "It is more **cost-effective** to repair the printer than to replace it." },
+      { "context": "pitch", "text": "For a small provider, one shared agent is more **cost-effective** than five separate apps." }
+    ],
+    "watchOut": "Cheap is only about the price. Cost-effective is about the price and the result.",
+    "distractors": ["vacant", "anxious", "musical", "retired"]
+  },
+  {
+    "id": "w-competitive", "word": "competitive", "pos": "adjective", "level": 4,
+    "hindi": "प्रतिस्पर्धी",
+    "meaning": "as good as other offers, or better; also, wanting to win",
+    "replaces": ["cheap", "good"],
+    "synonyms": [
+      { "word": "well-priced", "nuance": "a fair price for what you get" },
+      { "word": "attractive", "nuance": "makes people want to say yes: an attractive rate" },
+      { "word": "keen", "nuance": "low, when sellers talk about prices: 'our keen prices'" }
+    ],
+    "antonyms": ["uncompetitive", "overpriced"],
+    "collocations": ["competitive prices", "a competitive rate", "a competitive market", "highly competitive"],
+    "examples": [
+      { "context": "client", "text": "Our rate is **competitive**: two other local quotes were $200 and $450 higher." },
+      { "context": "social", "text": "Can't offer **competitive** prices? Offer faster delivery and a real person on the phone." },
+      { "context": "writing", "text": "We offer a **competitive** salary, a work phone and every second Friday off." },
+      { "context": "pitch", "text": "It's a **competitive** market with 30 agencies in this city, so we chose one niche: vets." }
+    ],
+    "distractors": ["soundproof", "courteous", "waterproof", "laminated"]
+  },
+  {
+    "id": "w-costly", "word": "costly", "pos": "adjective", "level": 3,
+    "hindi": "महँगा पड़ने वाला",
+    "meaning": "expensive, often because of a mistake or a delay",
+    "replaces": ["expensive"],
+    "synonyms": [
+      { "word": "pricey", "nuance": "informal; a bit too expensive" },
+      { "word": "dear", "nuance": "spoken; common with older Australians: 'It's a bit dear'" },
+      { "word": "high-cost", "nuance": "neutral; for reports" }
+    ],
+    "antonyms": ["cheap", "inexpensive"],
+    "ladder": ["cheap", "costly", "ruinous"],
+    "collocations": ["a costly mistake", "a costly delay", "costly repairs", "too costly"],
+    "examples": [
+      { "context": "client", "text": "A wrong address on 2,000 flyers is a **costly** mistake, so please check the proof twice." },
+      { "context": "social", "text": "My most **costly** error last year? Saying yes to a job without a contract." },
+      { "context": "writing", "text": "Changing the design after printing would be **costly**, around $1,900." },
+      { "context": "pitch", "text": "Each no-show is **costly** for a clinic: about $90 for an empty half-hour." }
+    ],
+    "watchOut": "It ends in -ly, but it describes a thing, not an action: 'a costly mistake'.",
+    "distractors": ["musical", "wireless", "courteous", "talkative"]
+  },
+  {
+    "id": "w-premium", "word": "premium", "pos": "adjective", "level": 3,
+    "hindi": "उच्च दर्जे का",
+    "meaning": "better quality than normal, with a higher price",
+    "replaces": ["expensive", "good"],
+    "synonyms": [
+      { "word": "high-end", "nuance": "for expensive products and shops" },
+      { "word": "top-tier", "nuance": "the highest level in a list" },
+      { "word": "upmarket", "nuance": "for customers who spend more; Australian and British" }
+    ],
+    "antonyms": ["basic", "budget"],
+    "ladder": ["basic", "standard", "premium"],
+    "collocations": ["a premium plan", "a premium service", "a premium brand", "premium quality"],
+    "examples": [
+      { "context": "client", "text": "The **premium** plan adds weekend support. If you close on weekends, you don't need it." },
+      { "context": "social", "text": "Want to charge **premium** prices? Answer the phone, arrive on time and send clear quotes." },
+      { "context": "writing", "text": "We use **premium** paper for wedding invitations and standard paper for everything else." },
+      { "context": "pitch", "text": "We sell a **premium** service, so every client gets a named person, not a ticket number." }
+    ],
+    "watchOut": "In insurance, a premium is a noun: it is the money you pay for your cover.",
+    "distractors": ["shy", "curious", "overwhelmed", "forgetful"]
+  },
+  {
+    "id": "w-overpriced", "word": "overpriced", "pos": "adjective", "level": 3,
+    "hindi": "ज़रूरत से ज़्यादा महँगा",
+    "meaning": "costing more than it is worth",
+    "replaces": ["expensive"],
+    "synonyms": [
+      { "word": "inflated", "nuance": "pushed higher than normal: inflated prices" },
+      { "word": "exorbitant", "nuance": "far too high; stronger and more formal" },
+      { "word": "excessive", "nuance": "more than is reasonable: excessive fees" }
+    ],
+    "antonyms": ["underpriced", "well-priced"],
+    "collocations": ["overpriced coffee", "an overpriced quote", "overpriced for what you get", "seem overpriced"],
+    "examples": [
+      { "context": "client", "text": "If you feel we're **overpriced**, let's compare our quote with the other one, line by line." },
+      { "context": "social", "text": "A $300 tool isn't **overpriced** if it saves you ten hours a week. An unused $9 one is." },
+      { "context": "writing", "text": "I think the second quote is **overpriced**. It charges $400 for one photo." },
+      { "context": "pitch", "text": "Owners called the big systems **overpriced** for a team of five, so we charge per location." }
+    ],
+    "distractors": ["anxious", "bilingual", "talkative", "punctual"]
+  },
+  {
+    "id": "w-steep", "word": "steep", "pos": "adjective", "level": 3,
+    "hindi": "बहुत ऊँचा",
+    "meaning": "too high, for a price; also, rising or falling quickly",
+    "replaces": ["expensive", "high"],
+    "synonyms": [
+      { "word": "hefty", "nuance": "large and not welcome: a hefty fee" },
+      { "word": "stiff", "nuance": "high and hard to accept: a stiff fine" },
+      { "word": "unreasonable", "nuance": "not fair" }
+    ],
+    "antonyms": ["reasonable", "gentle"],
+    "ladder": ["fair", "steep", "sky-high"],
+    "collocations": ["a steep price", "a steep increase", "a steep learning curve", "a bit steep"],
+    "examples": [
+      { "context": "client", "text": "I know $6,000 sounds **steep**. Let me show you what it includes and what you can remove." },
+      { "context": "social", "text": "A new editing app has a **steep** learning curve. Give it one weekend before you quit." },
+      { "context": "writing", "text": "There was a **steep** rise in freight costs in May, from $9 to $15 a parcel." },
+      { "context": "pitch", "text": "After a **steep** drop in walk-in customers, the florist moved most of its sales online." }
+    ],
+    "watchOut": "'That's a bit steep' is a polite, common Australian way to say 'That's too expensive'.",
+    "distractors": ["retired", "confidential", "courteous", "eligible"]
+  }
+]

@@ -1,0 +1,258 @@
+[
+  {
+    "id": "b-money-how-we-earn",
+    "title": "How we make money, in three streams",
+    "stage": "money",
+    "channel": "call",
+    "domain": "general",
+    "level": 2,
+    "seconds": 50,
+    "goal": "Explain where your income comes from so clearly that the listener could repeat it.",
+    "when": "A client, a partner or a friend asks, \"So how does your business actually make money?\"",
+    "steps": [
+      { "label": "Give the number first", "purpose": "People listen better when they know how many points are coming.", "starter": "We earn in three ways." },
+      { "label": "The one-off work", "purpose": "Say what a client pays for once.", "starter": "First, the build. A client pays once, and we …" },
+      { "label": "The monthly work", "purpose": "Say what they get every month, not only that there is a fee.", "starter": "Second, the monthly plan. For a regular fee, we …" },
+      { "label": "The extra", "purpose": "Add one smaller stream and keep it short.", "starter": "Third, training. Some teams book …" },
+      { "label": "Point to the engine", "purpose": "Say which stream matters most, and why.", "starter": "Our steady income comes from … because …" }
+    ],
+    "script": "People often ask how {business} makes money, so here's the simple version. We earn in three ways. First, the build. A client pays once, and we design and launch their system. Second, the monthly plan. For a smaller, regular fee, we keep that system running, fix problems and improve it. Third, training. Some teams book a half-day session so their staff feel confident. The build pays for the heavy work at the start. The monthly plan brings in our steady income, because a system needs looking after long after launch day. So that's the whole model: build it once, then look after it every month.",
+    "powerWords": ["the simple version", "pays once", "regular fee", "feel confident", "steady income", "the whole model"],
+    "swaps": [
+      { "weak": "We are having three type of income.", "strong": "We earn in three ways.", "why": "For facts, say \"we have\", not \"we are having\". \"We earn\" is shorter still." },
+      { "weak": "Monthly maintenance charges will be there.", "strong": "For a regular fee, we keep your system running.", "why": "Tell the client what they get, not only that a charge exists." },
+      { "weak": "Our revenue comes from multiple sources, big and small.", "strong": "Our steady income comes from the monthly plan.", "why": "Name the source. \"Multiple sources\" gives the listener nothing to remember." }
+    ],
+    "keyPoints": [
+      { "label": "Say how many ways you earn", "cues": ["three ways", "two ways", "four ways", "three streams", "three parts", "we earn in", "make money in"] },
+      { "label": "The work people pay for once", "cues": ["pays once", "pay once", "one-off", "one off", "one time", "the build", "project fee", "setup fee"] },
+      { "label": "The money that comes in every month", "cues": ["monthly plan", "every month", "monthly fee", "regular fee", "each month", "subscription", "retainer"] },
+      { "label": "Which part matters most, and why", "cues": ["steady income", "most of our", "main income", "biggest part", "most important", "matters most"] }
+    ],
+    "mistakes": [
+      "Listing every small service you sell. Three streams are easy to remember. Nine are not.",
+      "Saying \"maintenance\" without explaining what you do each month.",
+      "Mentioning the monthly fee quietly at the end, as if you were embarrassed by it."
+    ],
+    "prompt": "A new client asks, \"How does your business make money?\" Say how many ways first. Then explain each way in one or two sentences."
+  },
+  {
+    "id": "b-money-revenue-vs-profit",
+    "title": "Revenue and profit in 30 seconds",
+    "stage": "money",
+    "channel": "call",
+    "domain": "general",
+    "level": 2,
+    "seconds": 35,
+    "goal": "Show the difference between revenue and profit with one small example.",
+    "when": "Someone is excited about big sales and has not mentioned the costs yet.",
+    "steps": [
+      { "label": "Two short meanings", "purpose": "Give each word one plain line.", "starter": "Revenue is all the money that comes in from sales. Profit is …" },
+      { "label": "One familiar example", "purpose": "Use a place everybody knows, with round numbers.", "starter": "Picture a café. In March it sells …" },
+      { "label": "Take away the costs", "purpose": "Let the listener hear the money shrink.", "starter": "Rent, wages and ingredients cost …" },
+      { "label": "Why it matters", "purpose": "Bring the lesson back to their business.", "starter": "That's why I'll always show you …" }
+    ],
+    "script": "Two words often get mixed up, so let's separate them. Revenue is all the money that comes in from sales. Profit is what's left after you pay the bills. Picture a café. In March, it sells $40,000 worth of food and coffee. That's revenue. Rent, wages and ingredients cost $35,000. So the café keeps $5,000. That's profit. The café was busy all month, but it kept one dollar in every eight. That's why I'll always show you both numbers.",
+    "powerWords": ["mixed up", "comes in", "what's left", "picture a café", "one dollar in every eight", "both numbers"],
+    "swaps": [
+      { "weak": "We did profit of $40,000 in sales.", "strong": "We made $40,000 in sales and kept $5,000 as profit.", "why": "Sales and profit are different numbers. Say both, and name each one." },
+      { "weak": "after deducting all the expenditures", "strong": "after you pay the bills", "why": "Everyday words are faster to understand than accounting words." },
+      { "weak": "These are two totally different concepts.", "strong": "Revenue comes in. Profit is what's left.", "why": "Don't only say that they are different. Show how." }
+    ],
+    "keyPoints": [
+      { "label": "Revenue is the money coming in", "cues": ["comes in", "coming in", "money in", "total sales", "all the money", "all the sales"] },
+      { "label": "Profit is what you keep", "cues": ["what's left", "what is left", "left over", "after costs", "after you pay", "you keep", "keeps"] },
+      { "label": "A small, familiar example", "cues": ["café", "cafe", "a shop", "picture", "for example", "imagine", "let's say"] },
+      { "label": "Name some real costs", "cues": ["rent", "wages", "ingredients", "bills", "staff costs", "expenses"] }
+    ],
+    "mistakes": [
+      "Using a huge company as the example. A café or a small shop is easier to picture.",
+      "Giving three numbers without saying which one is revenue and which one is profit.",
+      "Saying \"profit\" when you only mean sales."
+    ],
+    "prompt": "A client says, \"We made forty thousand last month, so we're doing well, right?\" Explain revenue and profit in about 30 seconds, with one simple example."
+  },
+  {
+    "id": "b-money-say-your-price",
+    "title": "Say your price without apologising",
+    "stage": "money",
+    "channel": "call",
+    "domain": "general",
+    "level": 3,
+    "seconds": 45,
+    "goal": "Say the price in one calm breath, then explain what is and isn't included.",
+    "when": "The client asks, \"So how much is it?\" and you feel like apologising.",
+    "steps": [
+      { "label": "Price first", "purpose": "Say the number in a short sentence. Then breathe.", "starter": "So, the price. It costs …" },
+      { "label": "What it covers", "purpose": "Give three things the client will really feel.", "starter": "Here's what that covers." },
+      { "label": "What it doesn't cover", "purpose": "Say the limits now, not on the invoice.", "starter": "Two things are not included. One is …" },
+      { "label": "Check", "purpose": "Invite an honest reaction.", "starter": "Does that fit what you had in mind, or …?" }
+    ],
+    "script": "So, the price. It costs {price}. Here's what that covers. We set everything up and connect it to the tools you already use. We train your team, so nobody feels lost. And you get a real person to call when something goes wrong. Two things are not included. One is ad spend: if you run ads, you pay the platform directly. The other is extra work outside what we've agreed. You'd see a quote for that before we start, so there are no surprises on the invoice. Does that fit what you had in mind, or is it more than you expected?",
+    "powerWords": ["here's what that covers", "a real person", "not included", "ad spend", "no surprises", "what you had in mind"],
+    "swaps": [
+      { "weak": "Actually, our price is little bit high, but …", "strong": "It costs {price}.", "why": "An apology makes the price sound wrong. Say it once, then breathe." },
+      { "weak": "Everything is included, don't worry.", "strong": "Two things are not included: ad spend and extra work.", "why": "Clear limits build more trust than the word \"everything\"." },
+      { "weak": "Is it okay for you?", "strong": "Does that fit what you had in mind?", "why": "This asks for an honest answer, not a polite yes." }
+    ],
+    "keyPoints": [
+      { "label": "Say the price in a plain sentence", "cues": ["it costs", "the price is", "the cost is", "our fee is", "our price is", "it's going to cost"] },
+      { "label": "What the client gets for it", "cues": ["covers", "you get", "it includes", "set everything up", "set it up", "train your team", "support"] },
+      { "label": "What is not included", "cues": ["not included", "doesn't include", "ad spend", "extra work", "separate quote", "on top of that"] },
+      { "label": "Ask for an honest reaction", "cues": ["does that fit", "how does that sound", "what you had in mind", "you expected", "your budget", "does that work"] }
+    ],
+    "mistakes": [
+      "Talking for a minute before you say the number. The client stops listening and starts guessing.",
+      "Offering a discount before the client has said anything.",
+      "Forgetting to mention ad spend or other costs that somebody else will charge."
+    ],
+    "prompt": "Your client asks, \"How much is it?\" Say your price first. Then say what it covers, what it doesn't cover, and check how they feel about it."
+  },
+  {
+    "id": "b-money-three-tier-offer",
+    "title": "Three options, one honest recommendation",
+    "stage": "money",
+    "channel": "call",
+    "domain": "marketing",
+    "level": 3,
+    "seconds": 60,
+    "goal": "Present three packages, say who each one suits, and recommend one with a reason.",
+    "when": "You have a small, a medium and a large package, and the client will ask which one to choose.",
+    "steps": [
+      { "label": "Promise a recommendation", "purpose": "Tell them they won't have to choose alone.", "starter": "I've put together three options, and I'll tell you which one I'd pick." },
+      { "label": "Name, price, who it suits", "purpose": "Use the same pattern three times, so it's easy to compare.", "starter": "The first is …, at … a month. It suits …" },
+      { "label": "Recommend one", "purpose": "Choose for them and use their own words as the reason.", "starter": "For you, I'd choose … You told me …" },
+      { "label": "Hand it back", "purpose": "Let the client react to your choice.", "starter": "Which one feels closest to what you need?" }
+    ],
+    "script": "Nikos, I've put together three options for the clinic, and I'll tell you which one I'd pick. The first is Starter, at $600 a month. We look after your Google listing and your reviews. It suits a clinic with one physio and a small budget. The second is Growth, at $1,200 a month. You get everything in Starter, plus two short videos a week and a monthly report. It suits a clinic with quiet days to fill. The third is Partner, at $2,500 a month. We run your ads as well, with the ad spend on top, and we meet every fortnight. For you, I'd choose Growth. You told me Tuesdays and Thursdays are quiet, so that's where I'd start. Partner would be too much, too soon. Which one feels closest to what you need?",
+    "powerWords": ["put together", "I'd pick", "it suits", "every fortnight", "too much, too soon", "closest to what you need"],
+    "swaps": [
+      { "weak": "You can choose any one, all are best.", "strong": "For you, I'd choose Growth.", "why": "The client wants your opinion. If all are best, none of them is." },
+      { "weak": "In this package you will be getting so many things, it is really full value for your money.", "strong": "You get two short videos a week and a monthly report.", "why": "Count the things. \"So many\" sounds like a sales trick." },
+      { "weak": "The basic plan is only for small people.", "strong": "It suits a clinic with one physio and a small budget.", "why": "\"It suits\" is kind and clear. It describes a situation, not a person." }
+    ],
+    "keyPoints": [
+      { "label": "Say there are three options", "cues": ["three options", "three packages", "three plans", "three choices", "the first is", "the second is"] },
+      { "label": "Who each option suits", "cues": ["it suits", "suits a", "good for a", "right for a", "made for", "best for"] },
+      { "label": "Recommend one", "cues": ["i'd choose", "i would choose", "i'd pick", "i recommend", "my advice", "i'd go with"] },
+      { "label": "Use their own situation as the reason", "cues": ["you told me", "you said", "you mentioned", "because you", "in your case"] },
+      { "label": "Ask which one feels right", "cues": ["which one", "closest to", "what do you think", "how do they sound", "feels right"] }
+    ],
+    "mistakes": [
+      "Reading out every feature. Give one or two differences for each option.",
+      "Recommending the most expensive option without a reason from the client's own situation.",
+      "Using a different pattern for each option, so the client can't compare them."
+    ],
+    "prompt": "Present three packages to a client. For each one, say the name, the price and who it suits. Then recommend one and explain why."
+  },
+  {
+    "id": "b-money-retainer-vs-project",
+    "title": "Monthly retainer or one-off project?",
+    "stage": "money",
+    "channel": "call",
+    "domain": "marketing",
+    "level": 3,
+    "seconds": 50,
+    "goal": "Help a client choose between a monthly fee and a one-off price with one question.",
+    "when": "The client asks, \"Why do I have to pay every month? Can't I just pay once?\"",
+    "steps": [
+      { "label": "Two ways", "purpose": "Say there is a choice, and that it depends on the job.", "starter": "There are two ways to work with us, and …" },
+      { "label": "Picture one: the fence", "purpose": "Compare a project with a job that ends.", "starter": "A project is like building a fence." },
+      { "label": "Picture two: the gardener", "purpose": "Compare a retainer with care that continues.", "starter": "A retainer is more like having a gardener." },
+      { "label": "The deciding question", "purpose": "Give the client a question they can answer alone.", "starter": "When this is done, will it need …?" }
+    ],
+    "script": "There are two ways to work with {business}, and the right one depends on the job. A project is like building a fence. We agree on the work, we do it, you pay, and it's finished. A new website is a good example. A retainer is more like having a gardener. The work is never really finished, so you pay a set amount each month, and we keep showing up. Social media and ads usually fit there. So ask yourself one question. When this is done, will it need someone every week? If the answer is no, choose a project, and don't pay us monthly for nothing. If the answer is yes, a retainer is easier to plan for.",
+    "powerWords": ["depends on the job", "a set amount", "keep showing up", "ask yourself", "for nothing", "easier to plan for"],
+    "swaps": [
+      { "weak": "You have to pay monthly, it is our policy.", "strong": "This work continues every week, so a monthly fee fits it.", "why": "A policy sounds cold. A reason helps the client agree." },
+      { "weak": "Retainer means ongoing engagement model.", "strong": "A retainer is like having a gardener.", "why": "A picture explains a new word faster than three more new words." },
+      { "weak": "One-time project is there and retainer is also there.", "strong": "There are two ways to work with us.", "why": "Start with \"There are …\" and a number. It is the natural English order." }
+    ],
+    "keyPoints": [
+      { "label": "There are two ways to work", "cues": ["two ways", "two options", "two choices", "two models", "either a project", "depends on"] },
+      { "label": "A project ends", "cues": ["it's finished", "one-off", "one off", "pay once", "it ends", "it's done", "like building"] },
+      { "label": "A retainer continues", "cues": ["each month", "every month", "monthly", "keep showing up", "ongoing", "never really finished", "gardener"] },
+      { "label": "Help them decide", "cues": ["ask yourself", "will it need", "if the answer is", "if you need", "choose a project"] }
+    ],
+    "mistakes": [
+      "Using the word \"retainer\" without explaining it. Many clients hear it for the first time from you.",
+      "Pushing the monthly option when the job clearly ends.",
+      "Comparing only the prices, and not the type of work."
+    ],
+    "prompt": "A client asks, \"Can't I just pay once?\" Explain the difference between a project and a monthly retainer with two everyday pictures. Finish with a question that helps them choose."
+  },
+  {
+    "id": "b-money-roi-their-numbers",
+    "title": "Return on investment without a promise",
+    "stage": "money",
+    "channel": "call",
+    "domain": "ai",
+    "level": 4,
+    "seconds": 60,
+    "goal": "Work out the possible return with the client's own numbers, and stay honest about it.",
+    "when": "The client asks, \"What will I get back?\" and you want to answer without guaranteeing anything.",
+    "steps": [
+      { "label": "Their numbers", "purpose": "Start from facts the client gave you, so they trust the sum.", "starter": "Let's work it out using your own numbers." },
+      { "label": "The careful sum", "purpose": "Go one step at a time and choose low numbers.", "starter": "Suppose half of those callers …" },
+      { "label": "Next to the cost", "purpose": "Put the possible gain beside your price.", "starter": "So that's around … a week. The system costs …" },
+      { "label": "The honest line", "purpose": "Say clearly that this is a test, not a promise.", "starter": "Now, I can't promise you that result." },
+      { "label": "How we'll know", "purpose": "Agree on a date to check the real numbers.", "starter": "What I can do is measure it with you for …" }
+    ],
+    "script": "Let's work out the return using your own numbers, {client}, not mine. You told me the phone rings out about ten times a week. Suppose half of those callers left their details with our assistant. That's five people you can call back. You usually win two jobs in every five, and each job leaves you about $400 after costs. So that's around $800 a week. The assistant costs $300 a week. On paper, it pays for itself. Now, I can't promise you that result. Some weeks will be slower. What I can do is measure it with you for six weeks. If the numbers don't add up by then, we'll stop, and you'll know for certain.",
+    "powerWords": ["your own numbers", "rings out", "suppose", "after costs", "on paper", "pays for itself", "add up"],
+    "swaps": [
+      { "weak": "You will get 100% guaranteed ROI, sir.", "strong": "On paper, it pays for itself. Let's measure it.", "why": "Nobody can guarantee a return. A test sounds more serious than a promise." },
+      { "weak": "Our clients are getting so much benefit, you can ask anyone.", "strong": "You told me the phone rings out ten times a week.", "why": "The client's own number is stronger than a story about other people." },
+      { "weak": "If it will not work, then we will see.", "strong": "If the numbers don't add up by then, we'll stop.", "why": "After \"if\", use the present: \"if it doesn't work\". Then say exactly what happens." }
+    ],
+    "keyPoints": [
+      { "label": "Use the client's own numbers", "cues": ["your own numbers", "you told me", "you said", "your numbers", "you mentioned", "you usually"] },
+      { "label": "Do the sum step by step", "cues": ["suppose", "let's say", "in every five", "out of", "a week", "on average", "so that's"] },
+      { "label": "Compare it with the cost", "cues": ["it costs", "the assistant costs", "the system costs", "our fee", "pays for itself", "compared with", "price of", "you pay"] },
+      { "label": "Say it is not a promise", "cues": ["can't promise", "cannot promise", "can't guarantee", "no guarantee", "not a promise", "some weeks"] },
+      { "label": "Agree how to check it", "cues": ["measure", "six weeks", "review", "test it", "check the numbers", "track", "look at the results"] }
+    ],
+    "mistakes": [
+      "Using the best possible number. Choose a careful one, so real life can be better than your sum.",
+      "Forgetting costs. Compare your price with what the client keeps, not with total sales.",
+      "Finishing with the exciting number and never mentioning how you will check it."
+    ],
+    "prompt": "A client asks, \"What will I get back for my money?\" Do a simple sum with their numbers, compare it with the cost, say that it isn't a promise, and agree how to check it."
+  },
+  {
+    "id": "b-money-break-even",
+    "title": "Break-even: how many jobs pay it back?",
+    "stage": "money",
+    "channel": "call",
+    "domain": "web",
+    "level": 3,
+    "seconds": 45,
+    "goal": "Turn a scary price into a small number of extra sales.",
+    "when": "The client likes the idea but keeps looking at the total price.",
+    "steps": [
+      { "label": "Explain the idea", "purpose": "Say what break-even means in plain words.", "starter": "Break-even is the moment when …" },
+      { "label": "Divide", "purpose": "Divide your price by the money they keep on one sale.", "starter": "The page costs … You make about … on each …" },
+      { "label": "Spread it out", "purpose": "Turn the total into a weekly number.", "starter": "Over three months, that's about …" },
+      { "label": "Change the question", "purpose": "Move from \"is it a lot?\" to \"can we do that?\"", "starter": "So the real question is whether …" }
+    ],
+    "script": "Here's a quick way to judge the price. Let's find your break-even point. That's the moment when the page has paid for itself. The booking page costs $3,000. After parts and wages, you make about $250 on an average car service. Divide one by the other, and you get twelve. So twelve extra bookings, and you're even. Over three months, that's about one extra booking a week. Everything after number twelve is money you keep. So the real question isn't whether $3,000 is a lot. It's whether this page can bring you one more booking a week. What do you think?",
+    "powerWords": ["judge the price", "break-even point", "paid for itself", "you're even", "money you keep", "the real question"],
+    "swaps": [
+      { "weak": "The cost will be recovered very soon, so you don't need to think so much about it.", "strong": "Twelve extra bookings, and you're even.", "why": "\"Very soon\" is a feeling. Twelve is something the client can count." },
+      { "weak": "It is not so much costly.", "strong": "That's about one extra booking a week.", "why": "Say \"not very expensive\", or better, show the size with a small number." },
+      { "weak": "You should not see the price.", "strong": "The real question is whether it can bring one more booking a week.", "why": "Don't tell the client what to ignore. Give them a better question." }
+    ],
+    "keyPoints": [
+      { "label": "What break-even means", "cues": ["break even", "break-even", "paid for itself", "pays for itself", "pay it back", "you're even", "get your money back"] },
+      { "label": "What the client makes on one sale", "cues": ["you make about", "you make", "you keep", "on each", "per job", "on average", "after costs"] },
+      { "label": "How many extra sales are needed", "cues": ["extra bookings", "extra jobs", "extra sales", "extra customers", "more bookings", "twelve"] },
+      { "label": "The weekly or monthly size", "cues": ["a week", "a month", "over three months", "each week", "per week"] }
+    ],
+    "mistakes": [
+      "Dividing by the full sale price. Use what the client keeps after their own costs.",
+      "Making the client do the sum alone. Say each step slowly and give the answer.",
+      "Saying the extra bookings will definitely come. You only know how many are needed."
+    ],
+    "prompt": "Your price is $3,000. Your client keeps about $250 on every job. Explain break-even in plain words, and turn the price into a small number of extra jobs a week."
+  }
+]

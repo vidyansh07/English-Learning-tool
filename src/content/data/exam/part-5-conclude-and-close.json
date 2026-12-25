@@ -1,0 +1,160 @@
+[
+  {
+    "id": "x-5-sum-up-a-first-call",
+    "part": 5,
+    "prompt": "You're at the end of a first call with the owner of a café. Her problem: catering emails come in all day, and she answers them at ten at night. Sum up what you heard, say what you'll do next, and agree on a day.",
+    "prepSeconds": 15,
+    "talkSeconds": 40,
+    "level": 2,
+    "keyPoints": [
+      { "label": "Sum up her problem", "cues": ["heard you right", "if i heard you", "what i heard", "let me check", "catering emails", "ten at night", "you told me", "to sum up"] },
+      { "label": "Say what you'll do next", "cues": ["i'll send", "i'll write", "one page", "a plan", "i'll prepare", "a price", "i'll email", "an example", "proposal", "plan"] },
+      { "label": "Agree on a day", "cues": ["thursday", "friday", "next week", "monday", "tomorrow", "does that work", "wednesday", "tuesday"] }
+    ],
+    "modelAnswer": "Before we finish, let me check that I heard you right. You get about eight catering emails a week. They come in while you're making coffee, so you answer them at ten at night, and by then, some people have already booked somewhere else. Is that it? Great. Here's what I'll do. I'll write one page with a simple plan and a price, and I'll send it on Wednesday. Could we talk for fifteen minutes on Friday, after your lunch rush? You don't need to prepare anything."
+  },
+  {
+    "id": "x-5-ask-for-the-decision",
+    "part": 5,
+    "prompt": "The client has seen the demo, read the proposal and asked all his questions. He likes it. Now ask for the decision. Remind him of the main benefit in one line, ask clearly, and say what the first step is.",
+    "prepSeconds": 15,
+    "talkSeconds": 35,
+    "level": 3,
+    "keyPoints": [
+      { "label": "Remind him of the main benefit", "cues": ["one problem", "lose jobs", "you'll stop", "no more", "so that you", "you wanted", "missed calls", "you told me", "it means", "save"] },
+      { "label": "Ask for the decision clearly", "cues": ["are you ready", "shall we", "would you like to go", "go ahead", "is that a yes", "happy to start", "do you want to", "ready", "start"] },
+      { "label": "Say what the first step is", "cues": ["first step", "if yes", "i'll send", "sign", "we start", "the agreement", "on monday", "today"] }
+    ],
+    "modelAnswer": "You came to me with one problem: every week, you lose jobs because nobody picks up the phone. You've seen how we'd fix that, and I think I've answered your questions. So, are you ready to go ahead? If it's a yes, I'll send you the agreement today, and we start on Monday with your opening hours and your price list. If something's still bothering you, tell me now. I'd much rather hear it than guess."
+  },
+  {
+    "id": "x-5-end-an-investor-pitch",
+    "part": 5,
+    "prompt": "You're at the end of a pitch to investors. You're raising $400,000. In your last words, repeat the problem in one line, say your best number, say what the money is for, and finish with a clear request.",
+    "prepSeconds": 25,
+    "talkSeconds": 45,
+    "level": 5,
+    "keyPoints": [
+      { "label": "Repeat the problem in one line", "cues": ["small businesses lose", "nobody picks up", "missed calls", "the problem", "lose work", "every day", "can't answer"] },
+      { "label": "Say your best number", "cues": ["42", "customers", "per cent", "$14,700", "out of", "stayed", "a month", "paying"] },
+      { "label": "Say what the money is for", "cues": ["$400,000", "400,000", "four hundred thousand", "we'll use", "to hire", "it pays for", "eighteen months", "hire", "sales"] },
+      { "label": "Finish with a clear request", "cues": ["i'd like to", "i'm asking", "meet", "half an hour", "talk to", "ring", "come and see", "next week"] }
+    ],
+    "modelAnswer": "Let me leave you with this. Small businesses lose work every day because nobody picks up the phone. In the last six months, 45 of them paid us to fix that, and 42 are still with us. We're raising $400,000. It pays for two people who set up new customers, and it gives us eighteen months to go from 42 to 150. I'm not asking for a decision today. I'm asking for half an hour next week. Before we meet, please ring any two of our customers. I'll send you the full list, not just the happy ones. Thank you for listening. Who has the first hard question?"
+  },
+  {
+    "id": "x-5-finish-a-results-review",
+    "part": 5,
+    "prompt": "Finish a results meeting with a gym owner. Good news: 26 people now come after lunch, up from 15. Bad news: the videos didn't bring new members. Give your conclusion, one recommendation, and what you need from him.",
+    "prepSeconds": 20,
+    "talkSeconds": 45,
+    "level": 3,
+    "keyPoints": [
+      { "label": "Give the good news with numbers", "cues": ["26", "twenty-six", "from 15", "fifteen", "eleven more", "after lunch", "went up"] },
+      { "label": "Be honest about the bad news", "cues": ["the videos", "didn't bring", "didn't work", "on the other hand", "not as good", "weren't", "no new members"] },
+      { "label": "Recommend one thing", "cues": ["i recommend", "i'd suggest", "my advice", "let's", "so i'd", "fewer videos", "more messages"] },
+      { "label": "Ask for what you need", "cues": ["from you", "i need", "can you", "could you", "by friday", "a list", "send me"] }
+    ],
+    "modelAnswer": "So, what does it all mean? Your quiet time is much less quiet. After lunch, you've gone from 15 people a day to 26, and the personal messages did most of that. The videos are a different story. Your members enjoyed them, but they didn't bring new people in. So here's my advice. Let's make two videos a month, not four, and use that time to stay in touch with new members for ninety days. That's the one change I'd make. I need one thing from you: a list of everyone who joined since March. Can you send it to me by Friday? Then we'll start on Monday."
+  },
+  {
+    "id": "x-5-close-a-messy-meeting",
+    "part": 5,
+    "prompt": "Four people have talked for an hour about a new website. Two things are decided: the launch is on 3 June, and Mei writes the text for the pages. One thing is open: who pays for the photos. You have one minute. Close the meeting.",
+    "prepSeconds": 20,
+    "talkSeconds": 50,
+    "level": 3,
+    "keyPoints": [
+      { "label": "Say what's decided", "cues": ["we decided", "we agreed", "3 june", "third of june", "mei will", "two things", "the launch", "write the text", "agreed", "decided"] },
+      { "label": "Say what's still open", "cues": ["still open", "open question", "the photos", "who pays", "not decided", "haven't decided", "one thing left", "open", "unclear"] },
+      { "label": "Say who does what, and by when", "cues": ["by thursday", "by friday", "i'll send", "an email", "by monday", "tomorrow", "tonight", "could you"] }
+    ],
+    "modelAnswer": "We've got a minute left, so let me pull this together. We agreed on two things. The new website goes live on 3 June, and Mei will write the text for the pages. Mei, is the end of April still okay for you? Great. One thing is still open, and that's who pays for the photos. We won't solve it in the next thirty seconds. So Nikos and Grace, could you two talk about it and tell us by Thursday? If we don't have photos by the middle of May, we can't launch in June. I'll send everyone an email tonight with these three points. Did I miss anything? No? Then thank you all, and enjoy your lunch."
+  },
+  {
+    "id": "x-5-i-will-think-about-it",
+    "part": 5,
+    "prompt": "At the end of a good meeting, the client says, 'Let me think about it.' Don't push, and don't just disappear. Accept it, ask what he needs to decide, and agree on when you'll talk again.",
+    "prepSeconds": 10,
+    "talkSeconds": 35,
+    "level": 3,
+    "keyPoints": [
+      { "label": "Accept it kindly", "cues": ["of course", "take your time", "that makes sense", "no problem", "it's a big", "sure", "no rush"] },
+      { "label": "Ask what he needs", "cues": ["what would help", "is there anything", "what do you need", "still unclear", "what's the main", "missing", "is it the"] },
+      { "label": "Agree on when to talk", "cues": ["shall i ring", "can i call", "next wednesday", "next week", "in a week", "on friday", "a day", "on monday", "wednesday", "friday"] }
+    ],
+    "modelAnswer": "Of course. It's a big decision, and I'd want to think about it, too. Can I ask one thing? Is there anything that's still unclear, or do you need to talk it over with somebody first? If it's your business partner, I can write half a page for her, so you don't have to explain it all again. And so we don't lose touch, shall I ring you next Wednesday? If the answer's no by then, that's fine. Just tell me, and I'll stop ringing."
+  },
+  {
+    "id": "x-5-ask-for-a-referral",
+    "part": 5,
+    "prompt": "A project has just finished, and the client is happy. Thank her, remind her of one result, and ask if she knows somebody who has the same problem. Make it easy, and don't put her under pressure.",
+    "prepSeconds": 15,
+    "talkSeconds": 40,
+    "level": 3,
+    "keyPoints": [
+      { "label": "Thank her and mention a result", "cues": ["thank you", "it was great", "i enjoyed", "from forty", "you went from", "your team", "fewer calls", "loved working"] },
+      { "label": "Ask who has the same problem", "cues": ["do you know", "somebody who", "someone who", "anyone else", "another", "same problem", "a friend", "can you think of"] },
+      { "label": "Make it easy and free of pressure", "cues": ["no pressure", "if not", "i'll write", "two lines", "only if", "no worries", "that's completely fine", "forward"] }
+    ],
+    "modelAnswer": "Grace, thank you. I've loved working with your team, and I still smile when I think about Ana's first quiet Monday. You went from forty booking calls a day to about fifteen, and that's because you gave us honest feedback every week. Can I ask you something? Can you think of another clinic manager who has the same problem with the phone? If somebody comes to mind, I'll write two lines that you can forward, so it takes you ten seconds. And if nobody does, that's completely fine. I'll still answer when you ring."
+  },
+  {
+    "id": "x-5-hand-over-the-website",
+    "part": 5,
+    "prompt": "Today you hand over a finished website to a garden nursery. Close the project: say what's live, what the owner can do by himself, what's not included, and who he should ring if something breaks.",
+    "prepSeconds": 20,
+    "talkSeconds": 55,
+    "level": 2,
+    "keyPoints": [
+      { "label": "Say what's live now", "cues": ["is live", "it's live", "online", "people can", "customers can", "from today", "it's ready", "order online"] },
+      { "label": "Say what he can do himself", "cues": ["you can change", "by yourself", "your prices", "photos", "you can add", "like we practised", "log in"] },
+      { "label": "Say what's not included", "cues": ["not included", "isn't included", "doesn't include", "extra", "separate price", "that would be", "a new job"] },
+      { "label": "Say who to ring", "cues": ["ring me", "call me", "my number", "if something breaks", "ring us", "support", "text me"] }
+    ],
+    "modelAnswer": "Well, Tom, you've got a new website. It's live from today. People can see your opening hours, find the car park, and order plants to pick up on Saturday. You can change your prices and photos by yourself, just like we practised this morning. I've left you one page with pictures, next to the till. What's not included is delivery. If you want to send plants by post one day, that's a new job, and I'd give you a price first. For the next three months, support is part of the deal. So if something breaks, don't try to fix it. Ring me. My number is at the top of that page. It's been a pleasure. Now, which lemon tree should I take home?"
+  },
+  {
+    "id": "x-5-not-the-right-fit",
+    "part": 5,
+    "prompt": "At the end of a call, you realise you're not the right person for this job. The client needs a mobile game, and you build websites and assistants. Say so honestly, help her with a next step, and end warmly.",
+    "prepSeconds": 15,
+    "talkSeconds": 45,
+    "level": 3,
+    "keyPoints": [
+      { "label": "Say it's not a good fit", "cues": ["not the right", "aren't the right", "not a good fit", "i'm not the", "we don't build", "isn't what we do", "be honest", "honest"] },
+      { "label": "Give the reason", "cues": ["games", "we build websites", "a different skill", "you need someone", "never built", "you'd pay us to learn", "experience"] },
+      { "label": "Help with a next step", "cues": ["i know", "i can introduce", "ask them", "i'd look for", "two names", "send you", "recommend", "one tip"] },
+      { "label": "End warmly", "cues": ["good luck", "keep in touch", "i'd love to", "send me", "thank you", "all the best", "i loved"] }
+    ],
+    "modelAnswer": "I need to be honest with you: we're not the right team for this. We build websites and assistants, and a game is a very different skill. We'd be learning with your money, and that isn't fair. But I don't want to leave you with nothing. I know two small studios in Brisbane that build games, and I'll send you both names this afternoon. When you talk to them, ask to play something they've already finished. You'll learn more in five minutes than from any proposal. I loved your idea, by the way. When it's out, send me a link. Good luck!"
+  },
+  {
+    "id": "x-5-end-a-video-with-an-invitation",
+    "part": 5,
+    "prompt": "You're at the end of a short Instagram video about answering enquiries faster. Give your one main point again, ask viewers to do one small thing, and finish without fake urgency.",
+    "prepSeconds": 10,
+    "talkSeconds": 25,
+    "level": 2,
+    "keyPoints": [
+      { "label": "Repeat the main point", "cues": ["if you remember one thing", "one thing", "remember", "my main point", "first reply", "answer fast", "short answer", "speed"] },
+      { "label": "Ask for one small action", "cues": ["try this", "write to me", "send me", "comment", "save this", "tell me", "today", "follow"] }
+    ],
+    "modelAnswer": "If you remember one thing, remember this: a short answer today beats a perfect answer tomorrow. So here's your homework. Open your inbox and answer the oldest enquiry with two lines. Just two. Then tell me in the comments how long it had been waiting. No judgement. Mine was nine days."
+  },
+  {
+    "id": "x-5-close-with-a-care-board",
+    "part": 5,
+    "prompt": "You've presented a rostering tool to the board of a care provider. Close your talk: say what it does in one line, name the risk and how you limit it, and ask them to approve an eight-week trial for $6,000.",
+    "prepSeconds": 25,
+    "talkSeconds": 50,
+    "level": 4,
+    "keyPoints": [
+      { "label": "Say what it does in one line", "cues": ["it helps", "sick", "fill", "a support worker", "three names", "your coordinators", "someone they know", "faster"] },
+      { "label": "Name the risk and how you limit it", "cues": ["the risk", "a person", "always decide", "it can be wrong", "it stops", "go back to", "wrong person", "coordinator decides", "risk"] },
+      { "label": "Ask for the trial clearly", "cues": ["eight-week", "eight weeks", "$6,000", "6,000", "i'm asking", "approve", "a trial", "six thousand"] },
+      { "label": "Say how they'll judge it", "cues": ["two numbers", "how long", "how often", "report", "judge", "at the end", "you'll see", "measure"] }
+    ],
+    "modelAnswer": "Let me finish with one line. When a support worker is sick, this tool helps your coordinators find someone the participant already knows, and find them faster. There is a risk. A tool can suggest the wrong person, and that matters when it's someone's home. So it never decides. It suggests three names, and a coordinator decides, every time. I'm asking you to approve an eight-week trial for $6,000. You'll judge it on two numbers: how long it takes to fill a sick shift, and how often participants see a familiar face. At the end, you'll get both numbers from me, good or bad. If you're not happy, it stops there. Thank you for your time. What worries you most?"
+  }
+]

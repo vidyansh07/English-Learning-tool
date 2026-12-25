@@ -1,0 +1,59 @@
+.today { display: flex; flex-direction: column; gap: 32px; }
+.columns { display: flex; flex-direction: column; gap: 28px; }
+.waiting { display: grid; gap: 28px; }
+@media (min-width: 960px) {
+  .today { gap: 32px; }
+  .waiting { grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); }
+  .columns { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); grid-template-areas: "plan quests" "plan streak" "tips tips" "league league"; gap: 28px; }
+}
+.questCard { grid-area: quests; }
+
+/* Quests */
+.quests { display: grid; gap: 4px; }
+.quest { display: flex; align-items: center; gap: 14px; min-height: 68px; padding: 8px 0; }
+.quest + .quest { border-top: 2px solid var(--line); }
+.quest a { color: inherit; text-decoration: none; font-weight: 600; line-height: 1.3; }
+.quest a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+.quest a::after { content: ""; position: absolute; inset: 0; }
+.questText { position: relative; flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: center; min-height: 48px; }
+.ring { flex: none; display: grid; place-items: center; width: 50px; height: 50px; border-radius: 50%; background: radial-gradient(closest-side, var(--card) 76%, transparent 78%), conic-gradient(var(--wattle) var(--p), var(--bg-2) 0); font-family: var(--display); font-weight: 700; font-size: 0.86rem; font-variant-numeric: tabular-nums; }
+.ring[data-state="ready"] { background: var(--wattle); color: var(--wattle-on); animation: pop 0.35s; }
+.ring[data-state="claimed"] { background: var(--gum-tint); color: var(--gum-deep); }
+.xp { flex: none; font-family: var(--display); font-weight: 700; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+
+/* Streak */
+.streak { grid-area: streak; display: grid; gap: 14px; }
+.streakTop { display: flex; align-items: center; gap: 12px; }
+.streakTop strong { font-family: var(--display); font-weight: 800; font-size: 1.35rem; line-height: 1.1; }
+.bigFlame { color: var(--wattle); margin: -4px -4px -4px -8px; }
+.bigFlame[data-lit="false"] { color: var(--line-2); }
+.week { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; }
+.week li { display: grid; justify-items: center; gap: 5px; font-weight: 600; font-size: 0.86rem; color: var(--ink-2); }
+.dot { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--bg-2); color: var(--ink-2); }
+.dot[data-day="done"] { background: var(--wattle); color: var(--wattle-on); }
+.dot[data-day="frozen"] { background: var(--reef-tint); color: var(--reef-deep); }
+.dot[data-day="today"] { background: transparent; box-shadow: inset 0 0 0 3px var(--wattle); }
+.dot[data-day="future"], .dot[data-day="missed"] { background: transparent; box-shadow: inset 0 0 0 2px var(--line); }
+.week li[aria-current] { color: var(--ink); }
+
+/* League */
+.league { grid-area: league; display: flex; align-items: center; gap: 14px; min-height: 76px; padding: 8px 14px 0 18px; overflow: hidden; border-radius: var(--r); background: var(--reef-tint); color: var(--reef-deep); text-decoration: none; }
+.league:hover { filter: brightness(1.03); }
+.league svg:first-child { align-self: flex-end; }
+.league strong { font-family: var(--display); line-height: 1.2; }
+.league .text { display: block; padding-bottom: 8px; line-height: 1.35; }
+
+/* Word and phrase of the day */
+.words { display: grid; gap: 32px; }
+.daily { position: relative; display: flex; flex-direction: column; gap: 14px; padding: 26px 24px 20px; border-radius: var(--r-l); background: var(--tint); }
+.daily h2 { font-size: 1.05rem; color: var(--deep); }
+.big { font-family: var(--display); font-weight: 800; font-size: clamp(2.1rem, 9vw, 3rem); line-height: 1.02; letter-spacing: -0.025em; overflow-wrap: anywhere; }
+.quote { font-family: var(--display); font-weight: 700; font-size: 1.55rem; line-height: 1.2; letter-spacing: -0.015em; text-wrap: balance; }
+.tools { display: flex; align-items: center; gap: 2px; margin: auto 0 0 -10px; }
+.tools a { margin-left: auto; display: inline-flex; align-items: center; min-height: 44px; padding: 0 6px; font-weight: 700; color: var(--deep); }
+.tools button { color: var(--deep); }
+.example { padding-top: 14px; border-top: 2px solid color-mix(in srgb, var(--fill) 30%, transparent); }
+.example b { color: var(--deep); }
+.instead { color: var(--ink-2); }
+.instead del { text-decoration-color: var(--bottlebrush); text-decoration-thickness: 2px; }
+@media (min-width: 960px) { .words { grid-template-columns: repeat(2, minmax(0, 1fr)); } .daily { padding: 32px 32px 22px; } }

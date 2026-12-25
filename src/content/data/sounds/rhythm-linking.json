@@ -1,0 +1,99 @@
+[
+  {
+    "id": "a-strong-and-weak-words",
+    "title": "Strong words and weak words",
+    "group": "rhythm",
+    "symbol": "I c'n SEND it",
+    "level": 3,
+    "why": "In Hindi each word gets a fair share of time. In English, the words with meaning are strong and the small words shrink. If every word is strong, your client has to work harder to find the point.",
+    "mouth": [
+      "Give weight to the words that carry meaning: nouns, main verbs, adjectives, numbers and \"not\".",
+      "Shrink the small words: a, the, to, for, of, and, can, was.",
+      "\"Can\" is weak, \"can't\" is strong: I c'n DO it. I CAAHNT do it.",
+      "Tap your finger only on the strong words. Keep the taps steady and fit the small words in between."
+    ],
+    "words": ["a cup of tea", "for a week", "fish and chips", "as soon as", "at the end", "one of them", "I can do it", "out of time", "ready to go", "back to work"],
+    "sentences": [
+      "I can send it to you at the end of the day.",
+      "Most of the work is done for you.",
+      "We met a lot of people at the expo.",
+      "Tell them to call us for a quote.",
+      "It was easy to set up and easy to use.",
+      "She can come on Friday, but he can't."
+    ],
+    "pairs": []
+  },
+  {
+    "id": "a-thought-groups",
+    "title": "Speak in small groups of words",
+    "group": "rhythm",
+    "symbol": "group | group",
+    "level": 3,
+    "why": "Many learners speak in one long line, then stop in the middle of an idea to search for a word. Short groups give your client time to follow, and they give you time to think.",
+    "mouth": [
+      "Cut your sentence into groups of about three to seven words. Each group holds one idea.",
+      "Put one strong word in each group, usually near the end.",
+      "Pause for about half a second between groups. Breathe there.",
+      "Stay silent in the pause. A quiet gap sounds calmer than \"uh\" or \"mm\"."
+    ],
+    "words": ["in our first week", "for small clinics", "after the call", "before we start", "at the moment", "as you can see", "in plain English", "to be honest", "by next Friday", "for example"],
+    "sentences": [
+      "Last month, we tested it with one clinic, and it worked.",
+      "When a customer writes to you, the chatbot replies first.",
+      "If you're happy with the plan, we can start on Monday.",
+      "First, we listen. Then, we build. After that, we measure.",
+      "To be honest, the old site was slow, so people left.",
+      "At the moment, two people answer the phone, all day long."
+    ],
+    "pairs": []
+  },
+  {
+    "id": "a-link-consonant-to-vowel",
+    "title": "Join the words: pick it up",
+    "group": "linking",
+    "symbol": "pi-ki-tup",
+    "level": 3,
+    "why": "If you stop after every word, your speech sounds choppy, and fast Australian speech sounds like one long word. One idea helps with both: the last consonant moves over to the next word.",
+    "mouth": [
+      "Find a word that ends in a consonant sound before a word that starts with a vowel sound.",
+      "Move the consonant over: \"pick it up\" becomes \"pi-ki-tup\".",
+      "Keep your voice running. Leave no gap between the words.",
+      "Trust the sound, not the letters. \"An hour\" links as \"a-nour\" because the h is silent."
+    ],
+    "words": ["pick it up", "set it up", "an hour", "find out", "first of all", "look at it", "check in", "log in", "turn it on", "work on it", "sign up", "one of us"],
+    "sentences": [
+      "We can set it up in an hour.",
+      "First of all, turn it on.",
+      "Sign up and check in online.",
+      "I'll find out and email Anna.",
+      "We've worked on it all afternoon.",
+      "Can I look at it on Monday?"
+    ],
+    "pairs": []
+  },
+  {
+    "id": "a-linking-r",
+    "title": "The r that comes back: more apps",
+    "group": "linking",
+    "symbol": "more‿apps",
+    "level": 4,
+    "why": "Australians drop the r at the end of \"more\" and \"for\", but it comes back when the next word starts with a vowel sound. Once you know this, \"fuh-russ\" is no mystery: it is just \"for us\".",
+    "mouth": [
+      "On its own, \"more\" has no r: \"maw\".",
+      "Before a vowel sound, say the r and join it to the next word: \"more apps\" is \"maw-rapps\".",
+      "Before a consonant sound, leave it out: \"more clients\" is \"maw clients\".",
+      "Keep this r soft. The tongue never taps."
+    ],
+    "aussieNote": "Some Australians add an r that isn't in the spelling: \"the idea-r-is simple\". It's normal to hear, but you don't need to copy it.",
+    "words": ["for us", "more ideas", "your app", "our offer", "four o'clock", "after all", "here and there", "far away", "over a year", "there are", "number eight", "order online"],
+    "sentences": [
+      "There are four apps in your account.",
+      "We're open after eight.",
+      "Your idea gets clearer every week.",
+      "Order online for a faster answer.",
+      "The offer ends in four or five days.",
+      "Our office is near a car park."
+    ],
+    "pairs": []
+  }
+]

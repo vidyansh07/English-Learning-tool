@@ -1,0 +1,223 @@
+[
+  {
+    "id": "b-features-security",
+    "title": "Security in plain words: who, what, when",
+    "stage": "features",
+    "channel": "call",
+    "domain": "web",
+    "level": 3,
+    "seconds": 55,
+    "goal": "Answer 'Is it safe?' with facts the client can check.",
+    "when": "When a clinic, a school or an accountant asks if their information is safe with you.",
+    "steps": [
+      { "label": "Facts, not adjectives", "purpose": "Tell them how you will answer.", "starter": "You asked if it's safe. Let me give you facts, …" },
+      { "label": "Who can get in?", "purpose": "Say how many people and how they log in.", "starter": "Who can get in? Only …" },
+      { "label": "What can they see?", "purpose": "Show that different people see different things.", "starter": "What can they see? Reception sees …, but only …" },
+      { "label": "Who did what?", "purpose": "Mention the record of changes and the backup.", "starter": "Every change is saved with a name and …" },
+      { "label": "If something goes wrong", "purpose": "Admit that nothing is perfect and say what you would do.", "starter": "No system is perfect, so if …" }
+    ],
+    "script": "You asked if it's safe. Let me give you facts, not adjectives. Who can get in? Only the four people on your list, and each of them needs a password and a code from their phone. What can they see? Reception sees the bookings, but only the manager sees the payments. And who did what? Every change is saved with a name and a time. We also make a copy of everything every night, and once a month we test that the copy works. No system is perfect, so if something goes wrong, we call you the same day. Which of those would you like me to show you?",
+    "powerWords": ["facts, not adjectives", "Who can get in", "a code from their phone", "saved with a name and a time", "No system is perfect", "we call you the same day"],
+    "swaps": [
+      { "weak": "Your data is 100% secure with bank-level security.", "strong": "Only four people can get in, and each needs a password and a code.", "why": "'100%' is never true. Two facts they can check are worth more." },
+      { "weak": "We use role-based access control.", "strong": "Reception sees the bookings, but only the manager sees the payments.", "why": "It's the same idea, told with people from their own office." },
+      { "weak": "Don't worry, nothing will happen. We have never had any issue till now.", "strong": "If something goes wrong, we call you the same day.", "why": "Nobody can promise 'nothing'. Promise how fast you will tell them." }
+    ],
+    "keyPoints": [
+      { "label": "Say who can get in", "cues": ["who can get in", "only the", "password", "log in", "code from their phone", "on your list"] },
+      { "label": "Say who sees what", "cues": ["can they see", "reception", "only the manager", "different people", "can't see", "sees the"] },
+      { "label": "Mention the record of changes", "cues": ["every change", "a name and a time", "who did what", "we keep a record", "history"] },
+      { "label": "Mention the backup", "cues": ["a copy", "backup", "back up", "every night", "we test"] },
+      { "label": "Say what happens if it goes wrong", "cues": ["goes wrong", "same day", "no system is perfect", "we call you", "we tell you", "if anything happens"] }
+    ],
+    "mistakes": [
+      "Answering a different question. If you don't know, say 'I'll check and email you today'.",
+      "Saying things like 'encrypted' without a plain meaning. Try: 'If someone steals the file, they can't read it without the key.'"
+    ],
+    "prompt": "A clinic manager asks, 'But is it safe?' Answer with facts they could check. Say who gets in, what they see and what happens if it goes wrong."
+  },
+  {
+    "id": "b-features-data-privacy",
+    "title": "Where does our families' information go?",
+    "stage": "features",
+    "channel": "email",
+    "domain": "care",
+    "level": 3,
+    "seconds": 60,
+    "goal": "Answer five privacy questions in five short lines.",
+    "when": "After a call where the client asked about personal information and you want your answer in writing.",
+    "steps": [
+      { "label": "Thank and promise plain words", "purpose": "Show that the question was welcome.", "starter": "Good question on the call. Here's the answer in …" },
+      { "label": "What and where", "purpose": "Say what you collect and which country it stays in.", "starter": "What we collect: a name, …" },
+      { "label": "Who and how long", "purpose": "Give numbers: how many people, how many months.", "starter": "How long we keep it: …" },
+      { "label": "Never", "purpose": "Say what you will not do with it.", "starter": "What we never do: …" },
+      { "label": "How to remove it", "purpose": "Explain one easy way to delete a person's details.", "starter": "If someone asks you to remove their details, …" }
+    ],
+    "script": "Subject: Where families' information goes\n\nHi {client},\n\nGood question on the call. Here's the answer in plain words.\n\nWhat we collect: a name, a phone number and the reason for the enquiry. We don't ask for health details.\n\nWhere it stays: on a server in Sydney.\n\nWho can see it: your team, and two people on ours.\n\nHow long we keep it: twelve months. After that, it's deleted.\n\nWhat we never do: sell it or use it to train AI.\n\nIf someone asks you to remove their details, send us one line and we'll do it within two working days.\n\nPages 2 and 3 of the agreement say the same thing in full. If anything is unclear, please call me before you sign.\n\nThanks,\n{name}",
+    "powerWords": ["in plain words", "the reason for the enquiry", "What we never do", "remove their details", "within two working days", "before you sign"],
+    "swaps": [
+      { "weak": "We are fully compliant with all the applicable laws, rules and regulations regarding data protection.", "strong": "It stays on a server in Sydney, and two people on our team can see it.", "why": "The first line sounds like a lawyer hiding something. The second answers the real worry." },
+      { "weak": "We collect various informations from the users.", "strong": "We collect a name, a phone number and the reason for the enquiry.", "why": "'Various' makes people nervous, and 'information' has no 's'. List the exact things." },
+      { "weak": "Please go through our privacy policy and terms of use, where all such details are mentioned.", "strong": "If anything is unclear, please call me before you sign.", "why": "Don't send people away to read ten pages. Stay in the conversation." }
+    ],
+    "keyPoints": [
+      { "label": "Say what you collect", "cues": ["we collect", "a name", "phone number", "we only ask", "don't ask for"] },
+      { "label": "Say where it stays", "cues": ["sydney", "in australia", "a server", "it stays", "stored"] },
+      { "label": "Say who can see it", "cues": ["who can see", "your team", "two people", "nobody else", "only our"] },
+      { "label": "Say how long you keep it", "cues": ["twelve months", "how long", "a year", "deleted", "we delete"] },
+      { "label": "Say what you never do", "cues": ["never", "don't sell", "we won't share", "train ai", "sell it"] }
+    ],
+    "mistakes": [
+      "Copying these answers without checking them. Every line must be true for your own system.",
+      "Asking for more details than you need. If you don't collect it, you can't lose it."
+    ],
+    "prompt": "A care provider asked where families' information goes. Write an email with short, exact answers: what, where, who, how long and what you never do."
+  },
+  {
+    "id": "b-features-ai-decides",
+    "title": "Open the box: how the AI decides",
+    "stage": "features",
+    "channel": "video",
+    "domain": "ai",
+    "level": 4,
+    "seconds": 55,
+    "goal": "Explain an AI decision step by step, including when it isn't sure.",
+    "when": "When a client says, 'I don't trust it, because I can't see how it decides.'",
+    "steps": [
+      { "label": "Open the box", "purpose": "Offer to show the steps instead of asking for trust.", "starter": "Let me open the box and show you …" },
+      { "label": "What it looks at", "purpose": "List the few things it uses.", "starter": "The AI looks at three things: …" },
+      { "label": "What it gives back", "purpose": "Say what the answer looks like, and that a reason comes with it.", "starter": "It gives each enquiry a label, and beside it, …" },
+      { "label": "When it isn't sure", "purpose": "Explain where the difficult ones go.", "starter": "When it isn't sure, it puts …" },
+      { "label": "What it ignores", "purpose": "Say what it doesn't look at, for fairness.", "starter": "It never sees …, because that shouldn't matter." }
+    ],
+    "script": "Let me open the box and show you how it decides. Say a new enquiry comes in. The AI looks at three things: what the person wants, how soon they want it and whether you work in their suburb. From those, it gives the enquiry a label: hot, warm or not for us. Beside every label, it writes the reason in plain words, so your team can check it. When it isn't sure, it puts the enquiry in a list called 'please check'. It never sees the person's name or age, because that shouldn't matter. It can still be wrong, though. If you disagree with a label, you change it, and we use that to improve the rules.",
+    "powerWords": ["open the box", "looks at three things", "From those", "the reason in plain words", "When it isn't sure", "that shouldn't matter"],
+    "swaps": [
+      { "weak": "The algorithm uses machine learning to classify leads.", "strong": "The AI looks at three things: what they want, how soon and whether you work in their suburb.", "why": "The first line gives the client two new words. The second gives them the real recipe." },
+      { "weak": "Trust me, AI is very intelligent. It understands your customers better than anyone.", "strong": "Beside every label, it writes the reason in plain words.", "why": "Don't ask for trust. Show something they can check." },
+      { "weak": "It has 95% accuracy, so no tension.", "strong": "When it isn't sure, it puts the enquiry in a list called 'please check'.", "why": "The client is thinking about the other 5%. ('No tension' isn't used this way in Australia.)" }
+    ],
+    "keyPoints": [
+      { "label": "Say what it looks at", "cues": ["looks at", "three things", "how soon", "their suburb", "which suburb", "it checks", "it reads"] },
+      { "label": "Say what it gives back", "cues": ["a label", "hot or warm", "a score", "it sorts", "it gives", "warm"] },
+      { "label": "Say it explains itself", "cues": ["the reason", "in plain words", "tells you why", "you can see why", "explains why"] },
+      { "label": "Say what happens when it isn't sure", "cues": ["isn't sure", "not sure", "doesn't guess", "please check", "asks a person", "a person checks"] },
+      { "label": "Say you can correct it", "cues": ["if you disagree", "you change it", "you can change", "correct it", "improve the rules"] }
+    ],
+    "mistakes": [
+      "Saying 'the AI thinks' or 'the AI feels'. Say 'it looks at', 'it compares' or 'it sorts'.",
+      "Hiding the mistakes it makes. Show one real mistake and how a person caught it."
+    ],
+    "prompt": "The client says, 'I don't trust it, because I can't see how it decides.' Explain what the AI looks at, what it gives back and what it does when it isn't sure."
+  },
+  {
+    "id": "b-features-human-in-loop",
+    "title": "You have the last word, not the AI",
+    "stage": "features",
+    "channel": "call",
+    "domain": "ai",
+    "level": 4,
+    "seconds": 50,
+    "goal": "Show how trust grows in steps, with a person in control the whole time.",
+    "when": "When a client is afraid that the AI will send something embarrassing to a customer.",
+    "steps": [
+      { "label": "The promise", "purpose": "Say who has the final word.", "starter": "You have the last word, not the AI." },
+      { "label": "Week one", "purpose": "Describe how a named person checks each message.", "starter": "In week one, it writes a draft, and Chloe …" },
+      { "label": "The rule for letting go", "purpose": "Give a clear test before anything goes out alone.", "starter": "Once she's changing fewer than …, we let …" },
+      { "label": "Always human", "purpose": "List what will never be automatic.", "starter": "Refunds and complaints always go to …" },
+      { "label": "The pause button", "purpose": "Give them a way to stop everything.", "starter": "And there's one button that …" }
+    ],
+    "script": "You have the last word, not the AI. Here's how it works in the first two weeks. It writes a draft reply, and Chloe on your team reads it. She can send it, fix it or throw it away, and she checks every single message. Once she's changing fewer than one in twenty, we let the simple ones go out on their own, like questions about opening hours. Refunds, complaints and upset customers always go to a person. And there's one button that pauses everything. You decide how fast we move, not the software.",
+    "powerWords": ["the last word", "a draft reply", "every single message", "fewer than one in twenty", "always go to a person", "pauses everything"],
+    "swaps": [
+      { "weak": "It has a human-in-the-loop mechanism.", "strong": "In the first two weeks, Chloe on your team reads every draft before it goes out.", "why": "Give the human a name. Then the client can see who is in control." },
+      { "weak": "You can switch on full automation from day one.", "strong": "Once she's changing fewer than one in twenty, we let the simple ones go out.", "why": "Trust needs a test. A clear number shows when it's ready." },
+      { "weak": "Don't worry, it will not do any mistake, because it is trained on a huge amount of data.", "strong": "Refunds, complaints and upset customers always go to a person.", "why": "We 'make' mistakes, not 'do' them. And show the safe path, not a big promise." }
+    ],
+    "keyPoints": [
+      { "label": "Say a person has control", "cues": ["last word", "a person", "you decide", "in control", "your team decides", "final say"] },
+      { "label": "Describe the draft and the check", "cues": ["draft", "reads it", "checks", "approves", "before it goes out", "send it, fix it"] },
+      { "label": "Say when it can work alone", "cues": ["once she's", "one in twenty", "on their own", "the simple ones", "after two weeks", "opening hours"] },
+      { "label": "Say what always goes to a person", "cues": ["refunds", "complaints", "upset customers", "always go to", "never automatic", "angry"] },
+      { "label": "Mention the pause button", "cues": ["pause", "button", "switch it off", "turn it off", "stop everything"] }
+    ],
+    "mistakes": [
+      "Saying the AI will replace Chloe while Chloe is on the call. Talk about the work it takes off her desk.",
+      "Forgetting to say who checks on weekends. Decide it before the client asks."
+    ],
+    "prompt": "A shop owner is afraid the AI will send something embarrassing. Explain who checks the replies, when it can work alone and how to stop it."
+  },
+  {
+    "id": "b-features-why-time",
+    "title": "'Why did such a simple thing take so long?'",
+    "stage": "features",
+    "channel": "call",
+    "domain": "general",
+    "level": 4,
+    "seconds": 45,
+    "goal": "Show the hidden work without sounding hurt.",
+    "when": "When the finished work looks easy and the client wonders what they paid for.",
+    "steps": [
+      { "label": "Agree with their eyes", "purpose": "Accept that it looks simple. That was the plan.", "starter": "I understand why you're asking." },
+      { "label": "Seen and unseen", "purpose": "Split the time between the part they see and the part they don't.", "starter": "The part you see took about a third of the time." },
+      { "label": "What-if questions", "purpose": "Give three small disasters that you prevented.", "starter": "What happens if someone types …" },
+      { "label": "The number", "purpose": "Say how many problems you found before the customers did.", "starter": "We fixed eleven small problems before …" },
+      { "label": "Easy is the point", "purpose": "Close with pride, not with an apology.", "starter": "So today it feels easy, and …" }
+    ],
+    "script": "I understand why you're asking. On the screen, {project} looks simple. The part you see took about a third of the time. The rest went into things you only notice when they fail. What happens if someone types the wrong phone number? What if two people press the same button at the same moment? What if the internet drops halfway through? We tested all of those, and we fixed eleven small problems before anyone used it for real. So today it feels easy, and that's exactly what we wanted.",
+    "powerWords": ["I understand why you're asking", "about a third of the time", "you only notice when they fail", "What happens if", "drops halfway through", "that's exactly what we wanted"],
+    "swaps": [
+      { "weak": "You don't know how much hard work is there.", "strong": "I understand why you're asking.", "why": "Don't fight the question. Agree first, then open the box." },
+      { "weak": "Backend was very complex, with so many APIs and dependencies that I can't even explain it.", "strong": "The rest went into things you only notice when they fail.", "why": "The client can't see a 'backend', and it needs 'the'. Everyone has seen something fail." },
+      { "weak": "We did testing also.", "strong": "We fixed eleven small problems before anyone used it for real.", "why": "'Testing' sounds like an extra. Problems found and fixed sound like value." }
+    ],
+    "keyPoints": [
+      { "label": "Accept the question", "cues": ["understand why", "fair question", "i get why", "looks simple", "good question"] },
+      { "label": "Split the work into seen and unseen", "cues": ["the part you see", "a third", "you don't see", "behind the screen", "under the surface", "the rest went"] },
+      { "label": "Give what-if examples", "cues": ["what if", "what happens if", "wrong phone number", "two people", "internet drops"] },
+      { "label": "Say what you found and fixed", "cues": ["we fixed", "we found", "we tested", "eleven", "small problems", "before anyone"] }
+    ],
+    "mistakes": [
+      "Counting your late nights. The client pays for the result, not for your tiredness.",
+      "Waiting for this question. Next time, show the what-if list in week one."
+    ],
+    "prompt": "The client looks at your finished project and says, 'Nice, but why did it take so long?' Explain the hidden work calmly and proudly."
+  },
+  {
+    "id": "b-features-maintenance",
+    "title": "What happens after launch",
+    "stage": "features",
+    "channel": "call",
+    "domain": "web",
+    "level": 3,
+    "seconds": 55,
+    "goal": "Explain monthly care by saying what is included, what isn't and how to leave.",
+    "when": "When a client thinks the work ends on launch day, or asks why there is an ongoing fee.",
+    "steps": [
+      { "label": "Launch is the start", "purpose": "Change how they see launch day.", "starter": "Launch day is the start, so let me explain …" },
+      { "label": "Price and rhythm", "purpose": "Give your own monthly price, then what happens each week and each month.", "starter": "Looking after it costs … a month. Every week, we …" },
+      { "label": "When it breaks", "purpose": "Give a reply time, not a feeling.", "starter": "If something breaks on a working day, we reply …" },
+      { "label": "Not included", "purpose": "Say it before the first surprise invoice.", "starter": "New features aren't included. If you want one, …" },
+      { "label": "How to leave", "purpose": "Show them they aren't trapped.", "starter": "And if you ever want to leave, you take …" }
+    ],
+    "script": "Launch day is the start, so let me explain what happens after it. Looking after it costs two hundred dollars a month, and here's what you get. Every week, we check that everything is running. Every month, we install the updates and send you a one-page report. If something breaks on a working day, we reply within two hours. New features aren't included. If you want one, I'll give you a separate price first, so there are no surprises on the invoice. And if you ever want to leave, you take your data and your logins with you. Is there anything you expected to hear that I haven't mentioned?",
+    "powerWords": ["Launch day is the start", "here's what you get", "a one-page report", "we reply within two hours", "New features aren't included", "no surprises on the invoice"],
+    "swaps": [
+      { "weak": "AMC charges are extra.", "strong": "Looking after it costs two hundred dollars a month, and here's what you get.", "why": "'AMC' isn't a common term here. Say the price and what it pays for." },
+      { "weak": "We provide lifetime support. Any time, day or night, just call us and we will be there.", "strong": "If something breaks on a working day, we reply within two hours.", "why": "'Lifetime' sounds too good to be true. A reply time is a promise you can keep." },
+      { "weak": "That is out of scope.", "strong": "New features aren't included. If you want one, I'll give you a separate price first.", "why": "'Out of scope' closes the door. This line tells them how to open it." }
+    ],
+    "keyPoints": [
+      { "label": "Give the price of looking after it", "cues": ["costs", "looking after it", "a month", "the fee", "you pay"] },
+      { "label": "Say what is included", "cues": ["every week", "every month", "what you get", "updates", "a report", "we check"] },
+      { "label": "Say how fast you reply", "cues": ["within two hours", "we reply", "same day", "if something breaks", "working day"] },
+      { "label": "Say what isn't included", "cues": ["aren't included", "isn't included", "not included", "separate price", "new features", "extra"] },
+      { "label": "Say how they can leave", "cues": ["want to leave", "take your data", "your logins", "no lock-in", "cancel", "you own"] }
+    ],
+    "mistakes": [
+      "Waiting until launch day to mention the ongoing fee. Say it in the first proposal.",
+      "Promising to answer at any hour. Say your real hours, and then keep them."
+    ],
+    "prompt": "The client says, 'So after launch, we're done, right?' Explain what happens next, what it costs, what isn't included and how they can leave."
+  }
+]

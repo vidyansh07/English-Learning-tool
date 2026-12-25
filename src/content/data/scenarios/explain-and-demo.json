@@ -1,0 +1,446 @@
+[
+  {
+    "id": "sc-explain-ai-agent",
+    "title": "Is an AI agent a robot?",
+    "persona": "p-tom-whitfield",
+    "stage": "explain",
+    "domain": "ai",
+    "level": 2,
+    "brief": "Tom runs a garden nursery and has never used AI. His daughter told him to ask you about 'an agent'. Explain it with things from his world: plants, staff and customers. Leave the technical words at home.",
+    "goal": "Explain an AI agent so well that Tom can explain it to his wife.",
+    "turns": [
+      {
+        "client": "My daughter says I need an AI agent. I nodded, but honestly, what is it? Is it a robot?",
+        "options": [
+          { "text": "It's an autonomous workflow with a language model, tool calling and memory. It's actually very simple. I can send you an article about it.", "quality": 0, "why": "Four new ideas in one breath, and then 'very simple'. That makes a smart man feel slow.", "reaction": "Simple. Right. I must be getting old." },
+          { "text": "AI agent is a software which uses artificial intelligence to understand the requests of the users and take the necessary actions automatically.", "quality": 1, "why": "It's correct, but it sounds like a textbook. Also: 'An AI agent is a piece of software', never 'a software'.", "reaction": "I think I'd need to hear that again. Twice." },
+          { "text": "No robot, just software. Think of a new helper who gets one job, like answering questions about delivery, and does it all day.", "quality": 2, "why": "You answer his question first, then use something he knows: a helper with one job.", "reaction": "A helper with one job. Okay, I'm with you so far." }
+        ],
+        "keyPoints": [
+          { "label": "Answer the robot question", "cues": ["no robot", "not a robot", "just software", "a computer program", "a program", "it's software", "software"] },
+          { "label": "Compare it with something he knows", "cues": ["think of", "like a", "helper", "a new staff member", "it's like", "imagine", "one job"] }
+        ]
+      },
+      {
+        "client": "So is it like the chat thing on the bank's website? That never understands me.",
+        "options": [
+          { "text": "A bit, yes, and I know those can be painful. The difference is that this one can also do things. It can check your stock list and tell a customer, 'Yes, we have lemon trees.'", "quality": 2, "why": "You accept the comparison, then show the one difference with an example from his own shop.", "reaction": "Oh, that's clever. People ring about lemon trees every single day." },
+          { "text": "That never happens with ours. It understands everything.", "quality": 0, "why": "No AI understands everything. The first time it gets a question wrong, he'll remember this sentence.", "reaction": "Everything? My wife doesn't even understand everything I say." },
+          { "text": "No, that's old technology. This is a totally different and much more advanced thing.", "quality": 1, "why": "You say it's different, but not how. 'More advanced' tells him nothing. Show him one thing it can do.", "reaction": "I'm sure it is. But what does it do?" }
+        ],
+        "keyPoints": [
+          { "label": "Say what is different", "cues": ["the difference", "can also", "do things", "it can check", "look up", "it can also", "unlike"] },
+          { "label": "Use an example from his shop", "cues": ["lemon trees", "your stock", "plants", "roses", "delivery", "a customer asks", "pots"] }
+        ]
+      },
+      {
+        "client": "And who tells it what to say? I don't want it making things up about my roses.",
+        "options": [
+          { "text": "It learns by itself from the internet, so you don't need to do anything.", "quality": 0, "why": "That's the very thing he's afraid of. He wants his own advice there, not a stranger's.", "reaction": "The internet? Half the internet waters roses wrong." },
+          { "text": "You do. We give it your plant guides and tell it to use only those. AI can still slip up, so we test it with real questions first.", "quality": 2, "why": "He's in charge, you say where the answers come from, and you're honest that it needs testing.", "reaction": "So it's my advice, just typed faster. I like that." },
+          { "text": "We'll train it on your data and put some guardrails in place, so it doesn't hallucinate and it stays grounded in the context you provide.", "quality": 1, "why": "Good plan, wrong words. 'Train', 'guardrails' and 'hallucinate' mean something else to a gardener.", "reaction": "Hallucinate? Now I'm worried." }
+        ],
+        "keyPoints": [
+          { "label": "Say where the answers come from", "cues": ["your plant guides", "your guides", "your own", "your information", "your advice", "what you give it", "use only", "guides", "yours", "you decide"] },
+          { "label": "Say you will test it", "cues": ["test it", "we test", "check it", "real questions", "slip up", "make mistakes", "try it first", "test"] }
+        ]
+      },
+      {
+        "client": "What about my regulars? Some of them have been coming for thirty years. They want to talk to me.",
+        "options": [
+          { "text": "They can still call you if they want. That is always an option for them.", "quality": 1, "why": "It's true, but it sounds like small print. Show how the agent gives him more time for them.", "reaction": "Well, yes, I suppose they can." },
+          { "text": "In a few years, people won't want to talk to staff at all. It's better to be ready for that now, before the bigger shops do it.", "quality": 0, "why": "You tell him the best part of his job is ending. Fear doesn't sell, and nobody can know this.", "reaction": "That's a sad thought. I hope you're wrong." },
+          { "text": "And they should. The agent takes the easy questions, like opening hours, so you've got more time for the people who want to talk roses.", "quality": 2, "why": "You're on his side. The tool does the dull part, and he keeps the part he loves.", "reaction": "More time to talk roses. My wife will be thrilled." }
+        ],
+        "keyPoints": [
+          { "label": "Say people can still talk to him", "cues": ["they should", "still talk", "talk to you", "still call", "speak to you", "won't change", "personally"] },
+          { "label": "Say it frees his time", "cues": ["more time", "easy questions", "opening hours", "simple questions", "free you", "time for the people"] }
+        ]
+      },
+      {
+        "client": "I'll have to explain this to my wife tonight. How would you say it in one sentence?",
+        "options": [
+          { "text": "It's a helper on the computer that answers the easy questions and passes the rest to you.", "quality": 2, "why": "One sentence, no jargon, and he can repeat it at dinner. That's the real test of a clear explanation.", "reaction": "A helper that passes the rest to me. Even I can remember that." },
+          { "text": "You can say it is an AI-based system which will automate the customer queries, improve the efficiency and give the better experience to the customers.", "quality": 1, "why": "His wife will ask, 'But what does it do?' Use words you'd use at a dinner table.", "reaction": "She'll ask me what that means, and then I'm in trouble." },
+          { "text": "Don't worry about explaining it. Just tell her it's the future, and she'll see the results.", "quality": 0, "why": "He asked for help and you waved it away. If he can't explain it at home, the answer will be no.", "reaction": "You haven't met my wife." }
+        ],
+        "keyPoints": [
+          { "label": "Say what it is, simply", "cues": ["a helper", "an assistant", "a computer helper", "a program that", "like a helper", "helper", "assistant"] },
+          { "label": "Say what it does", "cues": ["answer", "easy questions", "pass the rest", "simple questions", "send the rest", "when you're busy"] }
+        ]
+      }
+    ],
+    "win": "Tom can explain an AI agent in one sentence. You used helpers, lemon trees and roses, and no jargon at all.",
+    "lose": "Tom nods, smiles and does nothing. If a client can't repeat your explanation, it wasn't clear yet."
+  },
+  {
+    "id": "sc-when-ai-gets-it-wrong",
+    "title": "What if it makes a mistake?",
+    "persona": "p-grace-tran",
+    "stage": "features",
+    "domain": "ai",
+    "level": 3,
+    "brief": "Grace likes your booking assistant, but she is thinking about bad days. Facts: it only changes bookings, staff can see every chat, medical messages go to a person, and the contract is month to month with two weeks' notice.",
+    "goal": "Be open about the limits and show what happens next each time.",
+    "turns": [
+      {
+        "client": "I really like the idea. But what happens when it gets something wrong?",
+        "options": [
+          { "text": "There are some error cases, but they are very less, so there is nothing to worry about from the patients' side.", "quality": 1, "why": "Say 'very few', not 'very less'. And she asked what happens, not how often.", "reaction": "Okay, but when there is one, what happens?" },
+          { "text": "It will, sometimes. So it only changes bookings, it reads the new time back to the patient, and your team can see every chat and fix it.", "quality": 2, "why": "You say yes to the hard part, then list three things that keep a small mistake small.", "reaction": "Thank you for saying that. I can work with 'sometimes'." },
+          { "text": "It won't. We've tested it many times, and it's a hundred per cent accurate.", "quality": 0, "why": "No system is a hundred per cent right. She'll find the first mistake, and then she'll doubt everything else.", "reaction": "Hmm. Nothing in this clinic is a hundred per cent." }
+        ],
+        "keyPoints": [
+          { "label": "Admit mistakes can happen", "cues": ["sometimes", "it can happen", "mistakes happen", "not perfect", "it might", "from time to time", "can go wrong"] },
+          { "label": "Say how a mistake is caught", "cues": ["every chat", "see every", "fix it", "read the", "read it back", "your team can", "check", "confirm the time"] }
+        ]
+      },
+      {
+        "client": "Say a patient types, 'My knee is really swollen since my last session.' What does it do then?",
+        "options": [
+          { "text": "It will understand that the message is medical, and it will act accordingly as per the workflow which we define.", "quality": 1, "why": "'Act accordingly' hides the answer. Tell her the exact words the patient would see.", "reaction": "And what does the patient actually see?" },
+          { "text": "It can suggest ice, rest and some simple exercises, so the patient doesn't even need to call you or wait for an appointment.", "quality": 0, "why": "A booking tool must never give health advice. This could hurt someone, and Grace would be responsible.", "reaction": "No. No, no. We can't have that." },
+          { "text": "It doesn't give advice. It says, 'I'll get someone to call you,' and alerts your front desk straight away.", "quality": 2, "why": "You draw a clear line, quote the exact message and say who gets the alert. No grey area.", "reaction": "Good. That's what I'd want Ana to do, too." }
+        ],
+        "keyPoints": [
+          { "label": "Say it gives no health advice", "cues": ["doesn't give advice", "no advice", "no medical advice", "won't give advice", "not a doctor", "never gives", "it doesn't try to"] },
+          { "label": "Say a person takes over", "cues": ["someone to call", "front desk", "alert", "a person", "your team", "pass it to", "a physio", "straight away"] }
+        ]
+      },
+      {
+        "client": "Our old booking system went down on a Monday morning. It was awful. What if yours does that?",
+        "options": [
+          { "text": "Then your phones still work, because we never touch them. The website shows your number instead of the chat, and I text you to say what's happening.", "quality": 2, "why": "She's remembering a real Monday, so you walk her through one. She can see that nobody is stuck.", "reaction": "So it's just a normal busy Monday. Fine, we know how to do those." },
+          { "text": "Our uptime is 99.5 per cent, so the chances are quite low.", "quality": 1, "why": "The number sounds good, but it isn't a plan. Tell her what her patients would see that morning.", "reaction": "And in the other half per cent?" },
+          { "text": "That was probably your internet connection. Our system doesn't go down, so you can forget about that kind of Monday.", "quality": 0, "why": "You blame her for a day she didn't cause, and you promise something no one can promise.", "reaction": "It wasn't our internet, actually." }
+        ],
+        "keyPoints": [
+          { "label": "Say what still works", "cues": ["phones still work", "still work", "still call", "your number", "your phone", "the old way", "by phone", "phone"] },
+          { "label": "Say how you'll tell her", "cues": ["i text you", "i'll text", "i'll call", "i'll let you know", "you'll get a message", "what's happening", "we tell you", "update"] }
+        ]
+      },
+      {
+        "client": "My receptionist, Ana, would look after this. She isn't technical at all.",
+        "options": [
+          { "text": "Then maybe you should give this to someone younger, or someone who already likes technology.", "quality": 0, "why": "You insult a person you've never met. If the tool needs a technical person, the tool is the problem.", "reaction": "Ana runs this place, to be honest." },
+          { "text": "She won't need to be. Could Ana join our next call and try it herself?", "quality": 2, "why": "Short and practical. The best proof that it's easy is Ana doing it, not you saying it.", "reaction": "She'd love that. She likes to press the buttons." },
+          { "text": "We'll provide the complete training and the documentation for her, so she can go through all of it in her free time.", "quality": 1, "why": "Training is good, but a manual in her free time isn't a gift. Offer to sit with her for the first hour.", "reaction": "Free time. Hm. She doesn't get a lot of that." }
+        ],
+        "keyPoints": [
+          { "label": "Say she doesn't need to be technical", "cues": ["won't need to be", "doesn't need to", "no technical", "it's simple", "easy to use", "if she can", "that's fine", "easy", "simple"] },
+          { "label": "Bring Ana in", "cues": ["ana join", "try it herself", "sit with her", "show her", "next call", "ask ana", "with ana", "invite"] }
+        ]
+      },
+      {
+        "client": "Last question. If we hate it after a month, can we turn it off?",
+        "options": [
+          { "text": "Yes. It's month to month with two weeks' notice, and your phones carry on as before. You keep a copy of every chat.", "quality": 2, "why": "You start with 'yes', then give the terms in plain words. An easy way out makes it easier to say yes.", "reaction": "Perfect. That makes me feel a lot better about starting." },
+          { "text": "You can, but I'm sure you won't want to. All of our clients love it, and nobody has asked for this before, so I don't see any problem there.", "quality": 1, "why": "Give her the terms, not your hopes. When you answer an exit question with praise, people hear 'it's hard to leave'.", "reaction": "I'm sure it's lovely. I just want to know the rules." },
+          { "text": "Well, let's not think about that now. We can talk about contracts later.", "quality": 0, "why": "She asked a direct question about leaving, and you hid from it. That's when people start to worry.", "reaction": "I'd rather think about it now, if that's okay." }
+        ],
+        "keyPoints": [
+          { "label": "Say yes and give the terms", "cues": ["yes", "month to month", "two weeks", "notice", "any time", "you can stop", "no lock-in"] },
+          { "label": "Say what stays the same or what she keeps", "cues": ["you keep", "carry on", "as before", "a copy", "your phones", "your data", "nothing else changes", "export"] }
+        ]
+      }
+    ],
+    "win": "Grace trusts you more after the hard questions than before them. You never hid a limit, and you always said what happens next.",
+    "lose": "Grace decides to wait. She can accept mistakes, but not surprises, so say what goes wrong and who fixes it."
+  },
+  {
+    "id": "sc-explain-website",
+    "title": "We've already got a website",
+    "persona": "p-tom-whitfield",
+    "stage": "explain",
+    "domain": "web",
+    "level": 2,
+    "brief": "Tom's website is from 2012 and is hard to read on a phone. His visitor numbers show that seven in ten people visit on a phone. He thinks a website is just a page with an address. Show him what a new one would do.",
+    "goal": "Explain the value of a website with pictures from Tom's own shop.",
+    "turns": [
+      {
+        "client": "We've already got a website. It's got our address and everything. Why would I need another one?",
+        "options": [
+          { "text": "Your address is there, that's true. But seven in ten of your visitors use a phone, and I had to pinch and zoom just to find your opening hours.", "quality": 2, "why": "You agree first, then give one number and one small story. He can try it on his own phone.", "reaction": "Is that right? Let me look. Oh. Oh dear." },
+          { "text": "Your website is very outdated and it's not mobile responsive, so the user experience and the bounce rate are quite bad.", "quality": 1, "why": "It may be true, but it stings, and he doesn't know the words. Show him what a customer sees.", "reaction": "Bad? It was very smart in 2012." },
+          { "text": "Because without a modern website, a business like yours won't survive.", "quality": 0, "why": "He's been open since 1988. Scaring people with claims you can't prove makes them stop listening.", "reaction": "We've survived three droughts, you know." }
+        ],
+        "keyPoints": [
+          { "label": "Talk about people on phones", "cues": ["on a phone", "use a phone", "on their phone", "mobile", "small screen", "seven in ten", "seven out of ten"] },
+          { "label": "Give one real example", "cues": ["opening hours", "pinch", "zoom", "i tried", "i had to", "hard to read", "couldn't find"] }
+        ]
+      },
+      {
+        "client": "But people know us. They just drive in. What would a new one actually do?",
+        "options": [
+          { "text": "It'll put you on the first page of the search results in a month, above all the big garden centres.", "quality": 0, "why": "Nobody can promise a place in search results. If you teach him to expect it, you'll disappoint him.", "reaction": "Above the big ones? In a month? How?" },
+          { "text": "It will increase your online presence, your brand awareness and your customer engagement across all the channels.", "quality": 1, "why": "Three big ideas he can't see or count. Say what a customer would do that they can't do now.", "reaction": "Is that good? It sounds good." },
+          { "text": "Think of it as your front gate. Before people drive out, they check three things: are you open, have you got lemon trees, and where do they park?", "quality": 2, "why": "He knows what a front gate is for. Three real customer questions show the job of the website.", "reaction": "They do ring and ask about the parking. All the time." }
+        ],
+        "keyPoints": [
+          { "label": "Compare it with part of his shop", "cues": ["front gate", "shop window", "front door", "like your shop", "think of it", "your sign", "it's like", "gate", "window"] },
+          { "label": "Say what customers want to know", "cues": ["are you open", "opening hours", "park", "in stock", "have you got", "where you are", "lemon trees"] }
+        ]
+      },
+      {
+        "client": "Could I sell plants on it? My son keeps saying we should.",
+        "options": [
+          { "text": "Yes, we can add the full e-commerce functionality, payment gateway, shipping, stock sync, coupons, gift cards, everything is possible.", "quality": 1, "why": "Possible isn't the same as sensible. He needs your advice on what to do first, not a list.", "reaction": "Everything? I'm not sure I want everything." },
+          { "text": "You could, but posting a lemon tree is hard work. Let's start with 'order online, pick up on Saturday', and see if people use it.", "quality": 2, "why": "You say yes, name the difficult part, and offer a smaller version he can test.", "reaction": "Pick up on Saturday. That I could do." },
+          { "text": "Your son is right. You should have done it years ago, and now your competitors are far ahead of you.", "quality": 0, "why": "Blame doesn't help him decide, and it puts him between you and his son. Talk about the next step.", "reaction": "No need to rub it in." }
+        ],
+        "keyPoints": [
+          { "label": "Suggest a small first version", "cues": ["start with", "pick up", "order online", "a few plants", "test it", "small", "at first"] },
+          { "label": "Be honest about the hard part", "cues": ["hard work", "posting", "delivery is", "tricky", "not easy", "take time", "shipping"] }
+        ]
+      },
+      {
+        "client": "I'm hopeless with computers. Who changes things when my prices go up?",
+        "options": [
+          { "text": "You can. It's about as hard as sending an email with a photo. If you get stuck, ring me and we'll do it together.", "quality": 2, "why": "You compare it with something he already does, and you promise help. He feels able, not hopeless.", "reaction": "I can send a photo. My granddaughter taught me." },
+          { "text": "We do that for you. Each change is $150, but don't worry about that for now. Most people don't change things very often.", "quality": 0, "why": "A fee is fine, but 'don't worry' next to a price makes people worry. Explain it clearly or he'll feel tricked.", "reaction": "Every change? I change prices every week." },
+          { "text": "There will be a CMS in the backend, from where you can manage all the content and the media by yourself without any coding knowledge.", "quality": 1, "why": "The answer is yes, but it's hidden behind 'CMS' and 'backend'. Say 'you log in and type the new price'.", "reaction": "A see-em-what?" }
+        ],
+        "keyPoints": [
+          { "label": "Say he can do it himself", "cues": ["you can", "by yourself", "you log in", "type the new", "as easy as", "as hard as", "sending an email", "yourself", "easy"] },
+          { "label": "Offer help", "cues": ["ring me", "call me", "if you get stuck", "help you", "together", "show you", "teach you"] }
+        ]
+      },
+      {
+        "client": "And if we did go ahead, what's the first step?",
+        "options": [
+          { "text": "First we do the requirement gathering, then wireframes, then UI, then development, then testing and deployment, and after that the maintenance phase will start.", "quality": 1, "why": "He asked for one step and got seven. Give him the first one and make it easy to picture.", "reaction": "Righto. And what do I do?" },
+          { "text": "First you sign, and after that I'll explain how everything works.", "quality": 0, "why": "People want to understand before they sign. The other order feels like a trap.", "reaction": "I like to know what I'm buying first." },
+          { "text": "A walk. I'll come out one quiet morning, take photos, and you tell me what customers always ask. That becomes the home page.", "quality": 2, "why": "It's a surprise, it's concrete and it needs nothing technical from him. He can say yes to a walk.", "reaction": "A walk I can do. Bring a hat." }
+        ],
+        "keyPoints": [
+          { "label": "Give one clear first step", "cues": ["a walk", "come out", "visit", "take photos", "photos", "one morning"] },
+          { "label": "Say what he does", "cues": ["you tell me", "you show me", "your customers", "what customers", "you just", "all you need"] }
+        ]
+      }
+    ],
+    "win": "Tom invites you out to the nursery. You explained a website with a gate, a lemon tree and a walk.",
+    "lose": "Tom keeps his 2012 website. Next time, swap 'online presence' for something a customer actually does."
+  },
+  {
+    "id": "sc-technical-deep-dive",
+    "title": "Skip the marketing bit",
+    "persona": "p-dev-malhotra",
+    "stage": "features",
+    "domain": "ai",
+    "level": 4,
+    "brief": "Dev may add your support assistant to his app. You tested it on 200 of his old tickets: 124 right, 64 passed to a person, 12 wrong. It keeps the question, the answer and the source for thirty days. He hates buzzwords.",
+    "goal": "Be exact, give real numbers and say so when you don't know.",
+    "turns": [
+      {
+        "client": "Skip the marketing bit. What happens between my user's question and your answer?",
+        "options": [
+          { "text": "So basically, we're using the latest AI models, and they're very powerful, so it can understand the intent of the user and give the best possible answer every time.", "quality": 1, "why": "He asked for the path and got praise. Name the steps in order, even if there are only three.", "reaction": "That was the marketing bit." },
+          { "text": "That's our secret sauce, so I can't really go into it with you at this stage.", "quality": 0, "why": "You can protect your code and still explain the steps. To a technical buyer, secrecy sounds like a problem.", "reaction": "Then I can't put it in my product." },
+          { "text": "Three steps. We search your help articles, give only the best matches to the model, and it writes an answer with a link to the source. If there's no match, it goes to your team.", "quality": 2, "why": "A number first, then the steps in order, then what happens when it fails. He can draw it on a whiteboard.", "reaction": "Good. So no source, no answer. Keep going." }
+        ],
+        "keyPoints": [
+          { "label": "Explain the steps in order", "cues": ["three steps", "first", "we search", "help articles", "the best matches", "look for"] },
+          { "label": "Say what happens with no match", "cues": ["no match", "if there's no", "goes to your team", "go to your team", "a person", "pass it", "doesn't know", "a human", "human"] }
+        ]
+      },
+      {
+        "client": "How often is it wrong? And please don't say 'rarely'.",
+        "options": [
+          { "text": "Twelve times in 200. We ran your old tickets through it: 124 right, 64 passed to a person, and 12 wrong.", "quality": 2, "why": "You answer the exact question first, then show the whole test. The numbers add up, and he'll check.", "reaction": "Six per cent. Okay. At least that's a real number." },
+          { "text": "In our testing, the accuracy was quite good, and it keeps on improving over time as it learns from the conversations.", "quality": 1, "why": "'Quite good' is just a longer way to say 'rarely'. If you have a number, lead with it.", "reaction": "Quite good. So you haven't counted?" },
+          { "text": "It's 99 per cent accurate, which is the best in the market right now. None of our clients has ever complained about a wrong answer.", "quality": 0, "why": "Your own test says something else. One invented number can end a deal with a technical buyer.", "reaction": "Ninety-nine. Interesting. I'd love to see that data." }
+        ],
+        "keyPoints": [
+          { "label": "Say how many were wrong", "cues": ["twelve", "12", "six per cent", "6%", "out of 200", "in 200", "out of two hundred"] },
+          { "label": "Say how you tested it", "cues": ["your old tickets", "we tested", "we ran", "200", "two hundred", "the test", "real tickets", "tickets"] }
+        ]
+      },
+      {
+        "client": "I've got your test report in front of me. Twelve wrong out of two hundred. What were they?",
+        "options": [
+          { "text": "That's within the industry standard, so you don't need to worry about it.", "quality": 0, "why": "You can't name that 'standard', and you tell him not to look. He is the kind of person who looks.", "reaction": "Which standard? Send me a link." },
+          { "text": "Nine came from two old articles that say opposite things. The other three, I can't explain yet. I'll look at them this week and send you what I find.", "quality": 2, "why": "You split the problem into known and unknown. 'I can't explain yet' plus a date sounds like someone who checks.", "reaction": "Oh, I know those two articles. That one's on us." },
+          { "text": "Some were due to data issues from your side, and some were edge cases.", "quality": 1, "why": "It sounds like blame plus fog. Say how many, name the cause and say what you'll do.", "reaction": "'Some' and 'some'. Can you be more exact?" }
+        ],
+        "keyPoints": [
+          { "label": "Name the main cause", "cues": ["nine", "old articles", "two articles", "opposite things", "came from", "the cause", "because"] },
+          { "label": "Say what you'll do about the rest", "cues": ["i'll look", "i'll find out", "send you", "this week", "i don't know yet", "can't explain yet", "i'll check", "investigate"] }
+        ]
+      },
+      {
+        "client": "What do you store, and can I delete it? My customers work in health, so this matters.",
+        "options": [
+          { "text": "We take the security very seriously, and all the data is fully encrypted as per the latest industry standards, so it's completely safe with us.", "quality": 1, "why": "He asked two questions, and neither has an answer here. Say what you keep, for how long, and who can delete it.", "reaction": "That's lovely. What do you store?" },
+          { "text": "The AI company handles all of that, so it isn't really our responsibility.", "quality": 0, "why": "If you choose the supplier, you're part of the answer. Passing the problem along tells him nobody is in charge.", "reaction": "It will be mine, though, if something leaks." },
+          { "text": "The question, the answer and the source, for thirty days. You can delete any chat yourself. If a user types a name, that's in there too, so let's talk about hiding those.", "quality": 2, "why": "What, how long, who deletes. Then you raise the difficult case yourself, before he finds it.", "reaction": "Good catch on the names. Put that on the list." }
+        ],
+        "keyPoints": [
+          { "label": "Say what is stored and for how long", "cues": ["thirty days", "the question", "the answer", "we keep", "we store", "a month", "store"] },
+          { "label": "Say he can delete it", "cues": ["you can delete", "delete any", "delete it yourself", "remove it", "delete", "erase"] }
+        ]
+      },
+      {
+        "client": "Last one. How long would it take to get this into our app?",
+        "options": [
+          { "text": "It should be pretty quick, around one or two weeks, maybe three or four, depending on so many things.", "quality": 1, "why": "'One to four' isn't an answer he can plan with. Split it: the part you know, and the part you don't.", "reaction": "So, somewhere between one and four. Okay." },
+          { "text": "For a test with ten customers, two weeks. For everyone, I'll know after we've seen those ten.", "quality": 2, "why": "You give a firm number for the small part and say when you'll have the rest. That's how engineers talk.", "reaction": "That's the first timeline today I actually believe." },
+          { "text": "We can do it this weekend. It's just one line of code, so there's no real need for testing or a long plan.", "quality": 0, "why": "He builds software. 'No need for testing' tells him you'll break his product on a Sunday night.", "reaction": "On a weekend, with no testing. No, thanks." }
+        ],
+        "keyPoints": [
+          { "label": "Give a time for a small test", "cues": ["two weeks", "ten customers", "a test", "a small group", "a pilot", "first group", "pilot", "fourteen days"] },
+          { "label": "Say what you don't know yet", "cues": ["i'll know after", "don't know yet", "for everyone", "depends on", "once we've seen", "after the test", "depends"] }
+        ]
+      }
+    ],
+    "win": "Dev asks for the contract. You gave him real numbers, and you were the first supplier who said 'I don't know yet'.",
+    "lose": "Dev closes his laptop. With technical buyers, give the steps, the number and the thing you still don't know."
+  },
+  {
+    "id": "sc-demo-freezes",
+    "title": "The demo just froze",
+    "persona": "p-bec-morrison",
+    "stage": "features",
+    "domain": "ai",
+    "level": 4,
+    "brief": "You are showing Bec an assistant that answers rental questions for her agency after hours. In the middle of the demo, the screen freezes. If it is slow in real life, renters see the office number and a form after ten seconds.",
+    "goal": "Stay calm, tell the truth and still show her the value.",
+    "turns": [
+      {
+        "client": "Okay, I've got fifteen minutes. Show me what a renter would see.",
+        "options": [
+          { "text": "Let's use a real one. It's nine at night, and someone asks, 'Is the two-bedroom on Albert Street still free?' Watch what it does.", "quality": 2, "why": "A real time, a real question, and she's watching. The story makes the screen interesting.", "reaction": "Albert Street! We got eleven calls about that place." },
+          { "text": "You'll be blown away. This is going to replace half of your team by the end of the year.", "quality": 0, "why": "She asked to see something, not to fire people. Big claims make her look for the catch.", "reaction": "My team is standing right behind me, you know." },
+          { "text": "Sure. So first I'll give you a small overview of the dashboard, the settings and the different modules, and after that we'll come to the renter side.", "quality": 1, "why": "She asked for the renter's view, and she has fifteen minutes. Start with what she wants to see.", "reaction": "Can we skip to the bit I asked for?" }
+        ],
+        "keyPoints": [
+          { "label": "Start with a real situation", "cues": ["a real one", "nine at night", "at night", "someone asks", "imagine", "let's say", "a renter asks", "after hours"] },
+          { "label": "Tell her what to look at", "cues": ["watch what", "look at", "you'll see", "watch this", "here's what", "on the screen"] }
+        ]
+      },
+      {
+        "client": "It's been spinning for a while now. Is it meant to do that?",
+        "options": [
+          { "text": "It's your internet. It works perfectly on our side, and we've never seen this with any other client. Could you check your connection?", "quality": 0, "why": "Blaming her connection doesn't fix the screen, and if you're wrong, you've lost her.", "reaction": "My internet is fine. I'm watching an auction on the other screen." },
+          { "text": "Oh no, sorry, sorry, I don't know what happened. It was working yesterday only. I'm really so sorry about this, it never happens.", "quality": 1, "why": "One 'sorry' is enough. Say 'It was working yesterday', drop 'only', and tell her what you'll do next.", "reaction": "It's fine. Can you fix it, though?" },
+          { "text": "No, it's stuck. Give me ten seconds to reload it. If that doesn't work, I've got a recording of the same chat.", "quality": 2, "why": "A straight answer, a short wait and a backup. Calm is contagious.", "reaction": "Good. Plan B. I like people with a plan B." }
+        ],
+        "keyPoints": [
+          { "label": "Admit the problem", "cues": ["it's stuck", "it's frozen", "it has stopped", "it froze", "something's wrong", "it's not meant to", "frozen", "stuck"] },
+          { "label": "Say what you'll do now", "cues": ["reload", "ten seconds", "recording", "give me a", "let me restart", "a backup", "i'll show you"] }
+        ]
+      },
+      {
+        "client": "If it freezes on you, it'll freeze on my renters. What happens then?",
+        "options": [
+          { "text": "We have a fallback mechanism in place for all the downtime scenarios, so business continuity will be maintained and the impact on the users is minimal.", "quality": 1, "why": "There's a good answer hiding in there. Say what the renter sees, in seconds and in plain words.", "reaction": "I don't know what that means for a renter on her phone." },
+          { "text": "After ten seconds with no answer, the renter sees your phone number and a short form. Nobody is left staring at a blank screen.", "quality": 2, "why": "You take the question seriously and answer from the renter's side. A number makes it solid.", "reaction": "Ten seconds. Fair enough." },
+          { "text": "It won't happen in real life. This is only the demo version.", "quality": 0, "why": "You can't promise that, and she has just seen it happen. Explain the backup instead.", "reaction": "So why am I looking at a version that doesn't work?" }
+        ],
+        "keyPoints": [
+          { "label": "Say what the renter will see", "cues": ["your phone number", "your number", "a form", "short form", "a message", "the renter sees", "they see", "form", "number"] },
+          { "label": "Say how fast the backup comes", "cues": ["ten seconds", "straight away", "quickly", "after a few seconds", "within"] }
+        ]
+      },
+      {
+        "client": "My property managers will say this is more work for them. Is it?",
+        "options": [
+          { "text": "No, no, it will only save the time of them. They'll be very happy once they see how many useful features it has for their daily tasks.", "quality": 1, "why": "You skip the honest part: setting it up takes effort. Also: 'it will save them time', not 'save the time of them'.", "reaction": "They said that about the last three tools." },
+          { "text": "If they complain, just tell them it's already been decided.", "quality": 0, "why": "The managers will use this every day. If you help her force it on them, it will quietly fail.", "reaction": "That's how you lose good property managers." },
+          { "text": "For the first two weeks, a bit. They'll read the chats and correct mistakes. After that, they should only see the ones that need a person.", "quality": 2, "why": "You admit the cost, give it an end date, and use 'should' for the part you can't be sure of.", "reaction": "Two weeks I can sell to them." }
+        ],
+        "keyPoints": [
+          { "label": "Admit there is some work at the start", "cues": ["two weeks", "at first", "a bit", "at the start", "in the beginning", "a little", "the first"] },
+          { "label": "Say what gets easier later", "cues": ["after that", "only see", "need a person", "later", "fewer", "less", "save them"] }
+        ]
+      },
+      {
+        "client": "I've got two minutes left. Sum it up for me.",
+        "options": [
+          { "text": "So, as I showed you, it has many features like chat, booking, dashboard, analytics and email, and there are lots more things we couldn't cover today.", "quality": 1, "why": "A list of features isn't a summary. Say what it does for her and what you want her to do next.", "reaction": "That's a menu, not a summary." },
+          { "text": "It answers rental questions after hours and books inspections. It froze once today, and I'll tell you why by tomorrow. I'd try it on one suburb for a month.", "quality": 2, "why": "What it does, the bad moment, the next step. You mention the freeze yourself, so she doesn't have to.", "reaction": "One suburb. Fine. Send me a page and I'll pick it." },
+          { "text": "Everything worked well apart from your connection. Shall I send the contract?", "quality": 0, "why": "She saw what happened. If you change the story now, she'll wonder what else you change.", "reaction": "Send me nothing until you can tell me what broke." }
+        ],
+        "keyPoints": [
+          { "label": "Say what it does for her", "cues": ["after hours", "answer", "rental questions", "book inspections", "inspections", "your renters", "enquiries"] },
+          { "label": "Suggest the next step", "cues": ["one suburb", "for a month", "a trial", "try it", "next step", "test it", "start with", "trial", "pilot"] }
+        ]
+      }
+    ],
+    "win": "Bec picks a suburb for a one-month trial. She saw how you behave when things break, and she liked it.",
+    "lose": "Bec remembers the frozen screen and nothing else. When a demo breaks: say so, use plan B, and finish with a next step."
+  },
+  {
+    "id": "sc-staff-fear",
+    "title": "Ana thinks she's being replaced",
+    "persona": "p-grace-tran",
+    "stage": "objection",
+    "domain": "ai",
+    "level": 3,
+    "brief": "Grace has told her team about your booking assistant, and Ana, the receptionist, is upset. Grace wants to keep Ana. She asks you for help with the conversation. Decisions about staff are Grace's, not yours.",
+    "goal": "Help Grace answer a real fear with facts and respect.",
+    "turns": [
+      {
+        "client": "I told the team about the assistant yesterday, and it didn't go well. Ana asked me if she should look for another job.",
+        "options": [
+          { "text": "Well, technically, she won't be needed as much, so it's better that she knows early.", "quality": 0, "why": "It's cold, and it isn't your decision to make. Grace came for help and got a second problem.", "reaction": "That's not what I want at all." },
+          { "text": "This is a very common reaction whenever any new technology comes. She will be okay after some days, you don't have to take tension.", "quality": 1, "why": "You make a real fear sound small. Also, say 'in a few days' and 'don't worry', not 'don't take tension'.", "reaction": "I don't think it'll just go away." },
+          { "text": "Oh, I'm sorry. That's a fair thing for her to ask. What did you tell her?", "quality": 2, "why": "You respect Ana's question and find out what's been said before you give any advice.", "reaction": "Thank you. I said the wrong thing, I think." }
+        ],
+        "keyPoints": [
+          { "label": "Show you understand Ana's fear", "cues": ["i'm sorry", "a fair", "i understand", "that must be hard", "of course she", "makes sense", "natural"] },
+          { "label": "Ask what Grace said", "cues": ["what did you", "what have you told", "how did you", "what did she", "did you tell her", "what does she"] }
+        ]
+      },
+      {
+        "client": "I told her nothing would change. I don't think she believed me. What should I say to her?",
+        "options": [
+          { "text": "Just tell her that AI will not replace the humans, it will only assist them.", "quality": 1, "why": "She's heard that slogan before. Give her facts about her own desk and her own Monday.", "reaction": "She'll roll her eyes at that one." },
+          { "text": "Be specific. Tell her what the assistant will do, what stays hers, and when you two will check how it's going.", "quality": 2, "why": "'Nothing will change' is hard to believe, because something will. Three facts are easier to trust than comfort.", "reaction": "Okay. Let me write that down. Will do, stays hers, check." },
+          { "text": "Keep saying that nothing will change. You can deal with the hard part later, once the system is running and she's used to it.", "quality": 0, "why": "She'll find out, and then she won't trust Grace either. Never help a client hide bad news from staff.", "reaction": "I couldn't do that to her." }
+        ],
+        "keyPoints": [
+          { "label": "Tell Grace to be specific", "cues": ["be specific", "be clear", "exactly", "tell her what", "be honest", "the facts", "what will change"] },
+          { "label": "Suggest checking in again", "cues": ["check how", "check in", "when you", "meet again", "every week", "talk again", "after a month", "weekly", "regularly"] }
+        ]
+      },
+      {
+        "client": "And which jobs stay with Ana? I need to be clear about that myself.",
+        "options": [
+          { "text": "That's your call. My suggestion: the assistant moves bookings, and Ana looks after anyone who's at the desk, upset or in pain.", "quality": 2, "why": "You respect that it's Grace's decision, then draw one clean line between the two jobs.", "reaction": "Yes. That's the part she's brilliant at." },
+          { "text": "She can do more strategic and value-added work, which will be good for her growth and also for the overall productivity of the clinic.", "quality": 1, "why": "Ana can't picture 'strategic work'. Name real tasks with real people in them.", "reaction": "What would that be, on a Monday?" },
+          { "text": "Honestly, in a year, the software could do most of her job.", "quality": 0, "why": "It's a guess, and it's a painful one. If Grace repeats it, she could lose a great receptionist.", "reaction": "Please don't ever say that in front of her." }
+        ],
+        "keyPoints": [
+          { "label": "Say it's Grace's decision", "cues": ["your call", "your decision", "you decide", "up to you", "it's for you to", "my suggestion", "i'd suggest", "decide", "suggest"] },
+          { "label": "Name what Ana keeps", "cues": ["at the desk", "in pain", "upset", "people", "patients who", "face to face", "ana looks after"] }
+        ]
+      },
+      {
+        "client": "She also thinks it'll make mistakes, and that she'll get the blame.",
+        "options": [
+          { "text": "If she checks everything properly, there won't be any mistakes.", "quality": 0, "why": "That is exactly what Ana is afraid of. You have just made your software's mistakes her fault.", "reaction": "See, that's what she's worried about." },
+          { "text": "We'll try our level best that no mistakes should happen, so please tell her not to worry about this at all.", "quality": 1, "why": "It's kind, but nothing changes for Ana. Say 'We'll do our best', and then say who fixes a mistake.", "reaction": "I'll tell her. I'm not sure it'll help." },
+          { "text": "Then let's agree on it now. Its mistakes come to me, not to Ana. She presses 'flag', and my team fixes it.", "quality": 2, "why": "You turn a fear into a rule with a name on it. Ana gets a button, not the blame.", "reaction": "Can you put that in writing? She'd frame it." }
+        ],
+        "keyPoints": [
+          { "label": "Take responsibility for mistakes", "cues": ["come to me", "our mistake", "my team", "not to ana", "not ana", "our responsibility", "we're responsible", "responsible", "fix it"] },
+          { "label": "Say what Ana does", "cues": ["press", "flag", "tell us", "she just", "send us", "one button", "lets us know"] }
+        ]
+      },
+      {
+        "client": "Would you talk to her? I think it would help to hear it from you.",
+        "options": [
+          { "text": "Sure, I can give a presentation to the whole team on the benefits of AI and how it's changing the healthcare industry.", "quality": 1, "why": "Ana needs a conversation, not slides. Offer to sit with her and ask about her day.", "reaction": "Maybe something a bit smaller?" },
+          { "text": "Happy to. Could we do it at her desk? I'd like her to show me the calls she'd love to get rid of.", "quality": 2, "why": "You go to her, you ask her to be the expert, and the tool becomes her helper.", "reaction": "Oh, she has a list. A long one." },
+          { "text": "I'd rather not. Staff issues are on your side, not mine.", "quality": 0, "why": "If Ana doesn't trust the tool, it won't work. This is your problem too.", "reaction": "Oh. I see. I thought you'd want to." }
+        ],
+        "keyPoints": [
+          { "label": "Say yes", "cues": ["happy to", "of course", "i'd love to", "yes", "sure", "absolutely"] },
+          { "label": "Ask Ana to show you her work", "cues": ["at her desk", "show me", "sit with her", "her day", "the calls she", "what she", "ask her", "watch", "listen"] }
+        ]
+      }
+    ],
+    "win": "Ana shows you her list of calls, and she has three good ideas. You treated her as the expert, not as the problem.",
+    "lose": "Grace puts the project on hold to keep the peace. When staff are afraid, be specific and never ask them to carry your mistakes."
+  }
+]

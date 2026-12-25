@@ -1,0 +1,221 @@
+[
+  {
+    "id": "b-closing-direct-ask",
+    "title": "Ask directly: \"Would you like to go ahead?\"",
+    "stage": "closing",
+    "channel": "call",
+    "domain": "general",
+    "level": 3,
+    "seconds": 40,
+    "goal": "Ask for the decision in one clear question, and make yes and no equally easy.",
+    "when": "Everything has been discussed, the client seems happy, and nobody is saying the final question.",
+    "steps": [
+      { "label": "Three facts", "purpose": "Show that nothing important is missing.", "starter": "You've seen how it works. It costs … And you told me …" },
+      { "label": "Say what you want", "purpose": "Be warm and open. You want this work.", "starter": "I'd really like to do this project with you." },
+      { "label": "Both roads", "purpose": "Say what happens after a yes, and after a no.", "starter": "If it's a yes, … If it's a no, tell me that too." },
+      { "label": "One question", "purpose": "Ask it last. Then stop talking and wait.", "starter": "Would you like to go ahead?" }
+    ],
+    "script": "{client}, I think we've covered everything. You've seen how it works. It costs {price}. And you told me the timing suits you. I'd really like to do this project with you. If it's a yes, you'll have the agreement this afternoon, and we'll start on Monday. If it's a no, tell me that too. I'd rather hear it today than wonder about it all week. So I'll ask you directly. Would you like to go ahead?",
+    "powerWords": ["we've covered everything", "the timing suits you", "I'll ask you directly", "go ahead", "the agreement", "I'd rather hear it today"],
+    "swaps": [
+      { "weak": "So … what do you think, basically?", "strong": "Would you like to go ahead?", "why": "\"What do you think?\" gets an opinion. You need a decision." },
+      { "weak": "Please confirm if we can proceed further.", "strong": "If it's a yes, you'll have the agreement this afternoon.", "why": "\"Proceed further\" is cold office language. Say what will really happen." },
+      { "weak": "I am hoping for your positive response.", "strong": "I'd really like to do this project with you.", "why": "Hoping sounds weak. Wanting to work with someone sounds confident and kind." }
+    ],
+    "keyPoints": [
+      { "label": "Show that everything is covered", "cues": ["covered everything", "you've seen", "you know the price", "you told me", "we've talked about", "we've discussed"] },
+      { "label": "Say you want to work with them", "cues": ["i'd really like", "i'd love to", "work with you", "do this project", "good match", "keen to"] },
+      { "label": "Ask the direct question", "cues": ["go ahead", "shall we start", "are you happy to", "ready to start", "do you want to start", "is that a yes"] },
+      { "label": "Make both answers easy", "cues": ["if it's a yes", "if it's a no", "either way", "tell me that too", "if not", "if you say yes"] }
+    ],
+    "mistakes": [
+      "Asking the question and then talking again before the client can answer.",
+      "Hiding the question inside a long sentence with three \"ifs\".",
+      "Laughing nervously after you say the price."
+    ],
+    "prompt": "The client has heard everything and likes it. Remind them of three facts, say that you want to work with them, make a no as easy as a yes, and finish with the direct question."
+  },
+  {
+    "id": "b-closing-two-options",
+    "title": "Close with two real options",
+    "stage": "closing",
+    "channel": "call",
+    "domain": "web",
+    "level": 3,
+    "seconds": 45,
+    "goal": "Change the question from \"yes or no?\" to \"which way suits you better?\"",
+    "when": "The client wants to start but is stuck because the project feels too big.",
+    "steps": [
+      { "label": "Two sensible ways", "purpose": "Say that you're happy with both.", "starter": "There are two sensible ways to start, and I'm happy with both." },
+      { "label": "Option one", "purpose": "Give what, when and one advantage.", "starter": "Option one: we … now, and it's live by …" },
+      { "label": "Option two", "purpose": "Use the same pattern, with a different advantage.", "starter": "Option two: we begin with …, and the rest …" },
+      { "label": "Compare in two lines", "purpose": "Say what is better about each one.", "starter": "The first costs less overall. The second …" },
+      { "label": "Leave an exit", "purpose": "Say that \"neither\" is also a fair answer.", "starter": "And if neither feels right, say so." }
+    ],
+    "script": "There are two sensible ways to start, and I'm happy with both. Option one: we build the whole site now, and it's live by the end of May. Option two: we begin with the booking page only. That's live in three weeks, and the rest follows in winter. The first costs less overall. The second lets people book with you sooner. Both begin with the same planning meeting, so you won't lose anything by starting there. And if neither feels right, say so, and we'll think again. Which one suits you better?",
+    "powerWords": ["two sensible ways", "the rest follows", "costs less overall", "sooner", "if neither feels right", "suits you better"],
+    "swaps": [
+      { "weak": "So are you doing it or not?", "strong": "Which one suits you better?", "why": "\"Or not\" pushes the client to no. A choice helps them picture the start." },
+      { "weak": "You can do full, or half also is possible, or something in between, whatever you feel like.", "strong": "Option one is the whole site. Option two is the booking page only.", "why": "Name and number the options, so both of you talk about the same thing." },
+      { "weak": "The second option is also there but it's not good.", "strong": "The second lets people book with you sooner.", "why": "If an option is bad, don't offer it. A false choice breaks trust." }
+    ],
+    "keyPoints": [
+      { "label": "Say there are two ways", "cues": ["two ways", "two options", "option one", "two sensible", "the first option", "either"] },
+      { "label": "Give a time for each", "cues": ["live by", "in three weeks", "by the end of", "in may", "weeks", "in winter", "next month"] },
+      { "label": "Say what each one is good for", "cues": ["costs less", "sooner", "cheaper overall", "the benefit", "the advantage", "faster"] },
+      { "label": "Ask which one suits them", "cues": ["which one", "suits you better", "which would you", "do you prefer", "which way", "feels right"] }
+    ],
+    "mistakes": [
+      "Offering one real option and one silly option. Clients notice.",
+      "Giving four options at the closing moment. Two is enough.",
+      "Forgetting to say that \"neither\" is allowed."
+    ],
+    "prompt": "Your client wants to begin, but the project feels big. Offer two real ways to start. Give a time and one advantage for each, then ask which one suits them."
+  },
+  {
+    "id": "b-closing-small-pilot",
+    "title": "Close on a small first step: the pilot",
+    "stage": "closing",
+    "channel": "call",
+    "domain": "ai",
+    "level": 3,
+    "seconds": 52,
+    "goal": "Offer a short, cheap test with one number to watch and a clear end.",
+    "when": "The client believes the idea but isn't ready to pay for the whole thing.",
+    "steps": [
+      { "label": "Make it smaller", "purpose": "Take away the big decision.", "starter": "You don't need to decide on everything today." },
+      { "label": "Set the limits", "purpose": "Say how long and where.", "starter": "You try … for four weeks, in one location only." },
+      { "label": "One number", "purpose": "Agree on the measure before you begin.", "starter": "Before we begin, we agree on one number to watch." },
+      { "label": "How it ends", "purpose": "Say what happens if it works, and if it doesn't.", "starter": "If the number is better, … If it isn't, you stop, and …" },
+      { "label": "Ask for the location", "purpose": "Ask a small, practical question instead of a big one.", "starter": "Shall we choose the location now?" }
+    ],
+    "script": "You don't need to decide on everything today. Let's start with something small. You try {project} for four weeks, in one location only. That's called a pilot. It's a short test with real people. Before we begin, we agree on one number to watch, for example the hours your team spends on this job each week. At the end, we sit down and look at it together. If the number is better, we talk about the next step. If it isn't, you stop, and you owe us nothing more. The pilot costs $900, and we take that off the full price if you continue. Shall we choose the location now?",
+    "powerWords": ["start with something small", "one location only", "a short test", "one number to watch", "you owe us nothing more", "if you continue"],
+    "swaps": [
+      { "weak": "Just try once, you will love it.", "strong": "You try it for four weeks, in one location only.", "why": "Limits make a test feel safe. \"Just try\" has no end." },
+      { "weak": "Let's just start and see how it goes.", "strong": "We agree on one number to watch.", "why": "Without a number, the test ends with two different opinions." },
+      { "weak": "We will give free trial for some days.", "strong": "The pilot costs $900, and we take that off the full price.", "why": "A small, fair price makes both sides take the test seriously." }
+    ],
+    "keyPoints": [
+      { "label": "Start small", "cues": ["something small", "start small", "a pilot", "a short test", "a trial", "first step"] },
+      { "label": "Limits: how long and where", "cues": ["four weeks", "one month", "one location", "two weeks", "only one", "one team"] },
+      { "label": "One number to watch", "cues": ["one number", "we measure", "hours your team", "to watch", "track", "count how many"] },
+      { "label": "What happens at the end", "cues": ["at the end", "you stop", "owe us nothing", "next step", "if it isn't", "if it works"] },
+      { "label": "What the pilot costs", "cues": ["the pilot costs", "take that off", "$900", "nine hundred", "full price", "it costs"] }
+    ],
+    "mistakes": [
+      "Calling it a pilot without an end date. That's just a slow start.",
+      "Choosing five numbers to measure. You'll argue about which one matters.",
+      "Letting the pilot become the full project for the pilot's price."
+    ],
+    "prompt": "The client likes the idea but is afraid of the full project. Offer a pilot. Say how long, where, which number you'll watch, what it costs and how it ends."
+  },
+  {
+    "id": "b-closing-next-step-date",
+    "title": "Replace \"we'll talk soon\" with a date",
+    "stage": "closing",
+    "channel": "call",
+    "domain": "general",
+    "level": 2,
+    "seconds": 38,
+    "goal": "Finish the call with three small steps, each with a day and a person.",
+    "when": "The client has said yes, everybody is smiling, and the next step is still in the air.",
+    "steps": [
+      { "label": "Name the danger", "purpose": "Say kindly that \"talk soon\" is not a plan.", "starter": "Let's not finish with \"we'll talk soon\"." },
+      { "label": "My step", "purpose": "Go first. Say what you'll do today.", "starter": "Today, I'll send you …" },
+      { "label": "Your step", "purpose": "Give them one job and one day.", "starter": "You read it and, if you're happy, sign it by …" },
+      { "label": "Our step", "purpose": "Book the next call while you're still talking.", "starter": "On Friday at ten, we have …" },
+      { "label": "See it in the calendar", "purpose": "Wait until the invitation has arrived.", "starter": "I'm sending the invitation now. Can you see it?" }
+    ],
+    "script": "Great. Let's not finish with \"we'll talk soon\", because we both know how that ends. Here's what happens next. Today, I'll send you the agreement. It's two pages. You read it and, if you're happy, sign it by Thursday. On Friday at ten, we have a short call to plan the first week. I'm sending the invitation now, while we're still talking. Can you see it? Perfect. If Friday stops working for you, please move it rather than cancel it.",
+    "powerWords": ["how that ends", "here's what happens next", "if you're happy", "while we're still talking", "move it rather than cancel it"],
+    "swaps": [
+      { "weak": "Okay, so we will be in touch.", "strong": "On Friday at ten, we have a short call.", "why": "\"In touch\" has no day and no owner. A time has both." },
+      { "weak": "I will send you the agreement by today only.", "strong": "I'll send you the agreement today.", "why": "In English, \"today only\" sounds like a one-day sale. Just say \"today\"." },
+      { "weak": "Let's prepone the meeting to Friday.", "strong": "Let's bring the meeting forward to Friday.", "why": "\"Prepone\" isn't used in Australia. Say \"bring forward\" or \"move to\"." }
+    ],
+    "keyPoints": [
+      { "label": "What you will do, and when", "cues": ["i'll send", "today", "this afternoon", "i will send", "tonight", "i'll do"] },
+      { "label": "What they will do, and when", "cues": ["sign it", "by thursday", "you read", "your part", "can you send", "by wednesday"] },
+      { "label": "The next call, with a time", "cues": ["on friday", "at ten", "a short call", "next call", "next meeting", "on monday"] },
+      { "label": "Book it now", "cues": ["invitation", "can you see it", "calendar", "sending it now", "invite", "while we're talking"] }
+    ],
+    "mistakes": [
+      "Ending with \"I'll send some times\" when you could book a time right now.",
+      "Giving the client three jobs. One is enough.",
+      "Saying \"next Friday\" without the date, if today is near the end of the week."
+    ],
+    "prompt": "The client has said yes. Finish the call with three steps: what you'll do, what they'll do, and the next call. Give each step a day, and book it now."
+  },
+  {
+    "id": "b-closing-ask-what-is-missing",
+    "title": "Ask what is missing",
+    "stage": "closing",
+    "channel": "call",
+    "domain": "general",
+    "level": 4,
+    "seconds": 38,
+    "goal": "Name the hesitation gently and ask what would make the client comfortable.",
+    "when": "The client is polite and positive, but something is holding them back, and you don't know what.",
+    "steps": [
+      { "label": "Name the feeling", "purpose": "Say what you notice, without blame.", "starter": "I get the feeling that something is holding you back." },
+      { "label": "The open question", "purpose": "Ask what they need, not what is wrong.", "starter": "What would you need to see or hear to feel comfortable?" },
+      { "label": "Help them answer", "purpose": "Give examples, so it's easier to begin.", "starter": "It might be a number. It might be a chat with …" },
+      { "label": "Make honesty safe", "purpose": "Say that a no is useful too.", "starter": "And if the answer is \"it's just not for us\", …" }
+    ],
+    "script": "I get the feeling that something is holding you back, and that's okay. Can I ask you directly? What would you need to see or hear to feel comfortable with this? It might be a number. It might be a chat with one of our clients. Or it might be something I explained badly. Tell me, and I'll either get it for you or tell you honestly that I can't. And if the answer is, \"It's just not for us,\" that's useful too.",
+    "powerWords": ["holding you back", "ask you directly", "feel comfortable with", "explained badly", "tell you honestly", "that's useful too"],
+    "swaps": [
+      { "weak": "Why are you not taking the decision?", "strong": "What would you need to see or hear to feel comfortable?", "why": "\"Why not?\" makes people defend themselves. \"What would you need?\" makes them think." },
+      { "weak": "Is there any issue from your side?", "strong": "I get the feeling that something is holding you back.", "why": "\"Issue from your side\" sounds like a complaint. A soft guess is easier to answer." },
+      { "weak": "I already explained you all this in our last two meetings, no?", "strong": "It might be something I explained badly.", "why": "If you take the blame, the client can ask again without feeling embarrassed." }
+    ],
+    "keyPoints": [
+      { "label": "Notice the hesitation kindly", "cues": ["holding you back", "i get the feeling", "you don't sound sure", "something is", "not quite sure", "i sense"] },
+      { "label": "Ask what they need", "cues": ["what would you need", "what do you need", "feel comfortable", "what's missing", "what is missing", "what would help"] },
+      { "label": "Offer examples", "cues": ["it might be", "maybe it's", "for example", "one of our clients", "a number", "perhaps"] },
+      { "label": "Make a no safe", "cues": ["not for us", "useful too", "that's okay", "it's fine to say no", "tell me honestly"] }
+    ],
+    "mistakes": [
+      "Filling the silence after the question. The answer usually comes slowly.",
+      "Answering the worry before the client has finished describing it.",
+      "Offering a chat with a client before you have asked that client."
+    ],
+    "prompt": "Your client says nice things but doesn't decide. Say gently that something seems to be missing, and ask what they'd need to feel comfortable. Give two examples."
+  },
+  {
+    "id": "b-closing-quiet-close",
+    "title": "The quiet close: ask, then wait",
+    "stage": "closing",
+    "channel": "call",
+    "domain": "general",
+    "level": 4,
+    "seconds": 28,
+    "goal": "Ask for the decision, stay silent, and use only one soft line if the silence is long.",
+    "when": "You always fill the silence after your price or your closing question.",
+    "steps": [
+      { "label": "Ask", "purpose": "Give a short summary and one question. Then stop.", "starter": "So that's the plan, … Are you happy to go ahead?" },
+      { "label": "Count to five", "purpose": "This step has no words. Breathe slowly and give the client time to think.", "starter": "Say nothing. Count in your head: one, two, three, four, five." },
+      { "label": "One soft line", "purpose": "Give permission to think. Then be quiet again.", "starter": "Take your time. I know it's a big decision." },
+      { "label": "Offer to listen", "purpose": "Only after the second silence, invite their thoughts.", "starter": "It sounds like you're weighing something up." }
+    ],
+    "script": "So that's the plan, the price and the start date. Are you happy to go ahead?\n\nTake your time. I know it's a big decision.\n\nIt sounds like you're weighing something up. Would you like to talk it through, or would you rather have a minute to think? I'm happy with either.",
+    "powerWords": ["are you happy to go ahead", "take your time", "weighing something up", "talk it through", "a minute to think", "I'm happy with either"],
+    "swaps": [
+      { "weak": "Hello? Are you there? Can you hear me?", "strong": "Take your time.", "why": "Silence usually means the client is thinking, not that the line is dead." },
+      { "weak": "We can reduce the price also, if you want.", "strong": "I know it's a big decision.", "why": "People often give a discount only because the silence feels uncomfortable." },
+      { "weak": "Actually, um, one more benefit is …", "strong": "Would you like to talk it through?", "why": "New benefits interrupt the client's thinking. An offer to listen helps it." }
+    ],
+    "keyPoints": [
+      { "label": "Ask one clear question", "cues": ["go ahead", "are you happy", "shall we start", "ready to start", "would you like to"] },
+      { "label": "Give them permission to think", "cues": ["take your time", "no rush", "big decision", "think about it", "a minute to think", "don't hurry"] },
+      { "label": "Offer to listen", "cues": ["talk it through", "weighing something up", "on your mind", "want to talk", "what are you thinking", "happy with either"] }
+    ],
+    "mistakes": [
+      "Filling the pause with \"um\", \"so\" or \"basically\".",
+      "Counting quickly. Five slow seconds feel long to you and normal to the client.",
+      "Looking at your phone during the silence. Look interested, and wait."
+    ],
+    "prompt": "Ask your client for the decision. Then stay silent for five slow seconds. Say one soft line, wait again, and offer to listen."
+  }
+]

@@ -1,0 +1,223 @@
+[
+  {
+    "id": "j-marketing-funnel",
+    "term": "Marketing funnel",
+    "category": "marketing",
+    "level": 3,
+    "hindi": "पहली बार सुनने से खरीदने तक का रास्ता",
+    "plain": "The path from first hearing about you to paying you, with fewer people left at each step.",
+    "analogy": "Like a busy market stall. A hundred people walk past, ten stop to taste, and two buy a jar.",
+    "clientLine": "Plenty of people open your page, but most of them stop at the form. That's the step we should fix.",
+    "confusing": "It's a multi-touch TOFU-MOFU-BOFU framework that maps your intent signals to pipeline velocity, stage by stage.",
+    "taboo": ["stages", "customers", "journey", "narrow"],
+    "wrongMeanings": [
+      "A tool that collects the emails and messages from all your accounts and puts them into one inbox.",
+      "The total amount of money you put into ads and posts in one year, divided by twelve months.",
+      "A list of the staff who brought in the most business this month."
+    ]
+  },
+  {
+    "id": "j-lead",
+    "term": "Lead",
+    "category": "marketing",
+    "level": 1,
+    "hindi": "जिसने रुचि दिखाई और अपना नंबर या ईमेल दिया",
+    "plain": "Someone who may want to buy from you and has given you a way to reach them.",
+    "analogy": "Like a person who tries on a jacket and asks if you have it in blue. They haven't bought it, but they might.",
+    "clientLine": "That's someone who has asked about you but hasn't bought yet. You got 40 last month. How quickly did somebody call them back?",
+    "confusing": "A marketing-qualified record entering the top of the pipeline with a sufficient engagement score.",
+    "taboo": ["customer", "potential", "interested", "contact"],
+    "wrongMeanings": [
+      "Someone who has already paid you several times and tells their friends about you.",
+      "Another business in your city that sells the same thing as you do.",
+      "The post on your page that got more likes than any other this year."
+    ]
+  },
+  {
+    "id": "j-organic-reach",
+    "term": "Organic reach",
+    "category": "marketing",
+    "level": 3,
+    "hindi": "बिना पैसे लगाए पोस्ट कितने लोगों तक पहुँची",
+    "plain": "How many different accounts your post gets to without you putting any money behind it.",
+    "analogy": "Like news of a good bakery. Nobody bought a billboard, but half the street knows about it.",
+    "clientLine": "This reel got to 12,000 accounts, and we didn't put a dollar behind it. Let's make more like it.",
+    "confusing": "That's unpaid distribution, determined by algorithmic ranking, affinity signals and dwell-time weighting.",
+    "taboo": ["free", "people", "paid", "ads"],
+    "wrongMeanings": [
+      "How many of your followers prefer food and products that are made without any chemicals.",
+      "How far from your shop your delivery van can travel in one day.",
+      "How many accounts your post gets to for each hundred dollars you put behind it."
+    ]
+  },
+  {
+    "id": "j-engagement-rate",
+    "term": "Engagement rate",
+    "category": "marketing",
+    "level": 2,
+    "hindi": "पोस्ट देखने वालों में से कितनों ने कुछ किया",
+    "plain": "The share of your audience who do something with a post, such as save it or reply, not just scroll past.",
+    "analogy": "Like a room full of guests. Counting heads is easy. This shows you how many are really talking to you.",
+    "clientLine": "Your page is small, but people reply, save and share. That can be worth more than a big, silent crowd.",
+    "confusing": "We take aggregate interactions normalised by reach and weight them for high-intent actions, so saves index higher than passive likes.",
+    "taboo": ["likes", "comments", "percentage", "followers"],
+    "wrongMeanings": [
+      "The number of posts, reels and stories that you put on your page in a normal week, on average.",
+      "The number of hours your team needs each week to read and answer all of the messages that arrive on your page.",
+      "The number of new people who join your page after they see one of your ads."
+    ]
+  },
+  {
+    "id": "j-brand-awareness",
+    "term": "Brand awareness",
+    "category": "marketing",
+    "level": 2,
+    "hindi": "कितने लोग आपके बिज़नेस को पहचानते हैं",
+    "plain": "How many of the right people recognise your business when they see or hear about it.",
+    "analogy": "Like a neighbour you've waved to for a year. When you need to borrow a ladder, you think of them.",
+    "clientLine": "Not many people will buy from this video today. Its job is to make you familiar before they need a builder.",
+    "confusing": "The objective is aided and unaided recall uplift among your addressable in-market segment, against a control baseline.",
+    "taboo": ["famous", "name", "remember", "logo"],
+    "wrongMeanings": [
+      "How well the people in your team understand your prices, your products and your rules.",
+      "How many people bought something from you in the last four weeks.",
+      "How closely you watch other companies to make sure that nobody copies your ideas or your prices."
+    ]
+  },
+  {
+    "id": "j-ugc",
+    "term": "UGC (user-generated content)",
+    "category": "marketing",
+    "level": 2,
+    "hindi": "आम लोगों के बनाए आपके प्रोडक्ट के वीडियो, फ़ोटो या रिव्यू",
+    "plain": "Photos, clips or reviews made by ordinary people who use your product, not by your company.",
+    "analogy": "Like a friend showing you a restaurant on their phone. You trust it more than the photo on the menu.",
+    "clientLine": "Let's ask some members if we may share their own clips. Real gym, real faces, no script.",
+    "confusing": "Authentic creator-led assets with whitelisting rights and paid amplification potential.",
+    "taboo": ["customers", "content", "videos", "create"],
+    "wrongMeanings": [
+      "Guides and short lessons that your company writes to teach new people how to use your product.",
+      "Ads that an AI writes from start to finish, with its own pictures, without any help from your team.",
+      "Posts that use the colours and the style of a much more famous company."
+    ]
+  },
+  {
+    "id": "j-content-pillar",
+    "term": "Content pillar",
+    "category": "marketing",
+    "level": 3,
+    "hindi": "वे गिने-चुने विषय जिन पर आपका पेज बार-बार लौटता है",
+    "plain": "One of the few main subjects your page keeps coming back to.",
+    "analogy": "Like the sections of a newspaper: news, sport, food. Readers know what they'll get, and the editor never starts from nothing.",
+    "clientLine": "We'll talk about three things only: quick tips, real projects and your team. That makes planning much easier.",
+    "confusing": "It's a strategic thematic cluster that anchors your editorial calendar to brand narratives, with supporting sub-topics mapped to each funnel stage.",
+    "taboo": ["topic", "theme", "post", "categories"],
+    "wrongMeanings": [
+      "The person who has to approve everything before it goes on your page.",
+      "The best time of the day to put something new on your page.",
+      "The one video that got more views than all your others."
+    ]
+  },
+  {
+    "id": "j-ideal-customer-profile",
+    "term": "Ideal customer profile",
+    "category": "marketing",
+    "level": 3,
+    "hindi": "जिस तरह के ग्राहक आपके लिए सबसे सही हैं, उनका वर्णन",
+    "plain": "A short description of the buyers you help most, the ones who are really worth your effort.",
+    "analogy": "Like telling a real estate agent exactly what you want. If you say 'any house', you waste every Saturday.",
+    "clientLine": "You serve everyone, but your best results are with dental clinics that have three to ten staff. Let's speak to them.",
+    "confusing": "It's a firmographic and behavioural composite that gates outbound prioritisation and account scoring.",
+    "taboo": ["target", "perfect", "audience", "client"],
+    "wrongMeanings": [
+      "A page about you, with a photo and a few lines, that new buyers can read on your website.",
+      "A form that every new buyer has to fill in and send back before you can start the work.",
+      "A thank-you letter from the first person who ever paid you."
+    ]
+  },
+  {
+    "id": "j-social-proof",
+    "term": "Social proof",
+    "category": "marketing",
+    "level": 2,
+    "hindi": "यह सबूत कि और लोग भी आपसे खुश हैं",
+    "plain": "Signs that real people already use you and are happy, which helps new buyers to feel safer.",
+    "analogy": "Two cafés stand side by side. One is full, and one is empty. You'd probably join the queue.",
+    "clientLine": "Put Mei's own words next to the price. People want to hear from someone who was in the same position.",
+    "confusing": "You need third-party validation cues above the fold, because they reduce perceived risk at high-friction decision points in the path to purchase.",
+    "taboo": ["reviews", "testimonials", "trust", "others"],
+    "wrongMeanings": [
+      "An ID check that a platform does to make sure that a new account belongs to a real person, not a bot.",
+      "A company rule about what staff may and may not write about work on their own pages.",
+      "A screenshot that shows your boss how many times you posted this week."
+    ]
+  },
+  {
+    "id": "j-positioning",
+    "term": "Positioning",
+    "category": "marketing",
+    "level": 4,
+    "hindi": "तय करना कि आप किसके लिए हैं और किस बात के लिए जाने जाएँ",
+    "plain": "Deciding who you're for and the one thing you want them to know you for.",
+    "analogy": "Two takeaway shops on one street. One sells everything. The other is 'the dumpling place'. You remember the second.",
+    "clientLine": "Right now, you sound like every other agency. What if you were the team that only builds websites for clinics?",
+    "confusing": "A differentiated frame of reference that occupies whitespace in the category landscape.",
+    "taboo": ["market", "different", "competitors", "unique"],
+    "wrongMeanings": [
+      "Deciding where the logo, the photo and the button should go on a page.",
+      "Paying a platform to show your ad above all the other ads.",
+      "Planning which person in your team will do which job this week."
+    ]
+  },
+  {
+    "id": "j-lead-magnet",
+    "term": "Lead magnet",
+    "category": "marketing",
+    "level": 3,
+    "hindi": "ईमेल या नंबर के बदले दी जाने वाली मुफ़्त काम की चीज़",
+    "plain": "Something useful you give people at no cost when they share their contact details.",
+    "analogy": "Like a slice of cheese at the deli counter. One taste, and you start talking to the person who sells it.",
+    "clientLine": "Let's offer a one-page checklist for new clinic owners. To get it, they leave an email address and agree to hear from you.",
+    "confusing": "It's a gated value asset that captures first-party data at the awareness stage of your funnel.",
+    "taboo": ["free", "email", "download", "gift"],
+    "wrongMeanings": [
+      "Something extra you offer to old customers so that they don't move to another company.",
+      "The person in your sales team who brings in more business than anyone else.",
+      "A bright ad on a bus or a train that people see on their way to work."
+    ]
+  },
+  {
+    "id": "j-nurture-sequence",
+    "term": "Nurture sequence",
+    "category": "marketing",
+    "level": 4,
+    "hindi": "अभी तैयार न हुए लोगों को समय-समय पर काम के संदेश",
+    "plain": "A few helpful messages, sent over days or weeks, to people who aren't ready to buy yet.",
+    "analogy": "Like watering a plant. You don't pour a whole bucket on it on day one and expect it to grow by lunchtime.",
+    "clientLine": "If someone says, 'Not now, but keep in touch,' they get one useful tip from you each week. So you're the one they think of later.",
+    "confusing": "It's a behaviour-triggered drip cadence that progresses your contacts through successive lifecycle stages.",
+    "taboo": ["emails", "follow", "series", "automatic"],
+    "wrongMeanings": [
+      "A training plan that takes new people in your sales team from their first day to their first deal.",
+      "Five phone calls in one day to a person who has just asked you for a price but hasn't decided yet.",
+      "A row of photos on your page that all use the same colours and style."
+    ]
+  },
+  {
+    "id": "j-cold-outreach",
+    "term": "Cold outreach",
+    "category": "marketing",
+    "level": 3,
+    "hindi": "अनजान लोगों से पहली बार काम के लिए संपर्क करना",
+    "plain": "Writing to or calling people who have never dealt with you, to start a conversation about your service.",
+    "analogy": "Like a barbecue where you know nobody. Say hello, ask one good question, and don't try to sell your car.",
+    "clientLine": "We'll write to 30 clinics that don't know you yet, one by one, and mention something real about each of them. No mass messages.",
+    "confusing": "Outbound sequencing to net-new accounts via enriched contact data and multi-channel cadences.",
+    "taboo": ["strangers", "unknown", "email", "contact"],
+    "wrongMeanings": [
+      "Answering a customer's question in a short and unfriendly way because you are too busy that day to be polite.",
+      "Stopping all of your ads for a few months until more people start to buy again.",
+      "Calling people who used to pay you to ask them why they left and what you could do better."
+    ]
+  }
+]

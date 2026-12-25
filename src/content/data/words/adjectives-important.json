@@ -1,0 +1,152 @@
+[
+  {
+    "id": "w-crucial", "word": "crucial", "pos": "adjective", "level": 3,
+    "hindi": "बेहद ज़रूरी",
+    "meaning": "extremely important, because everything else depends on it",
+    "replaces": ["important", "big"],
+    "synonyms": [
+      { "word": "critical", "nuance": "very serious; it can mean success or failure" },
+      { "word": "vital", "nuance": "needed for something to live or work" },
+      { "word": "key", "nuance": "short and simple; the main one: a key step" },
+      { "word": "pivotal", "nuance": "the point where things change direction" }
+    ],
+    "antonyms": ["unimportant", "trivial"],
+    "ladder": ["useful", "important", "crucial"],
+    "collocations": ["a crucial step", "a crucial role", "a crucial question", "crucial to our success"],
+    "examples": [
+      { "context": "client", "text": "The first five seconds are **crucial**. Half of your viewers left before the sixth." },
+      { "context": "social", "text": "The **crucial** question isn't 'How many followers?' It's 'How many calls?'" },
+      { "context": "writing", "text": "It is **crucial** that we get the logo files by Friday, or the launch moves to next week." },
+      { "context": "pitch", "text": "Trust is **crucial** in care, so a person approves every message before it goes out." }
+    ],
+    "distractors": ["insured", "delighted", "bilingual", "recyclable"]
+  },
+  {
+    "id": "w-essential", "word": "essential", "pos": "adjective", "level": 2,
+    "hindi": "बिल्कुल ज़रूरी",
+    "meaning": "needed; you cannot do the job without it",
+    "replaces": ["important", "needed"],
+    "synonyms": [
+      { "word": "necessary", "nuance": "needed; neutral and common" },
+      { "word": "indispensable", "nuance": "formal; impossible to replace" },
+      { "word": "must-have", "nuance": "informal; for features and products" }
+    ],
+    "antonyms": ["optional", "unnecessary"],
+    "ladder": ["optional", "recommended", "essential"],
+    "collocations": ["essential information", "essential for growth", "an essential tool", "absolutely essential"],
+    "examples": [
+      { "context": "client", "text": "A privacy policy is **essential** if your form collects names and phone numbers." },
+      { "context": "social", "text": "The only **essential** gear for your first video is your phone. The rest can wait." },
+      { "context": "writing", "text": "Please send only the **essential** details: name, date and service." },
+      { "context": "pitch", "text": "For the clinics we serve, online booking is **essential**, not a pleasant extra." }
+    ],
+    "watchOut": "Say 'an essential tool', with an, because essential starts with a vowel sound.",
+    "distractors": ["talkative", "allergic", "fluent", "frustrated"]
+  },
+  {
+    "id": "w-urgent", "word": "urgent", "pos": "adjective", "level": 2,
+    "hindi": "तत्काल ज़रूरी",
+    "meaning": "needing action right now",
+    "replaces": ["important", "quick"],
+    "synonyms": [
+      { "word": "pressing", "nuance": "needs attention soon: a pressing problem" },
+      { "word": "time-critical", "nuance": "even an hour's delay matters" },
+      { "word": "high-priority", "nuance": "comes before the other jobs on the list" }
+    ],
+    "antonyms": ["non-urgent", "routine"],
+    "ladder": ["routine", "time-sensitive", "urgent"],
+    "collocations": ["an urgent request", "an urgent message", "urgent action", "nothing urgent"],
+    "examples": [
+      { "context": "client", "text": "If it's **urgent**, call me. If it can wait until tomorrow, email is fine." },
+      { "context": "social", "text": "Everything feels **urgent** when you run a shop. Pick one job before 9 am and finish it." },
+      { "context": "writing", "text": "**Urgent**: the payment page is down. We will send you an update at 11 am." },
+      { "context": "pitch", "text": "The agent reads each message and passes **urgent** ones to a person within a minute." }
+    ],
+    "watchOut": "Use it only when it is true. If every email says 'urgent', people stop believing you.",
+    "distractors": ["furnished", "spacious", "skilled", "recyclable"]
+  },
+  {
+    "id": "w-relevant", "word": "relevant", "pos": "adjective", "level": 3,
+    "hindi": "विषय से जुड़ा",
+    "meaning": "connected to what the person needs right now",
+    "replaces": ["important", "good", "useful"],
+    "synonyms": [
+      { "word": "related", "nuance": "connected in some way" },
+      { "word": "applicable", "nuance": "formal; a rule or an offer that fits your case" },
+      { "word": "to the point", "nuance": "speaks only about the main subject" }
+    ],
+    "antonyms": ["irrelevant", "unrelated"],
+    "ladder": ["unrelated", "relevant", "spot-on"],
+    "collocations": ["relevant experience", "relevant to your business", "relevant information", "stay relevant"],
+    "examples": [
+      { "context": "client", "text": "I'll skip the technical part and show you the three results that are **relevant** to you." },
+      { "context": "social", "text": "An ad shown to 200 **relevant** people beats an ad shown to 20,000 strangers." },
+      { "context": "writing", "text": "I have attached two **relevant** examples: a dental clinic and a physio." },
+      { "context": "pitch", "text": "The shop's agent sends only **relevant** offers, so cat owners never see puppy food." }
+    ],
+    "watchOut": "Check the letters: rele-vant. 'Revelant' is a very common mistake.",
+    "distractors": ["waterproof", "devastated", "wireless", "overdue"]
+  },
+  {
+    "id": "w-influential", "word": "influential", "pos": "adjective", "level": 4,
+    "hindi": "प्रभावशाली",
+    "meaning": "able to change what other people think or do",
+    "replaces": ["important", "big", "famous"],
+    "synonyms": [
+      { "word": "powerful", "nuance": "has control, or a strong effect" },
+      { "word": "prominent", "nuance": "well known and easy to see in its field" },
+      { "word": "leading", "nuance": "at the top of its field: a leading surgeon" }
+    ],
+    "antonyms": ["powerless", "unimportant"],
+    "ladder": ["minor", "influential", "dominant"],
+    "collocations": ["an influential customer", "an influential voice", "highly influential", "influential in the industry"],
+    "examples": [
+      { "context": "client", "text": "One **influential** local parent shared the post, and the swim class filled in a day." },
+      { "context": "social", "text": "You don't need to be **influential** to sell. You need 50 people who trust you." },
+      { "context": "writing", "text": "Could you introduce us to anyone **influential** in the local builders' association?" },
+      { "context": "pitch", "text": "Our adviser is **influential** in aged care. She ran a 40-bed home for 12 years." }
+    ],
+    "distractors": ["overdue", "recyclable", "printable", "gradual"]
+  },
+  {
+    "id": "w-fundamental", "word": "fundamental", "pos": "adjective", "level": 4,
+    "hindi": "बुनियादी",
+    "meaning": "so basic that everything else is built on it",
+    "replaces": ["important", "main", "basic"],
+    "synonyms": [
+      { "word": "core", "nuance": "the central part: our core service" },
+      { "word": "underlying", "nuance": "real but hidden: the underlying cause" },
+      { "word": "foundational", "nuance": "the first layer that other things rest on" }
+    ],
+    "antonyms": ["secondary", "superficial"],
+    "collocations": ["a fundamental change", "a fundamental problem", "a fundamental question", "fundamental to the plan"],
+    "examples": [
+      { "context": "client", "text": "There's one **fundamental** problem: the form asks for a credit card before it shows a price." },
+      { "context": "social", "text": "Learn the **fundamental** skill first: explain your offer in one sentence." },
+      { "context": "writing", "text": "Before we design anything, we have a **fundamental** question: who is this app for?" },
+      { "context": "pitch", "text": "The **fundamental** idea is simple: you talk, and the paperwork writes itself." }
+    ],
+    "distractors": ["licensed", "refundable", "underground", "delighted"]
+  },
+  {
+    "id": "w-decisive", "word": "decisive", "pos": "adjective", "level": 4,
+    "hindi": "निर्णायक",
+    "meaning": "settling the final result; also, able to choose quickly",
+    "replaces": ["important", "strong"],
+    "synonyms": [
+      { "word": "deciding", "nuance": "settles the result: the deciding vote" },
+      { "word": "conclusive", "nuance": "ends all doubt: conclusive proof" },
+      { "word": "resolute", "nuance": "formal; a person who stays firm in a decision" }
+    ],
+    "antonyms": ["indecisive", "hesitant"],
+    "ladder": ["minor", "major", "decisive"],
+    "collocations": ["a decisive moment", "the decisive factor", "decisive action", "be more decisive"],
+    "examples": [
+      { "context": "client", "text": "Price mattered, but the **decisive** factor was how fast you replied." },
+      { "context": "social", "text": "Be **decisive**. A simple logo today beats a perfect logo in March." },
+      { "context": "writing", "text": "We need **decisive** action this week, or we will miss the Mother's Day orders." },
+      { "context": "pitch", "text": "In our interviews, the **decisive** moment was the first missed call after 6 pm." }
+    ],
+    "distractors": ["wireless", "downloadable", "edible", "taxable"]
+  }
+]

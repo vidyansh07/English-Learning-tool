@@ -1,0 +1,247 @@
+[
+  {
+    "id": "s-hidden-button",
+    "title": "The Hidden Button",
+    "domain": "web",
+    "stage": "discovery",
+    "level": 2,
+    "takeaway": "Try the thing yourself before you quote. An honest small job can bring you years of work.",
+    "paragraphs": [
+      "'We need a whole new website,' said Leilani, who ran a swim school in Townsville. 'Bookings have dropped by half since Easter.' She had already put aside $12,000.",
+      "Omar worked alone, and $12,000 was a lot of money for him. 'Before we talk about a new site,' he said, 'can I try to book a lesson?'",
+      "He took out his phone. The page looked fine. He chose a class, picked a time, and then he stopped. 'Where's the button?' he asked. Leilani leaned over. Since Easter, the site had shown a big message about cookies at the bottom of the screen. On a laptop, it was harmless. On a phone, it sat right on top of 'Book now'.",
+      "It took Omar forty minutes to fix, and he charged her for one hour. 'You could have taken the twelve thousand,' she said. 'I would never have known.' 'Maybe not,' said Omar. 'But I would have.'",
+      "That was three years ago. Since then, she has sent him nine new clients."
+    ],
+    "vocab": [
+      { "word": "dropped by half", "meaning": "went down to 50 per cent of what it was" },
+      { "word": "put aside", "meaning": "saved money for a special purpose" },
+      { "word": "leaned over", "meaning": "moved her body closer to look" },
+      { "word": "cookies", "meaning": "small files that a website saves on your device" },
+      { "word": "harmless", "meaning": "not causing any problem" }
+    ],
+    "questions": [
+      { "q": "What did Leilani think she needed?", "options": ["More swimming teachers", "A completely new website", "A cheaper phone plan", "A new name for her school"], "answer": 1, "why": "Bookings had dropped, so she thought the whole website was the problem." },
+      { "q": "What did Omar do before he gave her a price?", "options": ["He tried to book a lesson on his phone.", "He asked for half of the money.", "He called some of the parents and asked them.", "He drew a plan for a new site."], "answer": 0, "why": "He used the site as a customer would, and he found the problem himself." },
+      { "q": "Why couldn't people book a lesson?", "options": ["The classes were all full.", "The site didn't open on laptops.", "The prices had gone up a lot at Easter.", "A message was covering the button."], "answer": 3, "why": "On a phone, the message about cookies sat on top of 'Book now'." },
+      { "q": "What did Omar get for being honest?", "options": ["Nine new clients", "Free swimming lessons", "Twelve thousand dollars", "A job at the school"], "answer": 0, "why": "Leilani has sent him nine new clients in three years." }
+    ],
+    "keyPoints": [
+      { "label": "Leilani wanted a new website", "cues": ["new website", "new site", "swim school", "swimming school", "12,000", "twelve thousand"] },
+      { "label": "Bookings had dropped", "cues": ["dropped by half", "bookings", "fewer bookings", "since easter", "went down"] },
+      { "label": "Omar tried to book a lesson", "cues": ["book a lesson", "his phone", "tried it", "tried to book", "chose a class"] },
+      { "label": "A message covered the button", "cues": ["cookies", "where's the button", "on top of", "covered the button", "hidden button", "book now"] },
+      { "label": "He charged little and won her trust", "cues": ["one hour", "forty minutes", "nine new clients", "nine clients", "honest", "sent him"] }
+    ]
+  },
+  {
+    "id": "s-mrs-tran-cant-get-in",
+    "title": "Mrs Tran Can't Get In",
+    "domain": "web",
+    "stage": "features",
+    "level": 2,
+    "takeaway": "Features only count if people can use them. Watch a real person, stay quiet, and fix what stops them.",
+    "paragraphs": [
+      "The booking app for the community garden had everything. There was a map, a weather page, a chat room and a photo wall. Luca and his team had worked on it for four months.",
+      "On test day, they handed a tablet to Mrs Tran. She was seventy-four, and she grew the best chillies in the garden. 'I'd like to water my plot on Thursday,' she said. The team stood behind her and held their breath.",
+      "She looked at the first screen for a long time. The button said, 'Authenticate to continue.' 'Who is that?' she asked.",
+      "Luca opened his mouth to explain, but his workmate Jas touched his arm and shook her head. If they had to explain it, it didn't work.",
+      "They changed the words on that button to 'Come in'. They watched three more gardeners, and then they moved 'Water my plot' to the top. They hid the weather page, the chat room and the photo wall for a month. Nobody ever asked where they were."
+    ],
+    "vocab": [
+      { "word": "community", "meaning": "for all the people who live in an area" },
+      { "word": "plot", "meaning": "a small piece of land for growing things" },
+      { "word": "held their breath", "meaning": "waited and hoped, almost without breathing" },
+      { "word": "authenticate", "meaning": "prove who you are (a technical word for signing in)" },
+      { "word": "shook her head", "meaning": "moved her head from side to side to say no" }
+    ],
+    "questions": [
+      { "q": "What did Mrs Tran want to do?", "options": ["Upload a photo of her chillies", "Talk to other gardeners", "Water her plot on Thursday", "Check the weather for Thursday"], "answer": 2, "why": "She said, 'I'd like to water my plot on Thursday.'" },
+      { "q": "Why did she ask, 'Who is that?'", "options": ["She thought 'Authenticate' was a person.", "She didn't know Luca's team.", "She saw a stranger standing in the garden.", "She couldn't see the photo clearly."], "answer": 0, "why": "The word on the button was too technical, so it looked like a name to her." },
+      { "q": "Why did Jas stop Luca from explaining?", "options": ["She was angry with Mrs Tran.", "The test had already finished.", "Luca didn't know the answer.", "A good screen explains itself."], "answer": 3, "why": "If they had to explain the screen, the screen didn't work." },
+      { "q": "What happened when they hid three features?", "options": ["Mrs Tran stopped using the app.", "Nobody noticed.", "The gardeners complained.", "The app became slower."], "answer": 1, "why": "Nobody ever asked where the weather page, the chat room or the photo wall was." }
+    ],
+    "keyPoints": [
+      { "label": "The garden app had many features", "cues": ["garden", "weather page", "chat room", "photo wall", "four months", "many features"] },
+      { "label": "Mrs Tran tested it", "cues": ["mrs tran", "test day", "seventy-four", "older woman", "old lady", "tablet"] },
+      { "label": "One word stopped her", "cues": ["authenticate", "who is that", "first screen", "difficult word", "technical word"] },
+      { "label": "They changed the button", "cues": ["come in", "changed the words", "the button", "simple words", "to the top"] },
+      { "label": "They hid the extra features", "cues": ["hid the", "nobody ever asked", "nobody asked", "nobody noticed", "removed", "for a month"] }
+    ]
+  },
+  {
+    "id": "s-just-one-small-thing",
+    "title": "Just One Small Thing",
+    "domain": "web",
+    "stage": "objection",
+    "level": 3,
+    "takeaway": "You can be friendly and still name the price. 'Happy to, and here's the cost' protects you and your client.",
+    "paragraphs": [
+      "'It's just one small thing,' said Paul. He wanted a gift card page for his massage business. 'No worries,' said Tess. The next week, he wanted a map. Then a page in Vietnamese. Then a birthday message for each customer. 'No worries,' said Tess, every time.",
+      "By June, she had worked sixty extra hours. She was tired, she was angry with Paul, and Paul had no idea. He told his friends that small changes were free.",
+      "Tess's sister listened to the whole story on the phone. 'So who told him they were free?' she asked. Tess didn't enjoy that question.",
+      "On Monday, Paul rang again. 'It's just one small thing.' Tess took a breath. 'Happy to,' she said. 'That one is about four hours, so it's $480. Shall I add it, or save it for later?'",
+      "She waited for him to get upset. 'Oh,' said Paul cheerfully. 'Save it for later, then.' He had never really needed it."
+    ],
+    "vocab": [
+      { "word": "gift card", "meaning": "a card you buy so that someone else can spend the money" },
+      { "word": "had no idea", "meaning": "didn't know anything about it" },
+      { "word": "took a breath", "meaning": "breathed in slowly to feel calm" },
+      { "word": "upset", "meaning": "sad or angry" },
+      { "word": "cheerfully", "meaning": "in a happy way" }
+    ],
+    "questions": [
+      { "q": "What did Tess say each time Paul asked for something?", "options": ["'That's not in the quote.'", "'I'm too busy.'", "'Ask me later.'", "'No worries.'"], "answer": 3, "why": "She said yes every time and never spoke about the cost." },
+      { "q": "Why did Paul think that small changes were free?", "options": ["Tess never told him the cost.", "It was written in the contract.", "His friends had told him so.", "He had paid for the whole year."], "answer": 0, "why": "Her sister's question helped Tess to see it: nobody had told him the truth." },
+      { "q": "What did Tess do differently on Monday?", "options": ["She stopped answering his calls.", "She got angry on the phone.", "She did the job for free again.", "She gave him a clear price."], "answer": 3, "why": "She said yes to the job, but she also said that it was four hours and $480." },
+      { "q": "How did Paul react?", "options": ["He found a cheaper developer.", "He asked for his money back.", "He happily decided to wait.", "He told his friends about it."], "answer": 2, "why": "He said, 'Save it for later, then,' because he never really needed it." }
+    ],
+    "keyPoints": [
+      { "label": "Paul kept asking for small extras", "cues": ["small thing", "gift card", "map", "vietnamese", "birthday message", "small changes"] },
+      { "label": "Tess always said yes", "cues": ["no worries", "said yes", "every time", "for free", "never said no"] },
+      { "label": "She worked many extra hours", "cues": ["sixty", "60 extra", "extra hours", "tired", "angry with paul"] },
+      { "label": "Her sister asked a hard question", "cues": ["sister", "who told him", "they were free", "didn't enjoy that question"] },
+      { "label": "Now she names the price", "cues": ["$480", "about four hours", "happy to", "save it for later", "gave him a price", "told him the price", "the cost"] }
+    ]
+  },
+  {
+    "id": "s-never-on-a-friday",
+    "title": "Never on a Friday",
+    "domain": "web",
+    "stage": "followup",
+    "level": 3,
+    "takeaway": "When something goes wrong, call first. Say what happened, what you've done, and when you'll call again.",
+    "paragraphs": [
+      "The new ticket site went live at ten to five on a Friday. Everybody clapped, and Nadia's team went to the pub. At a quarter past six, people started to buy tickets for the Winter Festival. Each of them was charged twice.",
+      "Nadia saw the first angry message at seven. Her hands went cold. She wanted to understand the problem before she told anyone. Instead, she rang Greg, the festival director, straight away.",
+      "'Some of your customers have been charged twice,' she said. 'We've turned off payments, so it can't get any worse. I don't know the cause yet. I'll call you at eight, even if I still don't know.'",
+      "At eight, she called, and she still didn't know. At nine, she did. By midnight, all 83 refunds were on their way, and each customer had an apology with Nadia's name on it.",
+      "On Monday, she expected to lose the contract. 'Everyone breaks something,' said Greg. 'You're the first one who rang me before I rang them.' He did ask for one new rule, though. Nothing goes live on a Friday."
+    ],
+    "vocab": [
+      { "word": "went live", "meaning": "opened to real customers" },
+      { "word": "charged twice", "meaning": "had to pay two times by mistake" },
+      { "word": "cause", "meaning": "the reason why something happened" },
+      { "word": "refunds", "meaning": "money that is given back to customers" },
+      { "word": "apology", "meaning": "a message that says sorry" }
+    ],
+    "questions": [
+      { "q": "What went wrong on Friday evening?", "options": ["The site didn't open at all.", "The tickets had the wrong date.", "Customers were charged twice.", "The festival was cancelled."], "answer": 2, "why": "Each person who bought a ticket paid two times." },
+      { "q": "When did Nadia call Greg?", "options": ["On Monday morning", "Before she knew the cause", "After all the refunds were sent", "When he sent an angry message"], "answer": 1, "why": "She rang him straight away, even though she didn't understand the problem yet." },
+      { "q": "What did she promise him in the first call?", "options": ["That she would call again at eight", "That she would find the cause by eight", "That nobody would ask for a refund", "That it would never happen again"], "answer": 0, "why": "She promised only what she could control: a call at eight, even without news." },
+      { "q": "Why did Greg keep working with her?", "options": ["Her price was the lowest.", "The mistake was very small.", "He couldn't find anyone else in time.", "She was open with him early on."], "answer": 3, "why": "He said that she was the first one who rang him before he rang them." }
+    ],
+    "keyPoints": [
+      { "label": "The site opened late on a Friday", "cues": ["friday", "went live", "ten to five", "launched", "ticket site", "new site"] },
+      { "label": "Customers were charged twice", "cues": ["charged twice", "paid twice", "two times", "double", "charged two"] },
+      { "label": "Nadia called the client straight away", "cues": ["rang greg", "called greg", "straight away", "called the client", "called him", "rang him"] },
+      { "label": "She said when she'd call again", "cues": ["at eight", "call you at eight", "even if i still don't know", "call again", "call back"] },
+      { "label": "She fixed it and kept the client", "cues": ["refund", "midnight", "before i rang them", "apology", "kept the contract", "new rule"] }
+    ]
+  },
+  {
+    "id": "s-florist-lost-her-name",
+    "title": "The Florist Who Lost Her Name",
+    "domain": "web",
+    "stage": "explain",
+    "level": 3,
+    "takeaway": "Explain a technical problem with a picture your client already knows. And make sure clients own their own web address.",
+    "paragraphs": [
+      "For eleven years, customers had found Rosa's flower shop in Bendigo at the same web address. Then, one morning in February, the page was gone. There was an ad for a casino in its place. It was nine days before Valentine's Day.",
+      "Rosa called Vikram, who looked after her ads. He had one question. 'Who registered the name?' She didn't know. It turned out to be the man who had built her first site. He had put it in his own name, and then he had retired to Bali. The renewal emails had gone to an inbox that nobody opened.",
+      "Vikram could have talked about registrars and DNS. Instead, he said, 'Rosa, the shop is yours, but the street sign was in his name. He stopped paying for it, so somebody else took the sign.' She understood at once.",
+      "They couldn't get the old name back in time. So they registered a new one, printed it on 2,000 cards, and put a card in every bunch of flowers. This time, the account was in Rosa's name.",
+      "It costs her about $30 a year. 'It's the cheapest thing in the shop,' she says, 'and I check it every birthday.'"
+    ],
+    "vocab": [
+      { "word": "registered", "meaning": "put on an official list under someone's name" },
+      { "word": "retired", "meaning": "stopped working because of age" },
+      { "word": "renewal", "meaning": "paying again so that something continues" },
+      { "word": "bunch", "meaning": "a group of flowers held or tied together" },
+      { "word": "at once", "meaning": "straight away" }
+    ],
+    "questions": [
+      { "q": "What did customers see when they opened Rosa's page in February?", "options": ["An ad for a casino", "A photo of Bali", "A new flower shop", "A message from Vikram"], "answer": 0, "why": "Someone else had taken the web address, so her page was gone." },
+      { "q": "Why did Rosa lose the web address?", "options": ["It was in another person's name.", "Vikram deleted it by mistake.", "She changed the name of her shop.", "She forgot to pay for her ads."], "answer": 0, "why": "The man who built her first site owned the name, and he stopped paying for it." },
+      { "q": "What did Vikram compare the web address to?", "options": ["A bunch of flowers", "A birthday card", "A street sign", "A shop window"], "answer": 2, "why": "He said the shop was hers, but the street sign was in another man's name." },
+      { "q": "How did customers learn the new address?", "options": ["From a radio ad", "From a card with their flowers", "From the man in Bali", "From a sign in the street"], "answer": 1, "why": "They printed 2,000 cards and put one in every bunch." }
+    ],
+    "keyPoints": [
+      { "label": "The flower shop's page disappeared", "cues": ["flower shop", "florist", "page was gone", "disappeared", "casino", "lost her website"] },
+      { "label": "It was close to Valentine's Day", "cues": ["valentine", "february", "nine days", "9 days", "busiest time", "busy time"] },
+      { "label": "The name belonged to someone else", "cues": ["in his own name", "in his name", "who registered", "retired", "bali", "someone else's name"] },
+      { "label": "Vikram explained it simply", "cues": ["street sign", "the sign", "the shop is yours", "simple picture", "she understood"] },
+      { "label": "They registered a new name for Rosa", "cues": ["new one", "new name", "cards", "in rosa's name", "$30", "in her own name"] }
+    ]
+  },
+  {
+    "id": "s-thirty-features",
+    "title": "Thirty Features",
+    "domain": "web",
+    "stage": "vision",
+    "level": 3,
+    "takeaway": "A vision is what changes in a customer's life. It is not a list of features.",
+    "paragraphs": [
+      "Kiran had a dream and a whiteboard. His app would help tradies with quotes, invoices, photos, maps, tax, chat and much more. He counted thirty features. For eight months, he built them at night, after his day job.",
+      "Finally, he gave the app to ten tradies he knew. Two weeks later, he looked at the numbers and felt sick. Nobody used the maps. Nobody used the chat. Nine of the ten had opened only one screen. You took a photo of the job, said a few words, and it made a quote.",
+      "He visited one of them, a tiler called Mick, to ask what was wrong with the rest. 'What rest?' said Mick. 'I do my quotes in the ute now. I'm home for dinner.'",
+      "Kiran drove home with the radio off. That night, he wiped the whiteboard clean and wrote one sentence: 'Every tradie home for dinner.'",
+      "Then he hid twenty-nine features. It was the best night's work he had done in eight months."
+    ],
+    "vocab": [
+      { "word": "tradies", "meaning": "Australian word for plumbers, tilers, electricians and so on" },
+      { "word": "tiler", "meaning": "a person who puts tiles on floors and walls" },
+      { "word": "ute", "meaning": "Australian word for a car with an open back for tools" },
+      { "word": "whiteboard", "meaning": "a white board on the wall for writing ideas" },
+      { "word": "wiped", "meaning": "cleaned with a cloth" }
+    ],
+    "questions": [
+      { "q": "How long did Kiran work on the app before he tested it?", "options": ["Two weeks", "Eight months", "Ten days", "Thirty nights"], "answer": 1, "why": "He built thirty features at night for eight months." },
+      { "q": "What did nine of the ten tradies use?", "options": ["The maps", "The tax page", "The quote screen", "The chat"], "answer": 2, "why": "They opened only the screen that made a quote from a photo and a few words." },
+      { "q": "What did Mick like most about the app?", "options": ["It got him home earlier.", "It had thirty features.", "It played the radio in his ute.", "It found new customers for him."], "answer": 0, "why": "He said, 'I do my quotes in the ute now. I'm home for dinner.'" },
+      { "q": "What was special about the new sentence on the whiteboard?", "options": ["It was a list of all the best features in the app.", "It described a better day for the customer.", "It was written by Mick.", "It gave the price of the app."], "answer": 1, "why": "'Every tradie home for dinner' says what changes in a customer's life." }
+    ],
+    "keyPoints": [
+      { "label": "Kiran built thirty features", "cues": ["thirty features", "eight months", "many features", "too many", "long list"] },
+      { "label": "Ten tradies tested the app", "cues": ["ten tradies", "10 tradies", "tested", "two weeks", "gave the app"] },
+      { "label": "They used only one screen", "cues": ["only one screen", "one screen", "one feature", "made a quote", "nobody used", "quotes"] },
+      { "label": "Mick told him what mattered", "cues": ["mick", "tiler", "in the ute", "what rest"] },
+      { "label": "He found his real vision", "cues": ["home for dinner", "one sentence", "hid twenty-nine", "twenty-nine", "wiped the whiteboard"] }
+    ]
+  },
+  {
+    "id": "s-cheapest-quote",
+    "title": "The Cheapest Quote",
+    "domain": "web",
+    "stage": "closing",
+    "level": 3,
+    "takeaway": "If you lose on price, lose kindly, and leave the client with something useful. The door stays open.",
+    "paragraphs": [
+      "Ingrid's quote for the new booking site was $9,500. An hour later, Ahmed, who owned a car wash, wrote back. 'Someone else will do it for $2,000. Can you match that?'",
+      "Ingrid could feel two bad answers in her fingers. One was angry. The other was, 'OK, $4,000.' She made a cup of tea and wrote a third one.",
+      "'I can't match it, and I'd rather be honest about that. If you go with them, please ask three things. Who fixes the site when it breaks? Will it be in your name? Can you talk to two of their past clients? I hope it goes well, and I'm here if you need me.'",
+      "He chose the cheaper one. Ingrid was disappointed, but she didn't write again.",
+      "Seven months later, her phone rang. 'I've still got your three questions,' said Ahmed. 'I didn't ask them.' His site had gone down before a long weekend, and the builder had stopped replying. This time, he didn't ask her to match anything. 'When can you start?' he said."
+    ],
+    "vocab": [
+      { "word": "match", "meaning": "offer the same price as someone else" },
+      { "word": "I'd rather", "meaning": "I would prefer to" },
+      { "word": "past clients", "meaning": "people you worked for before" },
+      { "word": "disappointed", "meaning": "sad because something didn't happen as you hoped" },
+      { "word": "long weekend", "meaning": "a weekend with an extra public holiday" }
+    ],
+    "questions": [
+      { "q": "What did Ahmed ask Ingrid to do?", "options": ["Fix his old site", "Finish the work in a week", "Talk to his past clients", "Lower her price to $2,000"], "answer": 3, "why": "Another person had offered to do it for $2,000, and he asked her to match that." },
+      { "q": "What did Ingrid's answer give him?", "options": ["A lower price of $4,000", "The name of another, cheaper builder", "Three questions for the builder", "A reason to be angry with her"], "answer": 2, "why": "She couldn't match the price, but she helped him to choose carefully." },
+      { "q": "What happened to the cheap site?", "options": ["It went down, and nobody helped.", "It worked well for seven years.", "It was never started.", "It cost him $9,500 a year in the end."], "answer": 0, "why": "It went down before a long weekend, and the builder stopped replying." },
+      { "q": "Why did Ahmed call Ingrid again?", "options": ["He wanted another discount.", "He remembered her honest advice.", "She had sent him many emails.", "He had lost her three questions."], "answer": 1, "why": "He still had her three questions, and he wished he had asked them." }
+    ],
+    "keyPoints": [
+      { "label": "Ahmed had a much cheaper quote", "cues": ["$2,000", "two thousand", "cheaper", "match that", "someone else"] },
+      { "label": "Ingrid didn't lower her price", "cues": ["can't match", "couldn't match", "didn't lower", "did not lower", "kept her price", "said no", "didn't match"] },
+      { "label": "She gave him three questions", "cues": ["three things", "three questions", "who fixes", "in your name", "past clients"] },
+      { "label": "The cheap site went down", "cues": ["gone down", "went down", "long weekend", "stopped replying", "stopped working", "broke"] },
+      { "label": "He came back to her", "cues": ["when can you start", "her phone rang", "came back", "called her again", "seven months"] }
+    ]
+  }
+]

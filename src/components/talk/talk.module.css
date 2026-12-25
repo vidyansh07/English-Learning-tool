@@ -1,0 +1,42 @@
+.box { display: flex; flex-direction: column; align-items: center; gap: var(--s4); width: 100%; }
+.mic { --level: 0; position: relative; display: grid; place-items: center; width: 112px; height: 112px; border: 0; border-radius: 50%; background: var(--lagoon); color: var(--lagoon-on); box-shadow: 0 6px 0 color-mix(in srgb, var(--lagoon) 70%, black); transition: transform 0.08s, box-shadow 0.08s; touch-action: manipulation; }
+.mic:active { transform: translateY(5px); box-shadow: 0 1px 0 color-mix(in srgb, var(--lagoon) 70%, black); }
+.mic:disabled { background: var(--bg-2); color: var(--ink-2); box-shadow: none; }
+.on { background: var(--bottlebrush); color: var(--bottlebrush-on); box-shadow: 0 0 0 calc(6px + var(--level) * 26px) color-mix(in srgb, var(--bottlebrush) 24%, transparent); transition: box-shadow 0.09s linear; }
+.time { font-family: var(--display); font-weight: 700; font-size: 1.7rem; font-variant-numeric: tabular-nums; line-height: 1; }
+.live { width: 100%; min-height: 96px; max-height: 240px; overflow-y: auto; padding: 14px 18px; border: 2px dashed var(--line-2); border-radius: var(--r); background: var(--card); font-size: 1.12rem; line-height: 1.55; }
+.targets { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.target { display: inline-flex; align-items: center; gap: 6px; min-height: 38px; padding: 4px 14px; border-radius: 99px; border: 2px solid var(--line-2); background: var(--card); font-weight: 600; }
+.hit { border-color: var(--gum); background: var(--gum-tint); color: var(--gum-deep); animation: pop 0.3s; }
+
+.score { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: var(--s4) var(--s5); }
+.ring { position: relative; display: grid; place-items: center; width: 116px; height: 116px; }
+.ring svg { position: absolute; inset: 0; }
+.arc { transition: stroke-dasharray 0.6s cubic-bezier(0.2, 0.9, 0.3, 1), stroke 0.3s; }
+.ringNum { font-family: var(--display); font-weight: 800; font-size: 2.5rem; line-height: 1; font-variant-numeric: tabular-nums; }
+.verdict { display: grid; gap: 6px; min-width: 0; }
+.verdict > strong { font-family: var(--display); font-size: 1.5rem; line-height: 1.1; }
+.lines { flex: 1; min-width: min(220px, 100%); display: grid; gap: 9px; }
+.line { display: grid; grid-template-columns: 78px 1fr 34px; align-items: center; gap: 0 10px; font-weight: 600; }
+.line > :nth-child(3) { text-align: right; font-variant-numeric: tabular-nums; }
+/* Why a line is low, under its own bar. */
+.why { grid-column: 2 / -1; margin-top: 2px; color: var(--ink-2); font-size: 0.93rem; font-weight: 400; line-height: 1.35; }
+.why::first-letter { text-transform: uppercase; }
+.text { font-size: 1.1rem; line-height: 1.75; white-space: pre-line; overflow-wrap: anywhere; }
+.text mark { background: none; color: inherit; border-radius: 6px; padding: 1px 4px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.mFix { background: var(--bottlebrush-tint) !important; color: var(--bottlebrush-deep) !important; }
+.mFill { background: var(--wattle-tint) !important; color: var(--wattle-deep) !important; }
+.mTired { background: var(--jacaranda-tint) !important; color: var(--jacaranda-deep) !important; }
+.mUnsure { background: var(--reef-tint) !important; color: var(--reef-deep) !important; }
+.kind { font-weight: 600; margin-right: 2px; }
+.fix { display: grid; gap: 3px; padding: 12px 0; border-top: 2px solid var(--line); }
+.fix:first-child { border-top: 0; padding-top: 2px; }
+.wrong { color: var(--bottlebrush-deep); text-decoration: line-through; text-decoration-thickness: 2px; }
+.right { color: var(--gum-deep); font-weight: 700; }
+.pull { margin-left: -12px; }
+.swap { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+.unheard { display: grid; gap: 12px; }
+.unheard li { padding: 12px 16px; border-radius: 4px 16px 16px; background: var(--wattle-tint); }
+.unheard strong { color: var(--wattle-deep); }
+@media (max-width: 420px) { .score { gap: var(--s4); } .ring { width: 104px; height: 104px; } .ringNum { font-size: 2.2rem; } }
+@media (max-width: 359px) { .score { grid-template-columns: minmax(0, 1fr); justify-items: start; } }

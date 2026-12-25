@@ -1,0 +1,383 @@
+[
+  {
+    "id": "sc-close-the-clinic",
+    "title": "Ask for the yes",
+    "persona": "p-grace-tran",
+    "stage": "closing",
+    "domain": "ai",
+    "level": 2,
+    "brief": "Grace has seen the demo and read your proposal: $3,900 to set up, then $350 a month. She likes it. Nothing is wrong. Now you need to ask for her decision, calmly, and agree on a first step. Nothing is due until the work starts.",
+    "goal": "Ask clearly, stay calm and agree on a start date.",
+    "turns": [
+      {
+        "client": "I've read the proposal. I think it covers everything we talked about.",
+        "options": [
+          { "text": "That's great! So, as you know, the assistant can also do reminders and reports, and in the future we can also add many more things like reviews and payments.", "quality": 1, "why": "She's ready, and you start selling again. When someone agrees, stop and ask for the decision.", "reaction": "Oh, there's more? Now I need to think again." },
+          { "text": "Good, because I've already told my team that you said yes.", "quality": 0, "why": "She hasn't said yes. When you take a decision from someone, they usually take it back.", "reaction": "Did I? I don't think I did." },
+          { "text": "Great. Are you happy to go ahead?", "quality": 2, "why": "One short question. Then be quiet and let her think. That's kinder than a long speech.", "reaction": "Hm. Let me think for a second." }
+        ],
+        "keyPoints": [
+          { "label": "Ask for the decision", "cues": ["go ahead", "are you happy to", "shall we start", "ready to start", "would you like to", "can we start", "is that a yes", "proceed", "start"] }
+        ]
+      },
+      {
+        "client": "I do like it. It's just a big step for us. We've never done anything like this.",
+        "options": [
+          { "text": "Don't worry at all, we have done this with so many clients, and all of them are very happy with us.", "quality": 1, "why": "It's about you and your other clients. Make her own step smaller instead.", "reaction": "I'm sure they are. It's still new for us, though." },
+          { "text": "It is a big step, so let's make it smaller. We start with one location. When that runs well, we do the second.", "quality": 2, "why": "You agree with her feeling and then cut the big step in half. She can say yes to a small step.", "reaction": "One first. Yes. That feels a lot better." },
+          { "text": "If you wait too long, the clinic down the road will get there first, and then it will be hard to catch up with them.", "quality": 0, "why": "She's a little nervous, and you add fear. She may sign, but she won't feel good about it.", "reaction": "I don't really think of them that way." }
+        ],
+        "keyPoints": [
+          { "label": "Accept her feeling", "cues": ["i understand", "that's normal", "of course", "makes sense", "understandable", "normal", "big step"] },
+          { "label": "Make the step smaller", "cues": ["one location", "start with one", "smaller", "start small", "step by step", "then the second", "one at a time"] }
+        ]
+      },
+      {
+        "client": "Could we start after Easter? We're short of staff until then.",
+        "options": [
+          { "text": "Of course. How about the Tuesday after Easter? Nothing is due until we start.", "quality": 2, "why": "A quick yes, a real date and good news about money. Her problem is gone, and the plan is alive.", "reaction": "The Tuesday after Easter. I'm writing it down." },
+          { "text": "That's too late, I'm afraid. I'd need it signed and paid this week, or we'll have to give your place to somebody else.", "quality": 0, "why": "She asked for a small favour for her tired team. A threat now can lose a client who was already saying yes.", "reaction": "Oh. I didn't know it was so urgent." },
+          { "text": "OK, no issue. Just ping me whenever you are free after Easter, and then we can see.", "quality": 1, "why": "'Whenever' often becomes 'never'. Pick a date together now, while you're both looking at a calendar.", "reaction": "Okay. I'll try to remember, but it gets busy." }
+        ],
+        "keyPoints": [
+          { "label": "Say yes to waiting", "cues": ["of course", "no problem", "that's fine", "sure", "happy to wait", "after easter works"] },
+          { "label": "Fix a start date", "cues": ["tuesday", "monday", "the week after", "how about", "let's say", "a date", "april"] }
+        ]
+      },
+      {
+        "client": "What do I actually need to do now?",
+        "options": [
+          { "text": "You need to sign the agreement, do the payment, share the accesses, nominate one SPOC and fill the onboarding form.", "quality": 1, "why": "Five jobs, and one of them is a puzzle: 'SPOC' means one contact person. Give her the first two.", "reaction": "One what? Can you send me a list?" },
+          { "text": "Two things. Sign the agreement I'll send today, and choose one person for us to work with.", "quality": 2, "why": "She knows it's two before you begin, and both are easy. People finish short lists.", "reaction": "Only two? Ana will be our person." },
+          { "text": "Just sign it. I'll go through the small print with you afterwards.", "quality": 0, "why": "Small print after signing is how people get hurt. Offer to go through it before she signs.", "reaction": "I'd like to read it before I sign, if that's okay." }
+        ],
+        "keyPoints": [
+          { "label": "Give a short list", "cues": ["two things", "one thing", "just two", "all you need", "only two"] },
+          { "label": "Say what they are", "cues": ["sign the agreement", "sign", "choose one person", "one person", "a contact", "someone for us"] }
+        ]
+      },
+      {
+        "client": "Okay. Let's do it!",
+        "options": [
+          { "text": "Great! Now, before we finish, let me tell you about our premium package, because most clinics choose that one.", "quality": 0, "why": "She has just trusted you, and you reach for more. Enjoy the yes and say what happens next.", "reaction": "Oh. I thought we were done." },
+          { "text": "Thank you so much! Finally! I was so worried that you were going to say no.", "quality": 1, "why": "Your joy is nice, but now she wonders why you were so worried. Be warm, and then be calm.", "reaction": "Haha. Should I be worried?" },
+          { "text": "Wonderful. Thank you for trusting us, Grace. The agreement will be in your inbox by two, and I'll see you after Easter.", "quality": 2, "why": "Thanks, then two facts: what arrives today and when you'll meet. She goes back to work feeling safe.", "reaction": "Lovely. I'm going to tell the team right now." }
+        ],
+        "keyPoints": [
+          { "label": "Thank her", "cues": ["thank you", "thanks", "wonderful", "for trusting", "that's great", "i'm glad"] },
+          { "label": "Say what happens next", "cues": ["by two", "in your inbox", "i'll send", "after easter", "today", "i'll see you", "the agreement"] }
+        ]
+      }
+    ],
+    "win": "Grace signs that afternoon. You asked one short question and then made every step smaller.",
+    "lose": "Grace needs 'a bit more time'. When a client is ready, stop explaining, ask for the yes and give one date."
+  },
+  {
+    "id": "sc-renewal-gym",
+    "title": "Same again, or something better?",
+    "persona": "p-sione-tupou",
+    "stage": "closing",
+    "domain": "marketing",
+    "level": 3,
+    "brief": "Sione's six months with you ($900 a month) end soon. After-lunch visits went from 15 to 26 a day, mostly because of personal messages to new members. The reels, about four a month, brought almost nobody. You want to renew with a better plan.",
+    "goal": "Show what worked, admit what didn't, and win the renewal.",
+    "turns": [
+      {
+        "client": "Can't believe it's been six months! So, how did we go?",
+        "options": [
+          { "text": "Your quiet time isn't quiet anymore. After lunch, you had 15 people a day. Now it's 26. The messages did that. The reels didn't do much.", "quality": 2, "why": "One picture he can see from his desk, one number, one honest line. No forty-page report.", "reaction": "Twenty-six! I knew it felt busier." },
+          { "text": "It was really an amazing journey with you. In these six months, we have made 24 reels, 48 posts and more than 60 stories for the gym, and the design team also worked very hard.", "quality": 1, "why": "That's what you did, not what he got. Start with the people in his gym.", "reaction": "Heaps of posts, yeah. Did they work, though?" },
+          { "text": "The results are great! Shall we just do the same again for another year?", "quality": 0, "why": "No numbers, nothing about the weak part, and a bigger contract. That feels like a trick, even from a friend.", "reaction": "A year? Hang on. Great how?" }
+        ],
+        "keyPoints": [
+          { "label": "Give the main result", "cues": ["26", "twenty-six", "15", "fifteen", "a day", "after lunch", "more people"] },
+          { "label": "Say what didn't work", "cues": ["the reels", "didn't do much", "didn't work", "not much", "almost nobody", "less useful"] }
+        ]
+      },
+      {
+        "client": "I saw your report. It says the reels hardly brought anyone in. But I was in all of them!",
+        "options": [
+          { "text": "Reels are mainly for the brand awareness purpose, so actually you can't measure them directly like that.", "quality": 1, "why": "It sounds like an excuse. You did measure them. Say what you learned and what you'd change.", "reaction": "So how do we know if they're any good?" },
+          { "text": "Maybe people just didn't connect with you on camera. It happens, some people are better behind the scenes.", "quality": 0, "why": "It hurts, and it isn't what the numbers say. The members loved him. New people just didn't come in.", "reaction": "Oh. Right. That's a bit of a punch." },
+          { "text": "And your members loved you in them! But new people didn't walk in because of a reel. So let's make two a month, not four.", "quality": 2, "why": "A true kind word, the fact, and one clear change. He keeps his pride and gets a better plan.", "reaction": "Two good ones. Yeah. I was running out of jokes, anyway." }
+        ],
+        "keyPoints": [
+          { "label": "Say something kind and true", "cues": ["members loved", "you were great", "you're good on camera", "people enjoyed", "loved you", "your energy", "popular", "funny"] },
+          { "label": "Suggest a change", "cues": ["two a month", "fewer", "not four", "less time", "instead", "cut down", "half as many"] }
+        ]
+      },
+      {
+        "client": "So if we keep going, what changes?",
+        "options": [
+          { "text": "Nothing. Why would you change a winning team? We know each other well, the system is running smoothly, and a new plan would only confuse everybody.", "quality": 0, "why": "Your own report says the reels didn't work. If nothing changes, he's paying for the same mistake.", "reaction": "Um, because of the reels?" },
+          { "text": "Two things. We message new members for ninety days, not thirty, and we ask happy members to bring a friend. The price stays the same.", "quality": 2, "why": "Two changes he can picture, both built on what worked. And you answer the price before he asks.", "reaction": "Bring a friend. My lot would love that." },
+          { "text": "We will continue the good work, and we will take it to the next level together.", "quality": 1, "why": "Which level? Name one or two things that will be different on Monday.", "reaction": "Next level. Awesome. What's on it?" }
+        ],
+        "keyPoints": [
+          { "label": "Name a change", "cues": ["two things", "ninety days", "bring a friend", "new members", "we'll add", "we'll change", "improve"] },
+          { "label": "Say what happens to the price", "cues": ["price stays", "same price", "$900", "nine hundred", "no extra cost", "costs the same", "same"] }
+        ]
+      },
+      {
+        "client": "A mate of mine says he'd do it for six hundred.",
+        "options": [
+          { "text": "He might be great. What would he do about your afternoons?", "quality": 2, "why": "No panic, no attack. One question brings the talk back to the result he cares about.", "reaction": "Good point. He just said 'more followers'." },
+          { "text": "After everything we've done for you? I honestly didn't expect that from you, Sione.", "quality": 0, "why": "He's allowed to compare prices. If you make him feel guilty, you hurt the friendship and still don't answer him.", "reaction": "Whoa, easy. I'm just telling you." },
+          { "text": "Six hundred is too low. For that price, he must be compromising on the quality, or he will increase it after some time.", "quality": 1, "why": "You're guessing about someone you don't know. Ask what he'd do for the money and let Sione compare.", "reaction": "Dunno. He seems like a good bloke." }
+        ],
+        "keyPoints": [
+          { "label": "Stay calm about the other offer", "cues": ["might be great", "he might", "might be good", "that's a fair price", "worth a look", "fair enough"] },
+          { "label": "Bring it back to results", "cues": ["your afternoons", "after lunch", "what would he", "new members", "the result", "26", "how would he"] }
+        ]
+      },
+      {
+        "client": "Look, you lot know my members by name, and that counts for a lot. How do we keep going?",
+        "options": [
+          { "text": "It will be auto-renewed from the system, so you don't have to do anything from your side. The same card will be charged on the same date every month.", "quality": 1, "why": "Easy, but it takes the choice away from him. People like to say yes for themselves.", "reaction": "Oh. Did I agree to that?" },
+          { "text": "I'll send one page today: six more months at $900, with a check-in after three. If it isn't working by then, you can leave.", "quality": 2, "why": "Length, price, a check and a way out. It's a renewal he'd be happy to sign.", "reaction": "Send it through. I'll sign it between classes." },
+          { "text": "Just say yes now, and I'll add a few useful extras to the invoice later on.", "quality": 0, "why": "'Extras later' means a surprise on his bill. Say what it costs before he agrees.", "reaction": "Extras? What sort of extras?" }
+        ],
+        "keyPoints": [
+          { "label": "Say the terms", "cues": ["six more months", "six months", "$900", "nine hundred", "one page", "the same price", "renew", "contract"] },
+          { "label": "Add a safe exit or check", "cues": ["check-in", "after three", "you can leave", "review", "if it isn't working", "cancel"] }
+        ]
+      }
+    ],
+    "win": "Sione signs for six more months and brings his cousin along. You told him what failed, so he believed what worked.",
+    "lose": "Sione tries his mate for six hundred. In a renewal, show the result, admit the weak part and change something."
+  },
+  {
+    "id": "sc-partner-meeting",
+    "title": "The word 'partnership' makes me nervous",
+    "persona": "p-mei-zhao",
+    "stage": "vision",
+    "domain": "general",
+    "level": 4,
+    "brief": "Mei's firm does the books for 300 small businesses. You build systems for businesses like these. You'd like to send clients to each other. She protects her good name, so suggest something small and clear. You don't want any secret fees.",
+    "goal": "Suggest a small, fair partnership and show where it could go.",
+    "turns": [
+      {
+        "client": "So, you said 'partnership'. That word makes me nervous. What do you mean by it?",
+        "options": [
+          { "text": "I mean a win-win collaboration, where we can explore the synergies between both the companies and create long-term value together for our customers.", "quality": 1, "why": "Four big words and no picture. Say who does what when a client has a problem.", "reaction": "That word makes me more nervous than 'partnership'." },
+          { "text": "Something small. When your client has a messy process, you introduce us. When ours has messy books, we introduce you. That's all.", "quality": 2, "why": "It goes both ways, and you can draw it on a napkin. 'That's all' takes the fear out of the big word.", "reaction": "Messy process, messy books. Go on." },
+          { "text": "You share your client list with us, and we give you ten per cent of every sale we make from it.", "quality": 0, "why": "Her clients gave their details to her, not to you. You're asking her to sell their trust.", "reaction": "I would never share a client list. Never." }
+        ],
+        "keyPoints": [
+          { "label": "Say it's small", "cues": ["something small", "small", "simple", "nothing big", "that's all", "no contract"] },
+          { "label": "Say how it works both ways", "cues": ["introduce", "you send", "we send", "our client", "both ways", "refer", "when your client"] }
+        ]
+      },
+      {
+        "client": "My clients trust me. If you do a bad job, I'm the one they ring. How do I avoid that?",
+        "options": [
+          { "text": "Start with one client, not ten, and pick a patient one. You'll see the plan and the final review. If you're not happy, it ends there.", "quality": 2, "why": "One small test, two places where she can check, and an easy end. You protect her name, not yours.", "reaction": "A patient one. I can think of exactly two." },
+          { "text": "Don't worry about that. Our quality is always the best, and our clients always give us very good reviews.", "quality": 1, "why": "Reviews can't protect her on a bad day. Tell her what she can see and when she can stop.", "reaction": "Always the best. Hm." },
+          { "text": "If something goes wrong, that's between us and the client. You wouldn't need to be involved in it.", "quality": 0, "why": "She has just told you she'd be involved: they'd ring her. You heard a legal question, but she asked about trust.", "reaction": "But they'd ring me. That was my point." }
+        ],
+        "keyPoints": [
+          { "label": "Suggest a small test", "cues": ["one client", "start with one", "not ten", "a small test", "a trial", "first client", "pilot", "trial"] },
+          { "label": "Let her check the work", "cues": ["you'll see the plan", "see the plan", "final review", "copy you in", "if you're not happy", "you can stop", "it ends there", "approve", "feedback"] }
+        ]
+      },
+      {
+        "client": "And money? People often offer me a referral fee. I don't love it.",
+        "options": [
+          { "text": "We could just call it a consulting fee, so that nobody needs to ask any questions about it. Lots of firms do it that way.", "quality": 0, "why": "Hiding a payment from clients is exactly what she's afraid of. This would end the partnership before it starts.", "reaction": "That's exactly the part I don't love." },
+          { "text": "OK, as you wish. We can keep that part flexible for now and see how it goes in the future, depending on the number of clients.", "quality": 1, "why": "Money and 'flexible' don't mix. She wants a rule, even if the rule is 'no fees'.", "reaction": "Flexible how? I like rules." },
+          { "text": "Then let's not have one. If that ever changes, your client hears it from us first, in writing.", "quality": 2, "why": "A clear rule for today and an honest rule for later. Accountants sleep better with rules.", "reaction": "In writing. Now you're speaking my language." }
+        ],
+        "keyPoints": [
+          { "label": "Give a clear rule about fees", "cues": ["let's not have", "no fee", "no fees", "no commission", "nobody pays", "without a fee", "no money"] },
+          { "label": "Promise to be open with clients", "cues": ["in writing", "tell the client", "your client hears", "they'll know", "be open", "no secrets", "hears it from us", "transparent", "honest"] }
+        ]
+      },
+      {
+        "client": "What's in it for you in the long run? Where is this going?",
+        "options": [
+          { "text": "Honestly? Your three hundred clients. That's a lot of possible revenue for us.", "quality": 0, "why": "You're honest, but you've turned her clients into money. Tell her what you want to build for them.", "reaction": "I see. They're people, you know." },
+          { "text": "I'd like small firms to have what big ones have: systems that just work, and advice they can trust. We can build the first part. You're the second.", "quality": 2, "why": "It's a picture about the clients, not about you. And it shows why the two of you fit together.", "reaction": "That's a better answer than I expected." },
+          { "text": "Our vision is to become the leading company in this space and to expand our presence all over Australia in the coming years.", "quality": 1, "why": "It's a fine dream, but she isn't in it. Show her what changes for her clients.", "reaction": "Good for you. And for my clients?" }
+        ],
+        "keyPoints": [
+          { "label": "Describe the change for small firms", "cues": ["small firms", "small businesses", "systems that", "what big ones have", "work better", "less paperwork", "save time", "easier", "faster"] },
+          { "label": "Give her a part in it", "cues": ["you're the", "together", "your advice", "advice they can trust", "you do", "your part", "we need you"] }
+        ]
+      },
+      {
+        "client": "All right. What would a first step look like?",
+        "options": [
+          { "text": "One client, sixty days, and a coffee with you at the end. I'll write half a page on who does what, and you change anything you don't like.", "quality": 2, "why": "A size, a length, an end point and a draft she can correct. It's hard to be nervous about half a page.", "reaction": "Half a page. I'll bring my red pen." },
+          { "text": "We announce the partnership on social media this week, with both logos, and then see who gets in touch.", "quality": 0, "why": "You'd put her name in public before you've done one job together. Her name is what she's protecting.", "reaction": "With my logo? No. Absolutely not yet." },
+          { "text": "Let's have one more meeting to discuss about the next steps, and we can also invite the other team members from both the companies to join in.", "quality": 1, "why": "A meeting about a meeting. Suggest the step now. Also: 'discuss the next steps', with no 'about'.", "reaction": "Another meeting. How about we decide now?" }
+        ],
+        "keyPoints": [
+          { "label": "Suggest one small step", "cues": ["one client", "sixty days", "two months", "half a page", "a trial", "start with", "pilot"] },
+          { "label": "Let her shape it", "cues": ["you change", "anything you don't like", "you decide", "tell me what", "your comments", "you can edit", "feedback"] }
+        ]
+      }
+    ],
+    "win": "Mei sends you one patient client. You made a big word small and protected the thing she cares about most: her name.",
+    "lose": "Mei says 'let's stay in touch', and you both know what that means. Offer one client, clear rules and an easy exit."
+  },
+  {
+    "id": "sc-investor-question-time",
+    "title": "Six hard questions from an investor",
+    "persona": "p-ingrid-larsen",
+    "stage": "money",
+    "domain": "general",
+    "level": 5,
+    "brief": "Your assistant for small clinics costs $350 a month. Today: 42 customers, $14,700 a month. Six months ago: 25 customers, $8,750. Three left. One new customer costs $900 to win, and you keep $210 a month from each. You're raising $400,000.",
+    "goal": "Answer with short, true numbers and name your own weak spot.",
+    "turns": [
+      {
+        "client": "Thanks for the pitch. Let's do numbers. What's your revenue today, and what was it six months ago?",
+        "options": [
+          { "text": "We are on track for a million dollars this year.", "quality": 0, "why": "$14,700 a month is about $176,000 a year. She'll do that sum in her head, and the meeting will be over.", "reaction": "A million. From how much a month?" },
+          { "text": "$14,700 a month, from 42 customers. Six months ago, it was $8,750, from 25.", "quality": 2, "why": "Two dates, two numbers, two customer counts. She asked a short question and got a short answer.", "reaction": "Good. Clean. Next." },
+          { "text": "We are growing really fast. In the last six months, we have grown by almost 70 per cent, which is a very strong trend for a company at our stage.", "quality": 1, "why": "The percentage is true, but it hides the size. When investors hear only a percentage, they think it's small.", "reaction": "Seventy per cent of what?" }
+        ],
+        "keyPoints": [
+          { "label": "Give today's revenue", "cues": ["$14,700", "14,700", "fourteen thousand seven hundred", "fourteen seven", "42 customers"] },
+          { "label": "Give the number from six months ago", "cues": ["$8,750", "8,750", "eight thousand seven hundred", "from 25", "25 customers", "twenty-five"] }
+        ]
+      },
+      {
+        "client": "How many customers have left, and why?",
+        "options": [
+          { "text": "Very few, actually. Our churn is quite low if you compare it with the industry average, so we are very happy with that number at this stage.", "quality": 1, "why": "She asked 'how many' and 'why'. You answered neither, and now she thinks it's a lot.", "reaction": "Is 'very few' three, or thirteen?" },
+          { "text": "None, really. A few of them are just taking a break at the moment.", "quality": 0, "why": "A customer who stops paying has left. If she finds this later, she'll question every other number.", "reaction": "Taking a break. That's a new one." },
+          { "text": "Three. Two closed their clinics. One left because our phone voice wasn't good enough, and she was right. We changed it in March.", "quality": 2, "why": "The number, both reasons, and what you did about it. 'She was right' is worth more than any excuse.", "reaction": "And did you ring her after you changed it? You should." }
+        ],
+        "keyPoints": [
+          { "label": "Say how many left", "cues": ["three", "three customers", "lost three", "three left"] },
+          { "label": "Say why, and what you changed", "cues": ["closed", "phone voice", "wasn't good enough", "she was right", "we changed", "we fixed", "because"] }
+        ]
+      },
+      {
+        "client": "What does it cost you to win one customer, and when do you earn that money back?",
+        "options": [
+          { "text": "About $900. We keep $210 a month from each customer after running costs, so we earn it back in the fifth month.", "quality": 2, "why": "Cost, what you keep, time. Four months make $840, so the fifth month is right, and she can check it.", "reaction": "Fifth month. That's decent, at this size." },
+          { "text": "Our CAC is good and the LTV to CAC ratio is also healthy, so the unit economics are very strong overall and will improve with scale.", "quality": 1, "why": "She knows these terms, but there isn't one number in the sentence. Terms without numbers sound like hiding.", "reaction": "I know the words. I'd like the numbers." },
+          { "text": "Nothing at all. All of our customers come by word of mouth, so we don't need to spend on marketing.", "quality": 0, "why": "It isn't true, and your own time costs money, too. Free customers sound lovely until she asks to see the bills.", "reaction": "Then what do you need my money for?" }
+        ],
+        "keyPoints": [
+          { "label": "Say what one customer costs", "cues": ["$900", "nine hundred", "900 dollars", "about 900"] },
+          { "label": "Say when you earn it back", "cues": ["fifth month", "five months", "$210", "earn it back", "get it back", "four or five months", "pays back", "pay back"] }
+        ]
+      },
+      {
+        "client": "What stops a big software company from doing the same thing next year?",
+        "options": [
+          { "text": "Nobody can copy us. We don't really have any competitors at this moment.", "quality": 0, "why": "Every business has competitors, even if it's just a notebook and a phone. This line makes you look new.", "reaction": "No competitors. Interesting. I found four this morning." },
+          { "text": "Nothing stops them from trying. But we set up each clinic by hand, and we know why patients cancel. That's slow to copy.", "quality": 2, "why": "You respect the danger, then name what you have that takes time. 'Slow to copy' is believable. 'Impossible' isn't.", "reaction": "Slow to copy. Yes. That I can believe." },
+          { "text": "We have the first-mover advantage, and our technology is very strong and advanced, so it will be difficult for them to compete with us.", "quality": 1, "why": "Everyone says this. What do you know, or do, that a big company would find hard or boring?", "reaction": "First movers usually get eaten by the second ones." }
+        ],
+        "keyPoints": [
+          { "label": "Take the danger seriously", "cues": ["nothing stops", "they could", "they might", "it's possible", "it can happen", "fair question", "from trying", "risk"] },
+          { "label": "Say what is hard to copy", "cues": ["slow to copy", "by hand", "we know why", "we know our customers", "hard to copy", "take time", "relationships"] }
+        ]
+      },
+      {
+        "client": "If I put in four hundred thousand dollars, where does it go?",
+        "options": [
+          { "text": "Mainly into product development, marketing, hiring and the operational expenses, as per the requirements of the business.", "quality": 1, "why": "That's a list of everything a company does. Give three parts with dollars, and one goal.", "reaction": "So, everywhere." },
+          { "text": "$220,000 for two people who set up clinics, $120,000 for sales, and $60,000 stays in the bank. The goal is 150 customers in eighteen months.", "quality": 2, "why": "Three amounts that add up to $400,000, and one goal with a date. She can hold you to it.", "reaction": "You kept some in the bank. Most people forget that." },
+          { "text": "First, I'd like to pay myself properly, and then we'll see where it's needed most.", "quality": 0, "why": "A fair salary is fine, but it can't be the first line, and 'we'll see' isn't a plan for someone else's money.", "reaction": "I'd rather see it before I pay for it." }
+        ],
+        "keyPoints": [
+          { "label": "Split the money into parts", "cues": ["$220,000", "220", "two people", "$120,000", "120", "sales", "in the bank", "$60,000"] },
+          { "label": "Give the goal", "cues": ["150 customers", "150", "eighteen months", "the goal", "a hundred and fifty"] }
+        ]
+      },
+      {
+        "client": "Last one. What are you worried about?",
+        "options": [
+          { "text": "Set-up still needs me. If I'm sick for a month, we slow down. That's why the first person we hire will do my part.", "quality": 2, "why": "A real weak spot, what it would cost, and what you're doing about it. That's the founder she's looking for.", "reaction": "I was worried about that too. Send me the numbers in writing." },
+          { "text": "Nothing. I never think about failing, because successful people always stay positive. Once you start to worry, you've already lost.", "quality": 0, "why": "She's risking real money and wants to know that you see the dangers. 'Nothing' means you haven't looked.", "reaction": "Then I'll have to do the worrying. No, thank you." },
+          { "text": "Not much, to be honest. My only worry is that our team is working too hard sometimes!", "quality": 1, "why": "It's a cute way to avoid the question. She'll notice. Name one true worry and your plan for it.", "reaction": "Mm. That's a job interview answer." }
+        ],
+        "keyPoints": [
+          { "label": "Name a real worry", "cues": ["needs me", "if i'm sick", "slow down", "my worry", "i'm worried", "the risk", "depends on me", "worried"] },
+          { "label": "Say what you're doing about it", "cues": ["that's why", "the first person", "we hire", "hire", "my plan", "we're training", "so we"] }
+        ]
+      }
+    ],
+    "win": "Ingrid asks for the numbers in writing and a second meeting. Your short answers did what a longer pitch couldn't.",
+    "lose": "Ingrid thanks you for coming. With investors, answer the question you were asked, with a number in it, and then stop."
+  },
+  {
+    "id": "sc-vision-over-coffee",
+    "title": "No slides, just coffee",
+    "persona": "p-ingrid-larsen",
+    "stage": "vision",
+    "domain": "general",
+    "level": 4,
+    "brief": "Ingrid has agreed to a coffee, not a pitch. You started your company after your uncle lost his plumbing business because he couldn't answer the phone. You have 42 customers, small clinics and tradies. She once built and sold a software company.",
+    "goal": "Share your vision as a clear picture, with your feet on the ground.",
+    "turns": [
+      {
+        "client": "No slides today, please. Just tell me why you started this.",
+        "options": [
+          { "text": "Because AI is a huge market right now, and I saw the chance to make good money quickly.", "quality": 0, "why": "She has met many people who love the market. She's looking for someone who'll stay when it gets hard.", "reaction": "Hm. And when the market gets bored of it?" },
+          { "text": "My uncle was a great plumber. But he missed calls, then he missed jobs, and then he lost the business. He just couldn't answer the phone.", "quality": 2, "why": "One person, one problem, three short sentences. She'll remember the uncle long after the numbers.", "reaction": "What does he think of what you've built?" },
+          { "text": "I have always been very passionate about technology, and I wanted to make a big impact in the AI space with something innovative which can change people's lives.", "quality": 1, "why": "Thousands of founders say this. Tell her about the day, or the person, that made you start.", "reaction": "Passionate about technology. All right." }
+        ],
+        "keyPoints": [
+          { "label": "Tell a story about a person", "cues": ["my uncle", "my mum", "my dad", "a friend", "one day", "a plumber", "my family", "uncle", "family"] },
+          { "label": "Name the problem", "cues": ["missed calls", "couldn't answer", "lost the business", "lost jobs", "the phone", "too busy", "no time", "missed"] }
+        ]
+      },
+      {
+        "client": "And if this goes well, what looks different in five years?",
+        "options": [
+          { "text": "A clinic with three staff answers patients as fast as a clinic with thirty, and the owner goes home at five.", "quality": 2, "why": "She can see it: three staff, a fast answer, an owner going home. That's a vision, not a slogan.", "reaction": "Goes home at five. I never managed that." },
+          { "text": "In five years, we will be the market leader, with a strong presence in multiple countries and thousands of happy customers.", "quality": 1, "why": "It's a picture of you on top of a mountain. Show her what a customer's Tuesday looks like.", "reaction": "Everyone's a market leader in five years." },
+          { "text": "AI will run every small business by then, and the owners won't need to have any staff at all. They'll just check an app.", "quality": 0, "why": "Nobody can know that, and it's a sad picture. Your customers like the people they work with.", "reaction": "That sounds rather lonely." }
+        ],
+        "keyPoints": [
+          { "label": "Paint a picture of a customer", "cues": ["a clinic", "three staff", "the owner", "goes home", "go home", "a small business", "imagine", "a plumber"] },
+          { "label": "Say what is better for them", "cues": ["as fast as", "at five", "answer patients", "more time", "no missed calls", "less stress", "faster"] }
+        ]
+      },
+      {
+        "client": "Every founder has a big picture. What's the small, boring step you're taking this month?",
+        "options": [
+          { "text": "There are so many things in the pipeline at the moment, and we are working on multiple fronts simultaneously.", "quality": 1, "why": "It sounds busy, not clear. Pick one thing you're really doing and say it simply.", "reaction": "Name one front." },
+          { "text": "I leave the small steps to my team. My job is to focus on the vision and the big strategy.", "quality": 0, "why": "With 42 customers, the small steps are the job. She'll wonder who is really building the company.", "reaction": "With 42 customers? I was still answering the support line." },
+          { "text": "We're ringing all 42 customers with one question: what did you still do by hand this week?", "quality": 2, "why": "One action, one number, one question. It's boring in the best way, and it shows you listen.", "reaction": "That's a very good question. What are they saying?" }
+        ],
+        "keyPoints": [
+          { "label": "Name one real action", "cues": ["ringing", "calling", "talking to", "all 42", "visiting", "asking", "this month"] },
+          { "label": "Say what you want to learn", "cues": ["one question", "by hand", "what they", "find out", "learn", "what did you", "to see"] }
+        ]
+      },
+      {
+        "client": "What would make you walk away from all this?",
+        "options": [
+          { "text": "I will never walk away. I'm 110 per cent committed for this.", "quality": 1, "why": "It sounds strong, but it avoids the question. Also: 'committed to this', not 'for this'.", "reaction": "Never is a long time." },
+          { "text": "If it saved owners time but made their customers feel worse. We listen to fifty calls a month to check. If I couldn't fix that, I'd stop.", "quality": 2, "why": "You have a line you won't cross and a way to check it. That tells her more than any promise.", "reaction": "You've thought about that before today." },
+          { "text": "If a bigger company offered me enough money, I'd be gone tomorrow.", "quality": 0, "why": "Selling one day is fine, and she did it herself. But 'gone tomorrow' says you don't care what happens to your customers.", "reaction": "Honest, at least. I waited nine years." }
+        ],
+        "keyPoints": [
+          { "label": "Name your line", "cues": ["feel worse", "hurt", "i'd stop", "their customers", "if people", "harm"] },
+          { "label": "Say how you check it", "cues": ["fifty calls", "50 calls", "listen to", "we check", "every month", "we ask", "measure"] }
+        ]
+      },
+      {
+        "client": "I've got to run in a minute. What would you like from me?",
+        "options": [
+          { "text": "Any kind of support or guidance that you can give us would be really appreciated, whatever you feel is right.", "quality": 1, "why": "It's humble, but it gives her homework. Ask for one small thing she can say yes to while she's standing up.", "reaction": "Well, let me know if you think of something." },
+          { "text": "So, are you in or out? I need to know by the end of this week.", "quality": 0, "why": "She agreed to a coffee, not a deal. Pushing now turns a warm talk into a cold no.", "reaction": "Out, then. But thank you for the coffee." },
+          { "text": "Not money, not today. Could I ring you once a month with one hard question?", "quality": 2, "why": "It's small, clear and flattering in an honest way. A person who answers your questions may invest later.", "reaction": "One question a month. Make them hard ones." }
+        ],
+        "keyPoints": [
+          { "label": "Ask for one clear thing", "cues": ["could i ring you", "can i call you", "once a month", "one question", "an introduction", "your advice", "one hard question", "mentor", "advice"] },
+          { "label": "Take the pressure off", "cues": ["not money", "not today", "no rush", "only if", "no pressure", "when you have time"] }
+        ]
+      }
+    ],
+    "win": "Ingrid gives you her direct number. You told a small true story, and she could see the big one behind it.",
+    "lose": "Ingrid enjoyed the coffee and forgot the company. A vision needs a face, a picture and one small step this month."
+  }
+]

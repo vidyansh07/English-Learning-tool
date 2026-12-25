@@ -1,0 +1,63 @@
+.room { display: flex; flex-direction: column; gap: var(--s6); }
+.left, .right { display: flex; flex-direction: column; gap: var(--s4); min-width: 0; }
+.right { gap: var(--s6); }
+.h { margin-bottom: var(--s3); }
+
+.panel { --face: var(--reef); --text: var(--reef-on); display: flex; flex-direction: column; align-items: center; padding: 16px 16px 12px; border-radius: 34px; scroll-margin-top: -14px; background: var(--face); color: var(--text); text-align: center; }
+/* At night a full panel of bright blue is too much. */
+:global(:root[data-theme="dark"]) .panel { --face: var(--reef-tint); --text: var(--ink); }
+.top { width: 100%; display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.top h2 { font-size: 1.15rem; text-align: left; } .top p { font-weight: 600; white-space: nowrap; }
+
+.fan { position: relative; width: min(100%, 278px); }
+.fan > svg { width: 100%; height: auto; }
+.fan > svg path { fill: currentColor; }
+.off { opacity: 0.24; } .on { color: var(--wattle); } .nowStill { opacity: 0.6; } .nowLive { color: var(--wattle); animation: glow 1.1s infinite alternate ease-in-out; }
+.fan > svg g { transition: opacity 0.4s; }
+@keyframes glow { from { opacity: 0.3; } to { opacity: 1; } }
+.bird { position: absolute; left: 50%; bottom: -8px; translate: -50% 0; transform-origin: 50% 100%; }
+.panel[data-phase="listen"] .bird, .panel[data-phase="again"] .bird { animation: sing 0.62s infinite alternate ease-in-out; }
+@keyframes sing { from { transform: none; } to { transform: scale(1.035, 0.97); } }
+.now { margin-top: 10px; font-family: var(--display); font-weight: 800; font-size: 1.55rem; line-height: 1.1; animation: pop 0.25s; }
+/* Your turn: the bar runs empty while you speak. */
+.turn { width: 190px; height: 9px; margin: 6px 0 13px; border-radius: 99px; overflow: hidden; }
+.panel[data-phase="turn"] .turn { background: color-mix(in srgb, var(--text) 26%, transparent); }
+.turn span { display: block; height: 100%; border-radius: 99px; background: var(--wattle); transform-origin: left; animation: run linear forwards; }
+@keyframes run { to { transform: scaleX(0); } }
+
+.line { position: relative; width: 100%; min-height: 136px; display: flex; flex-direction: column; justify-content: center; gap: 8px; padding: 17px 20px 15px; border-radius: 28px; background: var(--card); color: var(--ink); text-align: left; }
+.line::before { content: ""; position: absolute; left: 50%; bottom: calc(100% - 1px); translate: -50% 0; border: 13px solid transparent; border-top-width: 0; border-bottom-color: var(--card); }
+.panel[data-phase="turn"] .line { background: var(--wattle-tint); } .panel[data-phase="turn"] .line::before { border-bottom-color: var(--wattle-tint); }
+.line > * { max-width: 100%; }
+.big { padding-right: 34px; font-family: var(--display); font-weight: 700; font-size: clamp(1.4rem, 6vw, 1.75rem); line-height: 1.2; text-wrap: balance; }
+.small { font-size: 1.25rem; }
+.note { color: var(--ink-2); font-size: 0.97rem; line-height: 1.38; }
+.keep { position: absolute; top: 8px; right: 8px; }
+
+.buttons { display: flex; align-items: center; justify-content: center; gap: 22px; margin-top: 14px; min-height: 90px; }
+.play { display: grid; place-items: center; width: 88px; height: 88px; border: 0; border-radius: 50%; background: var(--wattle); color: var(--wattle-on); box-shadow: 0 6px 0 color-mix(in srgb, var(--wattle) 65%, black); transition: transform 0.08s, box-shadow 0.08s; touch-action: manipulation; }
+.play:active { transform: translateY(6px); box-shadow: none; }
+.side { width: 60px; height: 60px; border-radius: 50%; color: var(--text); background: color-mix(in srgb, var(--text) 17%, transparent); }
+.side:hover { color: var(--text); background: color-mix(in srgb, var(--text) 28%, transparent); }
+.panel :focus-visible { outline-color: var(--wattle); }
+.clock { margin-top: 8px; font-weight: 600; font-size: 0.95rem; }
+
+.sets { display: flex; flex-direction: column; gap: 8px; }
+.sets button { width: 100%; min-height: 66px; display: flex; align-items: center; gap: 12px; padding: 9px 14px 9px 18px; border: 2px solid var(--line); border-radius: var(--r); background: var(--card); text-align: left; }
+.sets button:hover:not(:disabled) { border-color: var(--line-2); }
+.sets button[aria-pressed="true"] { border-color: var(--reef); background: var(--reef-tint); }
+.sets button:disabled { background: transparent; border-style: dashed; }
+.sets strong { display: block; font-family: var(--display); font-size: 1.1rem; line-height: 1.25; }
+.sets strong + span { color: var(--ink-2); font-size: 0.95rem; line-height: 1.35; display: block; }
+.count { min-width: 36px; text-align: center; color: var(--ink-2); font-weight: 600; }
+.live { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--reef); color: var(--reef-on); }
+.options { display: flex; flex-direction: column; gap: var(--s4); } .options .h { margin-bottom: 0; }
+.label { font-size: 1.02rem; }
+
+/* Short phones: a smaller bird keeps the play button on screen. */
+@media (max-height: 720px) and (max-width: 959px) { .fan { width: 190px; } .bird svg { width: 92px; height: 92px; } .now { margin-top: 6px; font-size: 1.3rem; } .line { min-height: 112px; padding-block: 12px 11px; } .big { font-size: 1.25rem; } .play { width: 72px; height: 72px; } .side { width: 52px; height: 52px; } .buttons { min-height: 76px; margin-top: 10px; } .clock { margin-top: 4px; } }
+@media (min-width: 960px) {
+  .room { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: 36px; align-items: start; }
+  .left { position: sticky; top: 70px; }
+  .panel { padding: 22px 28px 18px; } .fan { width: 330px; } .line { min-height: 158px; }
+}

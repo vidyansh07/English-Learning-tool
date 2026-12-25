@@ -1,0 +1,20 @@
+[
+  { "id": "st-algorithm", "word": "algorithm", "syllables": ["al", "go", "ri", "thm"], "stress": 0, "sentence": "The algorithm decides which video people see next.", "note": "Four beats: AL-guh-ri-thum. The last one has no vowel in the spelling.", "level": 3 },
+  { "id": "st-analytics", "word": "analytics", "syllables": ["an", "a", "lyt", "ics"], "stress": 2, "sentence": "The analytics show that most visitors leave on page two.", "note": "The beat moves in this family: AN-a-lyse, a-NAL-y-sis, an-a-LYT-ics.", "level": 3 },
+  { "id": "st-analysis", "word": "analysis", "syllables": ["a", "nal", "y", "sis"], "stress": 1, "sentence": "Our analysis took two days and covered every missed call.", "level": 3 },
+  { "id": "st-analyse", "word": "analyse", "syllables": ["an", "a", "lyse"], "stress": 0, "sentence": "We analyse your ads before we change anything.", "level": 3 },
+  { "id": "st-application", "word": "application", "syllables": ["ap", "pli", "ca", "tion"], "stress": 2, "sentence": "The application runs on any phone.", "note": "Words ending in -tion are strong on the beat just before it.", "level": 2 },
+  { "id": "st-architecture", "word": "architecture", "syllables": ["ar", "chi", "tec", "ture"], "stress": 0, "sentence": "A simple architecture keeps your monthly costs down.", "note": "The \"ch\" sounds like k: AH-ki-tek-cha.", "level": 4 },
+  { "id": "st-automate", "word": "automate", "syllables": ["au", "to", "mate"], "stress": 0, "sentence": "Which task would you automate first?", "level": 2 },
+  { "id": "st-automation", "word": "automation", "syllables": ["au", "to", "ma", "tion"], "stress": 2, "sentence": "This automation sends the invoice as soon as the job is done.", "note": "AU-to-mate is strong at the start, but au-to-MA-tion is strong before -tion.", "level": 2 },
+  { "id": "st-component", "word": "component", "syllables": ["com", "po", "nent"], "stress": 1, "sentence": "Each component can be tested by itself.", "note": "Not COM-po-nent. The first beat is a quiet \"kum\".", "level": 3 },
+  { "id": "st-configure", "word": "configure", "syllables": ["con", "fig", "ure"], "stress": 1, "sentence": "It takes ten minutes to configure the booking form.", "note": "Australians usually say kun-FIG-uh, with no \"yoo\" sound.", "level": 3 },
+  { "id": "st-database", "word": "database", "syllables": ["da", "ta", "base"], "stress": 0, "sentence": "Your customer database stays in Sydney.", "note": "Both DAH-ta-base and DAY-ta-base are fine in Australia.", "level": 2 },
+  { "id": "st-develop", "word": "develop", "syllables": ["de", "vel", "op"], "stress": 1, "sentence": "We develop the app in short, two-week steps.", "note": "Not DEV-e-lop. The beat is on \"vel\".", "level": 2 },
+  { "id": "st-integrate", "word": "integrate", "syllables": ["in", "te", "grate"], "stress": 0, "sentence": "Can you integrate this with our rostering tool?", "level": 3 },
+  { "id": "st-integration", "word": "integration", "syllables": ["in", "te", "gra", "tion"], "stress": 2, "sentence": "The calendar integration saves Aisha an hour a day.", "level": 3 },
+  { "id": "st-infrastructure", "word": "infrastructure", "syllables": ["in", "fra", "struc", "ture"], "stress": 0, "sentence": "You don't need to buy any new infrastructure.", "level": 4 },
+  { "id": "st-innovation", "word": "innovation", "syllables": ["in", "no", "va", "tion"], "stress": 2, "sentence": "For this clinic, the real innovation was a shorter form.", "level": 3 },
+  { "id": "st-innovative", "word": "innovative", "syllables": ["in", "no", "va", "tive"], "stress": 0, "sentence": "Don't just call it innovative. Show what is new.", "note": "Not in-NO-va-tive. The beat is right at the start.", "level": 4 },
+  { "id": "st-intelligence", "word": "intelligence", "syllables": ["in", "tel", "li", "gence"], "stress": 1, "sentence": "Artificial intelligence can sort these emails in seconds.", "level": 3 }
+]

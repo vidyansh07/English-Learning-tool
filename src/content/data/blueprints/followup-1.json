@@ -1,0 +1,323 @@
+[
+  {
+    "id": "b-followup-same-day-recap",
+    "title": "The same-day recap email",
+    "stage": "followup",
+    "channel": "email",
+    "domain": "general",
+    "level": 3,
+    "seconds": 40,
+    "goal": "Show the client that you listened, and give both sides one clear job.",
+    "when": "The first call finished an hour ago, and everybody still remembers what was said.",
+    "steps": [
+      { "label": "Invite corrections", "purpose": "Say that this is what you heard, not the final truth.", "starter": "Here's what I heard today, so you can correct me." },
+      { "label": "What they told you", "purpose": "Write their problem and their wish in one line each.", "starter": "What's hard now: … What you'd like: …" },
+      { "label": "Two jobs", "purpose": "One for you, one for them.", "starter": "My job: … Your job: …" },
+      { "label": "Next time", "purpose": "Repeat the day and the hour of the next call.", "starter": "We talk again on Thursday at 2 pm." }
+    ],
+    "script": "Hi {client},\n\nIt was great to talk this morning. Here's what I heard, so you can correct me.\n\nWhat's hard now: {problem}.\nWhat you'd like: to have this sorted before summer.\nWhat we didn't get to: who on your team will look after the project.\n\nMy job: I'll look at how you do things now, and come back with one idea, not ten.\nYour job: please introduce me to the person who deals with this every day. Ten minutes is plenty.\n\nWe talk again on Thursday at 2 pm. Did I get anything wrong? Just reply with the correction.\n\nThanks,\n{name}",
+    "powerWords": ["here's what I heard", "correct me", "sorted", "one idea, not ten", "ten minutes is plenty", "just reply"],
+    "swaps": [
+      { "weak": "As per our telephonic discussion …", "strong": "It was great to talk this morning.", "why": "\"Telephonic discussion\" sounds like a police report. Say \"our call\" or \"our chat\"." },
+      { "weak": "Please find the MOM below for your kind reference and necessary action.", "strong": "Here's what I heard, so you can correct me.", "why": "People here say \"notes\" or \"recap\". \"MOM\" will confuse them." },
+      { "weak": "We discussed about your problems, your current process and several other important points.", "strong": "What's hard now: {problem}.", "why": "It's \"discussed\", with no \"about\". And labels are faster to read than sentences." }
+    ],
+    "keyPoints": [
+      { "label": "Say what you heard", "cues": ["here's what i heard", "what i heard", "you told me", "you said", "what's hard now", "you mentioned"] },
+      { "label": "What the client wants", "cues": ["you'd like", "you want", "your goal", "sorted before", "you're hoping", "would like to"] },
+      { "label": "One job for each side", "cues": ["my job", "your job", "i'll", "please send", "please introduce", "from you"] },
+      { "label": "Next call, and a chance to correct you", "cues": ["on thursday", "we talk again", "next call", "get anything wrong", "did i miss", "correct me"] }
+    ],
+    "mistakes": [
+      "Sending it three days later. By then, the client remembers a different call.",
+      "Copying your whole notebook into the email.",
+      "Writing only what you want to sell, and not what the client said."
+    ],
+    "prompt": "You had a first call this morning. Write a short recap email: what's hard now, what they want, one job for you, one job for them, and the time of the next call."
+  },
+  {
+    "id": "b-followup-no-reply-three-days",
+    "title": "No reply after three days",
+    "stage": "followup",
+    "channel": "whatsapp",
+    "domain": "general",
+    "level": 2,
+    "seconds": 20,
+    "goal": "Remind the client kindly with one tiny question they can answer in two seconds.",
+    "when": "You asked something on Tuesday, it's Friday now, and there is no answer.",
+    "steps": [
+      { "label": "Give them a good reason", "purpose": "Guess that they are busy, not rude.", "starter": "My message from Tuesday may have got buried." },
+      { "label": "One tiny question", "purpose": "Ask for one thing only.", "starter": "There's just one thing I need: is … still okay?" },
+      { "label": "Easy answer", "purpose": "Let them reply with one tap.", "starter": "A thumbs up is plenty." },
+      { "label": "What happens next", "purpose": "Say what you'll do with the answer.", "starter": "Then I'll …" }
+    ],
+    "script": "Hi {client}, my message from Tuesday may have got buried, so here's the short version. There's just one thing I need: is 12 May still okay as a start date?\n\nA thumbs up is plenty. Then I'll book the team and send you the details.\n\nThanks,\n{name}",
+    "powerWords": ["may have got buried", "the short version", "just one thing I need", "a thumbs up is plenty"],
+    "swaps": [
+      { "weak": "Did you see my message???", "strong": "My message from Tuesday may have got buried.", "why": "Three question marks sound angry. Give the client a kind excuse." },
+      { "weak": "Gentle reminder regarding the message above.", "strong": "Here's the short version.", "why": "\"Gentle reminder\" often sounds less gentle than you think. Be useful instead." },
+      { "weak": "Any update on this?", "strong": "Is 12 May still okay as a start date?", "why": "\"Any update?\" gives them homework. A yes-or-no question doesn't." }
+    ],
+    "keyPoints": [
+      { "label": "Give them a kind excuse", "cues": ["got buried", "you're busy", "you've been busy", "may have missed", "slipped down", "no rush"] },
+      { "label": "Ask one small question", "cues": ["one thing", "still okay", "is that still", "does that still work", "one quick question", "yes or no"] },
+      { "label": "Make the answer easy", "cues": ["thumbs up", "just reply", "is plenty", "one word", "a quick yes", "that's enough"] }
+    ],
+    "mistakes": [
+      "Sending the whole first message again.",
+      "Asking two or three questions. The client will wait until there's time for all of them.",
+      "Calling, texting and emailing on the same morning."
+    ],
+    "prompt": "Your client hasn't answered for three days. Write a short, kind WhatsApp message with only one question that needs a yes or a no."
+  },
+  {
+    "id": "b-followup-proposal-voicemail",
+    "title": "Voicemail after a proposal",
+    "stage": "followup",
+    "channel": "call",
+    "domain": "general",
+    "level": 3,
+    "seconds": 32,
+    "goal": "Leave a relaxed voicemail that helps the client read the proposal, instead of chasing them.",
+    "when": "You sent the proposal on Monday, you call on Wednesday, and you get the beep.",
+    "steps": [
+      { "label": "Who and why", "purpose": "Give your name, business and reason in one breath.", "starter": "Hi …, it's … from … I'm calling about the proposal." },
+      { "label": "Take the pressure off", "purpose": "Say that they don't have to call back today.", "starter": "You don't need to call me back today." },
+      { "label": "One helpful pointer", "purpose": "Point to one page and say why it matters.", "starter": "One quick thing: please look at page two, because …" },
+      { "label": "When you're free", "purpose": "Give one clear time, then say goodbye.", "starter": "If it's easier to talk, I'm free on … until …" }
+    ],
+    "script": "Hi {client}, it's {name} from {business}. I'm calling about the proposal I sent on Monday. You don't need to call me back today. One quick thing: please look at page two, because the payment dates are there, and I'd like to be sure they suit you. If it's easier to talk it through, I'm free on Thursday until three. My number is at the bottom of the email. Thanks, {client}. Bye for now.",
+    "powerWords": ["I'm calling about", "one quick thing", "be sure they suit you", "talk it through", "bye for now"],
+    "swaps": [
+      { "weak": "Myself {name}, calling from {business}.", "strong": "It's {name} from {business}.", "why": "\"Myself\" isn't used to introduce yourself in English. On the phone, say \"It's …\"." },
+      { "weak": "I am calling to take the status.", "strong": "I'm calling about the proposal I sent on Monday.", "why": "You don't \"take\" a status. Say which document, and when you sent it." },
+      { "weak": "Please call me back urgently, I am waiting for your call.", "strong": "I'm free on Thursday until three.", "why": "It's urgent for you, not for them. A free time is an invitation." }
+    ],
+    "keyPoints": [
+      { "label": "Say who you are and why you're calling", "cues": ["calling about", "the proposal", "this is", "calling from", "my name is", "i sent"] },
+      { "label": "Take the pressure off", "cues": ["don't need to call", "no need to call", "no rush", "when you have time", "whenever suits", "don't worry"] },
+      { "label": "Point to one useful thing", "cues": ["page two", "look at page", "payment dates", "one thing to look at", "have a look at", "the part about"] },
+      { "label": "Say when you're free", "cues": ["i'm free", "until three", "on thursday", "you can call", "my number", "reach me"] }
+    ],
+    "mistakes": [
+      "Saying your phone number once, very quickly. Say it slowly, or tell them where to find it.",
+      "Asking \"Have you read it yet?\" It sounds like homework.",
+      "Explaining the whole proposal again to a machine."
+    ],
+    "prompt": "You call a client about your proposal, but you get voicemail. Leave a 30-second message: who you are, one helpful pointer, and when you're free. No pressure."
+  },
+  {
+    "id": "b-followup-after-a-no",
+    "title": "What to write after a no",
+    "stage": "followup",
+    "channel": "email",
+    "domain": "general",
+    "level": 3,
+    "seconds": 42,
+    "goal": "Say thank you, tidy up, and leave the client with a good memory of you.",
+    "when": "The client chose somebody else, and you feel disappointed.",
+    "steps": [
+      { "label": "Thank them", "purpose": "They told you clearly. Many people just go silent.", "starter": "Thank you for telling me, and for explaining why." },
+      { "label": "Respect the reason", "purpose": "Say that their reason makes sense.", "starter": "I can see why … suits you better." },
+      { "label": "Tidy up", "purpose": "Tell them what happens to their information.", "starter": "I've deleted the files you sent us." },
+      { "label": "Leave a gift", "purpose": "Let them keep something, and open one door.", "starter": "The checklist is yours to keep. And if you ever get stuck, …" }
+    ],
+    "script": "Hi {client},\n\nThank you for telling me, and for explaining why. I can see how a team around the corner suits you better at this stage.\n\nTwo small things before I go. I've deleted the files you sent us, so you don't need to worry about those. And the checklist from our second call is yours to keep.\n\nIf you ever get stuck and want another opinion, just ask. I won't turn it into a sales call.\n\nI hope the launch goes really well.\n\nAll the best,\n{name}\n{business}",
+    "powerWords": ["for explaining why", "at this stage", "yours to keep", "another opinion", "I hope the launch goes really well"],
+    "swaps": [
+      { "weak": "You are making a big mistake, and you will see it soon.", "strong": "I can see how that suits you better.", "why": "If their choice goes wrong, they will call the person who was kind." },
+      { "weak": "We can match their price, please reconsider.", "strong": "Thank you for telling me, and for explaining why.", "why": "A late discount says that your first price wasn't fair." },
+      { "weak": "Okay fine, no problem.", "strong": "I hope the launch goes really well.", "why": "\"Okay fine\" sounds hurt in English. A good wish sounds generous." }
+    ],
+    "keyPoints": [
+      { "label": "Thank them for the answer", "cues": ["thank you for telling me", "thanks for telling me", "thanks for letting me know", "for explaining", "thank you for letting"] },
+      { "label": "Respect their choice", "cues": ["suits you better", "i can see", "makes sense", "i understand", "good choice"] },
+      { "label": "Tidy up and leave something", "cues": ["deleted the files", "yours to keep", "checklist", "you can keep", "feel free to use"] },
+      { "label": "Leave the door open and wish them well", "cues": ["another opinion", "just ask", "if you ever", "goes really well", "good luck", "all the best"] }
+    ],
+    "mistakes": [
+      "Asking \"Can I know why?\" when they have already explained it.",
+      "Saying you deleted the files when you haven't. Do it first, then write the email.",
+      "Not answering at all. A kind last email is rare, so people remember it."
+    ],
+    "prompt": "The client has chosen another company. Write a short email: thank them, respect the reason, tell them what happens to their files, and wish them well."
+  },
+  {
+    "id": "b-followup-month-one-check-in",
+    "title": "Month-one check-in: three small questions",
+    "stage": "followup",
+    "channel": "call",
+    "domain": "care",
+    "level": 3,
+    "seconds": 48,
+    "goal": "Find small annoyances before they become reasons to leave.",
+    "when": "Your system has been live for a month, and nobody has complained, which can be a bad sign.",
+    "steps": [
+      { "label": "No selling", "purpose": "Tell them what kind of call this is.", "starter": "It's been a month, so this call is about you, not about …" },
+      { "label": "Three questions", "purpose": "Ask what works, what annoys them and what is missing.", "starter": "What's working? What's annoying? And what did you expect that hasn't happened?" },
+      { "label": "Go first", "purpose": "Share one good fact and one bad fact that you noticed.", "starter": "I'll go first. I can see that … I can also see that …" },
+      { "label": "Listen to the bad part", "purpose": "Ask them to begin with the annoying things.", "starter": "Now you. Start with what's annoying." }
+    ],
+    "script": "Hi Grace, it's been a month since we went live, so this call is about you, not about selling you anything. I have three questions. What's working? What's annoying? And what did you expect that hasn't happened? I'll go first. I can see that support workers are confirming their shifts faster than in week one. I can also see that only half of the team has logged in, so I think our training was too short. That's mine to fix. Now you. Start with what's annoying, because that's where I'll learn the most.",
+    "powerWords": ["went live", "what's annoying", "I'll go first", "faster than in week one", "mine to fix", "learn the most"],
+    "swaps": [
+      { "weak": "Everything is fine, no?", "strong": "What's annoying?", "why": "\"Everything is fine, no?\" asks for a polite yes. The new question asks for the truth." },
+      { "weak": "Your staff is not using it properly.", "strong": "I think our training was too short.", "why": "Look at your own part first. Then the client will talk about theirs." },
+      { "weak": "Any feedback, please share.", "strong": "What did you expect that hasn't happened?", "why": "\"Feedback\" is a big, empty box. This question has one clear answer." }
+    ],
+    "keyPoints": [
+      { "label": "Say it isn't a sales call", "cues": ["not about selling", "about you", "not a sales call", "just checking in", "how it's going", "it's been a month"] },
+      { "label": "Ask what works and what doesn't", "cues": ["what's working", "what's annoying", "what isn't working", "what's hard", "what do you like", "what bothers"] },
+      { "label": "Share something you noticed", "cues": ["i can see", "i noticed", "i'll go first", "logged in", "from our side", "i saw that"] },
+      { "label": "Take one thing to fix", "cues": ["mine to fix", "i'll fix", "we'll fix", "too short", "we should have", "i'll sort"] }
+    ],
+    "mistakes": [
+      "Turning the call into an offer for the next package.",
+      "Defending the system when they name something annoying. Write it down instead.",
+      "Asking about \"the users\". Say support workers, coordinators or families."
+    ],
+    "prompt": "Your system has been live for one month. Call the client. Say that you aren't selling, ask three small questions, and share one good thing and one bad thing you noticed."
+  },
+  {
+    "id": "b-followup-ask-for-referral",
+    "title": "Ask for one referral, ready to forward",
+    "stage": "followup",
+    "channel": "whatsapp",
+    "domain": "general",
+    "level": 3,
+    "seconds": 35,
+    "goal": "Ask for one person, not \"anyone\", and make it easy to pass your name on.",
+    "when": "A client has just told you they're happy, and you feel shy about asking.",
+    "steps": [
+      { "label": "Their good news first", "purpose": "Start from something they said, not from your need.", "starter": "I'm really glad the first month went well." },
+      { "label": "One person", "purpose": "Describe the kind of person, by their problem.", "starter": "Do you know one person who struggles with …?" },
+      { "label": "Words to forward", "purpose": "Give them a short message they can change.", "starter": "If someone comes to mind, you could forward this: …" },
+      { "label": "Easy way out", "purpose": "Show that it's okay if nobody comes to mind.", "starter": "And if nobody comes to mind, that's completely fine." }
+    ],
+    "script": "Hi {client}, I'm really glad the first month went well. Can I ask a small favour? Do you know one person who struggles with {problem}? Just one.\n\nIf someone comes to mind, you could forward this: \"I've been working with {name} from {business}, and it's going well. Would you like me to introduce you?\"\n\nChange it, so it sounds like you and says only what you think. And if nobody comes to mind, that's completely fine.\n\nThanks,\n{name}",
+    "powerWords": ["really glad", "a small favour", "comes to mind", "you could forward this", "it sounds like you", "completely fine"],
+    "swaps": [
+      { "weak": "Please give me some references.", "strong": "Do you know one person who struggles with {problem}?", "why": "A \"reference\" here is someone who speaks for you. And one person is easier to find than \"some\"." },
+      { "weak": "Share my number with all your contacts and WhatsApp groups.", "strong": "If someone comes to mind, you could forward this.", "why": "\"All your contacts\" is a big favour. One message is a small one." },
+      { "weak": "You will get commission also.", "strong": "I'm really glad the first month went well.", "why": "Start with their good result. Don't make a kind favour feel like a deal." }
+    ],
+    "keyPoints": [
+      { "label": "Start with their good result", "cues": ["really glad", "went well", "so happy", "great to hear", "thanks for your kind words", "i'm glad"] },
+      { "label": "Ask for one kind of person", "cues": ["one person", "do you know someone", "do you know anyone", "who struggles", "just one", "a friend who"] },
+      { "label": "Give them something to forward", "cues": ["forward this", "you could send", "introduce you", "copy this", "pass on", "pass this on"] },
+      { "label": "Make a no easy", "cues": ["nobody comes to mind", "completely fine", "no pressure", "no worries if", "that's fine", "only if"] }
+    ],
+    "mistakes": [
+      "Asking before the client has had any good result.",
+      "Writing the client's praise for them. Let them say only what they really think.",
+      "Forgetting to thank them, even when the introduction doesn't become a sale."
+    ],
+    "prompt": "A happy client has just thanked you. Write a WhatsApp message that asks for one introduction, gives them a short message to forward, and makes it easy to say no."
+  },
+  {
+    "id": "b-followup-ask-for-testimonial",
+    "title": "Ask for a testimonial with three questions",
+    "stage": "followup",
+    "channel": "email",
+    "domain": "marketing",
+    "level": 3,
+    "seconds": 50,
+    "goal": "Get a true, specific story from a client without writing it for them.",
+    "when": "A project went well, and you want honest words for your website or Instagram.",
+    "steps": [
+      { "label": "Ask, and say where", "purpose": "Tell them where their words will appear.", "starter": "Could I share a few words from you on our …?" },
+      { "label": "Three questions", "purpose": "Before, after and advice. That makes a full story.", "starter": "1. What was hard before we started?" },
+      { "label": "Ask for honesty", "purpose": "Invite the parts that weren't perfect.", "starter": "Please be honest, and include anything we could do better." },
+      { "label": "Permission", "purpose": "Let them choose the name, and show them the final text.", "starter": "I'll show you the final version before anyone else sees it." }
+    ],
+    "script": "Hi {client},\n\nCould I ask you for a few words about our work together? I'd like to put them on our website, next to the project.\n\nTo make it easy, here are three questions. One or two sentences each is plenty.\n\n1. What was hard before we started?\n2. What is different now?\n3. What would you say to someone who isn't sure about it?\n\nPlease be honest, and include anything we could do better. Real words help people more than perfect ones.\n\nTell me how you'd like your name to appear, or if you'd rather stay anonymous. I'll show you the final version before anyone else sees it.\n\nThank you,\n{name}",
+    "powerWords": ["a few words", "to make it easy", "is plenty", "what is different now", "stay anonymous", "the final version"],
+    "swaps": [
+      { "weak": "Please give 5-star review for us.", "strong": "Please be honest, and include anything we could do better.", "why": "Never ask for a number of stars. Ask for the truth." },
+      { "weak": "I have already written a very nice review, just approve it.", "strong": "Here are three questions to make it easy.", "why": "If you write it, it isn't their testimonial. Questions help, and the words stay theirs." },
+      { "weak": "Kindly share your valuable testimonial.", "strong": "Could I ask you for a few words about our work together?", "why": "Say it as you would on the phone. \"Valuable\" doesn't make it warmer." }
+    ],
+    "keyPoints": [
+      { "label": "Ask, and say where it will be used", "cues": ["a few words", "on our website", "on instagram", "on linkedin", "our page", "share your words"] },
+      { "label": "What was hard before", "cues": ["before we started", "hard before", "what was the problem", "what was hard", "before we worked"] },
+      { "label": "What is different now", "cues": ["different now", "what changed", "what has changed", "since then", "after we", "better now"] },
+      { "label": "Ask for honesty and permission", "cues": ["be honest", "do better", "your name", "final version", "anonymous", "permission", "is it okay if"] }
+    ],
+    "mistakes": [
+      "Asking \"Can you write something nice?\" You'll get \"Great service, highly recommend.\"",
+      "Changing their words to make them stronger. Fix the spelling and nothing else.",
+      "Offering a discount in return for a good review."
+    ],
+    "prompt": "A project has gone well. Write an email that asks the client for a testimonial. Give three easy questions, ask for honesty, and say how you'll check the final text with them."
+  },
+  {
+    "id": "b-followup-late-payment",
+    "title": "Chase a late payment kindly",
+    "stage": "followup",
+    "channel": "email",
+    "domain": "general",
+    "level": 3,
+    "seconds": 38,
+    "goal": "Give the facts, assume it was a mistake, and ask for a date.",
+    "when": "The invoice was due a week ago. You like this client, but you also need the money.",
+    "steps": [
+      { "label": "The facts", "purpose": "Give the invoice number, the amount and the due date.", "starter": "Invoice 1042 for … was due on …" },
+      { "label": "A kind guess", "purpose": "Give a normal reason, so nobody feels accused.", "starter": "It may have slipped through, so I've attached the invoice again." },
+      { "label": "Ask for a date", "purpose": "A date is better than \"soon\".", "starter": "Could you tell me which day we can expect the payment?" },
+      { "label": "Offer a way", "purpose": "If money is tight, show one possible solution.", "starter": "If this month is difficult, call me, and we can …" }
+    ],
+    "script": "Hi {client},\n\nI hope your week is going well. Invoice 1042 for $1,800 was due on 14 March, and I can't see the payment in our account yet. It may have slipped through, so I've attached the invoice again.\n\nCould you tell me which day we can expect the payment?\n\nIf this month is difficult, call me, and we can split it into two payments. I'd rather sort it out together than send you reminders.\n\nAnd if you've already paid, thank you, and please ignore this email.\n\nKind regards,\n{name}\n{business}",
+    "powerWords": ["was due on", "may have slipped through", "attached the invoice again", "which day we can expect the payment", "split it into two payments", "sort it out together"],
+    "swaps": [
+      { "weak": "Your payment is pending since long time.", "strong": "Invoice 1042 for $1,800 was due on 14 March.", "why": "Say \"has been pending\", or better, give the number, the amount and the date." },
+      { "weak": "Kindly clear the dues at the earliest.", "strong": "Could you tell me which day we can expect the payment?", "why": "\"Clear the dues\" sounds like a warning notice. Ask for one day." },
+      { "weak": "Otherwise we will be forced to stop your service.", "strong": "If this month is difficult, call me.", "why": "Don't start with a threat. In the first email, offer a way to fix it." }
+    ],
+    "keyPoints": [
+      { "label": "Invoice, amount and due date", "cues": ["invoice", "was due", "due on", "the amount", "14 march", "last week"] },
+      { "label": "Assume it was a mistake", "cues": ["slipped through", "may have missed", "attached the invoice", "in case you missed", "maybe it went to", "i'm sure it"] },
+      { "label": "Ask for a date", "cues": ["which day", "expect the payment", "when can we", "when you can pay", "by friday", "let me know when"] },
+      { "label": "Offer a solution", "cues": ["two payments", "split it", "call me", "sort it out", "if this month", "payment plan"] }
+    ],
+    "mistakes": [
+      "Saying sorry for asking. You did the work, so you can ask calmly.",
+      "Writing a long, sad story about your own bills.",
+      "Forgetting to attach the invoice again."
+    ],
+    "prompt": "A good client is one week late with a payment. Write a kind, clear email: the facts, a friendly guess, one request for a date, and one way to make it easier."
+  },
+  {
+    "id": "b-followup-reschedule",
+    "title": "Move a meeting without losing trust",
+    "stage": "followup",
+    "channel": "whatsapp",
+    "domain": "general",
+    "level": 2,
+    "seconds": 22,
+    "goal": "Say sorry once, offer two new times, and show that the work is still on track.",
+    "when": "You can't make tomorrow's call, and you need to tell the client now.",
+    "steps": [
+      { "label": "News and sorry", "purpose": "Put both in the first line.", "starter": "I'm sorry, but I need to move tomorrow's call." },
+      { "label": "Two new times", "purpose": "Offer two exact times, not \"sometime next week\".", "starter": "Would Thursday at 11 am or Friday at 2 pm suit you?" },
+      { "label": "What doesn't change", "purpose": "Calm the worry about the project.", "starter": "The plan itself doesn't change. You'll still have …" }
+    ],
+    "script": "Hi {client}, I'm sorry, but I need to move tomorrow's call. Would Thursday at 11 am or Friday at 2 pm suit you?\n\nThe plan itself doesn't change. You'll still have the first draft by Friday night, so we won't lose any time.\n\nThanks for being flexible,\n{name}",
+    "powerWords": ["I need to move", "suit you", "the plan itself doesn't change", "first draft", "thanks for being flexible"],
+    "swaps": [
+      { "weak": "Tomorrow I am not coming, some work came, so we will see after that.", "strong": "I'm sorry, but I need to move tomorrow's call.", "why": "\"Some work came\" tells clients that they are less important than something else." },
+      { "weak": "Please adjust.", "strong": "Would Thursday at 11 am or Friday at 2 pm suit you?", "why": "\"Please adjust\" sounds like an order here. Offer two choices." },
+      { "weak": "Can we postpone it to some other day?", "strong": "Would Thursday at 11 am suit you?", "why": "\"Some other day\" gives the client the job of finding a time." }
+    ],
+    "keyPoints": [
+      { "label": "Say sorry and give the news", "cues": ["i'm sorry", "sorry", "need to move", "can't make", "have to move", "change our call", "reschedule"] },
+      { "label": "Offer two exact times", "cues": ["on thursday", "thursday at", "friday at", "would monday", "suit you", "or friday", "two times"] },
+      { "label": "Say what stays the same", "cues": ["doesn't change", "still have", "on track", "on time", "won't lose any time", "as planned"] }
+    ],
+    "mistakes": [
+      "Explaining your problem for five lines. One \"sorry\" is enough.",
+      "Writing five minutes before the call, when you knew the night before.",
+      "Moving the same meeting twice. The second time, call them."
+    ],
+    "prompt": "You can't make tomorrow's client call. Write a WhatsApp message: say sorry once, offer two exact times, and show that the project is still on track."
+  }
+]

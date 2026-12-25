@@ -1,0 +1,214 @@
+[
+  {
+    "id": "w-disappointing", "word": "disappointing", "pos": "adjective", "level": 2,
+    "hindi": "निराशाजनक",
+    "meaning": "not as good as you hoped",
+    "replaces": ["bad", "poor"],
+    "synonyms": [
+      { "word": "underwhelming", "nuance": "less exciting than it promised to be; a popular modern word" },
+      { "word": "unsatisfactory", "nuance": "formal; for reports and complaints" },
+      { "word": "lacklustre", "nuance": "dull, without energy: a lacklustre launch" }
+    ],
+    "antonyms": ["impressive", "pleasing"],
+    "ladder": ["average", "disappointing", "terrible"],
+    "collocations": ["disappointing results", "disappointing sales", "a disappointing response", "slightly disappointing"],
+    "examples": [
+      { "context": "client", "text": "The first week was **disappointing**: 900 clicks but only three enquiries. Here is what we will change." },
+      { "context": "social", "text": "My launch was **disappointing**. Two sales. Here's what I did the next morning." },
+      { "context": "writing", "text": "It was **disappointing** to hear that the delivery arrived two days late." },
+      { "context": "pitch", "text": "March sales were **disappointing**, because we raised the price and added nothing new." }
+    ],
+    "watchOut": "The result is disappointing. You feel disappointed. 'I am disappointing' says that you let people down.",
+    "distractors": ["forgetful", "wireless", "downloadable", "skilled"]
+  },
+  {
+    "id": "w-harmful", "word": "harmful", "pos": "adjective", "level": 3,
+    "hindi": "नुकसानदेह",
+    "meaning": "causing damage to people, trust or a business",
+    "replaces": ["bad", "dangerous"],
+    "synonyms": [
+      { "word": "damaging", "nuance": "for trust, reputation and sales" },
+      { "word": "toxic", "nuance": "very harmful to people's feelings: a toxic workplace" },
+      { "word": "detrimental", "nuance": "formal; often 'detrimental to' something" }
+    ],
+    "antonyms": ["harmless", "beneficial"],
+    "collocations": ["harmful content", "harmful effects", "harmful to children", "potentially harmful"],
+    "examples": [
+      { "context": "client", "text": "We block **harmful** messages before the chatbot can send them." },
+      { "context": "social", "text": "The most **harmful** advice I ever got: 'Just post every day.' I had nothing to say." },
+      { "context": "writing", "text": "Please report any **harmful** comments, and we will remove them within a day." },
+      { "context": "pitch", "text": "A wrong medicine reminder could be **harmful**, so a staff member checks every change." }
+    ],
+    "distractors": ["overwhelmed", "laminated", "insured", "soundproof"]
+  },
+  {
+    "id": "w-faulty", "word": "faulty", "pos": "adjective", "level": 2,
+    "hindi": "ख़राब",
+    "meaning": "not working properly, because something is wrong with it",
+    "replaces": ["bad", "broken"],
+    "synonyms": [
+      { "word": "defective", "nuance": "formal; made wrongly in the factory" },
+      { "word": "malfunctioning", "nuance": "formal; a machine has stopped working correctly" },
+      { "word": "glitchy", "nuance": "informal; small software problems come and go" }
+    ],
+    "antonyms": ["working", "functioning"],
+    "collocations": ["a faulty link", "faulty equipment", "a faulty cable", "a faulty product"],
+    "examples": [
+      { "context": "client", "text": "The calls dropped because of one **faulty** cable, not because of the new phone system." },
+      { "context": "social", "text": "After three quiet weeks, we found out our contact form was **faulty**. Test yours today." },
+      { "context": "writing", "text": "The scanner you sent is **faulty**. Could you send a replacement by Friday?" },
+      { "context": "pitch", "text": "One **faulty** sensor can spoil a whole cold room, so our alert goes to two people." }
+    ],
+    "watchOut": "Things are faulty, not people. For a person, say 'He made a mistake' or 'It was his fault'.",
+    "distractors": ["punctual", "anxious", "self-employed", "salaried"]
+  },
+  {
+    "id": "w-unacceptable", "word": "unacceptable", "pos": "adjective", "level": 3,
+    "hindi": "अस्वीकार्य",
+    "meaning": "so bad that it must not continue",
+    "replaces": ["bad", "wrong", "not okay"],
+    "synonyms": [
+      { "word": "intolerable", "nuance": "too bad for anyone to live with" },
+      { "word": "inexcusable", "nuance": "no reason can make it okay" },
+      { "word": "out of line", "nuance": "informal; for behaviour that goes too far" }
+    ],
+    "antonyms": ["acceptable", "reasonable"],
+    "ladder": ["poor", "unacceptable", "disgraceful"],
+    "collocations": ["an unacceptable delay", "unacceptable behaviour", "completely unacceptable", "an unacceptable risk"],
+    "examples": [
+      { "context": "client", "text": "A three-week wait for a refund is **unacceptable**, and I will fix it today." },
+      { "context": "writing", "text": "Shouting at our front-desk staff is **unacceptable**. We will end the call if it happens again." },
+      { "context": "pitch", "text": "In home care, a missed visit is an **unacceptable** risk, so the system calls a backup worker." }
+    ],
+    "watchOut": "This is a strong word. Use it about the problem, not about the person you are talking to.",
+    "distractors": ["licensed", "handheld", "overwhelmed", "downloadable"]
+  },
+  {
+    "id": "w-flawed", "word": "flawed", "pos": "adjective", "level": 4,
+    "hindi": "ख़ामियों वाला",
+    "meaning": "having a mistake or weak point, so you cannot fully trust it",
+    "replaces": ["bad", "wrong"],
+    "synonyms": [
+      { "word": "imperfect", "nuance": "softer; it has small problems but is still usable" },
+      { "word": "unsound", "nuance": "formal; built on weak logic" },
+      { "word": "faulty", "nuance": "usually for machines, sometimes for thinking" }
+    ],
+    "antonyms": ["flawless", "sound"],
+    "ladder": ["imperfect", "flawed", "hopeless"],
+    "collocations": ["a flawed plan", "flawed data", "deeply flawed", "a flawed argument"],
+    "examples": [
+      { "context": "client", "text": "The old report is **flawed**: it counts your own staff as website visitors." },
+      { "context": "social", "text": "My pricing was **flawed** for two years. I charged by the hour, so I lost money when I got faster." },
+      { "context": "writing", "text": "I think the test was **flawed**, because one of the ads ran on a public holiday." },
+      { "context": "pitch", "text": "Our first model was **flawed**. It needed a salesperson in every city." }
+    ],
+    "distractors": ["punctual", "edible", "soundproof", "delighted"]
+  },
+  {
+    "id": "w-inadequate", "word": "inadequate", "pos": "adjective", "level": 4,
+    "hindi": "अपर्याप्त",
+    "meaning": "not enough, or not at the level you need",
+    "replaces": ["bad", "poor", "not enough"],
+    "synonyms": [
+      { "word": "insufficient", "nuance": "formal; the amount is too small" },
+      { "word": "substandard", "nuance": "below the quality people expect" },
+      { "word": "lacking", "nuance": "something is missing: 'The detail is lacking'" }
+    ],
+    "antonyms": ["adequate", "sufficient"],
+    "collocations": ["inadequate training", "inadequate lighting", "inadequate support", "inadequate security"],
+    "examples": [
+      { "context": "client", "text": "The signal in your warehouse is **inadequate** for video calls, so we will use photos." },
+      { "context": "social", "text": "Your camera isn't the problem. **Inadequate** light is. Film next to a window." },
+      { "context": "writing", "text": "The training was **inadequate**: one hour for a system with nine screens." },
+      { "context": "pitch", "text": "With **inadequate** handover notes, the next support worker has to guess. We fix that." }
+    ],
+    "watchOut": "If a person says 'I feel inadequate', they feel that they are not good enough. Be kind.",
+    "distractors": ["insured", "talkative", "delighted", "washable"]
+  },
+  {
+    "id": "w-misleading", "word": "misleading", "pos": "adjective", "level": 3,
+    "hindi": "गुमराह करने वाला",
+    "meaning": "making people believe something that is not true",
+    "replaces": ["bad", "wrong"],
+    "synonyms": [
+      { "word": "deceptive", "nuance": "stronger; often done on purpose" },
+      { "word": "inaccurate", "nuance": "has wrong facts, maybe by mistake" },
+      { "word": "false", "nuance": "simply not true" }
+    ],
+    "antonyms": ["honest", "accurate"],
+    "ladder": ["unclear", "misleading", "fraudulent"],
+    "collocations": ["a misleading headline", "misleading claims", "misleading figures", "a misleading ad"],
+    "examples": [
+      { "context": "client", "text": "The ad says 'free', but shipping costs $15. That is **misleading**, so let's change it." },
+      { "context": "social", "text": "'I made $10,000 in a week' is **misleading** if you spent $9,000 on ads." },
+      { "context": "writing", "text": "The chart is **misleading** because it starts at 80, not at zero." },
+      { "context": "pitch", "text": "Download numbers can be **misleading**, so we count weekly active users instead." }
+    ],
+    "distractors": ["rechargeable", "jealous", "salaried", "frustrated"]
+  },
+  {
+    "id": "w-disastrous", "word": "disastrous", "pos": "adjective", "level": 4,
+    "hindi": "विनाशकारी",
+    "meaning": "causing very big problems; a complete failure",
+    "replaces": ["bad", "terrible"],
+    "synonyms": [
+      { "word": "catastrophic", "nuance": "the worst level; huge damage" },
+      { "word": "ruinous", "nuance": "destroys a business or its money" },
+      { "word": "devastating", "nuance": "causes great shock and pain" }
+    ],
+    "antonyms": ["successful"],
+    "ladder": ["unfortunate", "damaging", "disastrous"],
+    "collocations": ["a disastrous launch", "disastrous results", "a disastrous mistake", "potentially disastrous"],
+    "examples": [
+      { "context": "client", "text": "If something breaks on Friday night, it could be **disastrous**. Let's go live on Tuesday." },
+      { "context": "social", "text": "My most **disastrous** live video had no sound for 11 minutes. Now I test it twice." },
+      { "context": "writing", "text": "The flood was **disastrous** for the café, so we have paused their monthly fee." },
+      { "context": "pitch", "text": "Losing client records would be **disastrous**, so we copy them every hour." }
+    ],
+    "watchOut": "Check the spelling: disaster, but disastrous. The e disappears.",
+    "distractors": ["washable", "licensed", "eligible", "courteous"]
+  },
+  {
+    "id": "w-vague", "word": "vague", "pos": "adjective", "level": 3,
+    "hindi": "अस्पष्ट",
+    "meaning": "not clear or exact, so people do not know what you mean",
+    "replaces": ["unclear", "bad"],
+    "synonyms": [
+      { "word": "imprecise", "nuance": "formal; not exact enough" },
+      { "word": "ambiguous", "nuance": "can be understood in two ways" },
+      { "word": "hazy", "nuance": "not clear in your own mind: a hazy memory" },
+      { "word": "woolly", "nuance": "informal; an idea nobody has thought through" }
+    ],
+    "antonyms": ["specific", "precise"],
+    "ladder": ["general", "vague", "meaningless"],
+    "collocations": ["a vague answer", "a vague promise", "a vague idea", "too vague"],
+    "examples": [
+      { "context": "client", "text": "'More sales' is a bit **vague**. Do you want more orders or bigger orders?" },
+      { "context": "social", "text": "**Vague** hook: 'Grow your business.' Sharp hook: 'Get ten bookings without paid ads.'" },
+      { "context": "writing", "text": "The brief is too **vague** for us to give a price. Could you answer these three questions?" },
+      { "context": "pitch", "text": "You hear a lot of **vague** promises, so here are three numbers from last month." }
+    ],
+    "distractors": ["frustrated", "waterproof", "sleepy", "salaried"]
+  },
+  {
+    "id": "w-outdated", "word": "outdated", "pos": "adjective", "level": 2,
+    "hindi": "पुराने ज़माने का",
+    "meaning": "too old to be useful or correct now",
+    "replaces": ["old", "bad"],
+    "synonyms": [
+      { "word": "old-fashioned", "nuance": "about style; sometimes it is charming" },
+      { "word": "obsolete", "nuance": "no longer made or used at all" },
+      { "word": "dated", "nuance": "looks old: a dated logo" }
+    ],
+    "antonyms": ["modern", "current"],
+    "ladder": ["ageing", "outdated", "obsolete"],
+    "collocations": ["outdated software", "an outdated website", "outdated information", "an outdated process"],
+    "examples": [
+      { "context": "client", "text": "Your opening hours on the map are **outdated**, so people arrive when you're closed." },
+      { "context": "social", "text": "Three signs of an **outdated** website: tiny text, no prices and a 2019 footer." },
+      { "context": "writing", "text": "Please delete the **outdated** price list and use the attached one." },
+      { "context": "pitch", "text": "The providers we met still use **outdated** spreadsheets that only one person understands." }
+    ],
+    "distractors": ["delighted", "shy", "fluent", "punctual"]
+  }
+]

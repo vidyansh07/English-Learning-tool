@@ -1,0 +1,71 @@
+/* Shared by every page in the library. */
+.strike { text-decoration: line-through; text-decoration-color: var(--bottlebrush); text-decoration-thickness: max(2px, 0.09em); text-decoration-skip-ink: none; }
+.mark { background: var(--jacaranda-tint); color: var(--jacaranda-deep); border-radius: 7px; padding: 0 0.22em; margin: 0 -0.08em; font-weight: 700; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+/* A highlighter pen stroke through the lower half of the letters. */
+.found { background: linear-gradient(transparent 48%, color-mix(in srgb, var(--wattle) 62%, transparent) 48% 86%, transparent 86%); color: inherit; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+
+.backLink { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; margin: -8px 0 0 -4px; align-self: flex-start; color: var(--ink-2); font-weight: 600; text-decoration: none; }
+.backLink:hover { color: var(--ink); }
+
+/* Shelf pages: title close to its content. */
+.shelf { display: flex; flex-direction: column; gap: var(--s4); min-width: 0; }
+.shelf > header { margin-bottom: 0; gap: 0; }
+
+/* A dictionary page: ruled lines instead of a pile of boxes. */
+.section { display: flex; flex-direction: column; gap: var(--s3); min-width: 0; }
+.section > h2 { font-size: 1.35rem; }
+.ruled > * { border-top: 2px solid var(--line); padding-block: 14px; }
+.ruled > :first-child { border-top: 0; padding-top: 2px; }
+.ruled > :last-child { padding-bottom: 0; }
+.page { display: flex; flex-direction: column; gap: var(--s6); }
+.twoCol { display: grid; gap: var(--s6); min-width: 0; }
+.col { display: flex; flex-direction: column; gap: var(--s6); min-width: 0; }
+@media (min-width: 960px) { .twoCol { grid-template-columns: minmax(0, 1.22fr) minmax(0, 1fr); gap: 56px; } }
+
+/* The main action stays near the thumb while you read. */
+.dock { position: sticky; bottom: calc(var(--tabbar) + env(safe-area-inset-bottom) + 10px); z-index: 12; display: flex; flex-wrap: wrap; gap: 10px; padding: 10px 10px 13px; border-radius: 24px; background: color-mix(in srgb, var(--card) 88%, transparent); backdrop-filter: blur(10px); border: 2px solid var(--line); box-shadow: 0 12px 30px -18px rgb(15 48 56 / 0.6); }
+.dock > * { flex: 1 1 auto; padding-inline: 10px; font-size: 1rem; white-space: nowrap; }
+@media (max-width: 460px) { .dock > :nth-child(2):not(dialog) > svg { display: none; } }
+/* On a big screen the same button sits in the page header, so it never covers the text. */
+.wide { display: none; }
+@media (min-width: 960px) { .dock { display: none; } .wide { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; } }
+
+.pager { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s3); }
+.pager a { display: flex; flex-direction: column; justify-content: center; min-height: 72px; padding: 10px 16px; border-radius: var(--r); color: var(--ink); text-decoration: none; background: var(--bg-2); }
+.pager a:hover { background: var(--line); }
+.pager a:last-child { grid-column: 2; text-align: right; }
+.pager a:first-child:not(:last-child) { grid-column: 1; text-align: left; }
+.pager span { color: var(--ink-2); font-size: 0.92rem; }
+.pager strong { font-family: var(--display); font-size: 1.1rem; line-height: 1.2; }
+
+/* Switch between sister pages. */
+.tabs { display: flex; gap: 4px; padding: 4px; border-radius: 16px; background: var(--bg-2); }
+.tabs a { flex: 1 1 0; display: grid; place-items: center; min-height: 48px; padding: 5px 8px; border-radius: 12px; color: var(--ink-2); font-weight: 600; font-size: 0.97rem; line-height: 1.15; text-align: center; text-decoration: none; }
+.tabs a:hover { color: var(--ink); }
+.tabs a[aria-current="page"] { background: var(--card); color: var(--ink); box-shadow: 0 1px 4px rgb(15 48 56 / 0.18); }
+@media (min-width: 960px) { .tabs { align-self: flex-start; } .tabs a { padding-inline: 22px; white-space: nowrap; } }
+
+.top { display: grid; gap: var(--s6); min-width: 0; }
+@media (min-width: 960px) { .top { grid-template-columns: minmax(0, 1.22fr) minmax(0, 1fr); gap: 56px; align-items: center; } }
+
+/* Quick filter row. */
+.filter { display: flex; flex-direction: column; gap: 10px; }
+.find { position: relative; display: block; }
+.find svg { position: absolute; left: 14px; top: 50%; translate: 0 -50%; color: var(--ink-2); pointer-events: none; }
+.find input { width: 100%; min-height: 50px; padding: 10px 14px 9px 46px; border: 2px solid var(--line-2); border-radius: 16px; background: var(--card); font-size: 1.05rem; -webkit-appearance: none; appearance: none; }
+.find input:focus { outline: 3px solid color-mix(in srgb, var(--lagoon) 35%, transparent); outline-offset: 0; border-color: var(--lagoon); }
+.find input::-webkit-search-cancel-button { width: 18px; height: 18px; }
+.selects { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 8px; }
+.select { position: relative; display: block; min-width: 0; }
+.select select { width: 100%; min-height: 46px; padding: 6px 28px 5px 12px; border: 2px solid var(--line); border-radius: 14px; background: var(--card); font-weight: 600; font-size: 0.97rem; text-overflow: ellipsis; -webkit-appearance: none; appearance: none; }
+.select svg { position: absolute; right: 8px; top: 50%; translate: 0 -50%; pointer-events: none; color: var(--ink-2); }
+.select[data-on="true"] select { border-color: var(--lagoon); background: var(--lagoon-tint); color: var(--lagoon-deep); }
+@media (min-width: 960px) { .filter { flex-direction: row; } .find { flex: 1; } .selects { flex: 0 0 auto; grid-auto-columns: 168px; } }
+.count { color: var(--ink-2); font-weight: 600; }
+
+.quote { display: flex; align-items: flex-start; gap: 6px; }
+.quote > :first-child { flex: 1; min-width: 0; }
+.quote p { font-size: 1.13rem; line-height: 1.5; }
+.quote > :last-child { margin: -7px -8px -7px 0; }
+.facts { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; color: var(--ink-2); font-weight: 600; font-size: 0.97rem; }
+.facts > span { display: inline-flex; align-items: center; gap: 6px; }

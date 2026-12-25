@@ -1,0 +1,49 @@
+.areas { display: flex; flex-wrap: wrap; gap: 8px; }
+.terms { margin-top: 10px; }
+.term { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 14px; padding: 15px 0 14px; border-top: 2px solid var(--line); }
+.term a { grid-column: 1; color: inherit; text-decoration: none; }
+/* The whole row opens the term, except a button that sits on top of it. */
+.term a::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
+.term button { position: relative; z-index: 1; }
+.term strong { font-family: var(--display); font-size: 1.32rem; line-height: 1.15; }
+.term small { display: block; font-size: 0.97rem; color: var(--ink-2); line-height: 1.3; }
+.term p { grid-column: 1; line-height: 1.45; }
+.term > svg { grid-column: 2; grid-row: 1 / span 2; align-self: center; color: var(--line-2); }
+.term:hover strong { color: var(--lagoon-deep); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.term:hover > svg { color: var(--lagoon); }
+@media (min-width: 960px) {
+  .term { grid-template-columns: 250px minmax(0, 1fr) auto; align-items: center; gap: 24px; }
+  .term p, .term button { grid-column: 2; }
+  .term p { font-size: 1.08rem; }
+  .term > svg { grid-column: 3; grid-row: 1; }
+}
+
+/* One term. */
+.head { display: flex; flex-direction: column; gap: 10px; }
+.word { font-size: clamp(2.6rem, 1.7rem + 4.4vw, 4.6rem); font-weight: 800; line-height: 0.98; letter-spacing: -0.03em; overflow-wrap: anywhere; }
+.word[data-long] { font-size: clamp(2.1rem, 1.5rem + 2.8vw, 3.4rem); }
+.long { font-size: 1.15rem; color: var(--ink-2); }
+.tools { display: flex; align-items: center; margin-left: -10px; }
+.plain { font-size: clamp(1.4rem, 1.15rem + 1.2vw, 1.95rem); line-height: 1.34; max-width: 28ch; text-wrap: pretty; }
+.hindi { font-size: 1.18rem; max-width: 40ch; }
+.like { font-size: 1.15rem; line-height: 1.5; }
+.like strong { display: block; font-family: var(--display); font-size: 1.1rem; }
+
+.talk { display: flex; flex-direction: column; gap: 18px; }
+.talk figcaption { font-family: var(--display); font-weight: 700; font-size: 1.12rem; margin-bottom: 6px; }
+.them { max-width: 92%; padding: 13px 18px 12px; border-radius: 22px 22px 22px 6px; background: var(--bg-2); color: var(--ink-2); font-size: 1.05rem; }
+.you { display: flex; flex-direction: column; align-items: flex-end; }
+.you figcaption { align-self: flex-end; }
+.say { display: flex; align-items: center; gap: 6px; max-width: 94%; padding: 15px 12px 14px 20px; border-radius: 24px 24px 6px 24px; background: var(--lagoon); color: var(--lagoon-on); font-size: 1.22rem; font-weight: 600; line-height: 1.42; }
+.say > span { margin: -8px 0; }
+@media (max-width: 560px) { .say { flex-direction: column; align-items: flex-start; padding-right: 20px; } .say > span { margin: 0 0 -6px -10px; } }
+.say button { color: inherit; }
+.say button:hover { background: color-mix(in srgb, var(--lagoon-on) 18%, transparent); color: inherit; }
+.banned { display: flex; flex-wrap: wrap; gap: 8px; }
+.banned li { display: inline-flex; align-items: center; gap: 7px; min-height: 42px; padding: 4px 16px 3px 12px; border-radius: 12px; background: var(--bottlebrush-tint); color: var(--bottlebrush-deep); font-family: var(--display); font-weight: 700; font-size: 1.12rem; }
+.related { display: grid; }
+.related a { display: block; padding: 12px 0; border-top: 2px solid var(--line); color: inherit; text-decoration: none; }
+.related li:first-child a { border-top: 0; padding-top: 2px; }
+.related strong { font-family: var(--display); font-size: 1.15rem; }
+.related a:hover strong { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.related p { color: var(--ink-2); line-height: 1.4; }

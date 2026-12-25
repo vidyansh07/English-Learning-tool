@@ -1,0 +1,221 @@
+[
+  {
+    "id": "b-objection-no-time",
+    "title": "\"We don't have time\": count the hours",
+    "stage": "objection",
+    "channel": "call",
+    "domain": "general",
+    "level": 2,
+    "seconds": 48,
+    "goal": "Replace a vague fear of \"more work\" with an exact, small number of hours.",
+    "when": "The client wants the result but says, \"We're flat out. We can't take on a project now.\"",
+    "steps": [
+      { "label": "Believe them", "purpose": "Accept that they are busy. Don't argue.", "starter": "I believe you, so let me be exact about your part." },
+      { "label": "Give the total", "purpose": "Say how many hours you need from them.", "starter": "We need two hours from you in total." },
+      { "label": "Break it up", "purpose": "Say when each piece happens and what it's for.", "starter": "One hour this week, to … Half an hour next week, to …" },
+      { "label": "Compare", "purpose": "Put those hours beside the hours they lose now.", "starter": "But if you lose three hours every week because of …" },
+      { "label": "Find the gap", "purpose": "Ask about their quietest day, not about \"some time\".", "starter": "Which day is your quietest?" }
+    ],
+    "script": "I believe you, so let me be exact about your part. We need two hours from you in total. One hour this week, to show us how you do things now. Half an hour next week, to check our first version. And half an hour at the end, to say yes or ask for changes. We do the rest, and your team needs one hour of training. If this month is impossible, that's okay. But if you lose three hours every week because of {problem}, then two hours to fix it is a fair trade. Which day is your quietest?",
+    "powerWords": ["be exact", "in total", "we do the rest", "a fair trade", "your quietest"],
+    "swaps": [
+      { "weak": "It will not take much time.", "strong": "We need two hours from you in total.", "why": "Everybody says \"not much time\". A number can be put in a calendar." },
+      { "weak": "You only have to take out some time.", "strong": "Which day is your quietest?", "why": "\"Take out time\" comes from Hindi. In English you \"make time\" or \"find time\"." },
+      { "weak": "Everyone is busy, sir, but this is important.", "strong": "I believe you, so let me be exact.", "why": "First accept their problem. Then make it smaller." }
+    ],
+    "keyPoints": [
+      { "label": "Accept that they are busy", "cues": ["i believe you", "i understand", "i know you're busy", "you're busy", "flat out", "that makes sense"] },
+      { "label": "Say the exact time you need", "cues": ["two hours", "in total", "one hour", "half an hour", "thirty minutes", "minutes from you"] },
+      { "label": "Say what you do for them", "cues": ["we do the rest", "we'll do", "we take care of", "we handle", "we'll train", "leave it to us"] },
+      { "label": "Compare with the time they lose", "cues": ["every week", "you lose", "fair trade", "save you", "you'll get back", "time back"] },
+      { "label": "Ask for a day", "cues": ["which day", "quietest", "what time suits", "when would", "this week or"] }
+    ],
+    "mistakes": [
+      "Promising \"zero effort from your side\". They will need to answer questions, so say so.",
+      "Forgetting to count the time their staff will need.",
+      "Asking \"When are you free?\" A busy person will say \"never\"."
+    ],
+    "prompt": "The client says, \"We just don't have time for a project.\" Tell them exactly how many hours you need, what each hour is for, and ask for their quietest day."
+  },
+  {
+    "id": "b-objection-can-you-guarantee",
+    "title": "\"Can you guarantee results?\"",
+    "stage": "objection",
+    "channel": "call",
+    "domain": "marketing",
+    "level": 4,
+    "seconds": 50,
+    "goal": "Say no to a guarantee, then promise only the things you control.",
+    "when": "The client has heard big promises from other agencies and wants one from you.",
+    "steps": [
+      { "label": "A clear no", "purpose": "Say it in the first sentence, without shame.", "starter": "No, I can't guarantee sales." },
+      { "label": "Why not", "purpose": "Name two or three things nobody can control.", "starter": "Too much depends on things I don't control, like …" },
+      { "label": "What you can promise", "purpose": "Give dates and actions that are in your hands.", "starter": "Here's what I can commit to." },
+      { "label": "The honest check", "purpose": "Say when you'll look at it together, and what you'll do if it fails.", "starter": "After 60 days, we'll … If it isn't working, I'll …" }
+    ],
+    "script": "No, I can't guarantee sales, and I'd be careful with anyone who does. Too much depends on things I don't control, like your prices, the season and how quickly your team calls people back. Here's what I can commit to. The ads will be live by the third of March. You'll get a report every Monday, in plain English, with the bad news as well as the good. And after 60 days, we'll look at the cost of each enquiry together. If it isn't working, I'll tell you before you have to ask. So I can't promise you the result. I can promise you the work, and the truth about it.",
+    "powerWords": ["I'd be careful", "commit to", "in plain English", "the bad news as well as the good", "before you have to ask", "the truth about it"],
+    "swaps": [
+      { "weak": "Yes, we give guaranteed results in 30 days.", "strong": "I can't guarantee sales. Here's what I can commit to.", "why": "A false guarantee wins the call and loses the client on day 31." },
+      { "weak": "Results are depending on many factors.", "strong": "It depends on your prices, the season and your call-back time.", "why": "Use \"depends on\", not \"is depending on\". Then name the factors." },
+      { "weak": "We will try our level best, and the rest depends on the market.", "strong": "The ads will be live by the third of March.", "why": "\"Level best\" sounds old here, and it promises nothing. A date does." }
+    ],
+    "keyPoints": [
+      { "label": "Say clearly that you can't guarantee it", "cues": ["can't guarantee", "cannot guarantee", "can't promise", "no guarantee", "nobody can guarantee", "i won't promise"] },
+      { "label": "Name what you don't control", "cues": ["don't control", "depends on", "the season", "your prices", "the market", "outside my control"] },
+      { "label": "Promise actions with dates", "cues": ["commit to", "every monday", "every week", "will be live", "report", "i can promise"] },
+      { "label": "Agree when to check honestly", "cues": ["60 days", "sixty days", "look at it together", "isn't working", "i'll tell you", "review", "the truth"] }
+    ],
+    "mistakes": [
+      "Saying \"no\" and stopping there. Go straight on to what you can promise.",
+      "Hiding behind \"it depends\" for a whole minute.",
+      "Promising a number of sales because the silence feels uncomfortable."
+    ],
+    "prompt": "The client asks, \"Can you guarantee results?\" Say no clearly, explain why in one sentence, and then promise three things that you really control."
+  },
+  {
+    "id": "b-objection-ask-my-partner",
+    "title": "\"I have to ask my partner\": help them explain it",
+    "stage": "objection",
+    "channel": "call",
+    "domain": "general",
+    "level": 3,
+    "seconds": 54,
+    "goal": "Give your client three short answers they can repeat to the other decision-maker.",
+    "when": "The client likes it, but a business partner, a husband or a wife also has to agree.",
+    "steps": [
+      { "label": "Support it", "purpose": "Treat a shared decision as normal.", "starter": "That makes sense. Let's make it an easy conversation." },
+      { "label": "Guess the questions", "purpose": "Say what the partner will probably ask.", "starter": "Your partner will probably ask three things." },
+      { "label": "Answer in three lines", "purpose": "Make each answer short enough to remember.", "starter": "What is it? … What does it cost? … What if it doesn't work? …" },
+      { "label": "Offer to help", "purpose": "Offer a message, or ten minutes with both of them.", "starter": "Shall I put that in a short message? I'm also happy to …" }
+    ],
+    "script": "That makes sense. It's a shared decision, so let's make it an easy conversation. Your partner will probably ask three things. First, what is it? It's {project}. It {solution}. Second, what does it cost? It costs {price}, with no other fees from us. And third, what if it doesn't work? We test it together for a month, and if it isn't right, you can stop there. Shall I put those three answers in a short message, so you don't have to remember everything I said? I'm also happy to join for ten minutes if your partner has questions. When will the two of you have a chance to talk?",
+    "powerWords": ["a shared decision", "an easy conversation", "will probably ask", "what if it doesn't work", "a short message", "have a chance to talk"],
+    "swaps": [
+      { "weak": "Can't you decide yourself?", "strong": "It's a shared decision, so let's make it easy.", "why": "The first question makes the client feel small. The second line puts you on their side." },
+      { "weak": "Just tell him that our service is very good and that you are fully satisfied with us.", "strong": "Shall I put those three answers in a short message?", "why": "Your client can't sell for you with \"very good\". Give them words they can use." },
+      { "weak": "I will talk to your partner directly.", "strong": "I'm happy to join for ten minutes.", "why": "Offer help. Don't go around your own client." }
+    ],
+    "keyPoints": [
+      { "label": "Respect the shared decision", "cues": ["makes sense", "shared decision", "of course", "talk to your partner", "both of you", "that's fair"] },
+      { "label": "What it is, in one line", "cues": ["what is it", "it's a tool", "it's a system", "it's an app", "it helps", "in one line", "simply"] },
+      { "label": "What it costs", "cues": ["it costs", "what does it cost", "the price is", "no other fees"] },
+      { "label": "What happens if it fails", "cues": ["doesn't work", "you can stop", "first month", "cancel", "no lock-in", "the risk"] },
+      { "label": "Offer to help them explain it", "cues": ["short message", "send you", "happy to join", "ten minutes", "quick call", "write it down"] }
+    ],
+    "mistakes": [
+      "Sending a 20-page document for the partner to read.",
+      "Saying \"you can stop there\" if your agreement doesn't allow it. Use your real terms.",
+      "Guessing that the partner is a man, or a husband. Just say \"your partner\"."
+    ],
+    "prompt": "The client says, \"I need to ask my partner.\" Give them three short answers to repeat: what it is, what it costs, and what happens if it doesn't work. Then offer to help."
+  },
+  {
+    "id": "b-objection-cheaper-please",
+    "title": "\"Can you do it cheaper?\" Smaller job, same quality",
+    "stage": "objection",
+    "channel": "call",
+    "domain": "web",
+    "level": 3,
+    "seconds": 48,
+    "goal": "Lower the price only by taking something out, and say what you would take out.",
+    "when": "The client wants to work with you and asks for a discount.",
+    "steps": [
+      { "label": "Yes, with a condition", "purpose": "Say that the price can move if the job moves too.", "starter": "I can bring the price down, but only by taking something out." },
+      { "label": "Protect the main part", "purpose": "Name the piece that earns the client money.", "starter": "The … is the part that earns you money, so I'd keep that." },
+      { "label": "Take two things out", "purpose": "Choose things that can wait, or that they can do.", "starter": "The blog can wait until … And you could … yourself." },
+      { "label": "Two prices, one question", "purpose": "Say both numbers and let them choose.", "starter": "That takes the price from … to … Which would you prefer?" }
+    ],
+    "script": "I can bring the price down, but only by taking something out. I don't want to charge you less and then quietly do less. So let's look at the list together. The online booking page is the part that earns you money, so I'd keep that. The blog can wait until next year. And you could take your own photos, which saves us a day of work. That takes the price from $6,000 to $4,700. It's the same quality, just a smaller job. Would you like to start with the smaller one, or keep everything in?",
+    "powerWords": ["bring the price down", "taking something out", "quietly do less", "can wait", "the same quality", "a smaller job"],
+    "swaps": [
+      { "weak": "Okay, final price for you, $4,000 last.", "strong": "I can bring the price down by taking something out.", "why": "Bargaining like a market teaches clients to push again next time." },
+      { "weak": "Discount is not possible.", "strong": "If the blog waits until next year, I can bring the price down.", "why": "A closed door ends the talk. A smaller job keeps it open." },
+      { "weak": "In less money you will get less quality.", "strong": "It's the same quality, just a smaller job.", "why": "Never sell bad work. Change the size, not the standard." }
+    ],
+    "keyPoints": [
+      { "label": "The price moves only if the job moves", "cues": ["taking something out", "take something out", "remove", "smaller job", "change the scope", "leave something out"] },
+      { "label": "Keep the most useful part", "cues": ["i'd keep", "keep that", "earns you money", "most important", "the main part", "don't touch"] },
+      { "label": "Say what can go", "cues": ["can wait", "next year", "later", "do it yourself", "your own photos", "without the"] },
+      { "label": "Give the new price", "cues": ["the price from", "comes down to", "new price", "that takes the price", "instead of", "the price to"] }
+    ],
+    "mistakes": [
+      "Taking out the part that brings the client money, only because it's the most expensive.",
+      "Saying yes to the discount and then rushing the work.",
+      "Explaining your own rent and wages. The client can't use that information."
+    ],
+    "prompt": "The client asks, \"Can you do it cheaper?\" Offer a smaller job at a lower price. Say what you would keep, what you would take out, and give both prices."
+  },
+  {
+    "id": "b-objection-too-technical",
+    "title": "\"It's too technical for me\": start again",
+    "stage": "objection",
+    "channel": "call",
+    "domain": "ai",
+    "level": 3,
+    "seconds": 50,
+    "goal": "Take the blame for the confusion, then explain it with a new receptionist.",
+    "when": "The client goes quiet, nods too much, or says, \"I'm not a tech person.\"",
+    "steps": [
+      { "label": "Take the blame", "purpose": "The words were hard. The client isn't slow.", "starter": "Sorry, that was too much detail. Let me start again." },
+      { "label": "A person they know", "purpose": "Compare the tool with someone in their own office.", "starter": "Think of a new receptionist on their first day." },
+      { "label": "What they don't need", "purpose": "Give them permission to ignore the engine.", "starter": "You don't need to know what's inside, just as you don't …" },
+      { "label": "Three things they do need", "purpose": "Give them a short list they can check.", "starter": "You only need to know three things: …" }
+    ],
+    "script": "Sorry, that was too much detail. Let me start again. Think of a new receptionist on their first day. You hand over your price list, your opening hours and your rules. They answer the easy questions, and when something is difficult, they come and find you. That's all this is, except the receptionist is made of software. You don't need to know what's inside it, just as you don't need to know what's inside your car. You only need to know three things: what it can say, what it can't say, and who it calls for help. Shall I show you one real question and what it answers?",
+    "powerWords": ["let me start again", "think of", "the easy questions", "come and find you", "made of software", "calls for help"],
+    "swaps": [
+      { "weak": "It is very simple, anybody can understand.", "strong": "Sorry, that was too much detail.", "why": "If it's \"very simple\" and they don't get it, they feel stupid." },
+      { "weak": "Basically it's an LLM with RAG pipeline.", "strong": "Think of a new receptionist on their first day.", "why": "Start with something the client has already seen in real life." },
+      { "weak": "You leave the technical part, we will see.", "strong": "You only need to know three things.", "why": "Don't close the topic. Give the client the part that matters to them." }
+    ],
+    "keyPoints": [
+      { "label": "Say sorry and restart", "cues": ["start again", "too much detail", "my fault", "let me explain it another way", "put it simply", "sorry"] },
+      { "label": "Compare it with something familiar", "cues": ["think of", "it's like", "imagine", "receptionist", "new employee", "new staff member"] },
+      { "label": "Tell them what they can ignore", "cues": ["don't need to know", "don't have to know", "don't worry about", "inside your car", "leave that to us", "behind the scenes"] },
+      { "label": "Tell them what does matter", "cues": ["three things", "what it can", "what it can't", "for help", "all you need to know", "only need to know"] }
+    ],
+    "mistakes": [
+      "Explaining one hard word with two more hard words.",
+      "Speaking slowly and loudly, as if the client were a child. Change the words, not the volume.",
+      "Skipping the limits. \"What it can't say\" is the part that calms people."
+    ],
+    "prompt": "The client says, \"This is all too technical for me.\" Take the blame, start again with something from everyday life, and give them only the three things they need to know."
+  },
+  {
+    "id": "b-objection-not-now",
+    "title": "\"Not now\": park it with a date",
+    "stage": "objection",
+    "channel": "whatsapp",
+    "domain": "general",
+    "level": 2,
+    "seconds": 32,
+    "goal": "Accept the delay, learn what has to change first, and agree on one check-in.",
+    "when": "A client messages, \"Looks great, but not right now.\" You want to stay in touch without annoying them.",
+    "steps": [
+      { "label": "Accept it", "purpose": "No sad face and no guilt.", "starter": "No problem at all, and thanks for being straight with me." },
+      { "label": "What has to change?", "purpose": "Learn the real reason in one short question.", "starter": "What needs to change first: the budget, the team or …?" },
+      { "label": "One date", "purpose": "Offer one check-in, then silence.", "starter": "I can check in once, in the first week of …" },
+      { "label": "Leave something useful", "purpose": "Give help that works without you.", "starter": "Until then, here's the … I mentioned. You can use it without us." }
+    ],
+    "script": "Hi {client}, no problem at all, and thanks for being straight with me. One quick question, so I don't write at the wrong time: what needs to change first? Is it the budget, the team or the workload?\n\nIf you like, I'll check in once, in the first week of August, and leave you in peace until then.\n\nHere's the short checklist I mentioned. You can use it without us.\n\nGood luck with everything,\n{name}",
+    "powerWords": ["being straight with me", "at the wrong time", "check in once", "leave you in peace", "without us"],
+    "swaps": [
+      { "weak": "Okay, then you tell me when I should call again.", "strong": "I'll check in once, in the first week of August.", "why": "Offer a date yourself. The client only has to say okay." },
+      { "weak": "This price will not be there later.", "strong": "What needs to change first?", "why": "A threat closes the door. A question tells you when it may open." },
+      { "weak": "Okay sir, no issues, as you wish.", "strong": "Thanks for being straight with me.", "why": "\"As you wish\" can sound hurt. A thank you sounds confident." }
+    ],
+    "keyPoints": [
+      { "label": "Accept the answer kindly", "cues": ["no problem", "that's okay", "i understand", "thanks for being", "thanks for telling me", "no worries"] },
+      { "label": "Ask what has to change", "cues": ["what needs to change", "what has to change", "the budget", "the workload", "the reason", "when would be better"] },
+      { "label": "Agree on one check-in", "cues": ["check in", "in august", "first week of", "next month", "message you in", "in three months"] },
+      { "label": "Leave something useful", "cues": ["checklist", "you can use", "in the meantime", "until then", "without us", "might help"] }
+    ],
+    "mistakes": [
+      "Writing \"just following up\" every Monday until they block you.",
+      "Agreeing to check in \"sometime\". It means never.",
+      "Sending a big attachment instead of one useful page."
+    ],
+    "prompt": "A client messages, \"Love it, but not now.\" Reply on WhatsApp. Accept it, ask what has to change first, and offer to check in once on a clear date."
+  }
+]

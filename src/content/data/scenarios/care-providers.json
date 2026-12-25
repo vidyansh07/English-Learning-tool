@@ -1,0 +1,370 @@
+[
+  {
+    "id": "sc-care-privacy-worries",
+    "title": "Where does the information go?",
+    "persona": "p-aisha-rahman",
+    "stage": "objection",
+    "domain": "care",
+    "level": 3,
+    "brief": "Your tool turns support workers' voice notes into draft shift notes. Aisha is worried about privacy. Facts: recordings are stored in Sydney and deleted within 24 hours, workers check every draft, and the final note stays in her own system.",
+    "goal": "Answer each worry exactly, and never promise more than you know.",
+    "turns": [
+      {
+        "client": "I'll be honest, I'm a bit scared of this. These notes are about people's lives. Where does the information go?",
+        "options": [
+          { "text": "Honestly, nobody is interested in shift notes. I think you're overthinking it, because every industry is doing this now.", "quality": 0, "why": "She is protecting people, and you tell her it doesn't matter. In care, that ends the conversation.", "reaction": "The participants would be very interested, actually." },
+          { "text": "Don't worry, everything is in the cloud, and it's fully encrypted, so it is totally safe and nobody can access it.", "quality": 1, "why": "'Totally safe' is too big, and 'the cloud' isn't a place. Say which city, how long and who can see it.", "reaction": "That's what worries me. Whose cloud?" },
+          { "text": "You're right to ask that first. The recording goes to a server in Sydney and is deleted within 24 hours. The final note stays in your own system.", "quality": 2, "why": "Where, how long, and what stays with her. Exact facts calm people more than 'don't worry'.", "reaction": "Okay. Sydney, 24 hours. I can write that down." }
+        ],
+        "keyPoints": [
+          { "label": "Take the worry seriously", "cues": ["right to ask", "good question", "i understand", "that's important", "of course", "it matters", "careful", "important"] },
+          { "label": "Say where it goes and for how long", "cues": ["sydney", "in australia", "24 hours", "one day", "delete", "your own system", "a server"] }
+        ]
+      },
+      {
+        "client": "What if a worker says something very private about a participant? Or uses the wrong name?",
+        "options": [
+          { "text": "The worker reads every draft before it's saved. They can fix a name or take something out.", "quality": 2, "why": "A person checks, and you say when: before it's saved. Short, clear and easy to repeat to families.", "reaction": "So nothing goes in on its own. Good." },
+          { "text": "The AI is trained to handle the sensitive information in a proper way, so it will manage this kind of cases by itself.", "quality": 1, "why": "She needs to know who checks, not that the AI is clever. Also: 'this kind of case' or 'these kinds of cases'.", "reaction": "But who actually looks at it?" },
+          { "text": "That's a training problem with your staff. It isn't really something that our tool can be responsible for.", "quality": 0, "why": "Workers are tired and people make mistakes. Show how the tool helps to catch them.", "reaction": "They're good workers. They're just busy." }
+        ],
+        "keyPoints": [
+          { "label": "Say a person checks it", "cues": ["read every", "the worker reads", "check", "a person", "before it's saved", "look at it", "approve"] },
+          { "label": "Say it can be changed", "cues": ["fix a", "take something out", "change it", "delete", "remove", "correct", "edit"] }
+        ]
+      },
+      {
+        "client": "Families will ask me if a computer is writing about their son or daughter. What do I tell them?",
+        "options": [
+          { "text": "You can say that we are using AI for improving the quality of the service delivery and documentation, and that all the data is handled as per the privacy guidelines.", "quality": 1, "why": "It sounds like a brochure, and families will ask again. Say who speaks, what the AI does and who checks.", "reaction": "They'll say, 'So, is that a yes?'" },
+          { "text": "The truth: a support worker says the note, AI turns it into a draft, and the worker checks it. And if a participant or their family says no, we respect that.", "quality": 2, "why": "Three plain steps that anyone can follow, and a real choice at the end. That's respect, not marketing.", "reaction": "That's how I'd want someone to tell me." },
+          { "text": "I wouldn't mention it at all. It will only worry them, and most of them would never notice the difference anyway.", "quality": 0, "why": "Hiding this from families could break their trust for good, and the participant has a right to know.", "reaction": "I couldn't look them in the eye." }
+        ],
+        "keyPoints": [
+          { "label": "Explain it in simple steps", "cues": ["the truth", "says the note", "say the note", "type it", "software", "a support worker", "check it", "write it down", "into a draft", "writes a draft"] },
+          { "label": "Give people a choice", "cues": ["says no", "say no", "they can say no", "respect that", "their choice", "ask them", "permission", "agree"] }
+        ]
+      },
+      {
+        "client": "So it's compliant, then? I've got an audit in March.",
+        "options": [
+          { "text": "Yes, it's 100 per cent NDIS compliant. We guarantee that you'll pass the audit with this system in place.", "quality": 0, "why": "No software can guarantee an audit. If something goes wrong in March, she pays for your promise.", "reaction": "Can you really guarantee that? In writing?" },
+          { "text": "I can't promise that, because it also depends on how you use it. I'll give you a page that shows where the data goes. Please check it with your privacy adviser.", "quality": 2, "why": "You say what you can't promise, then give her something useful and name the right person to ask.", "reaction": "Thank you. The last company just said 'yes' to everything." },
+          { "text": "It's following most of the standards, so it should be fine in the audit, I think so.", "quality": 1, "why": "'Most', 'should' and 'I think' will keep her awake. Say what you know and who can confirm the rest.", "reaction": "Most? Which ones doesn't it follow?" }
+        ],
+        "keyPoints": [
+          { "label": "Don't promise she'll pass", "cues": ["can't promise", "can't guarantee", "it depends", "how you use it", "not only the tool", "no software can"] },
+          { "label": "Give her something to check", "cues": ["a page", "where the data goes", "a document", "privacy adviser", "your auditor", "check it with", "in writing", "document", "adviser"] }
+        ]
+      },
+      {
+        "client": "And if something does go wrong? If information gets out?",
+        "options": [
+          { "text": "We'd ring you the same day, tell you whose notes were involved and help you with the next steps. That promise goes in our agreement.", "quality": 2, "why": "A time, the facts she'd need, and help. You put it in the agreement, so it's more than nice words.", "reaction": "The same day. Okay. I'd need that." },
+          { "text": "We have never had any breach till now, so the chances are very, very low. Our security team is also very strong, so you can be tension-free about this.", "quality": 1, "why": "She asked what you'd do, not how likely it is. Also, 'tension-free' sounds odd here: say 'You don't need to worry'.", "reaction": "I know it's unlikely. But if it happened?" },
+          { "text": "Then our insurance would look after us, so we're well covered on that side.", "quality": 0, "why": "You're covered. What about the person whose notes got out? Start with them.", "reaction": "And who looks after the participant?" }
+        ],
+        "keyPoints": [
+          { "label": "Say you'd tell her fast", "cues": ["the same day", "straight away", "ring you", "call you", "tell you", "within hours", "let you know", "immediately", "inform"] },
+          { "label": "Say you'd help", "cues": ["help you", "next steps", "whose notes", "work with you", "in our agreement", "support you", "in writing", "help"] }
+        ]
+      },
+      {
+        "client": "Could we try it without using anybody's real information?",
+        "options": [
+          { "text": "We can do that, but with the real data you would see much better results, and the testing would be more accurate also.", "quality": 1, "why": "You push against a careful idea. Say yes first. There's time for real notes when she feels ready.", "reaction": "I'm sure. But I'd still feel safer without it." },
+          { "text": "That would take too long. Let's just start with one real participant and see how it goes. You don't need to tell the family yet.", "quality": 0, "why": "One participant is still a person. You'd use their private life as your test.", "reaction": "No. Not with a real person. I'm sorry." },
+          { "text": "Yes, and I'd prefer that too. Let's use made-up notes for two weeks, with two of your workers.", "quality": 2, "why": "You agree at once and turn her careful idea into a plan with a length and a size.", "reaction": "Made-up notes. Oh, that's a relief. Yes, please." }
+        ],
+        "keyPoints": [
+          { "label": "Say yes", "cues": ["yes", "of course", "i'd prefer that", "good idea", "absolutely", "that's the best way"] },
+          { "label": "Suggest a safe test", "cues": ["made-up", "made up", "invented", "fake notes", "sample notes", "two weeks", "two of your workers", "no real names"] }
+        ]
+      }
+    ],
+    "win": "Aisha starts a two-week test with made-up notes. You gave exact facts and said 'I can't promise that' when it was true.",
+    "lose": "Aisha says she'll stay with paper. In care, big promises sound dangerous. Small, exact facts sound safe."
+  },
+  {
+    "id": "sc-care-roster-assistant",
+    "title": "Somebody calls in sick at six",
+    "persona": "p-samira-haddad",
+    "stage": "explain",
+    "domain": "care",
+    "level": 4,
+    "brief": "Samira's provider has 90 support workers. When someone is sick, a coordinator rings around for an hour. Your assistant reads the roster and profiles, suggests three suitable workers and drafts a message. A coordinator always decides.",
+    "goal": "Explain the tool step by step and keep people in charge.",
+    "turns": [
+      {
+        "client": "Somebody calls in sick at six in the morning. Walk me through what your tool does.",
+        "options": [
+          { "text": "It uses AI to optimise the whole roster in real time, based on multiple parameters like availability, skills, location and compliance.", "quality": 1, "why": "She said 'walk me through', so she wants steps. Say what happens first, next and last at six a.m.", "reaction": "Okay, but it's six a.m. What do I see?" },
+          { "text": "It checks who's free, who has the right training and who the participant already knows. Then it gives your coordinator three names and a draft message. She decides.", "quality": 2, "why": "You follow the morning in order. The last two words answer the question she hasn't asked yet.", "reaction": "She decides. Good. That was going to be my next question." },
+          { "text": "It fills the shift automatically, so nobody on your team even needs to know about it. The message goes out, somebody accepts, and your coordinators can stay asleep.", "quality": 0, "why": "In care, the team must know who is with a participant. 'Nobody needs to know' is scary, not helpful.", "reaction": "I very much need to know who's in someone's home." }
+        ],
+        "keyPoints": [
+          { "label": "Say what it checks", "cues": ["who's free", "who is free", "available", "right training", "already know", "check", "look at"] },
+          { "label": "Say a person decides", "cues": ["she decides", "decide", "a person", "has the last word", "approve", "choose", "in charge"] }
+        ]
+      },
+      {
+        "client": "How does it know who's suitable? One participant only wants female support workers. Another one uses Auslan.",
+        "options": [
+          { "text": "For one shift, it doesn't matter so much who turns up, as long as somebody does.", "quality": 0, "why": "It matters to the person at home. A preference about personal care or language isn't a small detail.", "reaction": "It matters a great deal to her." },
+          { "text": "It will automatically understand the preferences from the shift history, because the AI can find the patterns in the data.", "quality": 1, "why": "Guessing from patterns is risky here. Say it follows what's written, and that you'd check the profiles.", "reaction": "Patterns? I'd rather it just read the profile." },
+          { "text": "Only from what's in your profiles. If it says 'Auslan', the tool follows that. If it isn't written down, the tool can't know. So we'd check the profiles first.", "quality": 2, "why": "You say where the knowledge comes from and where it ends, and then what to do about the gap.", "reaction": "Then we've got some homework. Half of them are out of date." }
+        ],
+        "keyPoints": [
+          { "label": "Say where the information comes from", "cues": ["your profiles", "the profile", "in your system", "what's written", "written down", "your records", "from your", "profile", "record"] },
+          { "label": "Be honest about the gap", "cues": ["can't know", "isn't written", "doesn't know", "out of date", "check the profiles", "missing", "only from"] }
+        ]
+      },
+      {
+        "client": "And the award rules? Breaks between shifts, overtime, all of that?",
+        "options": [
+          { "text": "It warns you when a break looks too short or overtime is likely. But it's a warning, not legal advice. Payroll still has the last word.", "quality": 2, "why": "You say what it does, what it isn't, and who is responsible. That line protects both of you.", "reaction": "A warning is what I want. My payroll manager will want to test it." },
+          { "text": "Yes, yes, all these rules can be configured in the system as per your requirement. Our technical team will take care of it in the implementation phase.", "quality": 1, "why": "'Can be configured' doesn't tell her what happens at six a.m. Say what appears on the screen.", "reaction": "Configured by whom? And what do I see?" },
+          { "text": "You can just override those when it's urgent. Most providers do that anyway.", "quality": 0, "why": "You're telling her to break rules that protect tired workers, and you're guessing about other providers.", "reaction": "Not this one." }
+        ],
+        "keyPoints": [
+          { "label": "Say it gives a warning", "cues": ["warn", "a warning", "alert", "tell you", "flag", "show a", "too short"] },
+          { "label": "Say who is responsible", "cues": ["payroll", "not legal advice", "last word", "your team checks", "you still", "check it with"] }
+        ]
+      },
+      {
+        "client": "My coordinators are exhausted. If I give them one more screen, they'll cry.",
+        "options": [
+          { "text": "If they're that stressed, maybe the problem isn't the software. Maybe you need stronger coordinators.", "quality": 0, "why": "She's protecting her team, and you blame them. You've also just insulted the people who'll use your tool.", "reaction": "They're the strongest people I know." },
+          { "text": "Then no new screen. The three names arrive in the chat app they already use.", "quality": 2, "why": "Two short sentences. You hear the worry and take the thing away.", "reaction": "Oh, I like that. Say it again when you meet them." },
+          { "text": "The screen is very user-friendly, with a clean and modern design. They will get used to it in no time.", "quality": 1, "why": "It's still one more screen. She told you the problem in plain words, so change the plan, not the adjectives.", "reaction": "Every screen is user-friendly in the sales meeting." }
+        ],
+        "keyPoints": [
+          { "label": "Take away the extra screen", "cues": ["no new screen", "no extra", "nothing new", "same app", "already use", "no new app", "in the chat", "whatsapp", "existing"] }
+        ]
+      },
+      {
+        "client": "How would I know it's working?",
+        "options": [
+          { "text": "You will see the difference in the overall efficiency and the productivity of the team within a very short time.", "quality": 1, "why": "Nobody can see 'overall efficiency'. Pick one or two things she can count.", "reaction": "What would I actually look at, though?" },
+          { "text": "You'll feel it. Everybody who uses it does.", "quality": 0, "why": "She has to explain this to a board. A feeling won't help her there, and 'everybody' isn't true.", "reaction": "I can't put a feeling in my report." },
+          { "text": "Two numbers: how long it takes to fill a sick shift, and how often the participant gets someone they know. We'd measure both for two weeks before we start.", "quality": 2, "why": "One number for her team, one for the participant. Measuring before you start makes the comparison fair.", "reaction": "The second number is the one I care about. Good." }
+        ],
+        "keyPoints": [
+          { "label": "Name something to measure", "cues": ["two numbers", "how long it takes", "how often", "minutes", "time to fill", "someone they know", "count"] },
+          { "label": "Measure before you start", "cues": ["before we start", "two weeks", "before", "compare", "first measure", "today's number"] }
+        ]
+      }
+    ],
+    "win": "Samira asks you to meet her coordinators. You kept people in charge, and you spoke about participants with respect.",
+    "lose": "Samira thanks you and stays with the phone list. She needs steps, limits and people in charge, not 'optimisation'."
+  },
+  {
+    "id": "sc-care-website-words",
+    "title": "Our website feels like a hospital",
+    "persona": "p-aisha-rahman",
+    "stage": "discovery",
+    "domain": "care",
+    "level": 3,
+    "brief": "Aisha wants a new website for her NDIS provider. Participants and families will read it. Ask good questions, use respectful words such as participant, support worker, family and plan, and don't promise anything about funding.",
+    "goal": "Find out who the website is for and which words will respect them.",
+    "turns": [
+      {
+        "client": "Our website feels cold, like a hospital. I want people to feel welcome, but I don't know how to say that to a designer.",
+        "options": [
+          { "text": "You just did. When someone visits for the first time, what do you hope they feel after ten seconds?", "quality": 2, "why": "You take away her worry in three words, then ask about a feeling, which is what she's good at.", "reaction": "Oh. That's a lovely question." },
+          { "text": "No problem. Please share some reference websites which you like, and we will make the design in the same way.", "quality": 1, "why": "References can help later. She has just started to describe a feeling, so stay with that first.", "reaction": "I don't really have any. That's sort of the problem." },
+          { "text": "We can use very emotional photos and stories, so that visitors feel sorry for the participants and want to help them.", "quality": 0, "why": "Participants are people choosing a service. They aren't there to make visitors feel sorry for them.", "reaction": "Oh no. That's the opposite of what we believe." }
+        ],
+        "keyPoints": [
+          { "label": "Encourage her", "cues": ["you just did", "that's clear", "that helps", "well said", "i understand", "great description"] },
+          { "label": "Ask what visitors should feel", "cues": ["what do you hope", "want them to feel", "how should", "they feel", "first time", "ten seconds", "feel when"] }
+        ]
+      },
+      {
+        "client": "I want people to feel safe, and in charge. So many websites talk to the family and forget the participant.",
+        "options": [
+          { "text": "But usually it's the family who makes the decision, so we should focus on them. The participants probably won't read the website in much detail anyway.", "quality": 0, "why": "She has just told you what she believes, and you argue with it. It's also often untrue.", "reaction": "That's exactly the thinking I want to get away from." },
+          { "text": "OK, noted, so target audience is the participants. And what about the colours? Do you have any preference?", "quality": 1, "why": "She shared something important, and you ran to colours. Stay a little longer. Also: 'the target audience'.", "reaction": "Um. Green, maybe? I haven't thought about it." },
+          { "text": "So we write to the participant first, and give families their own page. Could two or three participants tell us what they'd look for?", "quality": 2, "why": "You turn her belief into a decision, and then you suggest asking the people it's for.", "reaction": "They'd love that. Nobody ever asks them." }
+        ],
+        "keyPoints": [
+          { "label": "Put the participant first", "cues": ["participant first", "write to the participant", "talk to the participant", "speak to them", "to participants", "start with the participant"] },
+          { "label": "Suggest asking participants", "cues": ["ask them", "tell us", "could two", "talk to participants", "two or three", "ask a few", "what they'd", "interview", "invite"] }
+        ]
+      },
+      {
+        "client": "Some of our participants use a screen reader. And some families don't read much English.",
+        "options": [
+          { "text": "Yes, we will follow the WCAG accessibility guidelines and multilingual best practices for this.", "quality": 1, "why": "It's the right standard, but the name means nothing to her. Say what people will hear, see and tap.", "reaction": "Is that good? What does it change?" },
+          { "text": "Then we plan for that from day one: a short description for every picture, big clear buttons, and simple videos. Which languages do families speak most?", "quality": 2, "why": "You name real things on the page and ask the next useful question. 'Day one' shows it isn't an extra.", "reaction": "Arabic, Dari and Vietnamese, mostly." },
+          { "text": "We can look at that in phase two, if there's any budget left at the end.", "quality": 0, "why": "It leaves out the people she's here to support. Good access is part of the job, not decoration.", "reaction": "Then some of them couldn't use it at all." }
+        ],
+        "keyPoints": [
+          { "label": "Say what you'd include", "cues": ["description for every", "describe the pictures", "big clear buttons", "big buttons", "videos", "simple words", "captions", "from day one"] },
+          { "label": "Ask about languages", "cues": ["which languages", "what languages", "languages do", "speak most", "translate", "language"] }
+        ]
+      },
+      {
+        "client": "Can we say on the home page that we'll get people more funding in their plan?",
+        "options": [
+          { "text": "Better not to. There can be some legal issue in that.", "quality": 1, "why": "You're right to stop her, but give her a reason she can use, and something true to say in its place.", "reaction": "Oh. So what can I say?" },
+          { "text": "Great idea. 'Get more NDIS funding' will bring you a lot of clicks from the search results.", "quality": 0, "why": "She can't decide anyone's funding, and neither can you. Families would make plans around a false promise.", "reaction": "Hmm. It doesn't feel right when you say it like that." },
+          { "text": "I wouldn't, because that decision isn't yours to make. You could say, 'We'll help you get ready for your next plan meeting.' That's true, and it's useful.", "quality": 2, "why": "A clear no, the reason, and a better sentence. She keeps the helpful idea and loses the false promise.", "reaction": "That's better. And we really do help with that." }
+        ],
+        "keyPoints": [
+          { "label": "Say no, with the reason", "cues": ["i wouldn't", "better not", "can't promise", "isn't yours", "not your decision", "we can't say", "don't promise", "false", "honest"] },
+          { "label": "Offer a true sentence", "cues": ["you could say", "we'll help you", "get ready", "plan meeting", "understand your plan", "instead", "use your plan"] }
+        ]
+      },
+      {
+        "client": "What would you need from me to get started?",
+        "options": [
+          { "text": "Three things: the questions people ask you most, photos you have permission to use, and one hour with your team.", "quality": 2, "why": "A short list she can finish this week. 'Permission' shows you think about people, not just pictures.", "reaction": "I can do that by Friday. And I'll check the permissions." },
+          { "text": "Just some photos of your participants. Any that you've got on your phone will do, even the ones from last year's Christmas party.", "quality": 0, "why": "People must agree before their photo goes on a website, and in care this matters even more.", "reaction": "I can't just use their photos. They'd have to agree." },
+          { "text": "All the content, images, logo, brand guidelines, certificates and policies. Please share everything ASAP so that we can start.", "quality": 1, "why": "It's a long list and it sounds like an order. Ask for the first two or three things, kindly.", "reaction": "That might take me a month." }
+        ],
+        "keyPoints": [
+          { "label": "Ask for a few clear things", "cues": ["three things", "two things", "the questions", "one hour", "your team", "photos", "a short list"] },
+          { "label": "Mention permission", "cues": ["permission", "consent", "agreed", "allowed to use", "said yes", "are happy to"] }
+        ]
+      }
+    ],
+    "win": "Aisha sends you a list of real questions from participants. You listened to her values before you drew anything.",
+    "lose": "Aisha gets another cold website. Before colours and photos, ask who it's for and how they want to be spoken to."
+  },
+  {
+    "id": "sc-wrap-up-long-meeting",
+    "title": "Pull a messy meeting together",
+    "persona": "p-aisha-rahman",
+    "stage": "conclusion",
+    "domain": "care",
+    "level": 3,
+    "brief": "You and Aisha have talked for fifty minutes about a trial of voice notes. You decided: two weeks from 4 May, two support workers, made-up notes. You didn't finish talking about the night staff. You have a few minutes left to sum up.",
+    "goal": "Say what's decided, what's still open, and who does what by when.",
+    "turns": [
+      {
+        "client": "Goodness, we've talked about so much. My head is spinning.",
+        "options": [
+          { "text": "Yes, it was very productive discussion. We have covered so many topics today, and I think it was really useful for both the sides.", "quality": 1, "why": "Kind words, but her head is still spinning. Give her a shape: decided, open, next. Also: 'a very productive discussion'.", "reaction": "It was. I just can't remember any of it." },
+          { "text": "Mine too! Let me put it in three parts: what we decided, what's still open, and who does what.", "quality": 2, "why": "You join her feeling, then offer three boxes. A clear shape makes people calm before you say anything else.", "reaction": "Oh, yes, please. Three parts I can manage." },
+          { "text": "Don't worry about the details. Just leave everything to me, and sign when you get the document.", "quality": 0, "why": "She's careful for good reasons. If you ask her to sign what she can't remember, she'll stop trusting you.", "reaction": "I don't sign things I don't understand." }
+        ],
+        "keyPoints": [
+          { "label": "Offer a clear shape", "cues": ["three parts", "three things", "what we decided", "let me sum up", "summarise", "still open", "who does what"] }
+        ]
+      },
+      {
+        "client": "Just so I'm clear, what did we actually decide?",
+        "options": [
+          { "text": "A two-week trial from 4 May, with two support workers and made-up notes. No real names.", "quality": 2, "why": "How long, when, who, and the rule she cares about most. She could read it aloud to her team.", "reaction": "Yes. And no real names. Good." },
+          { "text": "So basically we decided that we will do the trial with some of the workers in May, most probably, once everything is ready from both sides.", "quality": 1, "why": "'Some', 'most probably' and 'once everything is ready' turn a decision back into a maybe.", "reaction": "I thought we'd picked a date. Didn't we?" },
+          { "text": "We decided to go ahead with the full roll-out for all of your staff from next month.", "quality": 0, "why": "She agreed to a small trial. If you make it bigger in the summary, she'll check every word you say after this.", "reaction": "No, we didn't. We said two workers." }
+        ],
+        "keyPoints": [
+          { "label": "Say the size and the date", "cues": ["two-week", "two weeks", "4 may", "fourth of may", "in may", "two support workers", "two workers"] },
+          { "label": "Say there's no real information", "cues": ["made-up", "made up", "no real names", "not real", "sample notes", "invented"] }
+        ]
+      },
+      {
+        "client": "And the night staff? We didn't finish that part, did we?",
+        "options": [
+          { "text": "I think we can figure that out later on. It's not a big thing, so let's not go into it now.", "quality": 1, "why": "'Later on' has no date, so she'll carry it in her head. Say when you'll come back to it.", "reaction": "Okay. I'll just worry about it quietly, then." },
+          { "text": "Yes, we did. You said that they'd be included from the first day, and I've already told my team to plan for it.", "quality": 0, "why": "She didn't say that. Changing the story in a summary is the fastest way to lose someone.", "reaction": "I don't think I said that." },
+          { "text": "No, we didn't. Let's leave them out of the trial and come back to it on 18 May.", "quality": 2, "why": "You admit it's open, make a small decision for now and give it a date. The trial ends that day.", "reaction": "18 May. Perfect. I'll put it in my diary." }
+        ],
+        "keyPoints": [
+          { "label": "Say it's still open", "cues": ["we didn't", "still open", "not yet", "didn't finish", "not decided", "you're right", "pending", "unfinished"] },
+          { "label": "Say when you'll return to it", "cues": ["18 may", "after the trial", "come back to", "next meeting", "when the trial ends", "in two weeks"] }
+        ]
+      },
+      {
+        "client": "I always leave these meetings and forget half of it by dinner time.",
+        "options": [
+          { "text": "You should really take notes next time. It would make things much easier for both of us.", "quality": 0, "why": "She made a small, human confession. Don't correct her. Take the job off her hands.", "reaction": "Yes. I'm sure you're right." },
+          { "text": "Then I'll email you five lines by three o'clock. You choose the two workers by Friday, and I'll write the practice notes. Sound right?", "quality": 2, "why": "One short email, one job each, one deadline, and a check at the end. That's a proper close.", "reaction": "Sounds right. Thank you. I feel much better now." },
+          { "text": "No problem, I will send you the MOM by today evening, and you can revert if there are any changes in it.", "quality": 1, "why": "In Australia, 'MOM' sounds like 'mum'. Say 'a short summary', 'this evening' and 'let me know'.", "reaction": "You'll send me your mum? Oh! The minutes. Yes, lovely." }
+        ],
+        "keyPoints": [
+          { "label": "Promise a short summary", "cues": ["i'll email", "five lines", "a summary", "i'll send", "by three", "in writing", "this afternoon", "summary", "email"] },
+          { "label": "Say who does what", "cues": ["you choose", "i'll write", "your job", "by friday", "you pick", "my job", "two workers by", "deadline"] }
+        ]
+      }
+    ],
+    "win": "Aisha leaves calm, with one job and one date. You turned fifty minutes of talk into five clear lines.",
+    "lose": "On Friday, nobody knows who's doing what. End every meeting with three things: decided, still open, next."
+  },
+  {
+    "id": "sc-board-decision",
+    "title": "Ten minutes with the board",
+    "persona": "p-samira-haddad",
+    "stage": "closing",
+    "domain": "care",
+    "level": 4,
+    "brief": "Samira wants your rostering assistant, but her board decides on Tuesday, and you won't be in the room. The trial costs $6,000 for eight weeks, and then it stops unless they say yes. If it fails, coordinators go back to phoning.",
+    "goal": "Help Samira win the decision with honest answers.",
+    "turns": [
+      {
+        "client": "I'm sold. The problem is the board. They meet on Tuesday, and I get ten minutes.",
+        "options": [
+          { "text": "Then let's build your ten minutes. Who will ask the hardest question?", "quality": 2, "why": "You stop selling and start helping. The hardest question is the best place to begin.", "reaction": "Ha. I know exactly who." },
+          { "text": "Perfect, I will share our company profile and our presentation with you, so that you can show them everything about our services.", "quality": 1, "why": "Your slides are about you. The board wants to hear about their workers, their money and their risk.", "reaction": "How many slides is it? I only get ten minutes." },
+          { "text": "Can you just tell them it's already approved? That would save everybody a lot of time, and they'll see the results later.", "quality": 0, "why": "You're asking her to lie to her own board. She could lose her job, and you'd lose the client.", "reaction": "No. I really can't." }
+        ],
+        "keyPoints": [
+          { "label": "Offer to help her prepare", "cues": ["let's build", "your ten minutes", "let's prepare", "help you", "get ready", "practise", "one page"] },
+          { "label": "Ask about the hard questions", "cues": ["hardest question", "what will they ask", "who will", "who's on the board", "what worries them", "tough question", "questions", "objections"] }
+        ]
+      },
+      {
+        "client": "The treasurer will be the tough one. He'll ask what it costs, and what happens if it fails.",
+        "options": [
+          { "text": "Tell him the cost is very reasonable, and the risk is minimal compared to the benefits which you will get in the long term from this system.", "quality": 1, "why": "A treasurer will stop at 'reasonable' and ask for the number. Give it to her now.", "reaction": "He'll say, 'How much is reasonable?'" },
+          { "text": "Tell him that failure isn't possible with this kind of technology, because it's already proven all over the world.", "quality": 0, "why": "Everything can fail, and he knows it. She'll look careless if she repeats that line.", "reaction": "He'd laugh me out of the room." },
+          { "text": "Give him both numbers. It's $6,000 for eight weeks. If it fails, your coordinators go back to phoning, and the $6,000 is all you've lost.", "quality": 2, "why": "The price, the length and the worst case. When the worst case is small and clear, it's easier to say yes.", "reaction": "Six thousand is the worst case. He'll like that word: worst." }
+        ],
+        "keyPoints": [
+          { "label": "Give the cost and the length", "cues": ["$6,000", "6,000", "six thousand", "eight weeks"] },
+          { "label": "Explain the worst case", "cues": ["if it fails", "worst case", "go back to", "you've lost", "all you lose", "then it stops", "phoning"] }
+        ]
+      },
+      {
+        "client": "And one member had a bad time with software before. She'll say, 'Here we go again.'",
+        "options": [
+          { "text": "You'll have to convince her that our software is totally different from the one which she has used before. Our company is also much more experienced.", "quality": 1, "why": "How? Give Samira something to show, not just a job to do.", "reaction": "Yes, but with what?" },
+          { "text": "Let her say it, and agree with her. Then show what's different: a short trial, two clear numbers and a date when you can walk away.", "quality": 2, "why": "People relax when someone agrees with their worry. Then three facts do the talking.", "reaction": "Agree with her first. I hadn't thought of that." },
+          { "text": "Is there any way to hold the vote while she's out of the room?", "quality": 0, "why": "It's a trick, and boards remember tricks. Her worry is useful: answer it, and everyone feels safer.", "reaction": "I'm going to pretend I didn't hear that." }
+        ],
+        "keyPoints": [
+          { "label": "Respect her worry", "cues": ["agree with her", "let her say", "she's right", "listen to her", "it's a fair", "ask her what", "understand"] },
+          { "label": "Show what's different", "cues": ["a short trial", "eight weeks", "two clear numbers", "walk away", "a date", "you can stop", "small"] }
+        ]
+      },
+      {
+        "client": "Could you join by video, in case they ask something technical?",
+        "options": [
+          { "text": "Sure, I can present the whole thing if you want. I think I will explain it better than you, because I know the product.", "quality": 1, "why": "They trust Samira, not you. Offer to answer questions and let her lead. And never say you'd explain it better.", "reaction": "Hm. I think they'd rather hear it from me." },
+          { "text": "Yes. I'll be ready if you need me, answer what they ask, and then drop off. It's your proposal.", "quality": 2, "why": "You're there to help and you know when to leave. She stays the leader in the room.", "reaction": "Perfect. Keep your phone on from seven." },
+          { "text": "It's better if you handle it. I've got another client that evening, and you know your board much better than I do.", "quality": 0, "why": "It's her most important ten minutes, and you tell her someone else matters more.", "reaction": "Oh. Okay. I'll do my best, then." }
+        ],
+        "keyPoints": [
+          { "label": "Say you'll be there", "cues": ["yes", "i'll be ready", "of course", "i'll join", "happy to", "i'm available"] },
+          { "label": "Keep her in the lead", "cues": ["your proposal", "you lead", "you're in charge", "only if you need me", "answer what they ask", "drop off", "your meeting", "background"] }
+        ]
+      },
+      {
+        "client": "And if they say yes, what happens on Wednesday morning?",
+        "options": [
+          { "text": "Let's wait and see. There's no point in planning before we have a yes.", "quality": 0, "why": "She's asking because a board member might. No plan for Wednesday makes Tuesday harder.", "reaction": "They'll ask me that, you know." },
+          { "text": "Then we will start the onboarding process immediately, and our team will get in touch with your team for the further steps and the timelines.", "quality": 1, "why": "Full of movement, but nothing she can see. Say what arrives, at what time, and who has to do what.", "reaction": "Further steps. Such as?" },
+          { "text": "At nine, you get a two-page agreement. Once it's signed, we book one hour with your coordinators, and the trial starts the following Monday.", "quality": 2, "why": "A time, a document, an hour, a Monday. She can say this sentence to the board, word for word.", "reaction": "Two pages. The board will faint. Okay, wish me luck." }
+        ],
+        "keyPoints": [
+          { "label": "Say what arrives first", "cues": ["agreement", "two-page", "at nine", "a contract", "an email", "a document", "sign"] },
+          { "label": "Say when the trial starts", "cues": ["next monday", "monday", "the trial starts", "the week after", "one hour with", "start date", "following monday"] }
+        ]
+      }
+    ],
+    "win": "The board says yes to eight weeks. Samira led the room, and she had an honest answer for every hard question.",
+    "lose": "The board says 'maybe next year'. When you can't be in the room, give your client the numbers, the worst case and the plan."
+  }
+]

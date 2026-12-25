@@ -1,0 +1,25 @@
+.start { flex: 1; display: flex; flex-direction: column; gap: var(--s5); animation: rise 0.3s; }
+/* The lesson sign takes the colour of its unit, so the path and the lesson feel like one place. */
+.sign { position: relative; display: grid; gap: 6px; padding: 26px 24px 24px; border-radius: var(--r-l); background: var(--tint); color: var(--deep); overflow: hidden; }
+.sign h2 { font-size: clamp(1.9rem, 8vw, 2.6rem); }
+.sign > p:not(.signStep) { color: var(--ink); font-size: 1.12rem; max-width: 34ch; }
+.signIcon { display: grid; place-items: center; width: 64px; height: 64px; margin-bottom: 8px; border-radius: 22px; background: var(--card); color: var(--deep); }
+.signStep { font-weight: 600; }
+.go { display: flex; flex-direction: column; gap: 12px; margin-top: auto; padding-top: 8px; }
+.steps { display: grid; gap: 4px; }
+.steps li { display: flex; align-items: center; gap: 14px; padding: 12px 4px; border-top: 2px solid var(--line); line-height: 1.35; }
+.steps li:first-child { border-top: 0; }
+.steps svg { color: var(--deep); }
+.done { flex: 1; display: flex; flex-direction: column; gap: var(--s5); animation: rise 0.3s; }
+.big { display: flex; justify-content: center; align-items: flex-end; gap: 4px; padding-top: 12px; }
+.big > :nth-child(1) { transform: rotate(-12deg) translateY(6px); } .big > :nth-child(3) { transform: rotate(12deg) translateY(6px); }
+.on { color: var(--wattle); animation: star 0.45s cubic-bezier(0.2, 1.5, 0.4, 1) backwards; }
+.off { color: var(--bg-2); }
+@keyframes star { from { scale: 0; opacity: 0; } }
+.gains { padding: 18px 20px; border-radius: var(--r); background: var(--card); border: 2px solid var(--line); }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (min-width: 720px) {
+  .go { margin-top: 0; }
+  .start { padding-top: 2vh; }
+  .sign { padding: 36px 38px 34px; }
+}

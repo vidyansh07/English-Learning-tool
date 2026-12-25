@@ -1,0 +1,109 @@
+[
+  {
+    "id": "g-indian-office-phrases",
+    "group": "indian-english",
+    "title": "Revert, prepone, kindly, do the needful",
+    "level": 2,
+    "rule": "These are normal in Indian offices but may confuse Australians. Say 'reply' for revert, 'bring forward' for prepone, 'please' for kindly, and name the exact task instead of 'the needful'.",
+    "hindiSpeakers": "These phrases are correct in Indian English and everyone at home knows them. In Australia, 'revert' means 'go back to the old version', 'prepone' is almost unknown, and 'kindly' can sound cold.",
+    "memoryTrick": "Ask yourself: could a busy café owner in Dubbo act on this straight away? If not, name the exact action.",
+    "right": [
+      "Please reply by Thursday.",
+      "Can we bring the meeting forward to Tuesday?",
+      "Please approve the draft so we can print it.",
+      "Could you send me the signed form today?",
+      "I'll get back to you this evening."
+    ],
+    "wrongRight": [
+      { "wrong": "Please revert back on my email.", "right": "Please reply to my email." },
+      { "wrong": "Kindly do the needful.", "right": "Please sign the form and email it back." },
+      { "wrong": "Can we prepone the call?", "right": "Can we bring the call forward?" },
+      { "wrong": "I will revert by evening.", "right": "I'll get back to you this evening." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "Thanks for the quote. I'll ___ by Friday.", "options": ["revert you", "get back to you", "reverting back"], "answer": "get back to you", "why": "'Get back to you' is what Australians say when they will reply later.", "level": 2 },
+      { "kind": "fix", "wrong": "Something came up, so can we prepone our call to 2 pm?", "right": "Something came up, so can we move our call to 2 pm?", "badPart": "prepone", "goodPart": "move", "why": "Prepone is a smart Indian English word, but most Australians don't know it. Say move it, or bring it forward.", "level": 1 },
+      { "kind": "gap", "text": "Your Australian client must sign a form today. Write: 'Please ___.'", "options": ["do the needful at the earliest", "do the same and oblige", "sign page three and email it back"], "answer": "sign page three and email it back", "why": "It names the exact action. 'The needful' leaves the client guessing.", "level": 2 },
+      { "kind": "gap", "text": "The deadline was Friday, but now it's Wednesday. We ___ it.", "options": ["brought forward", "put back", "delayed"], "answer": "brought forward", "why": "Bring forward = make it earlier. Put back and delay = make it later.", "level": 3 },
+      { "kind": "fix", "wrong": "Please revert on this email before noon.", "right": "Please reply to this email before noon.", "badPart": "revert on", "goodPart": "reply to", "why": "In Australia, revert means 'go back to how it was'. For an answer, say reply to.", "level": 2 },
+      { "kind": "order", "sentence": "Could you email me the final price?", "why": "This names exactly what you need, so nobody has to guess what 'the needful' is.", "level": 1 },
+      { "kind": "gap", "text": "The update broke the page, so we ___ the old version.", "options": ["reverted to", "replied to", "preponed"], "answer": "reverted to", "why": "This is how Australians use revert: to go back to an earlier version.", "level": 3 },
+      { "kind": "fix", "wrong": "Please intimate me when the payment arrives.", "right": "Please tell me when the payment arrives.", "badPart": "intimate", "goodPart": "tell", "why": "'Intimate me' is normal office English in India. In Australia, 'intimate' usually means 'close and private', so say tell me or let me know.", "level": 3 },
+      { "kind": "gap", "text": "You need photos today. The clear, warm message is: '___'", "options": ["Kindly do the needful for the photos.", "Could you send the photos by 5 pm?", "Photos are awaited from your side."], "answer": "Could you send the photos by 5 pm?", "why": "It is polite, says exactly what you need and gives a time.", "level": 2 },
+      { "kind": "order", "sentence": "I'll get back to you on that.", "why": "Use this when you don't know the answer yet. It is friendlier than 'I will revert'.", "level": 1 },
+      { "kind": "fix", "wrong": "I have signed the contract and posted the same.", "right": "I have signed the contract and posted it.", "badPart": "the same", "goodPart": "it", "why": "Indian office English uses 'the same' for a thing you just named. Australians simply say it.", "level": 3 }
+    ]
+  },
+  {
+    "id": "g-indian-introductions",
+    "group": "indian-english",
+    "title": "I'm Sam, not myself Sam",
+    "level": 1,
+    "rule": "To introduce yourself in Australia, say 'I'm Sam' or 'My name is Sam'. Ask 'What's your name?', say 'my cousin', and say 'I graduated in 2019' instead of 'I passed out in 2019'.",
+    "hindiSpeakers": "'Good name' comes from 'शुभ नाम' and 'cousin brother' from 'चचेरा भाई'. They are warm and polite at home. But in Australia 'pass out' means 'faint', so people may ask if you are okay!",
+    "memoryTrick": "Start with I'm: 'I'm Sam.' Save myself for things you did alone: 'I built it myself.'",
+    "right": [
+      "Hi, I'm Dev. I build websites for cafés.",
+      "My name is Priya, and I look after your account.",
+      "Sorry, what was your name again?",
+      "I graduated in 2019.",
+      "My cousin runs our Sydney office."
+    ],
+    "wrongRight": [
+      { "wrong": "Myself Sam from Blue Gum Digital.", "right": "I'm Sam from Blue Gum Digital." },
+      { "wrong": "What is your good name?", "right": "What's your name?" },
+      { "wrong": "He is my cousin brother.", "right": "He is my cousin." },
+      { "wrong": "I passed out in 2020.", "right": "I graduated in 2020." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "Hi, ___ Sam. I help clinics save time on admin.", "options": ["myself", "I'm", "me"], "answer": "I'm", "why": "I'm + your name is the normal, friendly way to start.", "level": 1 },
+      { "kind": "fix", "wrong": "Nice to meet you. May I know your good name?", "right": "Nice to meet you. May I know your name?", "badPart": "good", "goodPart": "", "why": "'Good name' is a kind phrase from Hindi, but Australians may not understand it. Just say name.", "level": 1 },
+      { "kind": "gap", "text": "I ___ in 2018 with a degree in business.", "options": ["graduated", "passed out", "got passed"], "answer": "graduated", "why": "For finishing university, say graduated. In Australia, pass out means faint.", "level": 1 },
+      { "kind": "fix", "wrong": "My cousin brother runs a bakery in Dandenong.", "right": "My cousin runs a bakery in Dandenong.", "badPart": "brother", "goodPart": "", "why": "In Australia the word cousin is enough for both men and women.", "level": 1 },
+      { "kind": "gap", "text": "Nobody helped me. I wrote the whole app ___.", "options": ["by me", "me", "myself"], "answer": "myself", "why": "This is the right job for myself: it shows that you did it alone.", "level": 2 },
+      { "kind": "order", "sentence": "I'm the founder of Blue Gum Digital.", "why": "I'm + your role + your business is a clear first line.", "level": 1 },
+      { "kind": "gap", "text": "An Australian says, 'Tom passed out at the gym.' Tom ___.", "options": ["fainted", "finished his course", "won a prize"], "answer": "fainted", "why": "In Australia, pass out means to faint, not to finish your studies.", "level": 2 },
+      { "kind": "fix", "wrong": "Myself Grace, and I manage the ad accounts here.", "right": "I'm Grace, and I manage the ad accounts here.", "badPart": "Myself", "goodPart": "I'm", "why": "'Myself Grace' is common in India. In Australia, start with I'm: I'm Grace.", "level": 1 },
+      { "kind": "gap", "text": "You didn't catch a name on the call. Say: 'Sorry, ___?'", "options": ["what is your good name", "your name is what", "what was your name again"], "answer": "what was your name again", "why": "This is friendly and very common in Australia. Nobody minds if you ask once more.", "level": 2 },
+      { "kind": "order", "sentence": "What do you do for work?", "why": "Australians ask this soon after they meet you. Have one clear sentence ready as your answer.", "level": 1 },
+      { "kind": "gap", "text": "Meet Chloe. She's ___ and my business partner.", "options": ["my cousin sister", "my cousin", "my sister cousin"], "answer": "my cousin", "why": "Cousin already covers everyone. 'She' tells people that Chloe is a woman.", "level": 1 },
+      { "kind": "fix", "wrong": "I passed out from engineering college in 2016.", "right": "I graduated from engineering college in 2016.", "badPart": "passed out", "goodPart": "graduated", "why": "It is normal in India, but Australians will think you fainted. Say graduated.", "level": 1 }
+    ]
+  },
+  {
+    "id": "g-indian-doubt-only",
+    "group": "indian-english",
+    "title": "I have a question, not a doubt",
+    "level": 2,
+    "rule": "To ask something, say 'I have a question'. In Australia, a doubt means you don't believe or trust something. Say 'I'm away' for out of station, and don't add only or itself just to make a point stronger.",
+    "hindiSpeakers": "'Doubt' covers 'सवाल' and 'शंका', and the extra only or itself is Hindi 'ही': 'आज ही' becomes 'today only'. Indians understand it. Australians hear 'today, and no other day'.",
+    "memoryTrick": "Question = I want to know. Doubt = I don't believe it. Only = nothing else.",
+    "right": [
+      "I have a quick question about the contract.",
+      "I'm away until Monday.",
+      "I'll send it today.",
+      "I doubt the courier will come before noon.",
+      "Only managers can see this page."
+    ],
+    "wrongRight": [
+      { "wrong": "I have a doubt about the invoice.", "right": "I have a question about the invoice." },
+      { "wrong": "He is out of station this week.", "right": "He is away this week." },
+      { "wrong": "I'll finish it today only.", "right": "I'll definitely finish it today." },
+      { "wrong": "We are in Sydney only.", "right": "We're right here in Sydney." }
+    ],
+    "drills": [
+      { "kind": "gap", "text": "Before we sign, I have a ___. What happens if we cancel early?", "options": ["doubt", "question", "doubts"], "answer": "question", "why": "You want to know something, so it's a question. 'Doubt' would tell them you don't trust the deal.", "level": 1 },
+      { "kind": "fix", "wrong": "Liam is out of station until next Tuesday.", "right": "Liam is away until next Tuesday.", "badPart": "out of station", "goodPart": "away", "why": "Australians don't use 'out of station'. Say away, or out of town.", "level": 1 },
+      { "kind": "gap", "text": "'I have doubts about this plan,' says your Australian client. She means she ___.", "options": ["isn't sure it will work", "didn't understand one word", "is ready to sign"], "answer": "isn't sure it will work", "why": "In Australia, having doubts means you don't fully believe in something. Ask what worries her.", "level": 2 },
+      { "kind": "fix", "wrong": "I live in Parramatta only, so I can come to your office.", "right": "I live in Parramatta, so I can come to your office.", "badPart": "only", "goodPart": "", "why": "Here only is Hindi 'ही'. Take it out, or say 'I live right here in Parramatta'.", "level": 2 },
+      { "kind": "gap", "text": "___ paid members can download the template.", "options": ["Itself", "Hardly", "Only"], "answer": "Only", "why": "This is the right job for only: it means nobody else can. Put it before the word it limits.", "level": 2 },
+      { "kind": "order", "sentence": "Do you have any questions for me?", "why": "At the end of a demo, ask for questions, not doubts.", "level": 1 },
+      { "kind": "gap", "text": "Sorry, I can't meet on Thursday. I'll be ___ for work.", "options": ["out of town", "out of station", "off station"], "answer": "out of town", "why": "Out of town means you are in another city. Australians don't say 'out of station'.", "level": 1 },
+      { "kind": "fix", "wrong": "Can you clear my doubt about the delivery fee?", "right": "Can you answer my question about the delivery fee?", "badPart": "clear my doubt", "goodPart": "answer my question", "why": "You are asking for information, so say question. And you answer a question.", "level": 2 },
+      { "kind": "gap", "text": "The courier is two days behind, so I ___ the parcel will come today.", "options": ["question", "doubt", "ask"], "answer": "doubt", "why": "Doubt is right here: you don't believe it will happen.", "level": 3 },
+      { "kind": "order", "sentence": "I doubt they'll change the price.", "why": "I doubt + a normal sentence means 'I don't think so'.", "level": 3 },
+      { "kind": "fix", "wrong": "I'll send you the quote today itself.", "right": "I'll send you the quote today.", "badPart": "itself", "goodPart": "", "why": "'Today itself' is 'आज ही' in English words. Say today, or 'before the end of the day'.", "level": 2 },
+      { "kind": "gap", "text": "We answer the phone on weekdays ___. On weekends, please email us.", "options": ["itself", "hardly", "only"], "answer": "only", "why": "Only is correct at the end when it really limits: weekdays and no other days.", "level": 3 }
+    ]
+  }
+]

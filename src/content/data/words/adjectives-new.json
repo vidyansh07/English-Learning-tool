@@ -1,0 +1,107 @@
+[
+  {
+    "id": "w-innovative", "word": "innovative", "pos": "adjective", "level": 3,
+    "hindi": "नई सोच वाला",
+    "meaning": "using new ideas or methods",
+    "replaces": ["new", "creative"],
+    "synonyms": [
+      { "word": "inventive", "nuance": "good at thinking of new things" },
+      { "word": "pioneering", "nuance": "one of the first to do it" },
+      { "word": "novel", "nuance": "formal; new and unusual: a novel idea" }
+    ],
+    "antonyms": ["traditional", "conventional"],
+    "ladder": ["traditional", "modern", "innovative", "revolutionary"],
+    "collocations": ["an innovative idea", "an innovative approach", "an innovative product", "truly innovative"],
+    "examples": [
+      { "context": "client", "text": "You don't need an **innovative** website. You need one that loads fast and shows your prices." },
+      { "context": "social", "text": "The most **innovative** marketing I saw this month: a plumber who draws his quotes." },
+      { "context": "writing", "text": "The council is looking for **innovative** ways to reduce food waste." },
+      { "context": "pitch", "text": "The AI is not the **innovative** part. Letting support workers correct it by voice is." }
+    ],
+    "watchOut": "Every company says 'innovative'. Show what is new instead: 'You can change the roster by voice.'",
+    "distractors": ["vacant", "shy", "talkative", "allergic"]
+  },
+  {
+    "id": "w-fresh", "word": "fresh", "pos": "adjective", "level": 2,
+    "hindi": "ताज़ा",
+    "meaning": "new, different and full of energy",
+    "replaces": ["new", "different"],
+    "synonyms": [
+      { "word": "refreshing", "nuance": "pleasantly different from the usual" },
+      { "word": "new-look", "nuance": "the design has changed: a new-look menu" },
+      { "word": "revitalised", "nuance": "full of life again after a change" }
+    ],
+    "antonyms": ["stale", "tired"],
+    "collocations": ["a fresh start", "a fresh look", "fresh ideas", "a fresh pair of eyes"],
+    "examples": [
+      { "context": "client", "text": "The logo is 15 years old. A **fresh** look would help, but keep the name." },
+      { "context": "social", "text": "Out of **fresh** ideas? Open your inbox. Every customer question is a post." },
+      { "context": "writing", "text": "Could you read this with a **fresh** pair of eyes? I have stared at it all day." },
+      { "context": "pitch", "text": "We took a **fresh** approach to an old problem: the missed call." }
+    ],
+    "distractors": ["devastated", "licensed", "taxable", "insured"]
+  },
+  {
+    "id": "w-up-to-date", "word": "up-to-date", "pos": "adjective", "level": 2,
+    "hindi": "ताज़ा जानकारी वाला",
+    "meaning": "including the latest information or changes",
+    "replaces": ["new", "latest"],
+    "synonyms": [
+      { "word": "current", "nuance": "true and in use right now" },
+      { "word": "updated", "nuance": "somebody changed it recently" },
+      { "word": "well-informed", "nuance": "for people who know the newest facts" }
+    ],
+    "antonyms": ["outdated", "obsolete"],
+    "collocations": ["up-to-date information", "an up-to-date price list", "up-to-date records", "up-to-date training"],
+    "examples": [
+      { "context": "client", "text": "You'll see an **up-to-date** dashboard every morning, so you never have to ask us for a report." },
+      { "context": "social", "text": "Do you have an **up-to-date** link in your profile? Mine led to a deleted page for two months." },
+      { "context": "writing", "text": "Please send me an **up-to-date** price list. The one I have is from last winter." },
+      { "context": "pitch", "text": "Every worker sees the same **up-to-date** care plan, even after a change at midnight." }
+    ],
+    "watchOut": "Use hyphens before a noun: 'an up-to-date list'. After the verb, write 'the list is up to date'.",
+    "distractors": ["shy", "talkative", "allergic", "fluent"]
+  },
+  {
+    "id": "w-original", "word": "original", "pos": "adjective", "level": 3,
+    "hindi": "मौलिक",
+    "meaning": "new and not copied from anyone; also, the first version",
+    "replaces": ["new", "different", "creative"],
+    "synonyms": [
+      { "word": "imaginative", "nuance": "comes from a strong imagination" },
+      { "word": "one-of-a-kind", "nuance": "only one exists" },
+      { "word": "unconventional", "nuance": "does not follow the usual rules" }
+    ],
+    "antonyms": ["copied", "unoriginal"],
+    "ladder": ["copied", "original", "groundbreaking"],
+    "collocations": ["an original idea", "original content", "original photos", "the original invoice"],
+    "examples": [
+      { "context": "client", "text": "Let's use **original** photos of your team. Stock images make you look like everyone else." },
+      { "context": "social", "text": "You don't need an **original** topic. You need your own story about it." },
+      { "context": "writing", "text": "Please send the **original** invoice, not a screenshot of it." },
+      { "context": "pitch", "text": "Reminders are not an **original** idea. The difference is that patients can answer ours." }
+    ],
+    "distractors": ["allergic", "punctual", "forgetful", "shy"]
+  },
+  {
+    "id": "w-emerging", "word": "emerging", "pos": "adjective", "level": 4,
+    "hindi": "उभरता हुआ",
+    "meaning": "new and starting to grow or become known",
+    "replaces": ["new"],
+    "synonyms": [
+      { "word": "budding", "nuance": "at an early stage: a budding writer" },
+      { "word": "developing", "nuance": "still growing and changing" },
+      { "word": "up-and-coming", "nuance": "likely to be popular soon" }
+    ],
+    "antonyms": ["established", "declining"],
+    "ladder": ["emerging", "established", "dominant"],
+    "collocations": ["an emerging market", "an emerging trend", "an emerging brand", "emerging technology"],
+    "examples": [
+      { "context": "client", "text": "Voice replies are an **emerging** trend, so let's test them with ten customers first." },
+      { "context": "social", "text": "How to spot an **emerging** trend: three customers ask for the same thing in one week." },
+      { "context": "writing", "text": "The grant is for **emerging** artists under 30. Applications close on 14 March." },
+      { "context": "pitch", "text": "AI scheduling for small clinics is an **emerging** market, so there is still room for a leader." }
+    ],
+    "distractors": ["washable", "waterproof", "devastated", "refundable"]
+  }
+]

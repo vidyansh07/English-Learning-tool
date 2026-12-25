@@ -1,0 +1,216 @@
+[
+  {
+    "id": "w-obtain", "word": "obtain", "pos": "verb", "level": 4,
+    "hindi": "प्राप्त करना",
+    "meaning": "to get something by asking for it or working for it (formal)",
+    "replaces": ["get"],
+    "synonyms": [
+      { "word": "acquire", "nuance": "You get something valuable, such as skills, customers or a company." },
+      { "word": "secure", "nuance": "You succeed in getting something that was hard to get, such as funding." },
+      { "word": "gain", "nuance": "You get something useful, such as access or trust." }
+    ],
+    "antonyms": ["lose", "give up"],
+    "collocations": ["obtain permission", "obtain consent", "obtain approval", "obtain a licence"],
+    "examples": [
+      { "context": "writing", "text": "Please **obtain** written consent before you post a participant's photo." },
+      { "context": "client", "text": "We **obtained** approval from the landlord last week, so the sign can go up." },
+      { "context": "pitch", "text": "It took us three months to **obtain** the licence, and very few rivals have one." }
+    ],
+    "watchOut": "It is formal. In conversation, 'get' is often better: 'We got the approval.'",
+    "distractors": ["hesitate", "entertain", "paint", "weigh"]
+  },
+  {
+    "id": "w-gain", "word": "gain", "pos": "verb", "level": 3,
+    "hindi": "हासिल करना",
+    "meaning": "to get something useful, often step by step",
+    "replaces": ["get"],
+    "synonyms": [
+      { "word": "earn", "nuance": "You get it because you worked for it." },
+      { "word": "win", "nuance": "You get it because someone chose you." },
+      { "word": "build up", "nuance": "You get more and more of it over time." },
+      { "word": "acquire", "nuance": "Formal. Used for skills, customers or companies." }
+    ],
+    "antonyms": ["lose"],
+    "collocations": ["gain trust", "gain access", "gain experience", "gain followers"],
+    "examples": [
+      { "context": "client", "text": "With one dashboard, you **gain** a clear view of every job." },
+      { "context": "social", "text": "How a small Brisbane florist **gained** 300 local followers without paid ads." },
+      { "context": "pitch", "text": "We **gained** the trust of three care providers by starting with a small pilot." }
+    ],
+    "distractors": ["print", "cook", "advise", "complain"]
+  },
+  {
+    "id": "w-earn", "word": "earn", "pos": "verb", "level": 2,
+    "hindi": "कमाना",
+    "meaning": "to get money, trust or respect because of your work",
+    "replaces": ["get", "make"],
+    "synonyms": [
+      { "word": "bring in", "nuance": "Used for the total money that comes into a business." },
+      { "word": "gain", "nuance": "You get something useful, with or without hard work." },
+      { "word": "win", "nuance": "You get it because someone chose you, not another person." }
+    ],
+    "antonyms": ["lose", "spend"],
+    "collocations": ["earn trust", "earn money", "earn a living", "earn a commission"],
+    "examples": [
+      { "context": "client", "text": "Fast, honest replies **earn** more trust than a big discount." },
+      { "context": "pitch", "text": "Each clinic **earns** us about $400 a month after costs." },
+      { "context": "social", "text": "You can't buy loyal customers. You **earn** them." }
+    ],
+    "distractors": ["repair", "print", "delay", "decorate"]
+  },
+  {
+    "id": "w-attract", "word": "attract", "pos": "verb", "level": 3,
+    "hindi": "आकर्षित करना",
+    "meaning": "to make people interested, so that they come to you",
+    "replaces": ["get", "bring"],
+    "synonyms": [
+      { "word": "draw in", "nuance": "Casual. You pull people in from the street or from their feed." },
+      { "word": "appeal to", "nuance": "People like it, but they may not do anything yet." },
+      { "word": "bring in", "nuance": "The people or the money really arrive." }
+    ],
+    "antonyms": ["repel", "put off"],
+    "collocations": ["attract customers", "attract investors", "attract attention", "attract the right people"],
+    "examples": [
+      { "context": "client", "text": "Right now your ads **attract** students, but your service is for business owners." },
+      { "context": "social", "text": "Want to **attract** better clients? Say clearly who you don't work with." },
+      { "context": "pitch", "text": "This feature will **attract** larger gyms, which pay a higher monthly fee." }
+    ],
+    "distractors": ["repeat", "calculate", "install", "announce"]
+  },
+  {
+    "id": "w-provide", "word": "provide", "pos": "verb", "level": 2,
+    "hindi": "उपलब्ध कराना",
+    "meaning": "to give people something that they need",
+    "replaces": ["give"],
+    "synonyms": [
+      { "word": "supply", "nuance": "You give goods regularly, usually for payment." },
+      { "word": "offer", "nuance": "You make it available, and the person can say yes or no." },
+      { "word": "deliver", "nuance": "You bring or finish what you promised." }
+    ],
+    "antonyms": ["withhold", "take away"],
+    "collocations": ["provide support", "provide training", "provide a quote", "provide more details"],
+    "examples": [
+      { "context": "client", "text": "We **provide** two hours of training, so that your staff feel confident on day one." },
+      { "context": "writing", "text": "Please **provide** your logo and brand colours by Wednesday." },
+      { "context": "pitch", "text": "We **provide** rostering software for small NDIS providers." }
+    ],
+    "watchOut": "Put 'with' before the thing: 'I'll provide you with the details', not 'I'll provide you the details'.",
+    "distractors": ["compare", "blame", "obey", "persuade"]
+  },
+  {
+    "id": "w-offer", "word": "offer", "pos": "verb", "level": 2,
+    "hindi": "पेशकश करना",
+    "meaning": "to say that you can give something, so that the person can choose",
+    "replaces": ["give"],
+    "synonyms": [
+      { "word": "propose", "nuance": "You put forward an idea or a deal for a decision." },
+      { "word": "provide", "nuance": "You really give it. The person doesn't have to choose." },
+      { "word": "make available", "nuance": "You open it for everyone, not only for one person." }
+    ],
+    "antonyms": ["refuse", "withdraw"],
+    "collocations": ["offer a discount", "offer a free trial", "offer advice", "offer two options"],
+    "examples": [
+      { "context": "client", "text": "We **offer** two plans, and you can change between them at any time." },
+      { "context": "social", "text": "We **offer** a free 20-minute website check for local cafés." },
+      { "context": "writing", "text": "I'd like to **offer** you a small pilot before you decide on the full project." }
+    ],
+    "distractors": ["arrive", "divide", "forgive", "sleep"]
+  },
+  {
+    "id": "w-allocate", "word": "allocate", "pos": "verb", "level": 4,
+    "hindi": "आवंटित करना",
+    "meaning": "to decide that money, time or people will be used for one purpose",
+    "replaces": ["give", "put"],
+    "synonyms": [
+      { "word": "assign", "nuance": "You give a task to a person, or a person to a task." },
+      { "word": "set aside", "nuance": "You save money or time, so that it's there later." },
+      { "word": "dedicate", "nuance": "You use it for one purpose and nothing else." }
+    ],
+    "antonyms": ["withhold", "take back"],
+    "collocations": ["allocate a budget", "allocate time", "allocate resources", "allocate staff to a shift"],
+    "examples": [
+      { "context": "client", "text": "I suggest we **allocate** $600 to search ads and $400 to Instagram." },
+      { "context": "writing", "text": "We have **allocated** two hours each week for changes and questions." },
+      { "context": "pitch", "text": "We'll **allocate** half of the funding to product and the rest to sales." }
+    ],
+    "distractors": ["convince", "celebrate", "interview", "apologise"]
+  },
+  {
+    "id": "w-grant", "word": "grant", "pos": "verb", "level": 4,
+    "hindi": "मंज़ूरी देना",
+    "meaning": "to officially give someone access, permission or money",
+    "replaces": ["give"],
+    "synonyms": [
+      { "word": "award", "nuance": "You give a prize, a contract or money after choosing a winner." },
+      { "word": "allow", "nuance": "The everyday word. You say yes to an action." },
+      { "word": "approve", "nuance": "You officially say yes to a request or a plan." }
+    ],
+    "antonyms": ["refuse", "deny", "revoke"],
+    "collocations": ["grant access", "grant permission", "grant a licence", "grant an extension"],
+    "examples": [
+      { "context": "client", "text": "Could you **grant** us access to your ad account today?" },
+      { "context": "writing", "text": "The council has **granted** permission for the outdoor sign." },
+      { "context": "social", "text": "Security tip: **grant** admin access only to the people who need it." }
+    ],
+    "watchOut": "'A grant' (noun) is money that you don't pay back: 'We received a small business grant.'",
+    "distractors": ["persuade", "weigh", "cook", "commute"]
+  },
+  {
+    "id": "w-support", "word": "support", "pos": "verb", "level": 2,
+    "hindi": "सहायता करना",
+    "meaning": "to help someone or something over time, so that things keep going well",
+    "replaces": ["help"],
+    "synonyms": [
+      { "word": "assist", "nuance": "A little formal. You help with one clear task." },
+      { "word": "back", "nuance": "You agree with someone and stand behind them." },
+      { "word": "look after", "nuance": "You take care of a person, a shop or an account." }
+    ],
+    "antonyms": ["oppose", "undermine"],
+    "collocations": ["support a team", "support a participant", "support a decision", "support growth"],
+    "examples": [
+      { "context": "client", "text": "We **support** you for 30 days after the launch, at no extra cost." },
+      { "context": "writing", "text": "The app **supports** workers with clear notes before every shift." },
+      { "context": "pitch", "text": "Our tool **supports** coordinators. It doesn't replace them." }
+    ],
+    "distractors": ["purchase", "invent", "translate", "park"]
+  },
+  {
+    "id": "w-guide", "word": "guide", "pos": "verb", "level": 3,
+    "hindi": "रास्ता दिखाना",
+    "meaning": "to show someone the right way, step by step",
+    "replaces": ["help", "show"],
+    "synonyms": [
+      { "word": "lead", "nuance": "You go first, and other people follow." },
+      { "word": "steer", "nuance": "You gently move a person or a conversation in one direction." },
+      { "word": "coach", "nuance": "You help someone build a skill with practice and feedback." }
+    ],
+    "antonyms": ["mislead", "confuse"],
+    "collocations": ["guide a client through the setup", "guide a decision", "guide the conversation", "guide new staff"],
+    "examples": [
+      { "context": "client", "text": "I'll **guide** you through the setup, one screen at a time." },
+      { "context": "social", "text": "Good questions **guide** a sales call better than a long speech." },
+      { "context": "writing", "text": "This checklist **guides** new support workers through their first shift." }
+    ],
+    "distractors": ["refund", "reward", "purchase", "forgive"]
+  },
+  {
+    "id": "w-enable", "word": "enable", "pos": "verb", "level": 4,
+    "hindi": "सक्षम बनाना",
+    "meaning": "to make it possible for someone to do something",
+    "replaces": ["help", "let"],
+    "synonyms": [
+      { "word": "allow", "nuance": "You give someone the chance or the permission." },
+      { "word": "empower", "nuance": "You give people confidence and control. It can sound like a slogan." },
+      { "word": "equip", "nuance": "You give people the tools or skills that they need." }
+    ],
+    "antonyms": ["prevent", "block"],
+    "collocations": ["enable staff to work faster", "enable online payments", "enable notifications", "enable growth"],
+    "examples": [
+      { "context": "client", "text": "Online booking **enables** patients to choose a time without calling you." },
+      { "context": "writing", "text": "Please **enable** notifications, so that you don't miss an enquiry." },
+      { "context": "pitch", "text": "This funding will **enable** us to hire two developers and finish the app." }
+    ],
+    "watchOut": "Put 'to' after the person: 'It enables you to save time', not 'It enables you save time'.",
+    "distractors": ["describe", "complain", "greet", "decorate"]
+  }
+]

@@ -1,0 +1,12 @@
+.top { display: flex; align-items: center; gap: 10px; min-height: 48px; margin-bottom: 12px; }
+.title { flex: 1; min-width: 0; font-family: var(--display); font-weight: 700; font-size: 1.12rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.intro { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--s4); padding: var(--s4) 0; text-align: center; }
+.intro p { max-width: 42ch; font-size: 1.1rem; }
+.result { flex: 1; display: flex; flex-direction: column; align-items: center; gap: var(--s4); padding: var(--s5) 0; text-align: center; animation: rise 0.35s; }
+.stats { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.stat { min-width: 104px; padding: 12px 16px; border-radius: var(--r); background: var(--tint, var(--lagoon-tint)); color: var(--deep, var(--lagoon-deep)); font-weight: 600; }
+.stat strong { display: block; font-family: var(--display); font-size: 1.75rem; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.actions { display: flex; flex-direction: column; gap: 12px; width: min(100%, 360px); }
+.body { width: 100%; text-align: left; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.won:empty { display: none; }

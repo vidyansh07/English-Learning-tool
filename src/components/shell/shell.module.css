@@ -1,0 +1,40 @@
+.app { min-height: 100dvh; display: flex; flex-direction: column; }
+.skip { position: absolute; left: 12px; top: 0; transform: translateY(-120%); z-index: 50; padding: 10px 16px; background: var(--ink); color: var(--bg); border-radius: 12px; }
+.skip:focus { transform: translateY(12px); }
+.top { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 6px; padding: calc(env(safe-area-inset-top) + 8px) 16px 8px; background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(8px); }
+.logo { display: inline-flex; align-items: center; gap: 8px; margin-right: auto; font-family: var(--display); font-weight: 800; font-size: 1.45rem; letter-spacing: -0.02em; color: var(--ink); text-decoration: none; }
+/* When large text leaves no room, the word wraps to a second line that is cut off: the bird stays, the page does not slide. */
+.top .logo { flex: 0 1 auto; flex-wrap: wrap; align-content: flex-start; min-width: 36px; height: 44px; overflow: hidden; }
+.top .logo > * { height: 44px; line-height: 44px; }
+.stat { flex: none; display: inline-flex; align-items: center; gap: 5px; min-height: 44px; padding: 0 9px; border-radius: 14px; font-family: var(--display); font-weight: 700; font-size: 1.05rem; color: var(--ink); text-decoration: none; font-variant-numeric: tabular-nums; }
+.stat:hover { background: var(--bg-2); }
+.flame { color: var(--line-2); }
+.flameOn { color: var(--wattle); }
+.gem { color: var(--lagoon); }
+.main { flex: 1; width: 100%; max-width: 760px; margin: 0 auto; padding: 12px 16px calc(var(--tabbar) + env(safe-area-inset-bottom) + 32px); outline: none; }
+.tabs { position: fixed; inset: auto 0 0; z-index: 30; display: flex; padding: 6px 6px calc(6px + env(safe-area-inset-bottom)); background: var(--card); border-top: 2px solid var(--line); }
+.tab { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; min-height: 56px; border-radius: 16px; color: var(--ink-2); font-weight: 600; font-size: min(0.82rem, 5vw); text-decoration: none; }
+.tab:hover { background: var(--bg-2); }
+.tab[aria-current="page"] { background: var(--lagoon-tint); color: var(--lagoon-deep); }
+.offline { margin: 0 16px 8px; padding: 8px 14px; border-radius: 12px; background: var(--wattle-tint); color: var(--wattle-deep); font-weight: 600; font-size: 0.93rem; text-align: center; }
+@media (min-width: 960px) {
+  .app { display: grid; grid-template-columns: 232px minmax(0, 1fr); grid-template-rows: auto auto 1fr; }
+  .top { grid-column: 2; justify-content: flex-end; padding-inline: 32px; }
+  .top .logo { display: none; }
+  .offline { grid-column: 2; }
+  .main { grid-column: 2; max-width: 1040px; padding: 8px 32px 64px; }
+  .tabs { position: sticky; top: 0; grid-column: 1; grid-row: 1 / -1; height: 100dvh; flex-direction: column; justify-content: flex-start; gap: 4px; padding: 20px 16px; border-top: 0; border-right: 2px solid var(--line); }
+  .tab { flex: none; flex-direction: row; justify-content: flex-start; gap: 14px; min-height: 52px; padding: 0 16px; font-size: 1.05rem; font-family: var(--display); }
+}
+/* em, not px: a small screen and a large text setting both leave little room. */
+@media (max-width: 21.6em) { .stat { padding-inline: 5px; } .top { padding-inline: 10px; } }
+@media (max-width: 13em) { .stat { gap: 3px; padding-inline: 3px; font-size: 0.9rem; } }
+.railLogo { display: none; }
+@media (min-width: 960px) { .railLogo { display: inline-flex; margin: 0 0 18px 6px; font-size: 1.7rem; } }
+
+.focus { min-height: 100dvh; display: flex; flex-direction: column; }
+.focusMain { flex: 1; display: flex; flex-direction: column; width: 100%; max-width: 720px; margin: 0 auto; padding: calc(env(safe-area-inset-top) + 12px) 16px calc(env(safe-area-inset-bottom) + 24px); outline: none; }
+
+.toasts { position: fixed; z-index: 60; left: 50%; top: calc(env(safe-area-inset-top) + 66px); transform: translateX(-50%); width: min(92vw, 420px); display: flex; flex-direction: column; gap: 8px; pointer-events: none; }
+.toast { pointer-events: auto; display: flex; align-items: center; gap: 14px; padding: 12px 14px; border-radius: 18px; background: var(--ink); color: var(--bg); box-shadow: 0 14px 34px -14px rgb(0 0 0 / 0.55); animation: rise 0.3s; }
+.toastIcon { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 14px; background: var(--wattle); color: var(--wattle-on); }

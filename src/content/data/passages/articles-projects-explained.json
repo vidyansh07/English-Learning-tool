@@ -1,0 +1,143 @@
+[
+  {
+    "id": "ap-explain-ai-agent",
+    "title": "Explaining AI agents",
+    "domain": "ai",
+    "level": 2,
+    "text": "People often ask me: what is [[an]] AI agent? I tell them to imagine [[a]] new team member who never sleeps. You give this person [[a]] job, some rules and your calendar. When [[a]] customer writes at midnight, the agent reads [[the]] message, finds [[a]] free slot and books it. If it isn't sure, it asks [[a]] person on your team. That way, you stay in [[–]] control.",
+    "reasons": [
+      "You mean any AI agent. The A in AI is said 'ay', a vowel sound.",
+      "This is an imaginary person, mentioned for the first time.",
+      "One job, and we don't know yet which one.",
+      "Any customer, not one you know.",
+      "It is the message this customer just wrote.",
+      "Any slot will do. You can count slots, and the next word is free.",
+      "Any person on the team can help.",
+      "'In control' is a fixed phrase with no article."
+    ]
+  },
+  {
+    "id": "ap-project-dentist-assistant",
+    "title": "Fewer missed calls in Hobart",
+    "domain": "ai",
+    "level": 3,
+    "text": "We built [[an]] AI assistant for [[a]] dentist in Hobart. Before that, she missed about 12 calls [[a]] day, because her only receptionist was busy with patients. Now, when nobody picks up, [[the]] assistant sends [[a]] text in less than [[a]] minute. It offers three free times and books the one that suits. In [[the]] first month, 40 missed callers booked a visit this way. There's no magic here. It's just [[–]] good timing.",
+    "reasons": [
+      "First mention. The A in AI is said 'ay', a vowel sound.",
+      "It is a job, and your listener doesn't know this dentist yet.",
+      "It means 'in each day'.",
+      "Second mention: it is the assistant you just told us about.",
+      "One message to each caller. You can count texts.",
+      "'Less than a minute' means 'less than one minute'.",
+      "'First' takes 'the': there is only one first month.",
+      "You can't count timing, so no article, even with 'good' in front."
+    ]
+  },
+  {
+    "id": "ap-project-plumber-site",
+    "title": "Tom's new website",
+    "domain": "web",
+    "level": 2,
+    "text": "My client Tom is [[a]] plumber. He had [[an]] old website that didn't work on phones. We built him [[a]] new one with four pages and [[a]] big 'Call now' button. [[The]] button follows you down [[the]] page, so you can always find it. He also shows [[–]] honest prices, because most people hate [[–]] surprises. Now he gets about nine enquiries [[a]] week, up from three.",
+    "reasons": [
+      "It is his job, and many people do this job.",
+      "First mention. Old starts with a vowel sound.",
+      "First mention of the new site. New starts with a consonant sound.",
+      "The button is a new detail in the story.",
+      "Second mention: it is the 'Call now' button.",
+      "It is the page you are looking at.",
+      "Plural and not known. Honest is a trap: 'prices' is plural, so no 'an'.",
+      "You mean surprises in general.",
+      "It means 'in each week'."
+    ]
+  },
+  {
+    "id": "ap-project-care-roster-app",
+    "title": "The roster with 14 colours",
+    "domain": "care",
+    "level": 4,
+    "text": "A care provider in Newcastle came to us with [[an]] unusual problem: nobody could read [[the]] roster. It was [[a]] spreadsheet with 14 colours. We sat with six support workers, one at [[a]] time, and listened. Then we built [[a]] simple app that shows just two things: your next shift and [[the]] person you will support. If anything changes, you get [[a]] message straight away. We also asked two participants to test [[the]] app, because [[the]] best ideas often come from the people who live with our decisions.",
+    "reasons": [
+      "First mention. Unusual starts with 'un', a vowel sound.",
+      "This provider has one roster, so it is clear which one.",
+      "You are saying what kind of thing it was, for the first time.",
+      "'One at a time' is a fixed phrase: first one person, then the next.",
+      "The app is new in this story.",
+      "'You will support' says exactly which person.",
+      "Each change sends one new message.",
+      "Second mention: it is the app you just described.",
+      "'Best' takes 'the'."
+    ]
+  },
+  {
+    "id": "ap-explain-seo-librarian",
+    "title": "SEO without the jargon",
+    "domain": "marketing",
+    "level": 3,
+    "text": "Think of Google as [[a]] busy librarian. [[The]] librarian can't read every book for you, so she looks at [[the]] title of each one and at what other readers say about it. SEO means making your website easy for her to understand. It isn't [[a]] trick, and it takes [[–]] time, often six months or more. But once you're on [[the]] first page, you don't pay for each click. That's why I call it [[an]] investment, not [[a]] cost.",
+    "reasons": [
+      "This is an imaginary person, mentioned for the first time.",
+      "Second mention: the librarian you just imagined.",
+      "Each book has one title, so say the title of it.",
+      "It means one of many tricks. You can count tricks.",
+      "'Take time' is a fixed phrase. Time can't be counted here.",
+      "'First' takes 'the': there is only one first page.",
+      "One kind of thing. Investment starts with a vowel sound.",
+      "It pairs with 'an investment': one kind of thing."
+    ]
+  },
+  {
+    "id": "ap-explain-api-waiter",
+    "title": "APIs in plain words",
+    "domain": "web",
+    "level": 3,
+    "text": "Clients often ask me, 'What is [[an]] API, in plain words?' I tell them to imagine [[a]] restaurant. There's [[a]] waiter who takes your order to [[the]] kitchen and comes back with your food. You never see what happens in there. APIs do [[the]] same job for two apps. Your website asks for [[the]] latest prices, and your stock system sends them back in [[a]] second. Nobody has to copy anything by [[–]] hand.",
+    "reasons": [
+      "You mean any API. The letter A is said 'ay', a vowel sound.",
+      "Any restaurant is fine in this picture.",
+      "First mention: we don't know this waiter yet.",
+      "A restaurant has one kitchen, so it is clear which one.",
+      "'Same' needs 'the'.",
+      "'Latest' works like 'best' and 'biggest', so it takes 'the'.",
+      "'In a second' means 'very fast'.",
+      "'By hand' is a fixed phrase with no article."
+    ]
+  },
+  {
+    "id": "ap-project-gym-morning-class",
+    "title": "How a gym filled its 6 am class",
+    "domain": "marketing",
+    "level": 4,
+    "text": "Priya runs [[a]] gym in Parramatta, and her 6 am class was almost empty. Everyone told her to lower [[the]] price. We left it alone and changed [[the]] message instead. In our experience, [[–]] busy parents care more about [[–]] time than muscles, so the ad said: 'Be home before your kids wake up.' We spent $15 [[a]] day for two weeks. [[The]] class went from four people to eighteen. It wasn't [[a]] huge campaign, but it made [[an]] honest promise that Priya could keep.",
+    "reasons": [
+      "Your listener hears about this gym for the first time.",
+      "The class has one price, so it is clear which one.",
+      "It means what the ad says about this class.",
+      "You mean busy parents in general.",
+      "Time in general can't be counted.",
+      "It means 'for each day'.",
+      "It is the 6 am class you already talked about.",
+      "You are saying what kind of campaign it was.",
+      "The h in honest is silent, so use 'an'."
+    ]
+  },
+  {
+    "id": "ap-project-from-scripts-to-product",
+    "title": "Why I built my own product",
+    "domain": "ai",
+    "level": 5,
+    "text": "I didn't plan to build [[a]] product. I was [[a]] freelancer, and every client had [[the]] same complaint: enquiries arrived at [[–]] night, and nobody answered until morning. At [[–]] first, I wrote a separate script for each client. After [[the]] fifth one, I realised I was solving one problem again and again. So I turned my scripts into [[an]] app that any small business can set up in under [[an]] hour. It has [[a]] deliberately short list of features, because in my experience [[–]] software that tries to do everything does nothing well.",
+    "reasons": [
+      "You had no product in mind yet, so it can't be 'the product'.",
+      "It is a job, and many people do it.",
+      "'Same' needs 'the'.",
+      "'At night' has no article. But we say 'in the morning'.",
+      "'At first' means 'in the beginning'. It has no article.",
+      "'Fifth' points to one exact script, like 'first' and 'second'.",
+      "First mention. App starts with a vowel sound.",
+      "The h in hour is silent, so use 'an'.",
+      "One list of many possible lists. The next word is deliberately.",
+      "Software in general can't be counted."
+    ]
+  }
+]

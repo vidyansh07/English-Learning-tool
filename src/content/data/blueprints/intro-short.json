@@ -1,0 +1,330 @@
+[
+  {
+    "id": "b-intro-ten-seconds",
+    "title": "The 10-second answer",
+    "stage": "intro",
+    "channel": "pitch",
+    "domain": "general",
+    "level": 2,
+    "seconds": 10,
+    "goal": "Say what you do in one breath and make the other person curious.",
+    "when": "In a lift, at a café or at the school gate, when someone asks, 'So, what do you do?'",
+    "steps": [
+      { "label": "Your name", "purpose": "Two words are enough. No title and no history.", "starter": "I'm {name}." },
+      { "label": "The problem they know", "purpose": "Start with a situation the listener has seen, so they nod.", "starter": "You know how {audience} struggle with …" },
+      { "label": "What you build", "purpose": "Name the thing you make, then stop talking.", "starter": "We help with that. We build {service}." }
+    ],
+    "script": "I'm {name}. You know how {audience} struggle with {problem}? We help with that. We build {service}.",
+    "powerWords": ["You know how", "struggle with", "We help with that", "We build"],
+    "swaps": [
+      { "weak": "Myself {name}.", "strong": "I'm {name}.", "why": "In English, we don't use 'myself' to give our name. 'I'm' is short and natural." },
+      { "weak": "We are providing all kinds of IT solutions and services.", "strong": "We build {service}.", "why": "Name the real thing. 'IT solutions' could mean anything, so nobody remembers it." },
+      { "weak": "Basically, we do many things for many companies.", "strong": "You know how {audience} struggle with {problem}?", "why": "One clear problem is easier to remember than a long list." }
+    ],
+    "keyPoints": [
+      { "label": "Give your name", "cues": ["i'm", "i am", "my name is", "my name's", "call me"] },
+      { "label": "Mention a problem people know", "cues": ["struggle", "you know how", "problem", "trouble with", "find it hard", "tired of"] },
+      { "label": "Say what you build or do", "cues": ["we build", "i build", "we make", "we create", "we help", "help with that"] }
+    ],
+    "mistakes": [
+      "Telling your whole story. Ten seconds is one breath, so stop and let them ask.",
+      "Saying 'I am founder'. A job needs a small word in front: 'I'm the founder' or 'I'm a designer'."
+    ],
+    "prompt": "You are in a lift in {city}. A stranger smiles and asks, 'So, what do you do?' Answer in 10 seconds, then stop."
+  },
+  {
+    "id": "b-intro-thirty-seconds",
+    "title": "30 seconds with one real example",
+    "stage": "intro",
+    "channel": "call",
+    "domain": "general",
+    "level": 2,
+    "seconds": 30,
+    "goal": "Explain your work through one real example, then pass the conversation back.",
+    "when": "At the start of a first call, when the client says, 'Tell me a bit about yourself.'",
+    "steps": [
+      { "label": "Name and place", "purpose": "Tell them who you are and where you are, in one line.", "starter": "Hi, I'm {name} from {business} in {city}." },
+      { "label": "What and who", "purpose": "Say what you make and who it is for.", "starter": "We build {service} for {audience}." },
+      { "label": "One example", "purpose": "Show one real job: the problem, the project and the result.", "starter": "Here's a quick example. One client was …" },
+      { "label": "Over to them", "purpose": "End with a question so it becomes a conversation.", "starter": "What about you? What are you …" }
+    ],
+    "script": "Hi, I'm {name} from {business} in {city}. We build {service} for {audience}. Here's a quick example. One client was struggling with {problem}, so we built {project}. It {solution}. In that project, the result was {result}. What about you? What are you working on at the moment?",
+    "powerWords": ["Here's a quick example", "One client was struggling with", "In that project", "the result was", "at the moment"],
+    "swaps": [
+      { "weak": "We provide end-to-end services to all types of clients, from small shops to big multinationals.", "strong": "We build {service} for {audience}.", "why": "When you say 'all types', nobody thinks you mean them. Choose one group." },
+      { "weak": "We have done many successful projects.", "strong": "One client was struggling with {problem}, so we built {project}.", "why": "One real example is stronger than the word 'successful'." },
+      { "weak": "So yeah, that's it from my side.", "strong": "What about you? What are you working on at the moment?", "why": "A question gives the client an easy way to start talking." }
+    ],
+    "keyPoints": [
+      { "label": "Say who you are and where", "cues": ["i'm", "i am", "my name is", "based in", "here in"] },
+      { "label": "Say who you work for", "cues": ["we build", "we work with", "we help", "our clients are", "we make"] },
+      { "label": "Give one example", "cues": ["example", "one client", "for instance", "one of our clients", "last year", "recently"] },
+      { "label": "Share the result", "cues": ["the result", "as a result", "went up", "now they", "we saw"] },
+      { "label": "Ask about them", "cues": ["what about you", "how about you", "what are you working on", "tell me about you", "what do you do"] }
+    ],
+    "mistakes": [
+      "Saying 'one of my client'. After 'one of', use the plural: 'one of my clients'.",
+      "Giving three examples. One is enough, and the client can ask for more.",
+      "Finishing with silence. End on a question, not on 'that's all'."
+    ],
+    "prompt": "A new client says, 'Tell me a bit about yourself.' You have 30 seconds. Use one real project, then ask them a question."
+  },
+  {
+    "id": "b-intro-sixty-seconds",
+    "title": "The 60-second story: why you started",
+    "stage": "intro",
+    "channel": "pitch",
+    "domain": "general",
+    "level": 3,
+    "seconds": 60,
+    "goal": "Tell the short story of why your business exists and where it is going.",
+    "when": "At a partner meeting or a business breakfast, when each person gets one minute to speak.",
+    "steps": [
+      { "label": "Who and where", "purpose": "Give the facts quickly so you can reach the story.", "starter": "My name's {name}, and I'm {role}." },
+      { "label": "The frustration", "purpose": "Share the thing that bothered you. This is why people listen.", "starter": "It started with a simple frustration. I kept meeting …" },
+      { "label": "What you do now", "purpose": "Connect the frustration to your work today.", "starter": "So that became our job. We build {service} for …" },
+      { "label": "Your proudest project", "purpose": "Prove it with one project and one number.", "starter": "The project I'm proudest of is {project}." },
+      { "label": "The future", "purpose": "Show direction, not only today's work.", "starter": "Over the next few years, we want to {vision}." },
+      { "label": "A small ask", "purpose": "Tell the room exactly how they can help you.", "starter": "If you know someone who …" }
+    ],
+    "script": "My name's {name}, and I'm {role}. Our business is called {business}, and we're based in {city}. It started with a simple frustration. I kept meeting {audience}. They were great at their work, but they struggled with {problem}. Nobody had shown them a simpler way. So that became our job. We build {service} for people like them. The project I'm proudest of is {project}. It {solution}, and the result was {result}. What I enjoy most is seeing a tired owner get their evenings back. Over the next few years, we want to {vision}. If you know someone with the same problem, I'd love a quick chat with them.",
+    "powerWords": ["a simple frustration", "I kept meeting", "that became our job", "I'm proudest of", "Over the next few years", "I'd love a quick chat"],
+    "swaps": [
+      { "weak": "I started this company because there is a lot of scope.", "strong": "It started with a simple frustration.", "why": "'Scope' in this sense is Indian English. A personal reason is also warmer." },
+      { "weak": "We have done so many good projects that it's hard for me to choose the best one.", "strong": "The project I'm proudest of is {project}.", "why": "'Proudest of' shows feeling, and then you can name the real thing." },
+      { "weak": "In future, we will become a leading company.", "strong": "Over the next few years, we want to {vision}.", "why": "'Leading' is empty. Say what you want to change." },
+      { "weak": "Please give me some business.", "strong": "If you know someone with the same problem, I'd love a quick chat with them.", "why": "A small, clear ask feels comfortable, so people really do it." }
+    ],
+    "keyPoints": [
+      { "label": "Say why you started", "cues": ["frustration", "started", "i kept meeting", "i noticed", "because i saw", "it bothered me"] },
+      { "label": "Say what you build now", "cues": ["so now we", "we build", "today we", "we help", "to solve"] },
+      { "label": "Name one project and its result", "cues": ["proudest", "the result was", "one project", "best project", "we built"] },
+      { "label": "Share your vision", "cues": ["next few years", "we want to", "in five years", "our dream", "our goal", "in the future"] },
+      { "label": "Make a small ask", "cues": ["if you know someone", "quick chat", "introduce me", "come and find me", "love to talk", "talk to me"] }
+    ],
+    "mistakes": [
+      "Starting with the year your company was registered. Start with the reason instead.",
+      "Saying 'since three years'. Use 'for' with a length of time: 'for three years'.",
+      "Rushing the end. Slow down for the vision and the ask, because people remember the last line."
+    ],
+    "prompt": "It is your turn at a business breakfast in {city}. You have one minute. Tell the room why you started and what you want to build next."
+  },
+  {
+    "id": "b-intro-stranger-call",
+    "title": "Calling someone who doesn't know you",
+    "stage": "intro",
+    "channel": "call",
+    "domain": "general",
+    "level": 3,
+    "seconds": 30,
+    "goal": "Be polite and quick, and let the person say no easily.",
+    "when": "On a first phone call to a business owner who has never heard of you. Their answers come between your lines.",
+    "steps": [
+      { "label": "Say who you are", "purpose": "Give your name and business before they can wonder.", "starter": "Hi {client}, my name's {name}, from {business}." },
+      { "label": "Be honest", "purpose": "Admit that you don't know each other. It lowers their guard.", "starter": "We haven't spoken before, so I'll be brief." },
+      { "label": "Ask for a small time", "purpose": "A tiny, exact number is easy to accept.", "starter": "Do you have thirty seconds?" },
+      { "label": "Give the reason", "purpose": "Say why you called them and not someone else.", "starter": "I'm calling because …" },
+      { "label": "Leave the door open", "purpose": "Ask one yes-or-no question and offer an easy exit.", "starter": "Is that something you're dealing with …" }
+    ],
+    "script": "Hi {client}, my name's {name}, from {business}. We haven't spoken before, so I'll be brief. Do you have thirty seconds?\n\nThank you. I'm calling because we build {service} for {audience}, and a lot of them struggle with {problem}. Is that something you're dealing with at the moment?\n\nIf it isn't, no worries at all. I'll let you go.",
+    "powerWords": ["We haven't spoken before", "I'll be brief", "I'm calling because", "dealing with at the moment", "no worries at all"],
+    "swaps": [
+      { "weak": "Good morning sir, how are you doing today?", "strong": "Hi {client}, my name's {name}, from {business}.", "why": "Australians use first names. 'Sir' plus a long greeting sounds like a sales script." },
+      { "weak": "Kindly give me some of your valuable time.", "strong": "Do you have thirty seconds?", "why": "'Some time' could mean an hour, and 'valuable time' is a sales line. Thirty seconds is easy to accept." },
+      { "weak": "I am calling regarding our services.", "strong": "I'm calling because a lot of {audience} struggle with {problem}.", "why": "Talk about their problem first. Your services come later." }
+    ],
+    "keyPoints": [
+      { "label": "Say your name and business", "cues": ["my name's", "my name is", "this is", "i'm calling from", "here from"] },
+      { "label": "Admit you haven't met", "cues": ["haven't spoken", "haven't met", "don't know me", "first time", "out of the blue"] },
+      { "label": "Ask for a small amount of time", "cues": ["thirty seconds", "30 seconds", "one minute", "a minute", "i'll be brief", "quick"] },
+      { "label": "Give the reason for the call", "cues": ["calling because", "reason i'm calling", "i noticed", "struggle", "the reason for"] },
+      { "label": "Offer an easy exit", "cues": ["no worries", "let you go", "no problem", "not a priority", "if it isn't", "if not"] }
+    ],
+    "mistakes": [
+      "Speaking fast because you are nervous. Pause after your name so they can catch it.",
+      "Reading your lines from the screen. Write down three words, not the full script, so you still sound like you.",
+      "Pushing after a 'no'. Thank them and finish. People remember the good manners."
+    ],
+    "prompt": "Call {client}, who has never heard of you. You have 30 seconds. Say who you are, why you called and give them an easy way out."
+  },
+  {
+    "id": "b-intro-referral-call",
+    "title": "When a friend gave you their number",
+    "stage": "intro",
+    "channel": "call",
+    "domain": "web",
+    "level": 3,
+    "seconds": 35,
+    "goal": "Use the name of the person you both know, but don't assume you already have the job.",
+    "when": "On a call to someone after a happy client has suggested you.",
+    "steps": [
+      { "label": "Name the link early", "purpose": "The shared name turns a stranger into a warm contact.", "starter": "Grace suggested I give you a call." },
+      { "label": "Say what you did for them", "purpose": "One line about the real job, so they know why your name came up.", "starter": "I helped her clinic with …" },
+      { "label": "Don't assume", "purpose": "Show that you want to hear their own story.", "starter": "I don't want to assume it's the same …" },
+      { "label": "Ask, then be fair", "purpose": "Invite them to talk and promise an honest answer.", "starter": "Could you tell me a little about …" }
+    ],
+    "script": "Hi {client}, it's {name} from {business}. Grace Nguyen suggested I give you a call. I helped her clinic with its online bookings last year, and she mentioned you've been looking at something similar. I don't want to assume it's the same problem, though. Could you tell me a little about what's going on at your end? If I can help, I'll tell you how. If I can't, I'll try to point you to someone who can.",
+    "powerWords": ["suggested I give you a call", "she mentioned", "something similar", "I don't want to assume", "at your end", "point you to someone"],
+    "swaps": [
+      { "weak": "I got your number from one person. I think you know her.", "strong": "Grace Nguyen suggested I give you a call.", "why": "'One person' sounds like a secret list. A real name, and the word 'suggested', show that Grace trusts you." },
+      { "weak": "You need the same system as her.", "strong": "I don't want to assume it's the same problem, though.", "why": "Every business is different. Asking first shows respect." },
+      { "weak": "We can do anything you want. Just tell me what you need and leave the rest to us.", "strong": "If I can't help, I'll try to point you to someone who can.", "why": "Nobody can do everything. Honesty protects Grace's good name too." }
+    ],
+    "keyPoints": [
+      { "label": "Name the person you both know", "cues": ["suggested", "recommended", "mentioned", "told me about you", "gave me your number", "passed on"] },
+      { "label": "Say how you helped that person", "cues": ["i helped", "we helped", "worked with", "we built", "last year"] },
+      { "label": "Don't assume you know the problem", "cues": ["don't want to assume", "might be different", "not sure if", "may not be the same", "every business"] },
+      { "label": "Ask an open question", "cues": ["could you tell me", "tell me a little", "what's going on", "what's happening", "can you walk me through"] }
+    ],
+    "mistakes": [
+      "Sharing private details about the friend's business. Say what you did, not how much they paid.",
+      "Saying 'She suggested me to call you'. Say 'She suggested I call you', without 'me to'."
+    ],
+    "prompt": "Grace, a happy client, gave you {client}'s number. Call {client}. Mention Grace early, then ask about the real problem."
+  },
+  {
+    "id": "b-intro-networking",
+    "title": "Meeting people at an Aussie networking night",
+    "stage": "intro",
+    "channel": "pitch",
+    "domain": "general",
+    "level": 2,
+    "seconds": 30,
+    "goal": "Start with the room, not your job, and leave with one real contact.",
+    "when": "At a business event, standing near the coffee or the snacks. The other person speaks between your lines.",
+    "steps": [
+      { "label": "Open with the moment", "purpose": "Talk about something you both just saw or heard.", "starter": "How did you find that last talk?" },
+      { "label": "One light line about you", "purpose": "Give a short answer, not a pitch.", "starter": "I'm with {business} here in {city}." },
+      { "label": "Get them talking", "purpose": "Ask about their work this month. Real answers are more fun.", "starter": "What are you working on this month?" },
+      { "label": "Leave politely", "purpose": "Exit early and warmly, with a way to stay in touch.", "starter": "I won't keep you all night, but …" }
+    ],
+    "script": "Hi, I'm {name}. I don't think we've met. How did you find that last talk?\n\nI liked the part about pricing too. I'm with {business} here in {city}. We build {service}, mostly for {audience}. How about you?\n\nThat sounds interesting. What are you working on this month?\n\nI won't keep you all night, but I'd love to stay in touch. Are you on LinkedIn?",
+    "powerWords": ["I don't think we've met", "How did you find", "mostly for", "I won't keep you", "stay in touch"],
+    "swaps": [
+      { "weak": "What is your good name?", "strong": "I'm {name}. I don't think we've met.", "why": "'Good name' is a translation from Hindi. Give your name first and they will give theirs." },
+      { "weak": "Here is my card. Please call me for any requirement.", "strong": "I'd love to stay in touch. Are you on LinkedIn?", "why": "A card with a pitch feels pushy. A small, friendly step works better." },
+      { "weak": "How was the talk as per you?", "strong": "How did you find that last talk?", "why": "In Australia, 'How did you find it?' means 'What did you think of it?'" }
+    ],
+    "keyPoints": [
+      { "label": "Open with something in the room", "cues": ["last talk", "the speaker", "how did you find", "the food", "first time here", "what brings you"] },
+      { "label": "Say your work in one line", "cues": ["i'm with", "i work with", "we build", "we help", "i run"] },
+      { "label": "Ask about their work", "cues": ["how about you", "what about you", "working on", "what do you do", "keeping you busy"] },
+      { "label": "Suggest a way to stay in touch", "cues": ["stay in touch", "linkedin", "connect", "grab a coffee", "keep in touch", "swap numbers"] }
+    ],
+    "mistakes": [
+      "Looking over the person's shoulder for someone better. Give each person your full two minutes.",
+      "Giving the full 60-second pitch to one person holding a sausage roll. One line is enough."
+    ],
+    "prompt": "You are at a business event in {city}. The talk has just finished, and someone is standing alone near the coffee. Go and say hello."
+  },
+  {
+    "id": "b-intro-small-talk",
+    "title": "From small talk to business in one move",
+    "stage": "intro",
+    "channel": "video",
+    "domain": "general",
+    "level": 2,
+    "seconds": 30,
+    "goal": "Warm up for a few seconds, then move to the agenda without a bump.",
+    "when": "In the first minute of a video call, while people check their sound and camera. The client answers between your lines.",
+    "steps": [
+      { "label": "Check the sound", "purpose": "A small, normal start that helps both of you.", "starter": "Hi {client}, can you hear me alright?" },
+      { "label": "One friendly question", "purpose": "Ask about their week and really listen.", "starter": "How's your week going so far?" },
+      { "label": "One human detail", "purpose": "Give a tiny piece of your own day back.", "starter": "It's been raining in {city} …" },
+      { "label": "The bridge", "purpose": "One word, 'anyway', moves everybody to business.", "starter": "Anyway, I know you've got …" },
+      { "label": "The plan", "purpose": "Say the order of the call and check that it suits them.", "starter": "I'd like to start with …, then …" }
+    ],
+    "script": "Hi {client}, can you hear me alright?\n\nGreat. How's your week going so far?\n\nHa, I know the feeling. It's been raining in {city} all morning, so I'm enjoying the excuse to stay inside. Anyway, I know you've got thirty minutes, so shall we jump in? I'd like to start with your goals, then show you one idea and leave ten minutes for questions. Does that work for you?",
+    "powerWords": ["How's your week going", "I know the feeling", "Anyway", "shall we jump in", "Does that work for you"],
+    "swaps": [
+      { "weak": "Am I audible?", "strong": "Can you hear me alright?", "why": "'Audible' sounds like a machine. This is what Australians really say." },
+      { "weak": "So, coming to the point.", "strong": "Anyway, I know you've got thirty minutes, so shall we jump in?", "why": "'Coming to the point' sounds impatient. 'Anyway' is a soft bridge." },
+      { "weak": "Today's agenda is as follows: introductions, company overview, our services, then questions.", "strong": "I'd like to start with your goals, then show you one idea.", "why": "Short, spoken words feel human. 'As follows' belongs in a document." }
+    ],
+    "keyPoints": [
+      { "label": "Ask a friendly question", "cues": ["how's your week", "how are you going", "how was your weekend", "how is your", "how have you been"] },
+      { "label": "Share a small human detail", "cues": ["raining", "i know the feeling", "the weather", "coffee", "my weekend", "sunny", "traffic"] },
+      { "label": "Use a bridge into business", "cues": ["anyway", "shall we", "let's get started", "jump in", "let's dive in", "should we start"] },
+      { "label": "Say the plan for the call", "cues": ["start with", "then show you", "leave time", "ten minutes for questions", "first we'll", "today i'd like"] },
+      { "label": "Check it suits them", "cues": ["does that work", "sound good", "is that okay", "happy with that", "anything to add"] }
+    ],
+    "mistakes": [
+      "Asking 'How are you?' and then talking over the answer. Wait for it and react.",
+      "Opening with age, salary, religion or marriage. Weekends, weather, sport and coffee are safe."
+    ],
+    "prompt": "The video call with {client} has just opened. Do a little small talk, then move to business and share the plan for the call."
+  },
+  {
+    "id": "b-intro-team-member",
+    "title": "Introducing someone from your team",
+    "stage": "intro",
+    "channel": "video",
+    "domain": "ai",
+    "level": 3,
+    "seconds": 35,
+    "goal": "Help the client trust your teammate before the teammate speaks.",
+    "when": "On a kick-off call, when a client who knows only you meets the person who will do the work.",
+    "steps": [
+      { "label": "Name first", "purpose": "Give the name clearly so the client can use it.", "starter": "I'd like you to meet Aisha." },
+      { "label": "Their job for this client", "purpose": "Explain what the person will do for them, not their whole title.", "starter": "She'll be your main contact from …" },
+      { "label": "One proof", "purpose": "Share one real thing they did that matters to this client.", "starter": "Aisha set up …, so she knows …" },
+      { "label": "Your own role", "purpose": "Tell the client you are not disappearing.", "starter": "I'll still be here for …" },
+      { "label": "Hand over", "purpose": "Give the teammate one easy thing to say.", "starter": "Aisha, would you like to say hello and …" }
+    ],
+    "script": "Before we start, I'd like you to meet Aisha. She's our automation specialist, and she'll be your main contact from Monday. Aisha set up the booking system for a dental clinic last year, so she knows how busy a front desk gets. I'll still be here for the big decisions. For anything day to day, Aisha is the quickest person to ask. Aisha, would you like to say hello and tell {client} what happens next week?",
+    "powerWords": ["I'd like you to meet", "main contact", "I'll still be here", "day to day", "the quickest person to ask", "would you like to say hello"],
+    "swaps": [
+      { "weak": "She is Aisha. She is having five years of experience.", "strong": "This is Aisha. She set up the booking system for a dental clinic last year.", "why": "Use 'This is' to introduce people, and say 'has', not 'is having'. One real job beats a number of years." },
+      { "weak": "From now on, she will handle you.", "strong": "She'll be your main contact from Monday.", "why": "We 'handle' problems, not people. 'Main contact' sounds helpful." },
+      { "weak": "I will not be there, but don't worry, the team is very good.", "strong": "I'll still be here for the big decisions.", "why": "'Don't worry' makes people worry. Say what you will do." }
+    ],
+    "keyPoints": [
+      { "label": "Introduce the person by name", "cues": ["like you to meet", "this is", "let me introduce", "meet my colleague", "joined by"] },
+      { "label": "Say what they will do for the client", "cues": ["main contact", "she'll be", "he'll be", "they'll be", "looking after", "in charge of"] },
+      { "label": "Give one proof", "cues": ["set up", "she knows", "he knows", "worked on", "last year", "she built", "he built"] },
+      { "label": "Say you are still involved", "cues": ["still be here", "i'll still", "you can always call me", "i'm not going", "i'll stay"] },
+      { "label": "Hand over to them", "cues": ["would you like to", "over to you", "say hello", "i'll hand over", "take it from here"] }
+    ],
+    "mistakes": [
+      "Reading out their full résumé. The client only needs the part that helps this project.",
+      "Forgetting to warn your teammate. Tell them before the call what you will ask them to say."
+    ],
+    "prompt": "The client knows only you. Today, introduce Aisha, who will do the daily work. Build trust in her, then hand over to her."
+  },
+  {
+    "id": "b-intro-instagram-bio",
+    "title": "Your pinned reel: who this page is for",
+    "stage": "intro",
+    "channel": "video",
+    "domain": "marketing",
+    "level": 2,
+    "seconds": 30,
+    "goal": "Tell the right people to stay, and tell them what they will get.",
+    "when": "In the first video pinned at the top of your Instagram page.",
+    "steps": [
+      { "label": "Call out the viewer", "purpose": "Say who the page is for before you say who you are.", "starter": "This page is for {audience}." },
+      { "label": "You in one line", "purpose": "Name, work and city. Then move on.", "starter": "I'm {name}, and I build …" },
+      { "label": "What they get", "purpose": "Promise something small that you can really deliver.", "starter": "Every week, I share one …" },
+      { "label": "Your tone", "purpose": "Say what they won't find here. It shows character.", "starter": "No jargon, no hype. Just …" },
+      { "label": "One action", "purpose": "Ask for one easy thing.", "starter": "Follow along, and tell me …" }
+    ],
+    "script": "This page is for {audience}. If you struggle with {problem}, you're in the right place. I'm {name}, and I build {service} in {city}. Every week, I share one idea you can try in ten minutes. No jargon, no hype. Just real examples, including the ones that didn't work. Follow along, and tell me in the comments what you're stuck on.",
+    "powerWords": ["This page is for", "you're in the right place", "Every week", "No jargon, no hype", "including the ones that didn't work", "Follow along", "what you're stuck on"],
+    "swaps": [
+      { "weak": "Hello guys, my name is {name}, and I'd like to welcome you all to my page.", "strong": "This page is for {audience}.", "why": "Many viewers decide in the first few seconds. Start with them, not with a greeting." },
+      { "weak": "I will be posting some good content regularly.", "strong": "Every week, I share one idea you can try in ten minutes.", "why": "A clear promise is easier to believe than 'good content'." },
+      { "weak": "Please like, share, comment and subscribe.", "strong": "Follow along, and tell me in the comments what you're stuck on.", "why": "Four requests feel like work. One follow and one real question feel like a chat." }
+    ],
+    "keyPoints": [
+      { "label": "Say who the page is for", "cues": ["this page is for", "right place", "if you run", "if you're a", "for people who", "are you a"] },
+      { "label": "Say who you are", "cues": ["i'm", "i am", "my name is", "i build", "i help"] },
+      { "label": "Say what you will share", "cues": ["every week", "i share", "you'll get", "one idea", "tips", "i post", "real examples"] },
+      { "label": "Ask for one action", "cues": ["follow along", "follow me", "comments", "send me a message", "tell me", "save this"] }
+    ],
+    "mistakes": [
+      "Reading from a script with your eyes moving. Learn one line at a time and record it in pieces.",
+      "Promising daily posts when you can manage one a week. Promise what you can keep."
+    ],
+    "prompt": "Record the video at the top of your Instagram page. Say who the page is for, who you are and what people will get. You have 30 seconds."
+  }
+]
