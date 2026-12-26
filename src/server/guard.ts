@@ -45,7 +45,7 @@ function guesses(who: string): number {
 
 const known = new Map<string, { email: string | null; until: number }>();
 async function emailFor(token: string, env: NodeJS.ProcessEnv): Promise<string | null> {
-  const url = env.NEXT_PUBLIC_SUPABASE_URL, key = env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+  const url = env.NEXT_PUBLIC_SUPABASE_URL, key = env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY || env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
   if (!url || !key) return null;
   const id = digest(token).toString("hex"), hit = known.get(id);
   if (hit && hit.until > Date.now()) return hit.email;

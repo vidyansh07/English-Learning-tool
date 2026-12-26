@@ -40,19 +40,23 @@ If Groq retires a model, set `GROQ_MODEL` to a new name from [their model list](
 
 ## 3. Sync phone and laptop (Supabase)
 
-1. Go to [supabase.com](https://supabase.com), create a free account and a new project. Choose the **Sydney** region.
-2. Open **SQL Editor → New query**. Paste everything from `supabase/schema.sql` in this repository. Press **Run**.
-3. Press **Connect** at the top of the project. Copy the **project URL** and the **publishable key** (it starts with `sb_publishable_`). **Never use a secret key or the `service_role` key here.**
-4. In Vercel add these variables, then redeploy as in part 2:
+**First connect a database. Choose A or B.**
+
+**A. Inside Vercel (easiest).** Add **Supabase** in your Vercel project, on the import page or later under **Storage**. Vercel sets the keys for you. Then redeploy once, because the app reads the keys while it is being built.
+
+**B. By hand.** Create a project at [supabase.com](https://supabase.com) in the **Sydney** region. Press **Connect** and copy the **project URL** and the **publishable key** (it starts with `sb_publishable_`). In Vercel add both, then redeploy. **Never use a secret key or the `service_role` key here.**
 
    | Name | Value |
    |---|---|
    | `NEXT_PUBLIC_SUPABASE_URL` | the project URL |
-   | `NEXT_PUBLIC_SUPABASE_ANON_KEY` | the publishable key |
+   | `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | the publishable key |
 
-5. In Supabase open **Authentication → Users → Add user → Create new user**. Enter your email and a strong password, and keep **Auto Confirm User** switched on.
-6. In **Authentication → Sign In / Providers** turn **off** new sign-ups. Now nobody else can make an account in your project.
-7. In the app open **Settings → Sync** and sign in with that email and password. Do the same on your other device.
+**Then do these steps once.**
+
+1. In Supabase open **SQL Editor → New query**. Paste everything from `supabase/schema.sql` in this repository. Press **Run**.
+2. Open **Authentication → Users → Add user → Create new user**. Enter your email and a strong password, and keep **Auto Confirm User** switched on.
+3. In **Authentication → Sign In / Providers** turn **off** new sign-ups. Now nobody else can make an account in your project.
+4. In the app open **Settings → Sync** and sign in with that email and password. Do the same on your other device.
 
 Your progress is joined from both devices, so nothing is lost if you practise offline on both. Only you can read your row: the database checks who is signed in.
 
@@ -79,5 +83,5 @@ Then open http://localhost:3000. For AI and sync, copy `.env.example` to `.env.l
 - **The microphone does nothing.** Voice typing needs Chrome, Edge or Safari, the internet, and permission for this site. In other browsers connect Groq, or type.
 - **The voice is not Australian.** Your device needs an Australian English voice. Settings → Voice explains how to add one.
 - **"AI is locked".** `APP_PASSCODE` is not set in Vercel, or you did not redeploy after adding it.
-- **"The database table is missing".** Run step 2 of part 3.
+- **"The database table is missing".** Run step 1 of part 3.
 - **Games do not work offline.** Open the app once with a good connection and wait about 20 seconds. It saves itself in the background.

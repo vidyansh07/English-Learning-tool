@@ -41,6 +41,15 @@ beforeEach(() => {
   Object.assign(cloud, { rows: new Map(), user: "u1", beforeWrite: null, fail: null, writes: 0 });
 });
 
+describe("finding the public key", () => {
+  it.each([["NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY", true], ["NEXT_PUBLIC_SUPABASE_ANON_KEY", true], ["SOMETHING_ELSE", false]])("%s → %s", async (name, works) => {
+    vi.stubEnv("NEXT_PUBLIC_SUPABASE_ANON_KEY", ""); vi.stubEnv(name, "public-key");
+    vi.resetModules();
+    expect((await import("@/lib/sync")).syncAvailable).toBe(works);
+    vi.unstubAllEnvs();
+  });
+});
+
 describe("sync between devices", () => {
   it("carries work both ways", async () => {
     const phone = await device("phone"), laptop = await device("laptop");

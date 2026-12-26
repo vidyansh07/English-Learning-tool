@@ -26,7 +26,7 @@ describe("who can use the AI key", () => {
     expect(await from("8.8.8.8", "four%20random%20words%20here")).toEqual({ ok: true });
   });
   it("lets only listed, confirmed emails in", async () => {
-    const e = env({ ALLOWED_EMAILS: "me@example.com", NEXT_PUBLIC_SUPABASE_URL: "https://db.test", NEXT_PUBLIC_SUPABASE_ANON_KEY: "anon" });
+    const e = env({ ALLOWED_EMAILS: "me@example.com", NEXT_PUBLIC_SUPABASE_URL: "https://db.test", NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: "public" });
     const as = (u: object, ok = true) => vi.stubGlobal("fetch", vi.fn(async () => new Response(JSON.stringify(u), { status: ok ? 200 : 401 })));
     as({ email: "Me@Example.com", email_confirmed_at: "2026-01-01" });
     expect(await checkAccess(req({ authorization: "Bearer t1" }), e)).toEqual({ ok: true });

@@ -10,7 +10,8 @@ import { mergeStates } from "@/store/merge";
 import { reviveState, snapshot, useStore } from "@/store/store";
 import type { State } from "@/store/state";
 
-const URL_ = process.env.NEXT_PUBLIC_SUPABASE_URL ?? "", KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? "";
+/** Vercel's Supabase integration sets the publishable key; older projects have the anon key. Next.js needs the full names here. */
+const URL_ = process.env.NEXT_PUBLIC_SUPABASE_URL || "", KEY = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || "";
 export const syncAvailable = Boolean(URL_ && KEY);
 const OWNER = "kooka-owner";
 
